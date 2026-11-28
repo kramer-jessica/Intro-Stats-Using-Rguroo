@@ -317,7 +317,7 @@ Click to expand the box below to see how to use Rguroo to simulate rolling a six
 6.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the sample.
 7.  Click the ![Save as](Rguroo_Icons/save_as.png) button to save the sample results as [DieRollSim]{.typein}.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: simulating 600 rolls of a die"}
 ![Random Number Generator dialog in Rguroo](Rguroo_dialogs/Probability/simulation_dialog.png){width="500px" fig-alt="Rguroo Random Number Generator dialog with the Discrete Uniform distribution, minimum 1, maximum 6, sample size 600, 1 replication, and seed 100."}
 :::
 ::::
@@ -949,7 +949,7 @@ Click to expand the box below to see how to create a contingency table in Rguroo
 6.  Select Counts to display the frequency table. Also select Proportions (or Percentage) if you want Rguroo to display the probability/proportion table.
 7.  Click the Preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the result.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: contingency table of smoking and exercise"}
 ![Contingency Table dialog in Rguroo](Rguroo_dialogs/Probability/contingency_table_dialog.png){width="500px" fig-alt="Rguroo Data Tabulation dialog with the pulse dataset, table Smoke_Exercise_Table, Factor 1 smokes and Factor 2 exercise, with Counts and Proportions checked (circled)."}
 :::
 ::::
@@ -1725,7 +1725,7 @@ Click to expand the box below to see how to calculate permutations in Rguroo.
 5.  Enter the two values separated by a comma. For this example, type `12, 3` to compute $_{12}P_3$.
 6.  The calculator will display the result: **1,320**.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Desmos calculator: permutation nPr(12, 3)"}
 ![Desmos Scientific Calculator showing nPr(12, 3) in Rguroo](Rguroo_dialogs/Probability/permutation_desmos_dialog.png){width="500px" fig-alt="Desmos scientific calculator showing nPr(12,3) = 1320. The func tab and the nPr button are circled."}
 :::
 ::::
@@ -1801,7 +1801,7 @@ Click to expand the box below to see how to calculate combinations in Rguroo.
 5.  Enter the two values separated by a comma. For this example, type `20, 7` to compute $_{20}C_7$.
 6.  The calculator will display the result: **77,520**.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Desmos calculator: combination nCr(20, 7)"}
 ![Desmos Scientific Calculator showing nCr(20, 7) in Rguroo](Rguroo_dialogs/Probability/combination_desmos_dialog.png){width="500px" fig-alt="Desmos scientific calculator showing nCr(20,7) = 77520. The func tab and the nCr button are circled."}
 :::
 ::::
@@ -1872,7 +1872,7 @@ Click to expand the box below to see how to calculate permutations of non-discti
 5.  Click into the denominator. Type `3`, click $!$, then press $\times$. Repeat for each repeated letter count: type `3`, click $!$, press $\times$, type `1`, click $!$, press $\times$, type `2`, click $x!$, press $\times$, type `1`, click $!$.
 6.  Press Enter. The calculator will display the result: **50,400**.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Desmos calculator: arrangements of the letters in STATISTICS"}
 ![Desmos Scientific Calculator showing the full factorial fraction for STATISTICS in Rguroo](Rguroo_dialogs/Probability/factorial_desmos_dialog.png){width="500px" fig-alt="Desmos scientific calculator showing 10! divided by (3! · 3! · 1! · 2! · 1!) = 50400. The factorial (!) button is circled."}
 :::
 ::::
@@ -1939,7 +1939,7 @@ Click to expand the box below to see how to calculate probabilities using counti
 5.  Click into the denominator. Click the [func]{.dpd} button, select **nPr**, and type `10, 2`.
 6.  Press Enter. The calculator will display **0.0333...**, or approximately **0.033**.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Desmos calculator: probability 3 / nPr(10, 2)"}
 ![Desmos Scientific Calculator showing 3 divided by nPr(10,2) in Rguroo](Rguroo_dialogs/Probability/prob_perm_desmos_dialog.png){width="500px" fig-alt="Desmos scientific calculator showing 3 divided by nPr(10,2) = 0.0333333333."}
 :::
 ::::

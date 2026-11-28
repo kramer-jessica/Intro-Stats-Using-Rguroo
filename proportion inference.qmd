@@ -2512,7 +2512,7 @@ the name [TypeI_Error]{.typein} to save this calculation to your Rguroo
 account.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" 
-icon="none" title="Click here to see the Rguroo dialog"}
+icon="none" title="Rguroo dialog: Type I error probability for the YouTube test"}
 ![Probability calculator dialog for computing Type I error probability
 ](Rguroo_dialogs/Proportion_inference/Prob_Type_I_error_dialog.png){width=500px fig-alt="Rguroo Discrete Distributions Probability Calculator with calculation Type I Error: Binomial distribution, 20 trials, probability of success 0.6, Above 17 with the inclusive box checked, and Graph checked. The distribution, trial settings, and Above 17 are highlighted. The result is 0.015961."}
 :::
@@ -2607,7 +2607,7 @@ $$= P(X \leq 13 \mid p = 0.35).$$
 Use the same Rguroo Probability Calculator steps as in the [YouTube example](#calculating-typeI-error), with [No. of Trials]{.des} = 50, [Prob. of Success]{.des} = 0.35, and the direction set to [Below]{.dpd} with value 13:
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" 
-icon="none" title="Click here to see the Rguroo dialog"}
+icon="none" title="Rguroo dialog: Type I error probability for the physical inactivity test"}
 ![Probability calculator dialog for computing Type I error probability
 ](Rguroo_dialogs/Proportion_inference/TypeI_Error_Inactivity_dialog.png){width=500px fig-alt="Rguroo Discrete Distributions Probability Calculator with the Binomial distribution, 50 trials, probability of success 0.35, Below 13 with the inclusive box checked, and Graph checked. The result is 0.11633."}
 :::

@@ -112,7 +112,7 @@ a\. To aid in figuring out if there is a relationship between the alcohol conten
 8. In the ![Save as](Rguroo_Icons/save_as.png) textbox, enter the name [AlcoholCalorieScatter]{.typein} for the scatterplot.
 Click the button to save the scatterplot to your Rguroo account.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: scatterplot of calories versus alcohol content"}
 
 ![scatterplot dialog showing settings for plotting alcohol content versus calories.
 ](Rguroo_dialogs/Regression/scatterplot_dialog.png){width=500px fig-alt="Rguroo Scatterplot dialog with the beer_data dataset, predictor (x) alcohol and response (y) calories (both highlighted), title 'Calories versus Alcohol Content in Beer', x-axis 'Percent Alcohol Content', and y-axis 'Number of Calories'."}
@@ -215,7 +215,7 @@ Click to expand the box below to see how to obtain the regression equation.
 6. Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to view a preview of the regression results.
 7. Click the ![Save as](Rguroo_Icons/save_as.png) button to save the regression results as [AlcoholCalorieRegress]{.typein}.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: regression of calories on alcohol content"}
 
 ![Simple Linear Regression dialog in Rguroo](Rguroo_dialogs/Regression/AlcoholCalorieRegress_dialog.png){width=500px fig-alt="Rguroo Simple Linear Regression dialog with the beer_data dataset, predictor (x) alcohol, and response (y) calories, each marked with an arrow. The Test of Association tab shows significance level 0.05."}
 
@@ -459,7 +459,7 @@ Click to expand the box below to see how to create a scatterplot of calories vs.
 10. In the ![Save as](Rguroo_Icons/save_as.png) textbox, enter the name [AlcoholCalorieLocationScatter]{.typein} for the scatterplot.
 Click the button to save the scatterplot to your Rguroo account.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: scatterplot of calories versus alcohol content by location"}
 
 ![scatterplot dialog showing settings for plotting alcohol content versus calories by location, including least square lines.
 ](Rguroo_dialogs/Regression/scatterplot_dialog_factor.png){width=500px fig-alt="Rguroo Scatterplot dialog with the beer_data dataset, predictor alcohol, response calories, and factor location, with Show Correlation and LS Equation and LS Line by Factor checked. The factor and LS Line by Factor are highlighted. Title 'Calories versus Alcohol Content in Beer by Location'."}

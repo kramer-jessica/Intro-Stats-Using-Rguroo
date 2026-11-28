@@ -347,7 +347,7 @@ b. $P(X < 8) = (8 - 0) \times 0.05 = 0.40$
 6. Since we want the probability below 8, select [Below]{.dpd} in the dropdown menu. Then enter [8]{.typein} in the next box.
 7. Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the probability.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: uniform probability P(X < 8)"}
 
 ![Continuous Probability dialog showing $P(X < 8)$ for a uniform distribution on 0 to 20.](Rguroo_dialogs/Continuous_Probability/dialog_under_8.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator with the Uniform distribution, minimum 0, maximum 20, Below 8, and Graph checked. The result is 0.4."}
 
@@ -849,7 +849,7 @@ So, $P(X > 280) = P(Z > 0.89)$.
 7. (Optional) You can check the "Graph" box to see a graph of the probability.
 8. Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the probability.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: standard normal probability P(Z > 0.89)"}
 
 ![Continuous Probability dialog showing $P(Z > 0.89)$ for the standard normal distribution.](Rguroo_dialogs/Continuous_Probability/standard_normal_dialog.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0, standard deviation 1, and Above 0.89. The result is 0.18673."}
 
@@ -1279,7 +1279,7 @@ c. Click to expand the box below to review how to create a normal probability pl
 5. Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to view the output.
 
 
-::: {.callout-tip .inner-callout collapse="true" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout collapse="true" title="Rguroo dialog: normal probability plot of Kiama Blowhole eruption times"}
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo dialog for creating a normal quantile plot of Kiama Blowhole eruption times. The dialog shows the dataset Blowhole_eruptions selected, with the variable Interval chosen for the analysis. "

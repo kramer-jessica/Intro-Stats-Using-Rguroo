@@ -107,7 +107,7 @@ Click to expand the box below to see how to calculate the mean and median in Rgu
 5.  In the **Statistics** section of the dialog, select the checkbox for [Mean]{.des} and [Median]{.des}.\
 6.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the summary statistics which is shown in @fig-summary-cats.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: mean and median weight of cats"}
 ![Basic Summary Statistic dialog in Rguroo](Rguroo_dialogs/Numerical_description/summary_stat_dia_clean.png){width="500px" fig-alt="Rguroo Basic Summary Statistic dialog with the cats dataset and numerical variable Bwt, with Median and Mean checked (circled)."}
 :::
 ::::
@@ -153,7 +153,7 @@ Click to expand the box below to see how to calculate the mean and median, separ
 6.  In the **Statistics** section of the dialog, select the checkbox for [Mean]{.des} and [Median]{.des}.\
 7.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the summary statistics.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: mean and median weight of cats by sex"}
 ![Basic Summary Statistic dialog in Rguroo](Rguroo_dialogs/Numerical_description/cats_weight_sex.png){width="500px" fig-alt="Rguroo Basic Summary Statistic dialog with the cats dataset, numerical variable Bwt, and Factor 1 set to Sex, with Median and Mean checked (circled)."}
 :::
 ::::
@@ -226,7 +226,7 @@ Click to expand the box below to see how to obtain a subset of the [cats]{.data}
 7.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see a preview of the filtered data.
 8.  In Save As... textbox, name the new dataset [cats_nomax]{.typein} and click the [Save As...]{.button} button.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialogs: subsetting the cats dataset"}
 ![Rguroo Data Subset dialog with the cats dataset; the Logical Expression button is circled, and logical expression L4 (defined as E4) is listed.](Rguroo_dialogs/Numerical_description/logical_subset_nomax.png){width="500px"} ![Logical Expression Dialog in Rguroo](Rguroo_dialogs/Numerical_description/subset_nomax_cats.png){width="500px"} ![Save As... Dataset View](Rguroo_outputs/Numerical_Description/save_data_nomax.png)
 :::
 ::::
@@ -307,7 +307,7 @@ A weighted average can be found using Rguroo. First, we will create a new datase
 5.  Enter your data in the two columns.\
 6.  Enter a name for your dataset in the [Save As]{.des} textbox on the top, and click the [Save as]{.button} button to save your dataset. For this example, name the dataset [biology_grade]{.data}.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog and new dataset"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog and dataset: creating the biology_grade dataset"}
 ![New Dataset Dialog](Rguroo_dialogs/Numerical_description/new_dataset_dialog.png){width="500px" fig-alt="Rguroo Create New Dataset window with 200 rows and 15 columns."}
 
 ![Biology Class Dataset](Rguroo_outputs/Numerical_Description/biology_dataset.png){width="500px" fig-alt="Rguroo dataset editor with columns score and weight: scores 95, 83, 76, and 84 with weights .15, .25, .25, and .35. The Save As box contains biology_grade."}
@@ -511,7 +511,7 @@ b.  Find the mean and median with the CEOs salaries removed. Hint: You can filte
 5.  In the filter dialog, uncheck the box for [CEO]{.des} to exclude the CEO from the dataset.\
 6.  In Save As... textbox, name the new dataset [pay_no_CEO]{.typein} and click the [Save As...]{.button} button.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Dataset Editor filtering process"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo Dataset Editor: filtering the CEO out of the pay dataset"}
 ![Dataset editor showing the filtering function](Rguroo_dialogs/Numerical_description/filter_ceo.png){width="700px" fig-alt="Rguroo dataset editor for the pay dataset with the Filters panel open for the employee column. Every job title is checked except CEO, and the Save As box contains pay_no_CEO."}
 :::
 ::::
@@ -1081,7 +1081,7 @@ Since pain was measured on the same individuals both before and after treatment,
 6.  When you are done with your selection, click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the transformed dataset.
 7.  In Save As... name the new dataset Newreiki and click the [Save As...]{.button}.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: creating the vas.diff variable"}
 ![Rguroo Data Transform dialog with the Reiki_pain dataset; the new variable vas.diff is defined as VAS.before-VAS.after.](Rguroo_dialogs/Numerical_description/transform_dialog.png){width="500px"} ![Save As... Dataset View](Rguroo_outputs/Numerical_Description/newreiki_dataset.png)
 :::
 ::::
@@ -1313,7 +1313,7 @@ Click to expand the box below to see instructions to create a boxplot of the [ca
 4.  Move the [Bwt]{.var} variables to the Selected column.\
 5.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the graph.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: horizontal boxplot of cat body weight"}
 ![Boxplot dialog in Rguroo](Rguroo_dialogs/Numerical_description/cats_boxplot_dialog.png){width="500px" fig-alt="Rguroo Boxplot dialog with the cats dataset, numerical variable Bwt selected, Horizontal checked (circled), title 'Weight of Cats', and x-axis 'Body Weight in kg'."}
 :::
 ::::
@@ -1383,7 +1383,7 @@ Minimum: 2 $Q1$: 2.50 Median: 2.9 $Q3$: 3.2 Maximum: 3.9
 gf_boxplot(~Bwt|Sex, data=cats, title="Weights of Cats", xlab="Body Weight in (kg)") 
 ```
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: boxplots of cat body weight by sex"}
 To create a side-by-side boxplot separated by the sex factor, move the [sex]{.var} factor variable to the Selected column in the Factor Variables section. ![Boxplot dialog in Rguroo](Rguroo_dialogs/Numerical_description/boxplot_cats_sex_dialog.png){width="500px"}
 :::
 
@@ -1436,7 +1436,7 @@ Click to expand the box below to see instructions to create a density plot of th
 5.  Select density in Type and density in Smoothing additional options.
 6.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the graph.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: density plot of time between nerve pulses"}
 ![Density plot dialog in Rguroo](Rguroo_dialogs/Numerical_description/nerve_density_dialog.png){width="500px" fig-alt="Rguroo Histogram dialog with the nerve dataset, variable pulse, the Freedman-Diaconis bin method, type Density and Density smoothing checked (both circled), title 'Time Between Successive Nerve Pulses', and y-axis 'density'."}
 :::
 ::::

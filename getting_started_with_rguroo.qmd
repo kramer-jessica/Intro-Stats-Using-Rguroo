@@ -1336,7 +1336,7 @@ Each worked example in this text is set up the same way:
 1.  The **example** states the problem. If the example uses a dataset, a line with the dataset repository logo ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) tells you the name of the dataset and the repository it is in. A collapsible **code book** describes each variable.
 2.  The **🔎 Solution** box is collapsed so you can try the problem on your own first. Click it to expand the full solution.
 3.  Inside the solution, Rguroo steps appear in their own collapsible box marked with the Rguroo logo ![Circle with R in the center, an Rguroo Logo](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}. Click the box to see numbered, step-by-step instructions.
-4.  Many Rguroo boxes include a nested box labeled **Click here to see the Rguroo dialog**, which shows a screenshot of the completed dialog box so you can compare it with yours.
+4.  Many Rguroo boxes include a nested box whose title begins **Rguroo dialog:** (for example, **Rguroo dialog: mean study time**), which shows a screenshot of the completed dialog box so you can compare it with yours.
 
 When a set of Rguroo steps is used again later in a chapter, the text links back to the first full set of instructions (for example, "as shown [here](#)") rather than repeating them. Many Rguroo boxes also begin with a **Before you begin** note reminding you to import the dataset first.
 
@@ -1384,7 +1384,7 @@ Click to expand the box below to see how to calculate the mean in Rguroo.
 5.  In the **Statistics** section of the dialog, select the checkbox for [Mean]{.des}.
 6.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the result.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: mean study time"}
 
 ```{r, echo=FALSE}
 #| label: fig-study-hours-mean-dialog
@@ -1426,7 +1426,7 @@ A **dialog box** is the window where you tell Rguroo what you want to do. You ch
 knitr::include_graphics("Rguroo_outputs/Chapter_0/tab_dialog_output.png")
 ```
 
-Screenshots of completed dialog boxes appear in the boxes labeled **Click here to see the Rguroo dialog**, or as figures with captions such as "Basic Summary Statistic Dialog for the Study Hours Dataset." Use these screenshots to check your work. If your result does not match the text, compare your dialog box with the screenshot to find which selection is different.
+Screenshots of completed dialog boxes appear in the boxes titled **Rguroo dialog:** followed by what the dialog does, or as figures with captions such as "Basic Summary Statistic Dialog for the Study Hours Dataset." Use these screenshots to check your work. If your result does not match the text, compare your dialog box with the screenshot to find which selection is different.
 
 A few tips for working with dialog boxes:
 

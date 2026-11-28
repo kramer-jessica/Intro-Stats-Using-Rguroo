@@ -212,7 +212,7 @@ Click to expand the box below see how to create a probability histogram for [tab
 5. Select "Relative Frequency" in the Type box, since this is probability.     
 6. Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see a preview of the probability histogram.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: probability histogram of household size"}
 
 ![Histogram dialog showing settings for creating probability histogram.
 ](Rguroo_dialogs/Discrete_Probability/dialog_household_5.png){width=500px fig-alt="Rguroo Histogram dialog with the table_5_1_1 dataset, variable size, frequency prob, type Relative Frequency, title 'Probability Histogram of Household Size', x-axis 'Household Size (x)', and y-axis 'Probability, P(x)'. The Label section and Relative Frequency are highlighted."}
@@ -226,7 +226,7 @@ Now, since this is a probability histogram, we need to adjust the graph.  To do 
 3. In the Bin Breakpoints box, select center and enter [1]{.typein} for start and [1]{.typein} for the width. This will start the probability histogram at the fist value of our random variable and center the bars.
 4. Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see a preview of the final probability histogram.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: bin settings for the probability histogram"}
 
 ![Graph Settings window, opened from the Histogram dialog, showing the bin settings for the probability histogram.](Rguroo_dialogs/Discrete_Probability/dialog_household_details.png){width=500px fig-alt="Rguroo Graph Settings window, Bins & Bars tab, with bin breakpoints set to Center 1 and Width 1 (highlighted)."}
 
@@ -285,7 +285,7 @@ Click to expand the box below to see how to find the mean and standard deviation
 6. Click the univariate button, then select mean and population standard deviation. We select the population standard deviation since the probability distribution accounts for 100% of the outcomes.    
 7. Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see a preview of the mean (expected value).
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialogs: expected value and standard deviation of household size"}
 
 ![Numerical Summaries dialog showing settings for finding expected value and standard deviation.
 ](Rguroo_dialogs/Discrete_Probability/dialog_expected_value.png){width=500px fig-alt="Rguroo Numerical Summaries dialog with the table_5_1_1 dataset, size selected, and Frequency set to prob (highlighted). An arrow points to the Univariate button."}
@@ -357,7 +357,7 @@ Click to expand the box below see how to create a new dataset.
 6. Click the three horizontal line icon by Var1, and select rename. Rename to [Amount]{.typein}.  Repeat this process for Var2, and rename to [Probability]{.typein}.  
 7. In Save As... textbox, name the new dataset [Arizona Lottery]{.typein} and click the [Save As...]{.button} button.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dataset"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dataset: Arizona Lottery"}
 
 ![Rguroo output showing settings for new dataset.
 ](Rguroo_outputs/Discrete_Probability_Distribution/arizona_lottery_dataset.png){width=500px fig-alt="Rguroo dataset editor with columns Amount and probability: 499 with probability 0.001, and -1 with probability 0.999. The Save As box contains Arizona Lottery (highlighted)."}
@@ -368,7 +368,7 @@ Click to expand the box below see how to create a new dataset.
 
 Use Rguroo and the steps from the last example [here](#exm-expected-value1) to find the expected value.  
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialogs: expected value of the Arizona Lottery"}
 
 ![Numerical Summaries dialog showing settings for finding expected value.
 ](Rguroo_dialogs/Discrete_Probability/dialog_expected_value_lottery.png){width=500px fig-alt="Rguroo Numerical Summaries dialog with the Arizona Lottery dataset, Amount selected, and Frequency set to probability (both highlighted)."}
@@ -438,7 +438,7 @@ How could the insurance company use this data to inform auto policy premiums?
 
 Insurance companies could compare the expected values of the number of accidents per year for both males and females.  Let's compute both and compare.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialogs: expected number of accidents for males and females"}
 
 ![Numerical Summaries dialog showing settings for finding expected value for male accidents.
 ](Rguroo_dialogs/Discrete_Probability/dialog_male_accidents.png){width=500px fig-alt="Rguroo Numerical Summaries dialog with the Male Accidents Ch. 5 dataset, x selected, and Frequency set to Probability."}
@@ -815,7 +815,7 @@ Click to expand the box below to see how to calculate binomial probabilities.
 7. Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the probability.
 
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: binomial probability P(X = 0)"}
 
 ![Rguroo dialog showing the binomial probability $P(X = 0)$.](Rguroo_dialogs/Discrete_Probability/binomial_autism_x_0.png){width=500px fig-alt="Rguroo Discrete Distributions Probability Calculator with the Binomial distribution, 10 trials, probability of success 1/88, and Equal 0. The result is 0.892."}
 
@@ -827,7 +827,7 @@ Rguroo gives $P(X=0)=0.892$
 
 d.  At least 5 have autism would be finding $P(X\ge 5)$.  Follow the same steps as in part (c), but adjust for the values and inequality sign.  In this case, we would select [Above]{.dpd} in the dropdown since we want greater than.  Notice also that a little check box appears. When the box is checked, it means to include the value. Since we want greater than *or equal to* keep the box checked.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: binomial probability P(X ≥ 5)"}
 
 ![Rguroo dialog showing the binomial probability $P(X \ge 5)$.](Rguroo_dialogs/Discrete_Probability/binomial_autism_x_5.png){width=500px fig-alt="Rguroo Discrete Distributions Probability Calculator with the Binomial distribution, 10 trials, probability of success 1/88, and Above 5 with the inclusive box checked. The result is 4.5534e-08."}
 
@@ -839,7 +839,7 @@ This is scientific notation, and if we were to write in standard form we would m
 
 e.  At most two have autism would be finding $P(\le2)$. We will use Rguroo again. In this case, we would select [Below]{.dpd} and keep the little box checked.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: binomial probability P(X ≤ 2)"}
 
 ![Rguroo dialog showing the binomial probability $P(X \le 2)$.](Rguroo_dialogs/Discrete_Probability/binomial_autism_x_2.png){width=500px fig-alt="Rguroo Discrete Distributions Probability Calculator with the Binomial distribution, 10 trials, probability of success 1/88, and Below 2 with the inclusive box checked. The result is 0.99983."}
 
@@ -851,7 +851,7 @@ f. Between 1 and 4, inclusive of 1 but not 4, have autism would be finding $P(1\
 
 In the Rguroo probability calculator, select [Between]{.dpd}. Notice that two boxes appear with two little boxes next to them.  We will enter [1]{.typein} in the Lower tail box and [4]{.typein} in the Upper tail box.  Since we want to inlcude 1, we leave the little check box next to 1.  Since we do not want to include 4, we uncheck the little box next to 4.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: binomial probability P(1 ≤ X < 4)"}
 
 ![Rguroo dialog showing the binomial probability $P(1 \le X < 4)$.](Rguroo_dialogs/Discrete_Probability/binomial_autism_x_1_4.png){width=500px fig-alt="Rguroo Discrete Distributions Probability Calculator with the Binomial distribution, 10 trials, probability of success 1/88, and Between 1 (inclusive box checked) and 4 (inclusive box not checked). The result is 0.10799."}
 
@@ -861,7 +861,7 @@ Rguroo gives $P(1\le X<4) = 0.10799$
 
 g.  To find if 6 out of 10 children having autism is unusual, we need to find the probability of $P(X=6)$.
 
-::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
+::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: binomial probability P(X = 6)"}
 
 ![Rguroo dialog showing the binomial probability $P(X = 6)$.](Rguroo_dialogs/Discrete_Probability/binomial_autism_x_6.png){width=500px fig-alt="Rguroo Discrete Distributions Probability Calculator with the Binomial distribution, 10 trials, probability of success 1/88, and Equal 6. The result is 4.3199e-10."}
 
