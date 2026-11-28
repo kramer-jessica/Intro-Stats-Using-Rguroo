@@ -532,7 +532,7 @@ consists of $\hat{p}_{\text{obs}}$ and all values below it.
 ```{r, echo=FALSE}
 #| label: fig-onetailed-pvalue
 #| fig-cap: 'One-tailed p-value regions. Top: right-tailed test, p-value is the area where p-hat is greater than or equal to the observed value. Bottom: left-tailed test, p-value is the area where p-hat is less than or equal to the observed value'
-#| #| fig-alt: "Two number lines. Top: right-tailed p-value with p0 marked by a black tick and an orange ray extending rightward from p-hat-obs to the end of the line. Bottom: left-tailed p-value with p0 marked by a black tick and a sky-blue ray extending leftward from the start of the line to p-hat-obs."
+#| fig-alt: "Two number lines. Top: right-tailed p-value with p0 marked by a black tick and an orange ray extending rightward from p-hat-obs to the end of the line. Bottom: left-tailed p-value with p0 marked by a black tick and a sky-blue ray extending leftward from the start of the line to p-hat-obs."
 #| out-width: "85%"
 knitr::include_graphics(
   "Rguroo_outputs/Proportion_Inference/onetailed_pvalue.svg"
@@ -2112,7 +2112,7 @@ We use the same instructions as in the [solution](#solution-pvalue-youtube-binom
 #| label: fig-esp-test-cr
 #| fig-cap: "Rguroo One Population Proportion Inference dialog for the ESP Card-Guessing example (critical region approach)"
 #| out-width: "80%"
-knitr::include_graphics("Rguroo_dialogs/Proportion_inference/esp-test.png")
+knitr::include_graphics("Rguroo_dialogs/Proportion_inference/ESP-test.png")
 ```
 
 We then use the following additional steps to obtain the critical region graph:
@@ -2514,7 +2514,7 @@ account.
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" 
 icon="none" title="Click here to see the Rguroo dialog"}
 ![Probability calculator dialog for computing Type I error probability
-](Rguroo_dialogs/Proportion_inference/Prob_Type_I_error_dialog.png){width=500px}
+](Rguroo_dialogs/Proportion_inference/Prob_Type_I_error_dialog.png){width=500px fig-alt="Rguroo Discrete Distributions Probability Calculator with calculation Type I Error: Binomial distribution, 20 trials, probability of success 0.6, Above 17 with the inclusive box checked, and Graph checked. The distribution, trial settings, and Above 17 are highlighted. The result is 0.015961."}
 :::
 
 :::
@@ -2538,6 +2538,7 @@ more than 70% of students in the district use YouTube daily.
 #| fig-cap: "Binomial distribution for $X \\sim \\text{Binomial}(n = 20, p = 0.60)$ showing the Type I error probability as the upper-tail area $P(X \\geq 17) = 0.016.$"
 #| warning: FALSE
 #| label: fig-youtube-type1a
+#| fig-alt: "Bar graph of the Binomial(n = 20, p = 0.6) distribution for X from 4 to 19, peaking at X = 12. The bars for X = 17, 18, and 19 are shaded; together they have probability P(X ≥ 17) = 0.016."
 #| out-width: "80%"
 knitr::include_graphics("Rguroo_outputs/Proportion_Inference/Prob_Type_I_Error_graph.png")
 ```
@@ -2608,7 +2609,7 @@ Use the same Rguroo Probability Calculator steps as in the [YouTube example](#ca
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" 
 icon="none" title="Click here to see the Rguroo dialog"}
 ![Probability calculator dialog for computing Type I error probability
-](Rguroo_dialogs/Proportion_inference/TypeI_Error_Inactivity_dialog.png){width=500px}
+](Rguroo_dialogs/Proportion_inference/TypeI_Error_Inactivity_dialog.png){width=500px fig-alt="Rguroo Discrete Distributions Probability Calculator with the Binomial distribution, 50 trials, probability of success 0.35, Below 13 with the inclusive box checked, and Graph checked. The result is 0.11633."}
 :::
 
 
@@ -2628,6 +2629,7 @@ of committing a Type I error; that is, incorrectly concluding that fewer than
 #| fig-cap: "Binomial distribution for $X \\sim \\text{Binomial}(n = 50, p = 0.35)$ showing the Type I error probability as the lower-tail area $P(X \\leq 13) = 0.1163.$"
 #| warning: FALSE
 #| label: fig-inactivity-type1
+#| fig-alt: "Bar graph of the Binomial(n = 50, p = 0.35) distribution for X from 7 to 29, peaking at X = 17 and 18. The bars for X = 13 and below are shaded; together they have probability P(X ≤ 13) = 0.1163."
 #| out-width: "80%"
 knitr::include_graphics("Rguroo_outputs/Proportion_Inference/Type I Error Inactivity_graph.png")
 ```

@@ -318,7 +318,7 @@ Click to expand the box below to see how to use Rguroo to simulate rolling a six
 7.  Click the ![Save as](Rguroo_Icons/save_as.png) button to save the sample results as [DieRollSim]{.typein}.
 
 ::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Simulation dialog in Rguroo](Rguroo_dialogs/Probability/simulation_dialog.png){width="500px"}
+![Random Number Generator dialog in Rguroo](Rguroo_dialogs/Probability/simulation_dialog.png){width="500px" fig-alt="Rguroo Random Number Generator dialog with the Discrete Uniform distribution, minimum 1, maximum 6, sample size 600, 1 replication, and seed 100."}
 :::
 ::::
 
@@ -950,7 +950,7 @@ Click to expand the box below to see how to create a contingency table in Rguroo
 7.  Click the Preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the result.
 
 ::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Contingency Table dialog in Rguroo](Rguroo_dialogs/Probability/contingency_table_dialog.png){width="500px"}
+![Contingency Table dialog in Rguroo](Rguroo_dialogs/Probability/contingency_table_dialog.png){width="500px" fig-alt="Rguroo Data Tabulation dialog with the pulse dataset, table Smoke_Exercise_Table, Factor 1 smokes and Factor 2 exercise, with Counts and Proportions checked (circled)."}
 :::
 ::::
 
@@ -1726,7 +1726,7 @@ Click to expand the box below to see how to calculate permutations in Rguroo.
 6.  The calculator will display the result: **1,320**.
 
 ::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Desmos Scientific Calculator showing nPr(12, 3) in Rguroo](Rguroo_dialogs/Probability/permutation_desmos_dialog.png){width="500px"}
+![Desmos Scientific Calculator showing nPr(12, 3) in Rguroo](Rguroo_dialogs/Probability/permutation_desmos_dialog.png){width="500px" fig-alt="Desmos scientific calculator showing nPr(12,3) = 1320. The func tab and the nPr button are circled."}
 :::
 ::::
 :::::
@@ -1748,7 +1748,7 @@ $$= 741{,}354{,}768{,}000$$
 
 Over 741 billion possible batting orders!
 
-![Desmos Scientific Calculator showing nPr(25, 9) in Rguroo](Rguroo_dialogs/Probability/desmos_permutation_batting_order.png){width="500px"}
+![Desmos Scientific Calculator showing nPr(25, 9) in Rguroo](Rguroo_dialogs/Probability/desmos_permutation_batting_order.png){width="500px" fig-alt="Desmos scientific calculator showing nPr(25,9) = 7.41354768 × 10^11."}
 :::
 
 **Combinations**
@@ -1802,7 +1802,7 @@ Click to expand the box below to see how to calculate combinations in Rguroo.
 6.  The calculator will display the result: **77,520**.
 
 ::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Desmos Scientific Calculator showing nCr(20, 7) in Rguroo](Rguroo_dialogs/Probability/combination_desmos_dialog.png){width="500px"}
+![Desmos Scientific Calculator showing nCr(20, 7) in Rguroo](Rguroo_dialogs/Probability/combination_desmos_dialog.png){width="500px" fig-alt="Desmos scientific calculator showing nCr(20,7) = 77520. The func tab and the nCr button are circled."}
 :::
 ::::
 :::::
@@ -1822,7 +1822,7 @@ $$_5C_2 = \frac{5!}{2! \cdot 3!} = \frac{5 \times 4}{2 \times 1} = 10$$
 
 There are 10 ways to choose 2 red balls.
 
-![Desmos Scientific Calculator showing nCr(5, 2) in Rguroo](Rguroo_dialogs/Probability/combination_desmos_drawing_balls.png){width="500px"}
+![Desmos Scientific Calculator showing nCr(5, 2) in Rguroo](Rguroo_dialogs/Probability/combination_desmos_drawing_balls.png){width="500px" fig-alt="Desmos scientific calculator showing nCr(5,2) = 10."}
 :::
 
 **Permutations: Non-Distinct Items**
@@ -1873,7 +1873,7 @@ Click to expand the box below to see how to calculate permutations of non-discti
 6.  Press Enter. The calculator will display the result: **50,400**.
 
 ::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Desmos Scientific Calculator showing the full factorial fraction for STATISTICS in Rguroo](Rguroo_dialogs/Probability/factorial_desmos_dialog.png){width="500px"}
+![Desmos Scientific Calculator showing the full factorial fraction for STATISTICS in Rguroo](Rguroo_dialogs/Probability/factorial_desmos_dialog.png){width="500px" fig-alt="Desmos scientific calculator showing 10! divided by (3! · 3! · 1! · 2! · 1!) = 50400. The factorial (!) button is circled."}
 :::
 ::::
 
@@ -1895,7 +1895,7 @@ $$\frac{8!}{3! \cdot 3! \cdot 2!} = \frac{40{,}320}{6 \times 6 \times 2} = \frac
 
 There are 560 distinct weekly schedules.
 
-![Desmos Scientific Calculator showing the full factorial fraction for Scheduling in Rguroo](Rguroo_dialogs/Probability/factorial_desmos_scheduling.png){width="500px"}
+![Desmos Scientific Calculator showing the full factorial fraction for Scheduling in Rguroo](Rguroo_dialogs/Probability/factorial_desmos_scheduling.png){width="500px" fig-alt="Desmos scientific calculator showing 8! divided by (3! · 3! · 2!) = 560."}
 :::
 
 ### Counting Techniques and Probability
@@ -1940,7 +1940,7 @@ Click to expand the box below to see how to calculate probabilities using counti
 6.  Press Enter. The calculator will display **0.0333...**, or approximately **0.033**.
 
 ::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Desmos Scientific Calculator showing 3 divided by nPr(10,2) in Rguroo](Rguroo_dialogs/Probability/prob_perm_desmos_dialog.png){width="500px"}
+![Desmos Scientific Calculator showing 3 divided by nPr(10,2) in Rguroo](Rguroo_dialogs/Probability/prob_perm_desmos_dialog.png){width="500px" fig-alt="Desmos scientific calculator showing 3 divided by nPr(10,2) = 0.0333333333."}
 :::
 ::::
 :::::
@@ -1968,7 +1968,7 @@ $$P(\text{both red}) = \frac{10}{190} = \frac{1}{19} \approx 0.053$$
 
 There is about a $5.3\%$ chance of selecting two red balls.
 
-![Desmos Scientific Calculator showing nCr(5,2) divided by nCr(20,2) in Rguroo](Rguroo_dialogs/Probability/prob-combo_desmos.png){width="500px"}
+![Desmos Scientific Calculator showing nCr(5,2) divided by nCr(20,2) in Rguroo](Rguroo_dialogs/Probability/prob-combo_desmos.png){width="500px" fig-alt="Desmos scientific calculator showing nCr(5,2) divided by nCr(20,2) = 0.05263157895."}
 :::
 
 ::: {#exm-prob-lottery}
@@ -1990,7 +1990,7 @@ $$P(\text{jackpot}) = \frac{1}{501{,}492} \approx 0.000002$$
 
 Your chance is about 2 in a million, which illustrates why lottery play is a very poor financial strategy despite the appeal of a large prize.
 
-![Desmos Scientific Calculator showing 1 divided by nCr(38,5) in Rguroo](Rguroo_dialogs/Probability/prob_lottery_desmos.png){width="500px"}
+![Desmos Scientific Calculator showing 1 divided by nCr(38,5) in Rguroo](Rguroo_dialogs/Probability/prob_lottery_desmos.png){width="500px" fig-alt="Desmos scientific calculator showing 1 divided by nCr(38,5) = 1.99226205 × 10^-6."}
 :::
 
 ### Homework for Section 4.4

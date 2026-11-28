@@ -875,10 +875,10 @@ Large Sample Condition: The 10-10 Rule
 <p>For one-sided tests, this is straightforward: as shown in <a href="#fig-onetailed-pvalue" class="quarto-xref">Figure&nbsp;<span>9.1</span></a>, if <span class="math inline">\(H_a: p &gt; p_0,\)</span> larger values of <span class="math inline">\(\hat{p}\)</span> are more favorable to <span class="math inline">\(H_a,\)</span> so the <span class="math inline">\(H_a\)</span> support consists of <span class="math inline">\(\hat{p}_{\text{obs}}\)</span> and all values above it. Symmetrically, for <span class="math inline">\(H_a: p &lt; p_0,\)</span> the <span class="math inline">\(H_a\)</span> support consists of <span class="math inline">\(\hat{p}_{\text{obs}}\)</span> and all values below it.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-onetailed-pvalue" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-onetailed-pvalue" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two number lines. Top: right-tailed p-value with p0 marked by a black tick and an orange ray extending rightward from p-hat-obs to the end of the line. Bottom: left-tailed p-value with p0 marked by a black tick and a sky-blue ray extending leftward from the start of the line to p-hat-obs.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-onetailed-pvalue-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Rguroo_outputs/Proportion_Inference/onetailed_pvalue.svg" class="img-fluid figure-img" style="width:85.0%">
+<img src="Rguroo_outputs/Proportion_Inference/onetailed_pvalue.svg" class="img-fluid figure-img" style="width:85.0%" alt="Two number lines. Top: right-tailed p-value with p0 marked by a black tick and an orange ray extending rightward from p-hat-obs to the end of the line. Bottom: left-tailed p-value with p0 marked by a black tick and a sky-blue ray extending leftward from the start of the line to p-hat-obs.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-onetailed-pvalue-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;9.1: One-tailed p-value regions. Top: right-tailed test, p-value is the area where p-hat is greater than or equal to the observed value. Bottom: left-tailed test, p-value is the area where p-hat is less than or equal to the observed value
@@ -2951,7 +2951,7 @@ H_a: p &lt; 0.20
 <div id="fig-esp-test-cr" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Rguroo One Population Proportion Inference dialog configured for the ESP Card-Guessing example, showing a sample size of n=20, 1 success labeled as 'Correct', alternative hypothesis p < 0.20, binomial method selected, and significance level 0.05.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-esp-test-cr-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Rguroo_dialogs/Proportion_inference/esp-test.png" class="img-fluid figure-img" style="width:80.0%" alt="Rguroo One Population Proportion Inference dialog configured for the ESP Card-Guessing example, showing a sample size of n=20, 1 success labeled as 'Correct', alternative hypothesis p < 0.20, binomial method selected, and significance level 0.05.">
+<img src="Rguroo_dialogs/Proportion_inference/ESP-test.png" class="img-fluid figure-img" style="width:80.0%" alt="Rguroo One Population Proportion Inference dialog configured for the ESP Card-Guessing example, showing a sample size of n=20, 1 success labeled as 'Correct', alternative hypothesis p < 0.20, binomial method selected, and significance level 0.05.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-esp-test-cr-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;9.29: Rguroo One Population Proportion Inference dialog for the ESP Card-Guessing example (critical region approach)
@@ -3432,7 +3432,7 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Proportion_inference/Prob_Type_I_error_dialog.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Proportion_inference/Prob_Type_I_error_dialog.png" class="img-fluid figure-img" alt="Rguroo Discrete Distributions Probability Calculator with calculation Type I Error: Binomial distribution, 20 trials, probability of success 0.6, Above 17 with the inclusive box checked, and Graph checked. The distribution, trial settings, and Above 17 are highlighted. The result is 0.015961." width="500"></p>
 <figcaption>Probability calculator dialog for computing Type I error probability</figcaption>
 </figure>
 </div>
@@ -3459,10 +3459,10 @@ Click here to see the Rguroo dialog
 <p>That is, if the true proportion of students in the district who use YouTube daily is <span class="math inline">\(p = 0.60,\)</span> and our decision rule is to reject <span class="math inline">\(H_0\)</span> whenever <span class="math inline">\(X \geq 17\)</span> in a sample of <span class="math inline">\(n = 20\)</span> students, then there is only a <span class="math inline">\(1.6\%\)</span> chance of committing a Type I error; that is, incorrectly concluding that more than 70% of students in the district use YouTube daily.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-youtube-type1a" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-youtube-type1a" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Bar graph of the Binomial(n = 20, p = 0.6) distribution for X from 4 to 19, peaking at X = 12. The bars for X = 17, 18, and 19 are shaded; together they have probability P(X ≥ 17) = 0.016.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-youtube-type1a-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Rguroo_outputs/Proportion_Inference/Prob_Type_I_Error_graph.png" class="img-fluid figure-img" style="width:80.0%">
+<img src="Rguroo_outputs/Proportion_Inference/Prob_Type_I_Error_graph.png" class="img-fluid figure-img" style="width:80.0%" alt="Bar graph of the Binomial(n = 20, p = 0.6) distribution for X from 4 to 19, peaking at X = 12. The bars for X = 17, 18, and 19 are shaded; together they have probability P(X ≥ 17) = 0.016.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-youtube-type1a-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;9.38: Binomial distribution for <span class="math inline">\(X \sim \text{Binomial}(n = 20, p = 0.60)\)</span> showing the Type I error probability as the upper-tail area <span class="math inline">\(P(X \geq 17) = 0.016.\)</span>
@@ -3539,7 +3539,7 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Proportion_inference/TypeI_Error_Inactivity_dialog.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Proportion_inference/TypeI_Error_Inactivity_dialog.png" class="img-fluid figure-img" alt="Rguroo Discrete Distributions Probability Calculator with the Binomial distribution, 50 trials, probability of success 0.35, Below 13 with the inclusive box checked, and Graph checked. The result is 0.11633." width="500"></p>
 <figcaption>Probability calculator dialog for computing Type I error probability</figcaption>
 </figure>
 </div>
@@ -3560,10 +3560,10 @@ Click here to see the Rguroo dialog
 <p>That is, if the true proportion of inactive adults in the population is <span class="math inline">\(p = 0.35,\)</span> and our decision rule is to reject <span class="math inline">\(H_0\)</span> whenever <span class="math inline">\(X \leq 13\)</span> in a sample of <span class="math inline">\(n = 50\)</span> adults, then there is approximately an <span class="math inline">\(11.63\%\)</span> chance of committing a Type I error; that is, incorrectly concluding that fewer than 35% of adults in the population are physically inactive.</p>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-inactivity-type1" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-inactivity-type1" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Bar graph of the Binomial(n = 50, p = 0.35) distribution for X from 7 to 29, peaking at X = 17 and 18. The bars for X = 13 and below are shaded; together they have probability P(X ≤ 13) = 0.1163.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-inactivity-type1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Rguroo_outputs/Proportion_Inference/Type I Error Inactivity_graph.png" class="img-fluid figure-img" style="width:80.0%">
+<img src="Rguroo_outputs/Proportion_Inference/Type I Error Inactivity_graph.png" class="img-fluid figure-img" style="width:80.0%" alt="Bar graph of the Binomial(n = 50, p = 0.35) distribution for X from 7 to 29, peaking at X = 17 and 18. The bars for X = 13 and below are shaded; together they have probability P(X ≤ 13) = 0.1163.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-inactivity-type1-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;9.39: Binomial distribution for <span class="math inline">\(X \sim \text{Binomial}(n = 50, p = 0.35)\)</span> showing the Type I error probability as the lower-tail area <span class="math inline">\(P(X \leq 13) = 0.1163.\)</span>

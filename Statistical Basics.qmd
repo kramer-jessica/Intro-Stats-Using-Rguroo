@@ -415,7 +415,7 @@ Click to expand the box below to see how to take a simple random sample of size 
 7.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the simple random sample.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Random selection dialog showing settings for taking a simple random sample.](Rguroo_dialogs/Statistical_Basics/dialog_srs_gender.png){width="500px"}
+![Random selection dialog showing settings for taking a simple random sample.](Rguroo_dialogs/Statistical_Basics/dialog_srs_gender.png){width="500px" fig-alt="Rguroo Dataset Random Selection dialog with the class_survey1 dataset, sample size 5, seed 35, Replace set to Without, and column 2. The sample size, seed, Without option, and column are highlighted."}
 :::
 ::::
 
@@ -480,7 +480,7 @@ Click to expand the box below see how to take a proportional stratified sample o
 8.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the simple random sample.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Random selection dialog showing settings for taking a simple random sample.](Rguroo_dialogs/Statistical_Basics/dialog_stratified_gender_vehicle.png){width="500px"}
+![Random selection dialog showing settings for taking a stratified sample.](Rguroo_dialogs/Statistical_Basics/dialog_stratified_gender_vehicle.png){width="500px" fig-alt="Rguroo Dataset Random Selection dialog with the class_survey1 dataset, sample size 5, seed 35, Replace set to Without, stratified by gender with the Proportional method, and column 1. These settings are highlighted."}
 :::
 ::::
 
@@ -592,7 +592,7 @@ First, we need to determine $k$, $N/n$. For this dataset, there are 27 students 
 7.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the starting value.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Random selection dialog showing settings for taking a simple random sample.](Rguroo_dialogs/Statistical_Basics/dialog_systematic.png){width="500px"}
+![Random selection dialog showing settings for the Random Number Generator used for the systematic sample.](Rguroo_dialogs/Statistical_Basics/dialog_systematic.png){width="500px" fig-alt="Rguroo Random Number Generator dialog with the Discrete Uniform distribution, minimum 1, maximum 5, sample size 1, 1 replication, and seed 103."}
 :::
 ::::
 

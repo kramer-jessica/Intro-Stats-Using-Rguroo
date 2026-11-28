@@ -124,7 +124,7 @@ Click to expand the box below see how to create a frequency and relative frequen
 6.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see a preview of the frequency distribution.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Data Tabulation dialog showing settings for creating frequency distribution of vehicle type.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_vehicle_freq_dist.png){width="500px"}
+![Data Tabulation dialog showing settings for creating frequency distribution of vehicle type.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_vehicle_freq_dist.png){width="500px" fig-alt="Rguroo Data Tabulation dialog with the class_survey1 dataset, Factor 1 set to vehicle, and Counts checked."}
 :::
 ::::
 
@@ -184,7 +184,7 @@ Click to expand the box below see how to create the barplot for [vehicle]{.var} 
 8.  In the ![Save as](Rguroo_Icons/save_as.png) textbox, enter the name [VehicleBarGraph]{.typein} for the barplot. Click the button to save the barplot to your Rguroo account.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Barplot dialog showing settings for creating barplot of vehicle type.](Rguroo_dialogs/Graphical_Description_of_Data/car_dialog_bargraph_2.png){width="500px"}
+![Barplot dialog showing settings for creating barplot of vehicle type.](Rguroo_dialogs/Graphical_Description_of_Data/car_dialog_bargraph_2.png){width="500px" fig-alt="Rguroo Barplot dialog with the class_survey1 dataset, Factor 1 set to vehicle, Side by side and Counts selected, title 'Bar Graph for Vehicle Type', x-axis 'Vehicle Type', and y-axis 'Number of Vehicles'."}
 :::
 ::::
 
@@ -313,7 +313,7 @@ Use the [class_survey1]{.data} dataset to
 (a) To create a barplot of [winter]{.var} by [gender]{.var}, follow the directions for creating a barplot [here](#exm-drawing-a-bar-chart-by-gender). In the barplot dialog box, select the [winter]{.var} variable from the [Factor 1]{.dpd} dropdown and the [gender]{.var} variable from the [Factor 2]{.dpd} dropdown. Click below to see the Rguroo dialog. The Rguroo barplot output follows.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Barplot dialog showing settings for frequncy barplot of winter by gender.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_winter_gender_freq.png){width="500px"}
+![Barplot dialog showing settings for frequency barplot of winter by gender.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_winter_gender_freq.png){width="500px" fig-alt="Rguroo Barplot dialog with the class_survey1 dataset, Factor 1 winter and Factor 2 gender, Side by side and Counts selected (highlighted), title 'Barplot of Opinion About Winter', x-axis 'Gender', and y-axis 'Number of Students'."}
 :::
 
 ```{r,echo=FALSE}
@@ -329,7 +329,7 @@ knitr::include_graphics(
 (b) To make it a stacked relative frequency barplot, click the "stacked" and "proportion" options. Click below to see the Rguroo dialog. The Rguroo barplot output follows.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Barplot dialog showing settings for a stacked relative frequency barplot.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_winter_gender_freq_stacked.png){width="500px"}
+![Barplot dialog showing settings for a stacked relative frequency barplot.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_winter_gender_freq_stacked.png){width="500px" fig-alt="Rguroo Barplot dialog with the class_survey1 dataset, Factor 1 winter and Factor 2 gender, Stacked and Proportions selected (highlighted), title 'Barplot of Opinion About Winter', x-axis 'Gender', and y-axis 'Proportion of Students'."}
 :::
 
 ```{r,echo=FALSE}
@@ -377,7 +377,7 @@ Click to expand the box below to see how to create the pie chart for vehicle typ
 7.  In the ![Save as](Rguroo_Icons/save_as.png) textbox, enter the name [VehiclePieChart]{.typein} for the pie chart. Click the button to save the pie chart to your Rguroo account.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Pie Chart dialog showing settings for creating pie chart of vehicle type.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_pie_chart_vehicle_2.png){width="500px"}
+![Pie Chart dialog showing settings for creating pie chart of vehicle type.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_pie_chart_vehicle_2.png){width="500px" fig-alt="Rguroo Pie Chart dialog with the class_survey1 dataset and factor vehicle, horizontal slice labels inside the slices, value labels set to None, legend showing percent, and title 'Pie Chart of Vehicle Type'."}
 :::
 ::::
 
@@ -583,7 +583,7 @@ Click to expand the box below see how to create a grouped frequency distribution
 6.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see a preview of the frequency distribution.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Binning dialog showing settings for creating frequency distribtion of vehicle type.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_gfd_distance.png){width="500px"}
+![Binning dialog showing settings for creating frequency distribution of distance to campus.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_gfd_distance.png){width="500px" fig-alt="Rguroo Binning dialog with the class_survey1 dataset, variable distance_campus, the Freedman-Diaconis bin method, Include Left Endpoint, and Counts checked."}
 :::
 ::::
 
@@ -637,7 +637,7 @@ Click to expand the box below to see how to calculate theminimum and maximum val
 6.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the summary statistics which is shown in @fig-summary-cats.
 
 ::: {.callout-note appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Basic Summary Statistic dialog in Rguroo](Rguroo_dialogs/Graphical_Description_of_Data/dialog_distance_min_max.png){width="500px"}
+![Basic Summary Statistic dialog in Rguroo](Rguroo_dialogs/Graphical_Description_of_Data/dialog_distance_min_max.png){width="500px" fig-alt="Rguroo Basic Summary Statistic dialog with the class_survey1 dataset and numerical variable distance_campus, with Minimum and Maximum checked (highlighted)."}
 :::
 ::::
 
@@ -720,7 +720,7 @@ Click to expand the box below see how to create a histogram for distance to camp
 8.  In the ![Save as](Rguroo_Icons/save_as.png) textbox, enter the name [DistanceHistogram]{.typein} for the histogram. Click the button to save the histogram to your Rguroo account.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Histogram dialog showing settings for creating histogram of distance to campus.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_distance_histogram.png){width="500px"}
+![Histogram dialog showing settings for creating histogram of distance to campus.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_distance_histogram.png){width="500px" fig-alt="Rguroo Histogram dialog with the class_survey1 dataset, variable distance_campus, the Freedman-Diaconis bin method, Include Right Endpoint, type Frequency, title 'Histogram for Distance to Campus', x-axis 'Distance (in miles)', and y-axis 'Number of Students'."}
 :::
 ::::
 
@@ -1246,7 +1246,7 @@ Click to expand the box below see how to create a scatterplot of [loss]{.var} ve
 7.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see a preview of the scatterplot.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Scatterplot dialog showing settings for creating a scatterplot of loss versus hardness.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_scatterplot_rubber.png){width="500px"}
+![Scatterplot dialog showing settings for creating a scatterplot of loss versus hardness.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_scatterplot_rubber.png){width="500px" fig-alt="Rguroo Scatterplot dialog with the Rubber dataset, predictor (x) hard, response (y) loss, title 'Scatterplot of Loss of Rubber versus Hardness of Rubber', x-axis 'Hardness (in Shore units)', and y-axis 'Loss (in grams/hour)'."}
 :::
 ::::
 
@@ -1328,7 +1328,7 @@ Click to expand the box below see how to create a time series plot (using a scat
 7.  Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see a preview of the scatterplot.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Time Seires dialog showing settings for creating time series plot of ADI totals.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_scatterplot_mycycle.png){width="500px"}
+![Scatterplot dialog showing settings for creating a time series plot of head acceleration versus time.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_scatterplot_mycycle.png){width="500px" fig-alt="Rguroo Scatterplot dialog with the mcycle dataset, predictor (x) times, response (y) accel, title 'Scatterplot of Head Acceleration vs. Time After Impact', x-axis 'Time After Impact (milliseconds)', and y-axis 'Head Acceleration (g)'."}
 :::
 ::::
 

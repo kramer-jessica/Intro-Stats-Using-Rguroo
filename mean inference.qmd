@@ -218,7 +218,7 @@ The variables included in this dataset are described below.
 
 **Penguin Anatomy and Measurements**
 
-![](Rguroo_outputs/Mean Inference/penguin.png){width=60% fig-align="center"}
+![](Rguroo_outputs/Mean Inference/penguin.png){width=60% fig-align="center" fig-alt="Illustration of a penguin labeled with flipper, bill length, and bill depth, with dashed guide lines showing how bill length and depth are measured."}
 
 [BillLength]{.var}: Bill length of the penguin (in millimeters)
 
@@ -270,7 +270,7 @@ The variables included in this dataset are described below.
 
 **Penguin Anatomy and Measurements**
 
-![](Rguroo_outputs/Mean Inference/penguin.png){width=60% fig-align="center"}
+![](Rguroo_outputs/Mean Inference/penguin.png){width=60% fig-align="center" fig-alt="Illustration of a penguin labeled with flipper, bill length, and bill depth, with dashed guide lines showing how bill length and depth are measured."}
 
 [BillLength]{.var}: Bill length of the penguin (in millimeters)
 
@@ -2252,7 +2252,7 @@ A more informative report is a range of plausible values for $\mu,$ constructed 
 
 To see what this means in numbers, consider the commute data in @exm-commute-metro-mean. Based on the observed sample mean $\bar{x}_{\text{obs}} = 24.8,$ a two-sided test of $H_0: \mu = 26.8$ at $\alpha = 0.05$ would fail to reject the value 26.8, so 26.8 is a plausible value for the population mean. On the other hand, a two-sided test of $H_0: \mu = 32$ at $\alpha = 0.05$ is rejected since the value 32 is too far from $\bar{x}_{\text{obs}} = 24.8,$ so 32 is not a plausible value for the population mean. If we repeat this process for many possible values of $\mu,$ the values that are not rejected form an interval. The endpoints of this interval are the two boundary values where the test switches from "fail to reject" to "reject." This is illustrated graphically in @fig-ci-inversion_commute. As we will formally define this shortly, the interval $(19.48, 30.12)$ is called a 95% confidence interval for the commute times, providing a set of plausible values for the population mean commute time.
 
-![A confidence interval as an inverted test, illustrated for the mean of commute data.](Rguroo_outputs/Mean%20Inference/ci-inversion-commute){#fig-ci-inversion_commute width="100%"}
+![A confidence interval as an inverted test, illustrated for the mean of commute data.](Rguroo_outputs/Mean%20Inference/ci-inversion-commute){#fig-ci-inversion_commute width="100%" fig-alt="Number line of candidate values of mu0 with the observed mean 24.8 marked. Values from 19.48 to 30.12 are not rejected and form the 95% confidence interval. Values below 19.48 or above 30.12 are rejected; the decision flips at those two points."}
 
 ::: {.callout-note appearance="minimal"}
 ## Confidence Interval for $\mu$ by Test Inversion
@@ -3219,9 +3219,9 @@ b\. We begin by setting up the problem in Rguroo. Click to expand the box below 
 
 ::: {.callout-tip .inner-callout collapse="false" title="Rguroo One & Two Population Mean Inference dialogs"}
 
-![Select the paired variables and verify the summary statistics.](Rguroo_dialogs/Mean Inference/BP_Paired_step1.png)
+![Select the paired variables and verify the summary statistics.](Rguroo_dialogs/Mean Inference/BP_Paired_step1.png){fig-alt="Rguroo One & Two Population Mean Inference dialog, Summary tab, with the BP_Paired_wide dataset, Variable 1 After and Variable 2 Before, and Paired Data checked. The paired difference After - Before has sample mean -1, standard deviation 1.885618, and sample size 10."}
 
-![Specify the hypothesis test settings for the mean pair difference.](Rguroo_dialogs/Mean Inference/BP_Paired_step2.png)
+![Specify the hypothesis test settings for the mean pair difference.](Rguroo_dialogs/Mean Inference/BP_Paired_step2.png){fig-alt="Rguroo One & Two Population Mean Inference dialog, Population 1-2 tab, Test of Hypothesis sub-tab, for the mean of After - Before: significance level 0.05, alternative hypothesis less than 0, t-statistic method, and Paired Data checked."}
 
 Rguroo setup for a paired-samples t test comparing blood pressure before and after an exercise program.
 
@@ -3308,11 +3308,11 @@ b\. We begin by setting up the problem in Rguroo. Click to expand the box below 
 
 ::: {.callout-tip .inner-callout collapse="false" title="Rguroo One & Two Population Mean Inference dialogs"}
 
-![Select the paired variables and verify the summary statistics.](Rguroo_dialogs/Mean Inference/BP_Paired_step1.png)
+![Select the paired variables and verify the summary statistics.](Rguroo_dialogs/Mean Inference/BP_Paired_step1.png){fig-alt="Rguroo One & Two Population Mean Inference dialog, Summary tab, with the BP_Paired_wide dataset, Variable 1 After and Variable 2 Before, and Paired Data checked. The paired difference After - Before has sample mean -1, standard deviation 1.885618, and sample size 10."}
 
-![Specify the hypothesis test settings for the mean pair difference.](Rguroo_dialogs/Mean Inference/BP_Paired_step2.png)
+![Specify the hypothesis test settings for the mean pair difference.](Rguroo_dialogs/Mean Inference/BP_Paired_step2.png){fig-alt="Rguroo One & Two Population Mean Inference dialog, Population 1-2 tab, Test of Hypothesis sub-tab, for the mean of After - Before: significance level 0.05, alternative hypothesis less than 0, t-statistic method, and Paired Data checked."}
 
-![Enable the Critical Region graph in the Advanced Features window.](Rguroo_dialogs/Mean Inference/BP_Paired_step3.png)
+![Enable the Critical Region graph in the Advanced Features window.](Rguroo_dialogs/Mean Inference/BP_Paired_step3.png){fig-alt="Rguroo Advanced Features window with Critical Region Graph checked, P-Value Graph unchecked, 10000 replications, and seed 100."}
 
 Rguroo setup for a paired-samples t test comparing blood pressure before and after an exercise program.
 
@@ -3380,7 +3380,7 @@ c\. Since the interval $(-2.348,\ 0.349)$ includes 0, we do not have sufficient 
 Note that a confidence interval is used to test **two-sided** hypothesis tests $H_0: \mu_D = 0$ versus $H_a: \mu_D \neq 0$, whereas @exm-blood-pressure-paired-pvalue and @exm-blood-pressure-paired-critical tested the **one-sided** hypothesis $H_0: \mu_D \geq 0$ versus $H_a: \mu_D < 0$ (whether the program *lowers* blood pressure). What the interval tells us is that, at the 95% confidence level, a true decrease of more than 2.348 mmHg or a true increase of more than 0.349 mmHg are not plausible values for $\mu_D.$
 ::::
 
-Sometimes the raw paired data are not available — only summary statistics for the differences have been reported. Rguroo's [Mean Inference --> One \& Two Population]{.fun} function can also be run directly from summary statistics. Select the [Paired Data]{.des} checkbox, then, in the **Population Paired Difference** section of the [Summary Statistics]{.tab} tab, enter a label for the differences, the observed mean difference, the sample standard deviation of the differences, and the sample size. Note that these summary statistics describe the **pair differences** themselves: the sample mean is the mean of the differences, and the sample standard deviation is the standard deviation of the differences, not the standard error. From there, the hypothesis test or confidence interval is specified exactly as in the previous examples.
+Sometimes the raw paired data are not available — only summary statistics for the differences have been reported. Rguroo's [Mean Inference --> One \& Two Population]{.fun} function can also be run directly from summary statistics. Select the [Paired Data]{.des} checkbox, then, in the **Population Paired Difference** section of the [Summary]{.tab} tab, enter a label for the differences, the observed mean difference, the sample standard deviation of the differences, and the sample size. Note that these summary statistics describe the **pair differences** themselves: the sample mean is the mean of the differences, and the sample standard deviation is the standard deviation of the differences, not the standard error. From there, the hypothesis test or confidence interval is specified exactly as in the previous examples.
 
 :::{#exm-sat-prep-paired-summary}
 ## SAT Prep Course: Paired Inference from Summary Statistics
@@ -3415,7 +3415,7 @@ b\. We begin by setting up the problem in Rguroo. Click to expand the box below 
 
 3. Select the [Paired Data]{.des} checkbox in the [Summary]{.tab} tab.
 
-4. In the **Population Difference** section of the [Summary Statistics]{.tab} tab, enter a label (for example, [SAT Difference]{.typein}), the sample mean of the difference ([Sample Mean]{.des} [35]{.typein}), the standard deviation of the differences ([Sample S.d.]{.des} [62]{.typein}), and the [Sample Size]{.des} [20]{.typein}.
+4. In the **Paired Difference** section of the [Summary]{.tab} tab, enter a label (for example, [SAT Difference]{.typein}), the sample mean of the difference ([Sample Mean]{.des} [35]{.typein}), the standard deviation of the differences ([Sample S.d.]{.des} [62]{.typein}), and the [Sample Size]{.des} [20]{.typein}.
 
 5. Select the [Population 1-2]{.tab} tab and the [Test of Hypothesis]{.tab} sub-tab. In the [Alternative Hypothesis $\mu_d$]{.dpd} dropdown, select the option greater than ([>]{.des}) and type in the value [0]{.typein}.
 
@@ -3425,8 +3425,8 @@ b\. We begin by setting up the problem in Rguroo. Click to expand the box below 
 
 ::: {.callout-tip .inner-callout collapse="false" title="Rguroo One & Two Population Mean Inference dialogs for paired data from summary statistics"}
 
-![Select the Paired Data option and specify the summary statistics.](Rguroo_dialogs/Mean Inference/SA_Summary_HT.png)
-![Specify the hypothesis test settings for the SAT prep course.](Rguroo_dialogs/Mean Inference/SA_test_HT.png)
+![Rguroo One & Two Population Mean Inference dialog, Summary tab, with no dataset and Paired Data checked. The paired difference is labeled SAT Difference, with sample mean 35, standard deviation 62, and sample size 20.](Rguroo_dialogs/Mean Inference/SA_Summary_HT.png)
+![Rguroo One & Two Population Mean Inference dialog, Population 1-2 tab, Test of Hypothesis sub-tab, for the mean of SAT Difference: significance level 0.05, alternative hypothesis greater than 0, t-statistic method, and Paired Data checked.](Rguroo_dialogs/Mean Inference/SA_test_HT.png)
 :::
 
 :::
@@ -4077,7 +4077,7 @@ b\. Click to expand the box below to see how to set up the problem in Rguroo's [
 4. In the [Summary]{.tab} tab, 
     a\. under the **Population 1** section, from the [Level]{.dpd} dropdown, select the level _No_.
     b\. under the **Population 2** section, from the [Level]{.dpd} dropdown, select the level _Yes_.
-5. Select the [Population 1-2]{.tab} tab, and select the [Hypothesis Test]{.tab} sub-tab to specify the hypothesis test settings. 
+5. Select the [Population 1-2]{.tab} tab, and select the [Test of Hypothesis]{.tab} sub-tab to specify the hypothesis test settings. 
     a\. In the [Alternative Hyp $\mu_1-\mu_2$]{.des} dropdown, select the option [>]{.typein}  and type in [0]{.typein} in the corresponding textbox.
     b\. In the [Significance Level]{.des} field, enter [0.05]{.typein} (this is the default).
     c\. Select the [t-statistic]{.des} checkbox to specify that the test should be based on the Student $t$ distribution.
@@ -4087,8 +4087,8 @@ b\. Click to expand the box below to see how to set up the problem in Rguroo's [
 9. Click the ![Save as](Rguroo_Icons/save_as.png) button and save the result as [GSS2024_Grass_Age]{.typein}.
 
 ::: {.callout-tip .inner-callout collapse="false" title="Rguroo One & Two Population Mean Inference dialogs for two independent means with GSS2024 dataset"}
-![Select the variable, BY factor, and levels for the two independent groups.](Rguroo_dialogs/Mean Inference/GSS2024_Grass_Age_step1.png)
-![Specify the hypothesis test settings for comparing the mean ages of respondents who support and do not support legalizing marijuana.](Rguroo_dialogs/Mean Inference/GSS2024_Grass_Age_step2.png)
+![Rguroo One & Two Population Mean Inference dialog, Summary tab, with the GSS2024 dataset, variable age, and By Factor Grass. Population 1 is level No (mean 56.64151, standard deviation 18.15918, n = 106) and Population 2 is level Yes (mean 51.39362, standard deviation 18.40212, n = 282).](Rguroo_dialogs/Mean Inference/GSS2024_Grass_Age_step1.png)
+![Rguroo One & Two Population Mean Inference dialog, Population 1-2 tab, Test of Hypothesis sub-tab, with mu1 the mean of No and mu2 the mean of Yes: significance level 0.05, alternative mu1 - mu2 greater than 0, t-statistic method, and Unequal Variances selected.](Rguroo_dialogs/Mean Inference/GSS2024_Grass_Age_step2.png)
 Rguroo setup for a hypothesis test comparing the mean ages of respondents who support and do not support legalizing marijuana using the GSS2024 dataset.
 :::
 :::
@@ -4161,9 +4161,9 @@ a. Click to expand the box below to see how to enter the summary statistics and 
 8. Click the ![Save as](Rguroo_Icons/save_as.png) button and save the result as [GSS2024_Grass_Age_CI]{.typein}.
 
 ::: {.callout-tip .inner-callout collapse="false" title="Rguroo One & Two Population Mean Inference dialog for the confidence interval from summary statistics"}
-![Enter the summary statistics for the two groups.](Rguroo_dialogs/Mean Inference/GSS2024_Grass_Age_CI_step1.png)
+![Enter the summary statistics for the two groups.](Rguroo_dialogs/Mean Inference/GSS2024_Grass_Age_CI_step1.png){fig-alt="Rguroo One & Two Population Mean Inference dialog, Summary tab, with summary statistics typed in: Population 1 'No to Legalization' (mean 56.6415, standard deviation 18.1592, n = 106) and Population 2 'Yes to Legalization' (mean 51.3936, standard deviation 18.4021, n = 282)."}
 
-![Specify the confidence interval settings.](Rguroo_dialogs/Mean Inference/GSS2024_Grass_Age_CI_step2.png)
+![Specify the confidence interval settings.](Rguroo_dialogs/Mean Inference/GSS2024_Grass_Age_CI_step2.png){fig-alt="Rguroo One & Two Population Mean Inference dialog, Population 1-2 tab, Confidence Interval sub-tab, for mu1 - mu2 (No minus Yes to Legalization): confidence level 0.95, t-statistic method, and Unequal Variances selected."}
 
 Rguroo setup for a confidence interval for the difference in mean ages, entered from summary statistics.
 :::
@@ -4543,17 +4543,17 @@ b\. Click to expand the box below to see how to set up the test in Rguroo.
 1. Open the **Analytics** toolbox. From the [Analysis]{.dpd} dropdown, select [Mean Inference]{.fun} --> [One \& Two Population]{.fun}.
 2. In the **Data** section, select [nhanes]{.data}. Select [Variable]{.des}, choose [hhincomemid]{.var}, and select [gender]{.var} as the [BY Factor]{.des}.
 3. In the [Summary]{.tab} tab, set **Population 1** to [male]{.typein} and **Population 2** to [female]{.typein}.
-4. Open the [Population 1-2]{.tab} tab and its [Hypothesis Test]{.tab} sub-tab. For [Alternative Hyp $\mu_1-\mu_2$]{.des}, select [≠]{.typein} and enter [0]{.typein}. Set [Significance Level]{.des} to [0.01]{.typein}.
+4. Open the [Population 1-2]{.tab} tab and its [Test of Hypothesis]{.tab} sub-tab. For [Alternative Hyp $\mu_1-\mu_2$]{.des}, select [≠]{.typein} and enter [0]{.typein}. Set [Significance Level]{.des} to [0.01]{.typein}.
 5. Select the [z-statistic]{.des} method and the [Unequal variances]{.des} option.
 6. Preview the output and save it as [nhanes_Income_Large_Sample]{.typein}.
 
 ::: {.callout-tip .inner-callout collapse="false" title="Rguroo dialogs: Large-sample household income test"}
 
-![Enter the summary statistics for the two groups - large sample.](Rguroo_dialogs/Mean Inference/large_sample_dialog1.png)
+![Enter the summary statistics for the two groups - large sample.](Rguroo_dialogs/Mean Inference/large_sample_dialog1.png){fig-alt="Rguroo One & Two Population Mean Inference dialog, Summary tab, with the nhanes dataset, variable hhincomemid, and By Factor gender. Population 1 is male (mean 61557.38, standard deviation 31544.16, n = 61) and Population 2 is female (mean 53007.81, standard deviation 31346.06, n = 64)."}
 
-![Specify the hypothesis test settings.](Rguroo_dialogs/Mean Inference/large_sample_dialog2.png)
+![Specify the hypothesis test settings.](Rguroo_dialogs/Mean Inference/large_sample_dialog2.png){fig-alt="Rguroo One & Two Population Mean Inference dialog, Population 1-2 tab, Test of Hypothesis sub-tab, with mu1 the mean of male and mu2 the mean of female: significance level 0.01, alternative not equal to 0, z-statistic method, and Unequal Variances selected."}
 
-Rguroo setup for test of hypothesis , large-sample using the normal approximation, with unequal variances. 
+Rguroo setup for test of hypothesis, large-sample using the normal approximation, with unequal variances. 
 
 :::
 :::

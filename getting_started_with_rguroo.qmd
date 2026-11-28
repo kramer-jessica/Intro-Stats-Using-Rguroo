@@ -794,8 +794,8 @@ The Search and Replace feature in Rguroo allows you to quickly locate specific v
 
 ```{r, echo=FALSE}
 #| label: fig-quick-search
-#| fig-cap: 'Rgruoo Dashboard Showing Quick Search'
-#| fig-alt: 'Rgruoo Dashboard Showing Quick Search'
+#| fig-cap: 'Rguroo Dashboard Showing Quick Search'
+#| fig-alt: 'Rguroo Dashboard Showing Quick Search'
 #| out-width: "90%"
 knitr::include_graphics("Rguroo_outputs/Chapter_0/quick_search.png")
 ```
@@ -812,8 +812,8 @@ knitr::include_graphics("Rguroo_outputs/Chapter_0/quick-search-output.png")
 
 ```{r, echo=FALSE}
 #| label: fig-advanced-search
-#| fig-cap: 'Rgruoo Dashboard Showing Advanced Search'
-#| fig-alt: 'Rgruoo Dashboard Showing Advanced Search'
+#| fig-cap: 'Rguroo Dashboard Showing Advanced Search'
+#| fig-alt: 'Rguroo Dashboard Showing Advanced Search'
 #| out-width: "90%"
 knitr::include_graphics("Rguroo_outputs/Chapter_0/advanced_search.png")
 ```
@@ -1335,7 +1335,7 @@ Each worked example in this text is set up the same way:
 
 1.  The **example** states the problem. If the example uses a dataset, a line with the dataset repository logo ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) tells you the name of the dataset and the repository it is in. A collapsible **code book** describes each variable.
 2.  The **🔎 Solution** box is collapsed so you can try the problem on your own first. Click it to expand the full solution.
-3.  Inside the solution, Rguroo steps appear in their own collapsible box marked with the Rguroo logo ![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}. Click the box to see numbered, step-by-step instructions.
+3.  Inside the solution, Rguroo steps appear in their own collapsible box marked with the Rguroo logo ![Circle with R in the center, an Rguroo Logo](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}. Click the box to see numbered, step-by-step instructions.
 4.  Many Rguroo boxes include a nested box labeled **Click here to see the Rguroo dialog**, which shows a screenshot of the completed dialog box so you can compare it with yours.
 
 When a set of Rguroo steps is used again later in a chapter, the text links back to the first full set of instructions (for example, "as shown [here](#)") rather than repeating them. Many Rguroo boxes also begin with a **Before you begin** note reminding you to import the dataset first.
@@ -1456,16 +1456,16 @@ The following icons appear in Rguroo and throughout this text. Some were introdu
 
 | Icon | Name | Where you see it | What it means |
 |:----:|------------|----------------------|--------------------------------|
-| ![preview icon](Rguroo_Icons/preview_inline.png) | Preview | Rguroo dialog boxes and this text | Runs the dialog box and shows the graph, table, or output |
-| ![Save as](Rguroo_Icons/save_as.png) | Save As | Rguroo data and outputs | Saves the dataset or output with the name typed in the **Save As** textbox |
-| ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) | Dataset repository | This text | The dataset for an example or exercise is available in an Rguroo dataset repository |
-| ![](Rguroo_Icons/R_circle_logo.svg){width=22px} | Rguroo logo | This text | A collapsible box with step-by-step Rguroo instructions |
-| ![plus icon](Rguroo_Icons/add.png) | Add | Rguroo dialog boxes | Adds a new row, such as a new logical expression or a new variable |
-| ![filter icon](Rguroo_Icons/filters.png) | Filters | Rguroo Dataset Editor | Opens the Filters panel so you can hide rows with certain values |
-| ![camera](Rguroo_Icons/camera_inline.png) | Camera | This text and the Rguroo User's Guide | A video is available for this skill |
-| ![Try It](Rguroo_Icons/try_it.png){width=30px} | Try It | This text | A practice problem to try on your own |
+| ![](Rguroo_Icons/preview_inline.png){fig-alt="Preview icon"} | Preview | Rguroo dialog boxes and this text | Runs the dialog box and shows the graph, table, or output |
+| ![](Rguroo_Icons/save_as.png){fig-alt="Save As icon"} | Save As | Rguroo data and outputs | Saves the dataset or output with the name typed in the **Save As** textbox |
+| ![](Rguroo_Icons/Rguroo_repo_logo.png){fig-alt="Rguroo dataset repository icon"} | Dataset repository | This text | The dataset for an example or exercise is available in an Rguroo dataset repository |
+| ![](Rguroo_Icons/R_circle_logo.svg){width=22px fig-alt="Rguroo logo: the letter R in a circle"} | Rguroo logo | This text | A collapsible box with step-by-step Rguroo instructions |
+| ![](Rguroo_Icons/add.png){fig-alt="Add icon: a green plus sign"} | Add | Rguroo dialog boxes | Adds a new row, such as a new logical expression or a new variable |
+| ![](Rguroo_Icons/filters.png){fig-alt="Filters icon"} | Filters | Rguroo Dataset Editor | Opens the Filters panel so you can hide rows with certain values |
+| ![](Rguroo_Icons/camera_inline.png){fig-alt="Camera icon"} | Camera | This text and the Rguroo User's Guide | A video is available for this skill |
+| ![](Rguroo_Icons/try_it.png){width=30px fig-alt="Try It icon"} | Try It | This text | A practice problem to try on your own |
 
-: Common Rguroo icons {#tbl-rguroo-icons tbl-alt="Table of common icons used in Rguroo and in this text. Each row shows the icon, its name, where it appears, and its meaning. The icons are Preview, Save As, Folder, Dataset repository, Rguroo logo, Add, Filters, Camera, and Try It."}
+: Common Rguroo icons {#tbl-rguroo-icons tbl-alt="Table of common icons used in Rguroo and in this text. Each row shows the icon, its name, where it appears, and its meaning. The icons are Preview, Save As, Dataset repository, Rguroo logo, Add, Filters, Camera, and Try It."}
 
 ![Try It](Rguroo_Icons/try_it.png){width=45px} **Try It: Find the Icons**
 

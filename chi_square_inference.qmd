@@ -319,7 +319,7 @@ Click to expand the box below see how to find the test statistic and p-value for
 7. Remember to save your output in case you need to refer to it later.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Goodness of Fit Test Dialog for Modality Example](Rguroo_dialogs/Chi_squared/dialog_gof_modality_pvalue){width="500px"}
+![Goodness of Fit Test Dialog for Modality Example](Rguroo_dialogs/Chi_squared/dialog_gof_modality_pvalue){width="500px" fig-alt="Rguroo Goodness of Fit Test dialog with data typed in: In Person, 52 observed, null probability 0.40; Online, 51, 0.35; Hybrid, 17, 0.25. The Chi-Square test and graph are checked, with significance level 0.05."}
 :::
 
 ::::
@@ -458,7 +458,7 @@ Click to expand the box below see how to find the test statistic and p-value for
 1.  Open the **Analytics** toolbox in Rguroo.\
 2.  Open the [Analysis]{.dpd} dropdown, and select [Goodness of Fit]{.fun}. This opens the [Goodness of Fit Test]{.fun} dialog box.
 3.  In the [Goodness of Fit Test]{.fun} dialog box, there are two options. You can choose an existing dataset, or you can type the data in manually.  For this example, we will select the dataset.
-    - From the [Select a Dataset]{.dpd} menu, select the [carpref]{.data} dataset.
+    - From the [Select a Dataset]{.dpd} menu, select the [carprefs]{.data} dataset.
     - From the [Factor]{.dpd} select the variable [Reason]{.var}
     - In the Null Probability column, we can leave this blank since Rguroo defaults to equally likely. You can also enter $\frac{1}{6}$, in each, but it is not needed.
     Notice that the table provided below automatically populates.
@@ -468,7 +468,7 @@ Click to expand the box below see how to find the test statistic and p-value for
 7. Remember to save your output in case you need to refer to it later.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Goodness of Fit Test Dialog for Reason for Choosing Car Example](Rguroo_dialogs/Chi_squared/dialog_gof_carpref){width="500px"}
+![Goodness of Fit Test Dialog for Reason for Choosing Car Example](Rguroo_dialogs/Chi_squared/dialog_gof_carpref){width="500px" fig-alt="Rguroo Goodness of Fit Test dialog with the carprefs dataset and factor Reason. Observed counts include comfort 47, cost 46, looks 27, performance 34, and reliability 62, with more rows below. The Null Probability column is blank, so the reasons are treated as equally likely. The Chi-Square test and graph are checked, with significance level 0.05."}
 :::
 ::::
 
@@ -568,7 +568,7 @@ Click to expand the box below see how to find the test statistic and p-value for
 7. Remember to save your output in case you need to refer to it later.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Goodness of Fit Test Dialog for Payment Method Example](Rguroo_dialogs/Chi_squared/dialog_gof_payment_pvalue){width="500px"}
+![Goodness of Fit Test Dialog for Payment Method Example](Rguroo_dialogs/Chi_squared/dialog_gof_payment_pvalue){width="500px" fig-alt="Rguroo Goodness of Fit Test dialog with data typed in: Credit/Debit, 112 observed, null probability 0.50; Mobile, 48, 0.30; Cash, 40, 0.20. The Chi-Square test and graph are checked, with significance level 0.05."}
 :::
 ::::
 
@@ -775,7 +775,7 @@ In this case, we have 4 modes of transportation so we will need to click the plu
 #| fig-alt: 'Dialog for Transportation Method'
 #| out-width: "70%"
 knitr::include_graphics(
-  "Rguroo_dialogs/Chi_Squared/dialog-gof-transportation.png"
+  "Rguroo_dialogs/Chi_squared/dialog-gof-transportation.png"
 )
 ```
 
@@ -1118,7 +1118,7 @@ Click to expand the box below see how to find the test statistic and p-value for
 8. Remember to save your output in case you need to refer to it later.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
-![Contingency Table Test Dialog for Class Year and Study Location Example](Rguroo_dialogs/Chi_squared/dialog-independence-class-location.png){width="500px"}
+![Contingency Table Test Dialog for Class Year and Study Location Example](Rguroo_dialogs/Chi_squared/dialog-independence-class-location.png){width="500px" fig-alt="Rguroo Analysis of Two-Way Contingency Tables dialog with the class year_study location dataset, Factor 1 class.year, Factor 2 study.location, and Frequency count. The Chi-Square test and graph are checked, with significance level 0.05."}
 :::
 ::::
 
@@ -1578,7 +1578,7 @@ To obtain the expected counts, test statistic, and critical region in Rguroo, we
 #| fig-alt: 'Dialog for Participation in Exercise Program and Class Standing Example'
 #| out-width: "70%"
 knitr::include_graphics(
-  "Rguroo_dialogs/Chi_Squared/dialog-independence-exercise-class.png"
+  "Rguroo_dialogs/Chi_squared/dialog-independence-exercise-class.png"
 )
 ```
 

@@ -503,7 +503,7 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/mult_dist_dial.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/mult_dist_dial.png" class="img-fluid figure-img" alt="Rguroo Multiple Distribution Random Generator dialog with random sample heart_rate, Normal distribution with mean 70 and standard deviation 10, sample size 5, 1000 replications, seed 100, statistic Mean, and Split across columns selected." width="500"></p>
 <figcaption>Multiple Distribution Random Generator Dialog</figcaption>
 </figure>
 </div>
@@ -789,7 +789,7 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_probability_mean_bp_between.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_probability_mean_bp_between.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 120, standard deviation 5, Between 115 and 125. The result is 0.68269." width="500"></p>
 <figcaption>Continuous Probability dialog showing probability between 115 and 125.</figcaption>
 </figure>
 </div>
@@ -1044,7 +1044,7 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_probability_prop_activities.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_probability_prop_activities.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0.45, standard deviation 0.0406, Above 52/150. The result is 0.99454." width="500"></p>
 <figcaption>Continuous Probability dialog showing probability for at least 52.</figcaption>
 </figure>
 </div>
@@ -1101,7 +1101,7 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_proportion_prob_school_b.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_proportion_prob_school_b.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0.52, standard deviation 0.0353, Below 125/200. The result is 0.99853." width="500"></p>
 <figcaption>Continuous Probability dialog showing probability for less than 125.</figcaption>
 </figure>
 </div>
@@ -1109,8 +1109,8 @@ Click here to see the Rguroo dialog
 </div>
 </div>
 <p>So <span class="math inline">\(P(x &lt; 125) = P(\hat{p} &lt; \frac{125}{200}) = P(\hat{p} &lt; 0.625) = 0.9985.\)</span></p>
-<p>c. To find the probability that between 92 and 135 registered voters support the measure, we calculate <span class="math inline">\(P(92 &lt; x&lt;135)=P(\frac{92}{200} &lt; x &lt; \frac{135}{200}) = P(0.46 x &lt; 0.675).\)</span> Notice that we need two sample proportions since it is between two values.</p>
-<p>In Rguroo, the mean and standard deviarion has not changed from part (b), so we need to select <span class="dpd">Between</span> and then enter the two values <span class="typein">92/200</span> and <span class="typein">135/200</span>. Click the preview button to see the probability.</p>
+<p>c. To find the probability that between 92 and 135 registered voters support the measure, we calculate <span class="math inline">\(P(92 &lt; x&lt;135)=P(\frac{92}{200} &lt; \hat{p} &lt; \frac{135}{200}) = P(0.46 &lt; \hat{p} &lt; 0.675).\)</span> Notice that we need two sample proportions since it is between two values.</p>
+<p>In Rguroo, the mean and standard deviation has not changed from part (b), so we need to select <span class="dpd">Between</span> and then enter the two values <span class="typein">92/200</span> and <span class="typein">135/200</span>. Click the preview button to see the probability.</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Click here to see the Rguroo dialog">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1125,14 +1125,14 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_proportion_prob_school_c.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_proportion_prob_school_c.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0.52, standard deviation 0.0353, Between 92/200 and 135/200. The result is 0.9554." width="500"></p>
 <figcaption>Continuous Probability dialog showing probability for between 92 and 135.</figcaption>
 </figure>
 </div>
 </div>
 </div>
 </div>
-<p>So, <span class="math inline">\(P(92 &lt; x&lt;135)=P(\frac{92}{200} &lt; x &lt; \frac{135}{200}) = P(0.46 x &lt; 0.675) = 0.9554.\)</span></p>
+<p>So, <span class="math inline">\(P(92 &lt; x&lt;135)=P(\frac{92}{200} &lt; \hat{p} &lt; \frac{135}{200}) = P(0.46 &lt; \hat{p} &lt; 0.675) = 0.9554.\)</span></p>
 <p>d. If we want to find the probability that the bond measure will pass and we need <span class="math inline">\(\hat{p}\)</span> to be at least 55%, we will find <span class="math inline">\(P(\hat{p} \ge 0.55)\)</span>. Notice that we did not have to calculate <span class="math inline">\(\hat{p}\)</span> since we were given the percentage versus the number of people, <span class="math inline">\(x\)</span>, who support the bond measure.</p>
 <p>The mean and standard deviation did not change, so we select <span class="dpd">Above</span> and enter the value <span class="typein">0.55</span>.</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Click here to see the Rguroo dialog">
@@ -1149,15 +1149,15 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_proportion_prob_school_d.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_proportion_prob_school_d.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0.52, standard deviation 0.0353, Above 0.55. The result is 0.1977." width="500"></p>
 <figcaption>Continuous Probability dialog showing probability for at least 55%.</figcaption>
 </figure>
 </div>
 </div>
 </div>
 </div>
-<p>So, <span class="math inline">\(P(\hat{p} \ge 0.55)= 0.1997\)</span>.</p>
-<p>This means that there is about a 20% chance that the bond measure will pass with minimum support of 55% of the regisetered voters.</p>
+<p>So, <span class="math inline">\(P(\hat{p} \ge 0.55)= 0.1977\)</span>.</p>
+<p>This means that there is about a 20% chance that the bond measure will pass with minimum support of 55% of the registered voters.</p>
 </div>
 </div>
 </div>
@@ -1167,7 +1167,7 @@ Click here to see the Rguroo dialog
 <ol type="1">
 <li><p>A community college surveys 120 students about whether they plan to transfer to a four-year university. Of the 120 students surveyed, 78 say they plan to transfer. Calculate <span class="math inline">\(\hat{p}\)</span> and interpret in the context of this problem.</p></li>
 <li><p>For each scenario, state whether the sampling distribution of the sample proportion is <em>exactly</em> normal, <em>approximately</em> normal, or <em>cannot be determined without more information</em>. Explain your reasoning in each case.</p>
-<p>a. A population is known to be normally dstributed and the population proportion is <span class="math inline">\(p=0.40\)</span>. Random samples of size <span class="math inline">\(n=20\)</span> are selected.</p>
+<p>a. A population is known to be normally distributed and the population proportion is <span class="math inline">\(p=0.40\)</span>. Random samples of size <span class="math inline">\(n=20\)</span> are selected.</p>
 <p>b. In a town, 35% of residents recycle regularly. A random sample of <span class="math inline">\(n=120\)</span> residents is selected.</p>
 <p>c. The proportion of households that own a smart thermostat is unknown. A random sample of <span class="math inline">\(n=75\)</span> households is selected.</p>
 <p>d. A state health department reports that 22% of adults smoke. A random sample of <span class="math inline">\(n=250\)</span> adults is selected.</p></li>
@@ -1216,8 +1216,8 @@ Summary of Sampling Distributions
 </div>
 <div id="exm-probability-mixed1" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7.10 (Calculating Probabilities)</strong></span> A bottling company fills soda bottles with a mean volume of 20 ounces and a population standard deviation of 1.2 ounces.</p>
-<p>a. Suppose the bottling company knows their bottles have volumes that are approximately normally distributed. If one bottle is selected, what is the probability that the volume is less 19.7 ounces? Interpret the result.</p>
-<p>b. Now suppose the bottling company does not know if there bottle volumes follow a normal distribution. If 36 bottels are selected, what is the probability that the mean volume is less than 19.7 ounces? Interpret the result.</p>
+<p>a. Suppose the bottling company knows their bottles have volumes that are approximately normally distributed. If one bottle is selected, what is the probability that the volume is less than 19.5 ounces? Interpret the result.</p>
+<p>b. Now suppose the bottling company does not know if their bottle volumes follow a normal distribution. If 36 bottles are selected, what is the probability that the mean volume is less than 19.5 ounces? Interpret the result.</p>
 <p>c. Because there can be penalties for underfilling bottles and profit loss from overfilling bottles, the bottling machine is shut down for recalibration if the volume is less than 19.5 ounces or more than 20.5 ounces. Suppose the bottling company randomly selects 40 bottles. What is the probability that the machine will be shut down for recalibraition?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
@@ -1248,14 +1248,14 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_mean_prob7_3_a.png" class="img-fluid figure-img" width="500"></p>
-<figcaption>Continuous Probability dialog showing probability for less than 19.5 ounces.</figcaption>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_mean_prob7_3_a.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 20, standard deviation 1.2, Below 19.5. The result is 0.33846." width="500"></p>
+<figcaption>Continuous Probability dialog showing <span class="math inline">\(P(X &lt; 19.5)\)</span> for a single bottle.</figcaption>
 </figure>
 </div>
 </div>
 </div>
 </div>
-<p>So <span class="math inline">\(P(x &lt; 19.5)= 0.3385.\)</span> This means that if the company samples one bottle, we hae a 33.85% chance of it being filled less than 19.5 ounces.</p>
+<p>So <span class="math inline">\(P(x &lt; 19.5)= 0.3385.\)</span> This means that if the company samples one bottle, we have a 33.85% chance of it being filled less than 19.5 ounces.</p>
 <p>b. In this case, we do not know that the distribution is normally distributed, and we have a sample size, <span class="math inline">\(n=36.\)</span> We first check that conditions for the distribution being approximately normal are met.</p>
 <p>For means, we check <span class="math inline">\(n \ge 30\)</span>. Since <span class="math inline">\(n=36\)</span>, <span class="math inline">\(36 \ge 30\)</span>, so the distribution is approximately normal.</p>
 <p>Now we find <span class="math inline">\(P(\bar{x} &lt; 19.5)\)</span> using <span class="math inline">\(\mu=20\)</span> and <span class="math inline">\(\sigma=\frac{1.2}{\sqrt36}=0.2.\)</span></p>
@@ -1273,15 +1273,15 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_mean_prob7.3_b.png" class="img-fluid figure-img" width="500"></p>
-<figcaption>Continuous Probability dialog showing probability for less than 19.5 ounces.</figcaption>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_mean_prob7.3_b.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 20, standard deviation 0.2, Below 19.5. The result is 0.0062097." width="500"></p>
+<figcaption>Continuous Probability dialog showing <span class="math inline">\(P(\bar{x} &lt; 19.5)\)</span> for a sample of 36 bottles.</figcaption>
 </figure>
 </div>
 </div>
 </div>
 </div>
-<p>So <span class="math inline">\(P(\bar{x} &lt; 19.5)= 0.0062.\)</span> This means that if the company samples 36 bottles, we hae a 0.62% chance of an average fill amount of less than 19.5 ounces. Since 0.006 is less than 0.05, this would be considered unusual.</p>
-<p>c. The company decides to select 40 bottles this time, so <span class="math inline">\(n=40\)</span>. Since the sample size changed, we need to check conditions and recalculate the stadard deviation.</p>
+<p>So <span class="math inline">\(P(\bar{x} &lt; 19.5)= 0.0062.\)</span> This means that if the company samples 36 bottles, we have a 0.62% chance of an average fill amount of less than 19.5 ounces. Since 0.006 is less than 0.05, this would be considered unusual.</p>
+<p>c. The company decides to select 40 bottles this time, so <span class="math inline">\(n=40\)</span>. Since the sample size changed, we need to check conditions and recalculate the standard deviation.</p>
 <p><span class="math inline">\(40 \ge 30\)</span> so this distribution is approximately normal. Using <span class="math inline">\(n=40\)</span>, we have <span class="math inline">\(\mu=20\)</span> and <span class="math inline">\(\sigma=\frac{1.2}{\sqrt40}=0.1897.\)</span></p>
 <p>Since the company does not want to incur a penalty or lose profit, we need to find <span class="math inline">\(P(\bar{x} &lt; 19.5)\)</span> or <span class="math inline">\(P(\bar{x} &gt; 20.5)\)</span> Recall that or means addition, so we could find each probability and add them. However, we can select <span class="dpd">Outside</span> in Rguroo and it will find both and add it for us.</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Click here to see the Rguroo dialog">
@@ -1298,8 +1298,8 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_mean_prob7.3_c.png" class="img-fluid figure-img" width="500"></p>
-<figcaption>Continuous Probability dialog showing probability for less than 19.5 ounces or more than 20.5 ounces.</figcaption>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_mean_prob7.3_c.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 20, standard deviation 0.1897, Outside 19.5 or 20.5. The result is 0.0083954." width="500"></p>
+<figcaption>Continuous Probability dialog showing <span class="math inline">\(P(\bar{x} &lt; 19.5)\)</span> or <span class="math inline">\(P(\bar{x} &gt; 20.5)\)</span> for a sample of 40 bottles.</figcaption>
 </figure>
 </div>
 </div>
@@ -1346,7 +1346,7 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_prop_prob_7.3a.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_prop_prob_7.3a.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0.72, standard deviation 0.0367, Below 0.68. The result is 0.13787." width="500"></p>
 <figcaption>Continuous Probability dialog showing probability for less than 68%.</figcaption>
 </figure>
 </div>
@@ -1369,7 +1369,7 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_prop_prob_7.3b.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_prop_prob_7.3b.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0.72, standard deviation 0.0367, Between 0.50 and 0.75. The result is 0.79316." width="500"></p>
 <figcaption>Continuous Probability dialog showing probability for between 50% and 75%.</figcaption>
 </figure>
 </div>
@@ -1392,7 +1392,7 @@ Click here to see the Rguroo dialog
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_prop_prob_7.3c.png" class="img-fluid figure-img" width="500"></p>
+<p><img src="Rguroo_dialogs/Sampling_Distributions/dialog_prop_prob_7.3c.png" class="img-fluid figure-img" alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0.72, standard deviation 0.0367, Above 100/150. The result is 0.92692." width="500"></p>
 <figcaption>Continuous Probability dialog showing probability for at least 0.67.</figcaption>
 </figure>
 </div>

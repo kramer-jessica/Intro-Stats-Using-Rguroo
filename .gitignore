@@ -6,6 +6,8 @@ Icon?
 # Quarto generated files
 .quarto/
 *_files/
+# ...but keep the rendered book's figure folders, which the published pages link to
+!Final_output/*_files/
 **/*.quarto_ipynb
 
 # LaTeX/PDF build files

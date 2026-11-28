@@ -341,7 +341,7 @@ b. $P(X < 8) = (8 - 0) \times 0.05 = 0.40$
 
 1. Open the **Probability-Simulation** toolbox in Rguroo.  
 2. Open the [Probability]{.dpd} dropdown, hover over [Probability Calculator]{.fun}, and select [Continuous]{.fun}.  This opens the [Continuous Distributions Probability Calculator]{.dialog} dialog.
-3. In the [Continuous Discrete Distributions Probability Calculator]{.dialog} dialog, select **Uniform** from the [Distributions]{.dpd} dropdown menu.
+3. In the [Continuous Distributions Probability Calculator]{.dialog} dialog, select **Uniform** from the [Distributions]{.dpd} dropdown menu.
 4. Select Values $\Rightarrow$ Probability, since we will be inputting values and we want the probability.
 5. Enter [0]{.typein} for the Min (a) and [20]{.typein} for the Max (b). 
 6. Since we want the probability below 8, select [Below]{.dpd} in the dropdown menu. Then enter [8]{.typein} in the next box.
@@ -349,8 +349,7 @@ b. $P(X < 8) = (8 - 0) \times 0.05 = 0.40$
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
 
-![Continuous Probability dialog using Uniform Distribution.
-](Rguroo_dialogs/Continuous_Probability/dialog_under_8.png){width=500px}
+![Continuous Probability dialog showing $P(X < 8)$ for a uniform distribution on 0 to 20.](Rguroo_dialogs/Continuous_Probability/dialog_under_8.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator with the Uniform distribution, minimum 0, maximum 20, Below 8, and Graph checked. The result is 0.4."}
 
 :::
 ::::
@@ -359,15 +358,14 @@ There is a 40% chance you wait less than 8 minutes for the bus.
 
  c.  $P(5 \leq X \leq 15) = (15 - 5) \times 0.05 = 10 \times 0.05 = 0.50$. 
 
- Using the same continuous probability calculator in Rugroo with Uniform Distribution, enter [0]{.typein} for the Min (a) and [20]{.typein} for the Max (b). Since we want the probability between 5 and 15, select [Between]{.dpd} in the dropdown menu. Then enter [5]{.typein} for the Lower tail... and [15]{.typein} for the Upper tail... boxes as shown in the figure below.
+ Using the same continuous probability calculator in Rguroo with Uniform Distribution, enter [0]{.typein} for the Min (a) and [20]{.typein} for the Max (b). Since we want the probability between 5 and 15, select [Between]{.dpd} in the dropdown menu. Then enter [5]{.typein} for the Lower tail... and [15]{.typein} for the Upper tail... boxes as shown in the figure below.
 
- ![Continuous Probability dialog using Uniform Distribution.
-](Rguroo_dialogs/Continuous_Probability/uniform_dialog2.png){width=500px}
+ ![Continuous Probability dialog showing $P(5 < X < 15)$ for a uniform distribution on 0 to 20.](Rguroo_dialogs/Continuous_Probability/uniform_dialog2.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator with the Uniform distribution, minimum 0, maximum 20, Between 5 and 15, Graph checked, and axis limits 0 to 20. The result is 0.5."}
 
 Below is the graphical output from Rguroo if you select the graph checkbox.
 
  ![Uniform Distribution graph for probability between 5 and 15.
-](Rguroo_outputs/Continuous_Probability/uniform_graph.png){width=500px}
+](Rguroo_outputs/Continuous_Probability/uniform_graph.png){width=500px fig-alt="Rguroo output for X ~ Uniform(a = 0, b = 20), with expected value 10 and variance 33.33. The graph shows a flat density from 0 to 20 with the area between 5 and 15 shaded, giving P(5 ≤ X ≤ 15) = 0.5."}
 
  There is a 50% chance you wait between 5 and 15 minutes for the bus.
 
@@ -409,17 +407,15 @@ c. $P(X > 11) = (14 - 11) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50$
 
 Verifying with Rguroo, using the continuous probability calculator with Uniform Distribution, enter [8]{.typein} for the Min (a) and [14]{.typein} for the Max (b). Since we want the probability of more than 11 hours, select [Above]{.dpd} in the dropdown menu. Then enter [11]{.typein} in the box as shown in the figure below.
 
- ![Continuous Probability dialog using Uniform Distribution.
-](Rguroo_dialogs/Continuous_Probability/battery_life_dialog.png){width=500px}
+ ![Continuous Probability dialog showing $P(X > 11)$ for a uniform distribution on 8 to 14.](Rguroo_dialogs/Continuous_Probability/battery_life_dialog.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator with the Uniform distribution, minimum 8, maximum 14, and Above 11. The result is 0.5."}
 
 There is a 50% chance the phone lasts more than 11 hours. Note: this makes sense because 11 is the mean and midpoint of a symmetric distribution.
 
 d. $P(9 \leq X \leq 12) = (12 - 9) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50$. 
 
-Verifying with Rguroo, using the continuous probability calculator in Rugroo with Uniform Distribution, enter [8]{.typein} for the Min (a) and [14]{.typein} for the Max (b). Since we want the probability of between 9 and 12 hours, select [Between]{.dpd} in the dropdown menu. Then enter [9]{.typein} for the Lower tail... and [12]{.typein} for the Upper tail... boxes as shown in the figure below.
+Verifying with Rguroo, using the continuous probability calculator in Rguroo with Uniform Distribution, enter [8]{.typein} for the Min (a) and [14]{.typein} for the Max (b). Since we want the probability of between 9 and 12 hours, select [Between]{.dpd} in the dropdown menu. Then enter [9]{.typein} for the Lower tail... and [12]{.typein} for the Upper tail... boxes as shown in the figure below.
 
- ![Continuous Probability dialog using Uniform Distribution.
-](Rguroo_dialogs/Continuous_Probability/battery_life_d_dialog.png){width=500px}
+ ![Continuous Probability dialog showing $P(9 < X < 12)$ for a uniform distribution on 8 to 14.](Rguroo_dialogs/Continuous_Probability/battery_life_d_dialog.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator with the Uniform distribution, minimum 8, maximum 14, and Between 9 and 12. The result is 0.5."}
 
 
 There is a 50% chance the battery lasts between 9 and 12 hours.
@@ -846,7 +842,7 @@ So, $P(X > 280) = P(Z > 0.89)$.
 
 1. Open the **Probability-Simulation** toolbox in Rguroo.  
 2. Open the [Probability]{.dpd} dropdown, hover over [Probability Calculator]{.fun}, and select [Continuous]{.fun}.  This opens the [Continuous Distributions Probability Calculator]{.dialog} dialog.
-3. In the [Continuous Discrete Distributions Probability Calculator]{.dialog} dialog, select **Normal** from the [Distributions]{.dpd} dropdown menu.
+3. In the [Continuous Distributions Probability Calculator]{.dialog} dialog, select **Normal** from the [Distributions]{.dpd} dropdown menu.
 4. Select Values $\Rightarrow$ Probability, since we will be inputting values and we want the probability.
 5. Enter [0]{.typein} for the mean ($\mu$) and [1]{.typein} for the standard deviation ($\sigma$). 
 6. Since we want the probability above 0.89, select [Above]{.dpd} in the dropdown menu. Then enter [0.89]{.typein} in the next box.
@@ -855,8 +851,7 @@ So, $P(X > 280) = P(Z > 0.89)$.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Click here to see the Rguroo dialog"}
 
-![Continuous Probability dialog using Normal Distribution.
-](Rguroo_dialogs/Continuous_Probability/standard_normal_dialog.png){width=500px}
+![Continuous Probability dialog showing $P(Z > 0.89)$ for the standard normal distribution.](Rguroo_dialogs/Continuous_Probability/standard_normal_dialog.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0, standard deviation 1, and Above 0.89. The result is 0.18673."}
 
 :::
 ```{r,echo=FALSE}
@@ -882,10 +877,9 @@ $$
 
 So, $P(X < 250) = P(Z < -2.44)$.
 
-Using the continuous probability calculator in Rugroo with Normal Distribution, enter [0]{.typein} for the mean ($\mu$) and [1]{.typein} for the standard deviation ($\sigma$). Since we want the probability below -2.44, select [Below]{.dpd} in the dropdown menu. Then enter [-2.44]{.typein} in the next box.
+Using the continuous probability calculator in Rguroo with Normal Distribution, enter [0]{.typein} for the mean ($\mu$) and [1]{.typein} for the standard deviation ($\sigma$). Since we want the probability below -2.44, select [Below]{.dpd} in the dropdown menu. Then enter [-2.44]{.typein} in the next box.
 
-![Continuous Probability dialog using Normal Distribution.
-](Rguroo_dialogs/Continuous_Probability/standard_normal_dialog_c.png){width=500px}
+![Continuous Probability dialog showing $P(Z < -2.44)$ for the standard normal distribution.](Rguroo_dialogs/Continuous_Probability/standard_normal_dialog_c.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0, standard deviation 1, Below -2.44, and Graph checked. The result is 0.0073436."}
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo graph output of probability below z = -2.44 for the standard normal distribution. The graph shows a bell-shaped curve centered at 0, with the area to the left of z = -2.44 shaded in yellow, representing the probability of observing a value less than -2.44."
@@ -913,11 +907,10 @@ $$
 
 So, $P(265 < X < 280) = P(-0.78 < Z < 0.89)$.
 
-Using the continuous probability calculator in Rugroo with Normal Distribution, enter [0]{.typein} for the mean ($\mu$) and [1]{.typein} for the standard deviation ($\sigma$). Since we want the probability between -0.78 and 0.89, select [Between]{.dpd} in the dropdown menu. Then enter [-0.78]{.typein} and [0.89]{.typein} in the respective boxes.
+Using the continuous probability calculator in Rguroo with Normal Distribution, enter [0]{.typein} for the mean ($\mu$) and [1]{.typein} for the standard deviation ($\sigma$). Since we want the probability between -0.78 and 0.89, select [Between]{.dpd} in the dropdown menu. Then enter [-0.78]{.typein} and [0.89]{.typein} in the respective boxes.
 
 
-![Continuous Probability dialog using Normal Distribution.
-](Rguroo_dialogs/Continuous_Probability/standard_normal_dialog_d.png){width=500px}
+![Continuous Probability dialog showing $P(-0.78 < Z < 0.89)$ for the standard normal distribution.](Rguroo_dialogs/Continuous_Probability/standard_normal_dialog_d.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 0, standard deviation 1, Between -0.78 and 0.89, and Graph checked. The result is 0.59557."}
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo graph output of probability between z = -0.78 and z = 0.89 for the standard normal distribution. The graph shows a bell-shaped curve centered at 0, with the area between these two z-scores shaded in yellow, representing the probability of observing a value between -0.78 and 0.89."
@@ -933,10 +926,9 @@ $P(265 < X < 280) \approx 0.5956$. About 59.6% of pregnancies last between 265 a
 
 e\. We want to find the length $x$ such that $P(Z < z) = 0.10$. This means we are looking for the 10th percentile of the distribution.
 
-Using the continuous probability calculator in Rugroo with Normal Distribution, select Probability $\Rightarrow$ Values, since we will be inputting probability and we want the value. Enter [0]{.typein} for the mean ($\mu$) and [1]{.typein} for the standard deviation ($\sigma$).  We want the value such that the area below some value $z$ is 0.1, select [below]{.dpd} in the dropdown menu. Then enter [0.1]{.typein} in the next box.
+Using the continuous probability calculator in Rguroo with Normal Distribution, select Probability $\Rightarrow$ Values, since we will be inputting probability and we want the value. Enter [0]{.typein} for the mean ($\mu$) and [1]{.typein} for the standard deviation ($\sigma$).  We want the value such that the area below some value $z$ is 0.1, select [below]{.dpd} in the dropdown menu. Then enter [0.1]{.typein} in the next box.
 
-![Continuous Probability dialog using Normal Distribution.
-](Rguroo_dialogs/Continuous_Probability/inverse_dialog.png){width=500px}
+![Continuous Probability dialog showing the 10th percentile of the standard normal distribution.](Rguroo_dialogs/Continuous_Probability/inverse_dialog.png){width=500px fig-alt="Rguroo Continuous Distributions Probability Calculator set to Probability ⇒ Values, with the Normal distribution, mean 0, standard deviation 1, Lower Tail 0.1, and Graph checked. The result is -1.2816."}
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo graph output of probability for the 10th percentile of the standard normal distribution. The graph shows a bell-shaped curve centered at 0, with the area to the left of the 10th percentile shaded in yellow, representing the probability of observing a value less than the 10th percentile."
