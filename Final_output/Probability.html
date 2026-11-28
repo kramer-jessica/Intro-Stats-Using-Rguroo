@@ -310,8 +310,29 @@ window.Quarto = {
 </header>
 
 
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter 4 Objectives
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>By the end of Chapter 4, you should be able to:</p>
+<ul>
+<li>Identify the sample space and events for a probability experiment, and determine whether a set of probabilities forms a valid probability model.</li>
+<li>Calculate probabilities using both the theoretical (classical) and empirical (relative frequency) approaches, and use simulation in Rguroo to explain the Law of Large Numbers.</li>
+<li>Use Venn diagrams and two-way tables, including contingency tables created in Rguroo, to find probabilities of complements, intersections, and unions using the complement rule and the general addition rule.</li>
+<li>Calculate and interpret conditional probabilities, and determine whether two events are independent, dependent, or mutually exclusive.</li>
+<li>Apply the multiplication rules, tree diagrams, and the complement strategy for “at least one” to find probabilities of events that occur in sequence.</li>
+<li>Use the multiplication rule of counting, factorials, permutations (including arrangements with repeated items), and combinations to count outcomes and calculate probabilities.</li>
+</ul>
+</div>
+</div>
 <div id="Importing-data-to-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}  Importing Data to Rguroo">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -320,21 +341,16 @@ window.Quarto = {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
-<li>Open the <strong>Data</strong> toolbox in Rguroo.<br>
-</li>
-<li>From the <span class="dpd">Data Import</span> dropdown, select <span class="fun">Dataset Repository</span>.<br>
-</li>
-<li>In the top search box, type <span class="typein">kozak</span>, then select the <span class="repo">Statistics Using Technology – Kozak</span> repository.<br>
-</li>
-<li>In the middle search box, type the first few letters of the dataset name, and choose your desired dataset name that appears in the lower panel.<br>
-</li>
-<li>Click <span class="button">Import</span>. The dataset will be imported to your Rguroo account.</li>
-<li>Click <span class="button">Close</span> to exit the dialog.<br>
-</li>
-<li>To view the dataset, double-click the dataset name under the <strong>Data</strong> toolbox list.</li>
+<li>Open the <strong>Data</strong> toolbox in Rguroo.</li>
+<li>From the <span class="dpd">Data Import</span> dropdown, select <span class="fun">Dataset Repository</span>.</li>
+<li>In the <span class="des">Quick Filter</span> textbox, type <span class="typein">stats with rguroo</span>, followed by a space. Then begin typing the dataset name. The results update as you type, so you can stop typing as soon as the dataset appears in the results panel.</li>
+<li>Select the dataset from the results panel.</li>
+<li>Click <span class="button">Import</span> to import the dataset into your Rguroo account.</li>
+<li>Click <span class="button">Close</span> to exit the dialog.</li>
+<li>To view the dataset, double-click its name in the <strong>Data</strong> toolbox list.</li>
 </ol>
 </div>
 </div>
@@ -353,13 +369,8 @@ window.Quarto = {
 <p>Random processes appear everywhere in daily life. A coin flip, a card drawn from a shuffled deck, and a product coming off an assembly line all have outcomes you cannot predict in advance. The same is true in higher-stakes situations such as whether a patient responds to a treatment, whether it rains on a given day, or which candidate a randomly selected voter supports.</p>
 <p>A <strong>probability experiment</strong> is any process whose outcome is determined by chance. This is different from an experiment in everyday language, which usually means a planned scientific test. In statistics, we use the word experiment more broadly, to describe situations in which chance is involved. From this point on, we will simply say <strong>experiment</strong>. The experiment must be well-defined. That means you must be able to describe all possible outcomes in advance, and you must observe exactly one outcome each time the experiment is performed.</p>
 <p><strong>Examples:</strong></p>
-<div id="tbl-experiments" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table listing everyday descriptions alongside their corresponding probability experiment definitions">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-experiments-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.1: Examples of experiments in probability
-</figcaption>
-<div aria-describedby="tbl-experiments-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Examples of experiments in probability</caption>
 <colgroup>
 <col style="width: 50%">
 <col style="width: 50%">
@@ -389,9 +400,6 @@ Table&nbsp;4.1: Examples of experiments in probability
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <hr>
 </section>
 <section id="outcomes-sample-spaces-and-events" class="level3" data-number="4.1.2">
@@ -424,7 +432,7 @@ Key Terms
 <h3 data-number="4.1.3" class="anchored" data-anchor-id="probability-definition-and-rules"><span class="header-section-number">4.1.3</span> Probability: Definition and Rules</h3>
 <p>Now that we know what outcomes, sample spaces, and events are, we can define probability itself, establish the rules every probability must follow, and understand how probabilities behave when an experiment is repeated many times.</p>
 <p>The <strong>probability</strong> of an event <span class="math inline">\(A\)</span>, written <span class="math inline">\(P(A)\)</span> (read “probability of A”), is a number between 0 and 1 (inclusive) that represents how likely A is to occur. <span class="math display">\[0 \leq P(A) \leq 1   \text{ for any event } A\]</span></p>
-<p>Probabilities can be expressed as fractions, decimals, or percentages. For example, <span class="math display">\[P(A) = 1/4 = 0.25 = 25\%\]</span>.</p>
+<p>Probabilities can be expressed as fractions, decimals, or percentages. For example, <span class="math display">\[P(A) = 1/4 = 0.25 = 25\%.\]</span></p>
 <p>When we say an event has a probability of 0.30, we mean that if we were to repeat this experiment a very large number of times under the same conditions, about 30% of those repetitions would result in that event occurring. Probability does not tell us what will happen on any single trial; it tells us about long-run patterns.</p>
 <p>Before we can calculate a probability, we need to ask a key question: are the outcomes in our sample space equally likely? This matters because it determines how we find probabilities.</p>
 <p>Outcomes are <strong>equally likely</strong> when every outcome in the sample space has the same probability of occurring; no outcome is favored over any other. When rolling a fair six-sided die, for instance, each face has the same chance of occurring. In contrast, outcomes are <strong>not equally likely</strong> when some results are more probable than others. In a lottery, the outcome “you win” is far less likely than “you do not win,” so the outcomes are clearly unequal.</p>
@@ -436,13 +444,8 @@ Key Terms
 <p>This means that one of the outcomes in the sample space must occur when the experiment is performed. When you list all possible outcomes of an experiment, their probabilities must add up to exactly 1, or 100%.</p>
 <div id="exm-equally-likely" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.1 (Verifying Probability Rules)</strong></span> A psychology researcher studies the types of social media platforms used most frequently by college students. Based on survey data, she estimates the following probabilities:</p>
-<div id="tbl-socialmedia" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing estimated probabilities for five social media platform categories including Instagram, TikTok, Snapchat, X Twitter, and Other or None">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-socialmedia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.2: Estimated probabilities for most-used social media platform
-</figcaption>
-<div aria-describedby="tbl-socialmedia-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Estimated probabilities for most-used social media platform</caption>
 <thead>
 <tr class="header">
 <th>Platform</th>
@@ -472,13 +475,10 @@ Table&nbsp;4.2: Estimated probabilities for most-used social media platform
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Verify this model satisifies the rules of probability model.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -487,7 +487,7 @@ Table&nbsp;4.2: Estimated probabilities for most-used social media platform
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Verify Rule 1: Each probability is between 0 and 1.</p>
 <p>Verify Rule 2: <span class="math inline">\(0.34 + 0.28 + 0.18 + 0.11 + 0.09 = 1.00\)</span></p>
@@ -497,13 +497,8 @@ Table&nbsp;4.2: Estimated probabilities for most-used social media platform
 </div>
 <div id="exm-missing-prob" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.2 (Finding a Missing Probability)</strong></span> A weather forecasting model gives the following probabilities for tomorrow’s weather in a coastal city:</p>
-<div id="tbl-weather" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing weather probability model with probabilities for Sunny, Partly Cloudy, and Rain, and a missing probability for Overcast">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-weather-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.3: Weather probability model with missing value
-</figcaption>
-<div aria-describedby="tbl-weather-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Weather probability model with missing value</caption>
 <thead>
 <tr class="header">
 <th>Weather</th>
@@ -529,13 +524,10 @@ Table&nbsp;4.3: Weather probability model with missing value
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Assuming that the four listed outcomes are all the possibilities for tomorrow’s weather, what is the probability of overcast so the probability values define a probability model?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -544,7 +536,7 @@ Table&nbsp;4.3: Weather probability model with missing value
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Since all probabilities must sum to 1:</p>
 <p><span class="math display">\[P(\text{Overcast}) = 1 - 0.45 - 0.30 - 0.12 = 0.13\]</span></p>
@@ -564,7 +556,7 @@ Table&nbsp;4.3: Weather probability model with missing value
 <p><span class="theorem-title"><strong>Example 4.3 (Empirical Probability from Survey Data)</strong></span> The General Social Survey (GSS) is a national survey conducted regularly in the United States. In a recent survey, 1,832 out of 2,867 respondents reported that they use social media daily. What is the probability a randomly selected U.S. adult uses social media?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -573,7 +565,7 @@ Table&nbsp;4.3: Weather probability model with missing value
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>This estimate is based on observed data, so it is an empirical probability and we would use relative frequency to find the probability</p>
 <p><span class="math display">\[ P(\text{uses social media daily}) \approx \dfrac{1832}{2867} \approx 0.639\]</span></p>
@@ -606,7 +598,7 @@ Table&nbsp;4.3: Weather probability model with missing value
 <p><strong>(e)</strong> P(rolling a 7)</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -615,7 +607,7 @@ Table&nbsp;4.3: Weather probability model with missing value
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>(a)</strong> The event space for the event “rolling a 4” is <span class="math inline">\(A= \{4\}\)</span>. Using the theoretical probability formula, <span class="math display">\[P(\text{rolling a }4) = P(A) = \frac{1}{6} \approx 0.167\]</span></p>
 <p><strong>(b)</strong> The event space for the event “rolling an even number” is <span class="math inline">\(B = \{2,4,6\}\)</span>. Then, the probability is <span class="math display">\[ P(\text{rolling an even number}) = P(B) = \frac{3}{6} = \frac{1}{2} = 0.5\]</span></p>
@@ -656,7 +648,7 @@ Table&nbsp;4.3: Weather probability model with missing value
 <p>You can investigate this using Rguroo’s simulation tool.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -665,11 +657,11 @@ Table&nbsp;4.3: Weather probability model with missing value
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Click to expand the box below to see how to use Rguroo to simulate rolling a six-sided die.</p>
 <div id="simulating-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Simulating in Rguroo">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -678,7 +670,7 @@ Table&nbsp;4.3: Weather probability model with missing value
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Probability-Simulation</strong> toolbox.<br>
@@ -695,7 +687,7 @@ Table&nbsp;4.3: Weather probability model with missing value
 <li>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button to save the sample results as <span class="typein">DieRollSim</span>.</li>
 </ol>
 <div class="callout callout-style-simple callout-note callout-titled" title="Click here to see the Rguroo dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -704,7 +696,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -780,13 +772,8 @@ Figure&nbsp;4.2: Simulated relative frequencies for 6000 rolls of a fair die
 <ol type="1">
 <li>An instructor reports the following model for letter grades in her course. Determine whether this represents a probability model. Explain why or why not.</li>
 </ol>
-<div id="tbl-lettergrades" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing estimated probabilities for five letter grades: A, B, C, D, and F">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-lettergrades-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.4: Estimated probabilities for letter grades
-</figcaption>
-<div aria-describedby="tbl-lettergrades-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Estimated probabilities for letter grades</caption>
 <thead>
 <tr class="header">
 <th>Grade</th>
@@ -808,9 +795,6 @@ Table&nbsp;4.4: Estimated probabilities for letter grades
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <ol start="2" type="1">
 <li><p>A researcher in criminal justice records the type of crime in a randomly selected case from a county court database. The categories are: Violent, Property, Drug, and Other.</p>
 <ol type="a">
@@ -830,16 +814,16 @@ Table&nbsp;4.4: Estimated probabilities for letter grades
 </li>
 <li><span class="math inline">\(P(\text{two heads or two tails})\)</span></li>
 </ol></li>
-<li><p>The numbers of M&amp;Ms of each color found in 48 packets are in the dataset <span class="data">M_and_Ms</span>. The first six rows of these data are given in <a href="#tbl-MaM" class="quarto-xref">Table&nbsp;<span>4.5</span></a> (M&amp;M’s Color Distribution Analysis, 2019). Find the probability of selecting each color based on this dataset.</p></li>
+<li><p>The numbers of M&amp;Ms of each color found in 48 packets are in the dataset <span class="data">M_and_Ms</span>. The first six rows of these data are given in <a href="#tbl-MaM" class="quarto-xref">Table&nbsp;<span>4.1</span></a> (M&amp;M’s Color Distribution Analysis, 2019). Find the probability of selecting each color based on this dataset.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">M_and_Ms</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">M_and_Ms</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing M&amp;M Distribution">
 <div id="tbl-MaM" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing M&amp;M Distribution">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-MaM-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.5: M&amp;M Distribution
+Table&nbsp;4.1: M&amp;M Distribution
 </figcaption>
 <div aria-describedby="tbl-MaM-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -890,7 +874,7 @@ Table&nbsp;4.5: M&amp;M Distribution
 </div>
 </div>
 <div id="code-book-MaM" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -899,7 +883,7 @@ Code book for M_and_Ms Dataset
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong> An analysis of the colors in a case of M&amp;M’s to see if they match the published percentages</p>
 <p>Usage MaM</p>
@@ -917,7 +901,7 @@ Code book for M_and_Ms Dataset
 <li>Eyeglassomatic manufactures eyeglasses for different retailers. They test to see how many defective lenses they made the time period of January 1 to March 31. The defect and the number of defects is in <a href="Graphical_Description_of_Data.html#tbl-Defects" class="quarto-xref">Table&nbsp;<span>2.5</span></a>. Find the probability of each defect type based on this data.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">defects</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">defects</span>.</p>
 </div>
 <p><strong>Code book for Defects Dataset</strong> below <a href="Graphical_Description_of_Data.html#tbl-Defects" class="quarto-xref">Table&nbsp;<span>2.5</span></a>.</p>
 <ol start="5" type="1">
@@ -931,16 +915,16 @@ Code book for M_and_Ms Dataset
 </ol>
 <!-- -->
 <ol start="6" type="1">
-<li>A project conducted by the Australian Federal Office of Road Safety asked people many questions about their cars. One question was the reason that a person chooses a given car, and the first six rows of that data is in <a href="#tbl-Car_pref" class="quarto-xref">Table&nbsp;<span>4.6</span></a> (Car Preferences, 2019). Find the probability a person chooses a car for each of the given reasons.</li>
+<li>A project conducted by the Australian Federal Office of Road Safety asked people many questions about their cars. One question was the reason that a person chooses a given car, and the first six rows of that data is in <a href="#tbl-Car_pref" class="quarto-xref">Table&nbsp;<span>4.2</span></a> (Car Preferences, 2019). Find the probability a person chooses a car for each of the given reasons.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">carprefs</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">carprefs</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing reason for choosing a car">
 <div id="tbl-Car_pref" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing reason for choosing a car">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-Car_pref-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.6: Reason for Choosing a Car
+Table&nbsp;4.2: Reason for Choosing a Car
 </figcaption>
 <div aria-describedby="tbl-Car_pref-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -1148,7 +1132,7 @@ Table&nbsp;4.6: Reason for Choosing a Car
 </div>
 </div>
 <div id="code-book-carprefs" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1157,7 +1141,7 @@ Code book for carprefs Dataset
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong> These data were collected as part of a project for the Federal Office for Road Safety conducted by the Research Institute of Gender and Health at the University of Newcastle. There is evidence that women drivers who are involved in motor vehicle accidents are more likely than men to be injured. A possible reason is that women often drive smaller cars that provide less protection in a collision. One of the aims of the project was to examine preferences for cars among men and women and investigate the extent to which safety was a factor in determining preferences. The survey was conducted by research assistants who asked people in car parks to participate and administered a structured questionnaire. They were instructed to obtain data from men and women with small, medium and large cars, with 50 people per group for a total of 300 respondents. (The sample size was based on power requirements for another part of the survey that involved anthropometric measurements.) The research assistants approached people in car parks of the University of Newcastle and nearby shopping centers during December 1997 and January 1998.</p>
 <p>Usage Car_pref</p>
@@ -1214,7 +1198,7 @@ Code book for carprefs Dataset
 <p>The diagram in <a href="#fig-venn-general" class="quarto-xref">Figure&nbsp;<span>4.3</span></a> shows the general setup for two events <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>. Each region has a specific meaning, and we will shade different regions throughout this section to represent different combinations of events.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-general" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram showing two overlapping circles labeled A and B inside a rectangle labeled S. The overlapping region is labeled A and B. The region inside A only is labeled A only. The region inside B only is labeled B only. The region outside both circles is labeled neither A nor B.">
+<div id="fig-venn-general" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram showing two overlapping circles labeled A and B inside a rectangle labeled S. The overlapping region is labeled A and B. The region inside A only is labeled A only. The region inside B only is labeled B only. The region outside both circles is labeled neither A nor B." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-general-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_general.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:55.0%" alt="Venn diagram showing two overlapping circles labeled A and B inside a rectangle labeled S. The overlapping region is labeled A and B. The region inside A only is labeled A only. The region inside B only is labeled B only. The region outside both circles is labeled neither A nor B.">
@@ -1248,7 +1232,7 @@ Key Term: Complement
 <p>On a Venn diagram, the complement <span class="math inline">\(A^c\)</span> is everything <strong>outside</strong> circle <span class="math inline">\(A\)</span> — including the part of circle <span class="math inline">\(B\)</span> that does not overlap with <span class="math inline">\(A\)</span>, and the space outside both circles. Only circle <span class="math inline">\(A\)</span> itself is excluded. This is shown in <a href="#fig-venn-Ac" class="quarto-xref">Figure&nbsp;<span>4.4</span></a>.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-Ac" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. The region outside circle A is shaded gray, representing the complement of A. This includes the B-only region and the area outside both circles.">
+<div id="fig-venn-Ac" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. The region outside circle A is shaded gray, representing the complement of A. This includes the B-only region and the area outside both circles." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-Ac-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_complement.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:55.0%" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. The region outside circle A is shaded gray, representing the complement of A. This includes the B-only region and the area outside both circles.">
@@ -1284,7 +1268,7 @@ The Complement Rule
 <p><strong>(c)</strong> Verify the Complement Rule.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1293,7 +1277,7 @@ The Complement Rule
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>(a)</strong> The event <span class="math inline">\(A = \{3, 4, 5, 6\}\)</span> contains 4 outcomes out of 6 equally likely outcomes.</p>
 <p><span class="math display">\[P(A) = \frac{4}{6} = \frac{2}{3} \approx 0.667\]</span></p>
@@ -1307,7 +1291,7 @@ The Complement Rule
 <p><span class="theorem-title"><strong>Example 4.7 (Complement in a Health Context)</strong></span> A public health study found that 23% of adults in a city do not meet the recommended weekly physical activity guidelines. If one adult is randomly selected, what is the probability that the selected person <strong>does</strong> meet the guidelines?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1316,7 +1300,7 @@ The Complement Rule
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Let <span class="math inline">\(A\)</span> = the person does not meet the activity guidelines. We are told <span class="math inline">\(P(A) = 0.23\)</span>.</p>
 <p>We want <span class="math inline">\(P(A^c)\)</span> = the person <em>does</em> meet the guidelines.</p>
@@ -1332,7 +1316,7 @@ The Complement Rule
 <p>Two events are <strong>mutually exclusive</strong> — also called <strong>disjoint</strong> — if they cannot both happen at the same time. On a Venn diagram, mutually exclusive events appear as <strong>circles that do not overlap</strong>, as shown in <a href="#fig-venn-disjoint" class="quarto-xref">Figure&nbsp;<span>4.5</span></a>.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-disjoint" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram showing two circles labeled A and B that do not overlap, inside a rectangle labeled S, illustrating that A and B are mutually exclusive events with no shared outcomes.">
+<div id="fig-venn-disjoint" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram showing two circles labeled A and B that do not overlap, inside a rectangle labeled S, illustrating that A and B are mutually exclusive events with no shared outcomes." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-disjoint-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_disjoint.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:55.0%" alt="Venn diagram showing two circles labeled A and B that do not overlap, inside a rectangle labeled S, illustrating that A and B are mutually exclusive events with no shared outcomes.">
@@ -1352,7 +1336,7 @@ Figure&nbsp;4.5: Venn diagram of mutually exclusive (disjoint) events A and B.
 <p><strong>(c)</strong> <span class="math inline">\(A\)</span> = the student works more than 20 hours per week; <span class="math inline">\(B\)</span> = the student is a full-time student.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1361,7 +1345,7 @@ Figure&nbsp;4.5: Venn diagram of mutually exclusive (disjoint) events A and B.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>(a)</strong> <strong>Not mutually exclusive.</strong> A student can be enrolled in both a math course and an English course at the same time.</p>
 <p><strong>(b)</strong> <strong>Mutually exclusive.</strong> A student cannot simultaneously be both full-time and part-time.</p>
@@ -1390,7 +1374,7 @@ Key Term: Intersection
 </div>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-intersection" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Only the overlapping region is shaded blue, representing A intersect B — outcomes that belong to both A and B.">
+<div id="fig-venn-intersection" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Only the overlapping region is shaded blue, representing A intersect B — outcomes that belong to both A and B." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-intersection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_intersection.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Only the overlapping region is shaded blue, representing A intersect B — outcomes that belong to both A and B.">
@@ -1408,7 +1392,7 @@ Figure&nbsp;4.6: Venn diagram illustrating the intersection of events A and B.
 <p>Find <span class="math inline">\(P(A \cap B)\)</span>.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-deck-of-cards" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Illustration of a complete 52-card deck arranged in four horizontal rows, one per suit. Each row shows all 13 cards in order from Ace through King. Hearts and Diamonds are red; Spades and Clubs are black.">
+<div id="fig-deck-of-cards" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Illustration of a complete 52-card deck arranged in four horizontal rows, one per suit. Each row shows all 13 cards in order from Ace through King. Hearts and Diamonds are red; Spades and Clubs are black." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-deck-of-cards-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/playing_cards_deck.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%" alt="Illustration of a complete 52-card deck arranged in four horizontal rows, one per suit. Each row shows all 13 cards in order from Ace through King. Hearts and Diamonds are red; Spades and Clubs are black.">
@@ -1422,7 +1406,7 @@ Figure&nbsp;4.7: A standard 52-card deck organized by suit (Hearts, Diamonds, Sp
 </div>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1431,7 +1415,7 @@ Figure&nbsp;4.7: A standard 52-card deck organized by suit (Hearts, Diamonds, Sp
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>A card can be both a heart and a face card (for example, the Jack of Hearts), so <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> are <strong>not</strong> mutually exclusive.</p>
 <p><span class="math display">\[A \cap B = \{\text{Jack of Hearts, Queen of Hearts, King of Hearts}\}\]</span></p>
@@ -1448,7 +1432,7 @@ Figure&nbsp;4.7: A standard 52-card deck organized by suit (Hearts, Diamonds, Sp
 <p><strong>(b)</strong> Represent this situation with a Venn diagram showing the count of students in each region.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1457,7 +1441,7 @@ Figure&nbsp;4.7: A standard 52-card deck organized by suit (Hearts, Diamonds, Sp
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>(a)</strong></p>
 <p><span class="math display">\[P(A) = \frac{18}{40} = 0.45 \qquad P(B) = \frac{22}{40} = 0.55 \qquad P(A \cap B) = \frac{8}{40} = 0.20\]</span></p>
@@ -1470,7 +1454,7 @@ Figure&nbsp;4.7: A standard 52-card deck organized by suit (Hearts, Diamonds, Sp
 </ul>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-enrollment" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram with two overlapping circles labeled Math and English inside a rectangle labeled S representing 40 students. The left region shows 10 for Math only, the center overlap shows 8 for both, the right region shows 14 for English only, and the corner outside both circles shows 8 for neither course.">
+<div id="fig-venn-enrollment" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram with two overlapping circles labeled Math and English inside a rectangle labeled S representing 40 students. The left region shows 10 for Math only, the center overlap shows 8 for both, the right region shows 14 for English only, and the corner outside both circles shows 8 for neither course." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-enrollment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_enrollment.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:60.0%" alt="Venn diagram with two overlapping circles labeled Math and English inside a rectangle labeled S representing 40 students. The left region shows 10 for Math only, the center overlap shows 8 for both, the right region shows 14 for English only, and the corner outside both circles shows 8 for neither course.">
@@ -1507,7 +1491,7 @@ Key Term: Union
 </div>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-union" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Both circles are fully shaded blue, representing the union A union B — all outcomes that belong to A or B or both.">
+<div id="fig-venn-union" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Both circles are fully shaded blue, representing the union A union B — all outcomes that belong to A or B or both." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-union-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_union.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Both circles are fully shaded blue, representing the union A union B — all outcomes that belong to A or B or both.">
@@ -1549,7 +1533,7 @@ The General Addition Rule
 <p><strong>(a)</strong> <span class="math inline">\(P(A \cup B)\)</span> <strong>(b)</strong> Interpret <span class="math inline">\(P(A \cup B)\)</span> in context.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1558,7 +1542,7 @@ The General Addition Rule
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-22" class="callout-22-contents callout-collapse collapse">
+<div id="callout-23" class="callout-23-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>From the previous example:</p>
 <p><span class="math display">\[P(A) = \frac{18}{40} = 0.45 \qquad P(B) = \frac{22}{40} = 0.55 \qquad P(A \cap B) = \frac{8}{40} = 0.20\]</span></p>
@@ -1573,7 +1557,7 @@ The General Addition Rule
 <p>Find <span class="math inline">\(P(A \cup B)\)</span> and interpret the result.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1582,7 +1566,7 @@ The General Addition Rule
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-23" class="callout-23-contents callout-collapse collapse">
+<div id="callout-24" class="callout-24-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>A single card cannot be both a King and a Queen, so <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> are <strong>mutually exclusive</strong> and <span class="math inline">\(P(A \cap B) = 0\)</span>.</p>
 <p><span class="math display">\[P(A) = \frac{4}{52}, \quad P(B) = \frac{4}{52}\]</span></p>
@@ -1602,13 +1586,8 @@ The General Addition Rule
 <p>When a table contains <strong>counts</strong>, divide each cell by the total sample size to convert to <strong>proportions</strong>. A proportion table has the same layout but each cell contains a probability rather than a raw count.</p>
 <div id="exm-probability-table" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.13 (Using a Probability Table)</strong></span> A community college health survey of 400 students recorded two variables: whether a student reports getting enough sleep (Yes/No) and whether the student is enrolled full-time (Full-time/Part-time). The counts are:</p>
-<div id="tbl-sleep-enrollment" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Two-way table showing counts for sleep status (enough sleep versus not enough sleep) and enrollment status (full-time versus part-time) for 400 community college students, with row and column totals.">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-sleep-enrollment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.7: Sleep and enrollment status for 400 community college students
-</figcaption>
-<div aria-describedby="tbl-sleep-enrollment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Sleep and enrollment status for 400 community college students</caption>
 <thead>
 <tr class="header">
 <th></th>
@@ -1638,9 +1617,6 @@ Table&nbsp;4.7: Sleep and enrollment status for 400 community college students
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Let <span class="math inline">\(F\)</span> = the student is enrolled full-time, and <span class="math inline">\(E\)</span> = the student gets enough sleep.</p>
 <p>Find each probability.</p>
 <p><strong>(a)</strong> <span class="math inline">\(P(F)\)</span></p>
@@ -1651,7 +1627,7 @@ Table&nbsp;4.7: Sleep and enrollment status for 400 community college students
 <p><strong>(f)</strong> Interpret <span class="math inline">\(P(F\cup E)\)</span> in context.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1660,7 +1636,7 @@ Table&nbsp;4.7: Sleep and enrollment status for 400 community college students
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-24" class="callout-24-contents callout-collapse collapse">
+<div id="callout-25" class="callout-25-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Use the counts in the table, dividing by the total <span class="math inline">\(n = 400\)</span>.</p>
 <p><strong>(a)</strong> <span class="math inline">\(P(F) = \dfrac{240}{400} = 0.60\)</span></p>
@@ -1688,11 +1664,11 @@ Table&nbsp;4.7: Sleep and enrollment status for 400 community college students
 <p><strong>(d)</strong> <span class="math inline">\(P(\text{smokes} \cup \text{high exercise})\)</span></p>
 <p><strong>(e)</strong> Are “smokes” and “high exercise” mutually exclusive? Explain.</p>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">pulse</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">pulse</span>.</p>
 </div>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1701,11 +1677,11 @@ Table&nbsp;4.7: Sleep and enrollment status for 400 community college students
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-27" class="callout-27-contents callout-collapse collapse">
+<div id="callout-28" class="callout-28-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Click to expand the box below to see how to create a contingency table in Rguroo.</p>
 <div class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a Contingency Table">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1714,7 +1690,7 @@ Table&nbsp;4.7: Sleep and enrollment status for 400 community college students
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-26" class="callout-26-contents callout-collapse collapse">
+<div id="callout-27" class="callout-27-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">pulse</span> dataset into your <strong>Data</strong> Toolbox, as was shown <a href="#Importing-data-to-Rguroo">here</a>.</p>
 <ol type="1">
@@ -1727,7 +1703,7 @@ Table&nbsp;4.7: Sleep and enrollment status for 400 community college students
 <li>Click the Preview icon <img src="Rguroo_Icons/preview_inline.png" class="img-fluid" alt="preview icon"> to see the result.</li>
 </ol>
 <div class="callout callout-style-simple callout-note callout-titled" title="Click here to see the Rguroo dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1736,7 +1712,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-25" class="callout-25-contents callout-collapse collapse">
+<div id="callout-26" class="callout-26-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1776,18 +1752,13 @@ Click here to see the Rguroo dialog
 </div>
 <div id="exm-comprehensive" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.15 (Student Transportation Survey)</strong></span> A survey of 500 students at a community college recorded how students commute to campus and whether they have a parking permit. The results are shown below.</p>
-<div id="tbl-transport" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Two-way table showing counts for commute method (drives versus does not drive) and parking permit status (has a permit versus no permit) for 500 students, with row and column totals.">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-transport-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.8: Commute method and parking permit status for 500 community college students
-</figcaption>
-<div aria-describedby="tbl-transport-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Commute method and parking permit status for 500 community college students</caption>
 <colgroup>
 <col style="width: 23%">
-<col style="width: 27%">
 <col style="width: 26%">
-<col style="width: 22%">
+<col style="width: 25%">
+<col style="width: 23%">
 </colgroup>
 <thead>
 <tr class="header">
@@ -1818,9 +1789,6 @@ Table&nbsp;4.8: Commute method and parking permit status for 500 community colle
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Let <span class="math inline">\(D\)</span> = the student drives to campus, and <span class="math inline">\(P\)</span> = the student has a parking permit.</p>
 <p><strong>(a)</strong> Are <span class="math inline">\(D\)</span> and <span class="math inline">\(P^c\)</span> (no parking permit) mutually exclusive? Explain.</p>
 <p><strong>(b)</strong> Find <span class="math inline">\(P(D)\)</span>, <span class="math inline">\(P(P)\)</span>, and <span class="math inline">\(P(D \cap P)\)</span>.</p>
@@ -1829,7 +1797,7 @@ Table&nbsp;4.8: Commute method and parking permit status for 500 community colle
 <p><strong>(e)</strong> Interpret <span class="math inline">\(P(D^c \cup P^c)\)</span> in context.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1838,7 +1806,7 @@ Table&nbsp;4.8: Commute method and parking permit status for 500 community colle
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-28" class="callout-28-contents callout-collapse collapse">
+<div id="callout-29" class="callout-29-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>(a)</strong> <span class="math inline">\(D\)</span> = drives, <span class="math inline">\(P^c\)</span> = no parking permit. From the table, 65 students drive and have no permit. Since this intersection is not empty (<span class="math inline">\(65 &gt; 0\)</span>), the events are <strong>not mutually exclusive</strong>. A student can drive to campus and still not have a parking permit.</p>
 <p><strong>(b)</strong></p>
@@ -1878,7 +1846,7 @@ Table&nbsp;4.8: Commute method and parking permit status for 500 community colle
 <div id="tbl-employment-stress" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Two-way table showing counts for employment status (Employed versus Not Employed) and stress level (High Stress versus Low/Medium Stress) for 300 students, with row and column totals.">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-employment-stress-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.9: Employment Status and Stress Level for 300 Students
+Table&nbsp;4.3: Employment Status and Stress Level for 300 Students
 </figcaption>
 <div aria-describedby="tbl-employment-stress-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -1936,11 +1904,11 @@ Table&nbsp;4.9: Employment Status and Stress Level for 300 Students
 </ol>
 <!-- -->
 <ol start="5" type="1">
-<li>A project conducted by the Australian Federal Office of Road Safety asked people many questions about their cars. One question was the reason that a person chooses a given car, and that data is in <a href="#tbl-Car_pref" class="quarto-xref">Table&nbsp;<span>4.6</span></a> (Car Preferences, 2019).</li>
+<li>A project conducted by the Australian Federal Office of Road Safety asked people many questions about their cars. One question was the reason that a person chooses a given car, and that data is in <a href="#tbl-Car_pref" class="quarto-xref">Table&nbsp;<span>4.2</span></a> (Car Preferences, 2019).</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">car_pref</span>.</p>
-<p><strong>Code book for Dataset Car_pref</strong> is below <a href="#tbl-Car_pref" class="quarto-xref">Table&nbsp;<span>4.6</span></a>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">car_pref</span>.</p>
+<p><strong>Code book for Dataset Car_pref</strong> is below <a href="#tbl-Car_pref" class="quarto-xref">Table&nbsp;<span>4.2</span></a>.</p>
 </div>
 <ol type="a">
 <li>Create a contingency table for the sex of a person and the size car the person prefers</li>
@@ -1952,16 +1920,16 @@ Table&nbsp;4.9: Employment Status and Stress Level for 300 Students
 </ol>
 <!-- -->
 <ol start="6" type="1">
-<li>Researchers watched groups of dolphins off the coast of Ireland in 1998 to determine what activities the dolphins partake in at certain times of the day (Activities of Dolphin Groups, 2019). The data in <a href="#tbl-Dolphin" class="quarto-xref">Table&nbsp;<span>4.10</span></a> represent the activity the groups of dolphins were partaking in at certain times of days.</li>
+<li>Researchers watched groups of dolphins off the coast of Ireland in 1998 to determine what activities the dolphins partake in at certain times of the day (Activities of Dolphin Groups, 2019). The data in <a href="#tbl-Dolphin" class="quarto-xref">Table&nbsp;<span>4.4</span></a> represent the activity the groups of dolphins were partaking in at certain times of days.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">dolphin</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">dolphin</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing dolphin activities">
 <div id="tbl-Dolphin" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing dolphin activities">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-Dolphin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.10: Dolphin Activity
+Table&nbsp;4.4: Dolphin Activity
 </figcaption>
 <div aria-describedby="tbl-Dolphin-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell-output-display">
@@ -2005,7 +1973,7 @@ Table&nbsp;4.10: Dolphin Activity
 </div>
 </div>
 <div id="code-book-dolphin" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2014,7 +1982,7 @@ Code book for Dolphin Dataset
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-29" class="callout-29-contents callout-collapse collapse">
+<div id="callout-30" class="callout-30-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong> Groups of dolphins were observed off the coast of Iceland near Keflavik in 1998. The data here give the time of the day and the main activity of the group, whether travelling quickly, feeding or socializing. The dolphin groups varied in size - usually feeding or socializing groups were larger than travelling groups.</p>
 <p>Usage Dolphin</p>
@@ -2063,10 +2031,10 @@ Code book for Dolphin Dataset
 <h3 data-number="4.3.1" class="anchored" data-anchor-id="conditional-probability"><span class="header-section-number">4.3.1</span> Conditional Probability</h3>
 <div id="exm-conditional-intro" class="theorem example">
 <p><span class="theorem-title"><strong>Example 4.16 (A Health Screening Example)</strong></span> A community health clinic screened 500 patients for high blood pressure. The results are shown below.</p>
-<div id="tbl-bp" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Two-way table showing counts for blood pressure status (high versus normal) and age group (age 40 or older versus under age 40) for 500 patients, with row and column totals.">
+<div id="tbl-bp" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-bp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.11: Blood pressure screening results for 500 patients
+Table&nbsp;4.5: Blood pressure screening results for 500 patients
 </figcaption>
 <div aria-describedby="tbl-bp-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -2106,7 +2074,7 @@ Table&nbsp;4.11: Blood pressure screening results for 500 patients
 <p><strong>(b)</strong> If we are told the selected patient is <strong>age 40 or older</strong>, what is the probability the patient has high blood pressure?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-31-contents" aria-controls="callout-31" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2115,7 +2083,7 @@ Table&nbsp;4.11: Blood pressure screening results for 500 patients
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-30" class="callout-30-contents callout-collapse collapse">
+<div id="callout-31" class="callout-31-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>(a)</strong> Without any additional information, we use all 500 patients:</p>
 <p><span class="math display">\[P(\text{High BP}) = \frac{150}{500} = 0.30\]</span></p>
@@ -2143,12 +2111,12 @@ Key Term: Conditional Probability
 </div>
 </div>
 <div id="exm-conditional-table" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4.17 (Finding Conditional Probability from a Table)</strong></span> Using the blood pressure table <a href="#tbl-bp" class="quarto-xref">Table&nbsp;<span>4.11</span></a>, find:</p>
+<p><span class="theorem-title"><strong>Example 4.17 (Finding Conditional Probability from a Table)</strong></span> Using the blood pressure <a href="#tbl-bp" class="quarto-xref">Table&nbsp;<span>4.5</span></a>, find:</p>
 <p><strong>(a)</strong> <span class="math inline">\(P(\text{High BP} \mid \text{Age 40 or older})\)</span></p>
 <p><strong>(b)</strong> <span class="math inline">\(P(\text{Age 40 or older} \mid \text{High BP})\)</span></p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-32-contents" aria-controls="callout-32" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-33-contents" aria-controls="callout-33" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2157,7 +2125,7 @@ Key Term: Conditional Probability
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-32" class="callout-32-contents callout-collapse collapse">
+<div id="callout-33" class="callout-33-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>(a)</strong> Using the formula:</p>
 <p><span class="math display">\[P(\text{High BP} \mid \text{Age 40 or older}) = \frac{P(\text{High BP} \cap \text{Age 40+})}{P(\text{Age 40+})}
@@ -2193,29 +2161,6 @@ Key Terms: Independent and Dependent Events
 <p>Are <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> independent?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-34-contents" aria-controls="callout-34" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-🔎 Solution
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-34" class="callout-34-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p><span class="math inline">\(P(A) = \frac{1}{6}\)</span>.</p>
-<p>Now check whether knowing <span class="math inline">\(B\)</span> changes <span class="math inline">\(P(A)\)</span>. The two rolls are physically separate, what happens on the second roll cannot affect the first. Therefore:</p>
-<p><span class="math display">\[P(A \mid B) = \frac{1}{6} = P(A)\]</span></p>
-<p>Since <span class="math inline">\(P(A \mid B) = P(A)\)</span>, the events are <strong>independent</strong>.</p>
-<p>This makes intuitive sense: the die has no memory. The result of the second roll gives no information about the first.</p>
-</div>
-</div>
-</div>
-<div id="exm-dependence-check" class="theorem example">
-<p><span class="theorem-title"><strong>Example 4.19 (Testing for Dependence Using a Table)</strong></span> Using the blood pressure data in <a href="#tbl-bp" class="quarto-xref">Table&nbsp;<span>4.11</span></a> above, let <span class="math inline">\(A\)</span> = High BP and <span class="math inline">\(B\)</span> = Age 40 or older. Are <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> independent?</p>
-</div>
-<div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-35-contents" aria-controls="callout-35" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
@@ -2226,6 +2171,29 @@ Key Terms: Independent and Dependent Events
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-35" class="callout-35-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p><span class="math inline">\(P(A) = \frac{1}{6}\)</span>.</p>
+<p>Now check whether knowing <span class="math inline">\(B\)</span> changes <span class="math inline">\(P(A)\)</span>. The two rolls are physically separate, what happens on the second roll cannot affect the first. Therefore:</p>
+<p><span class="math display">\[P(A \mid B) = \frac{1}{6} = P(A)\]</span></p>
+<p>Since <span class="math inline">\(P(A \mid B) = P(A)\)</span>, the events are <strong>independent</strong>.</p>
+<p>This makes intuitive sense: the die has no memory. The result of the second roll gives no information about the first.</p>
+</div>
+</div>
+</div>
+<div id="exm-dependence-check" class="theorem example">
+<p><span class="theorem-title"><strong>Example 4.19 (Testing for Dependence Using a Table)</strong></span> Using the blood pressure data in <a href="#tbl-bp" class="quarto-xref">Table&nbsp;<span>4.5</span></a> above, let <span class="math inline">\(A\)</span> = High BP and <span class="math inline">\(B\)</span> = Age 40 or older. Are <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> independent?</p>
+</div>
+<div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-36-contents" aria-controls="callout-36" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+🔎 Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-36" class="callout-36-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>We already found:</p>
 <p><span class="math display">\[P(A) = P(\text{High BP}) = \frac{150}{500} = 0.30\]</span></p>
@@ -2255,7 +2223,7 @@ Key Insight
 <p><strong>(b)</strong> Two fair coins are flipped. Let <span class="math inline">\(A\)</span> = first coin is heads, <span class="math inline">\(B\)</span> = second coin is heads. Are <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span> mutually exclusive? Are they independent?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-38-contents" aria-controls="callout-38" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2264,7 +2232,7 @@ Key Insight
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-37" class="callout-37-contents callout-collapse collapse">
+<div id="callout-38" class="callout-38-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>(a)</strong> A card cannot be both a King and a Queen, so <span class="math inline">\(P(A \cap B) = 0\)</span>. They are <strong>mutually exclusive</strong>.</p>
 <p>Are they independent? If we know <span class="math inline">\(A\)</span> occurred (the card is a King), then <span class="math inline">\(B\)</span> is <strong>impossible</strong>: <span class="math inline">\(P(B \mid A) = 0 \neq \frac{4}{52} = P(B)\)</span>. They are <strong>dependent</strong>.</p>
@@ -2297,7 +2265,7 @@ The General Multiplication Rule
 <p>Let <span class="math inline">\(A\)</span> = first marble is red, <span class="math inline">\(B\)</span> = second marble is red.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-39-contents" aria-controls="callout-39" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-40-contents" aria-controls="callout-40" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2306,7 +2274,7 @@ The General Multiplication Rule
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-39" class="callout-39-contents callout-collapse collapse">
+<div id="callout-40" class="callout-40-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Because we are drawing <strong>without replacement</strong>, the two draws are <strong>dependent</strong>: the first draw changes what is available for the second.</p>
 <p><span class="math display">\[P(A) = \frac{5}{8}\]</span></p>
@@ -2327,7 +2295,7 @@ The General Multiplication Rule
 <p>Let <span class="math inline">\(A\)</span> = heads, <span class="math inline">\(B\)</span> = rolling a 3.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-40-contents" aria-controls="callout-40" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-41-contents" aria-controls="callout-41" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2336,7 +2304,7 @@ The General Multiplication Rule
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-40" class="callout-40-contents callout-collapse collapse">
+<div id="callout-41" class="callout-41-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The coin flip and die roll are <strong>independent</strong>, the result of one does not affect the other.</p>
 <p><span class="math display">\[P(A) = \frac{1}{2} \qquad P(B) = \frac{1}{6}\]</span></p>
@@ -2358,7 +2326,7 @@ The General Multiplication Rule
 <p><strong>(c)</strong> What is the probability that a student visited the tutoring center, given they passed?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-41-contents" aria-controls="callout-41" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-42-contents" aria-controls="callout-42" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2367,7 +2335,7 @@ The General Multiplication Rule
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-41" class="callout-41-contents callout-collapse collapse">
+<div id="callout-42" class="callout-42-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>(a)</strong> The tree has two levels:</p>
 <ul>
@@ -2380,7 +2348,7 @@ The General Multiplication Rule
 </ul>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-tree-ex37" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Tree diagram with two primary branches (Visit with probability 0.40, No Visit with probability 0.60), each splitting into Pass and Not Pass. Joint probabilities at the four leaves are 0.240, 0.160, 0.210, and 0.390, summing to 1.000.">
+<div id="fig-tree-ex37" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Tree diagram with two primary branches (Visit with probability 0.40, No Visit with probability 0.60), each splitting into Pass and Not Pass. Joint probabilities at the four leaves are 0.240, 0.160, 0.210, and 0.390, summing to 1.000." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-tree-ex37-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_tree_ex37.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%" alt="Tree diagram with two primary branches (Visit with probability 0.40, No Visit with probability 0.60), each splitting into Pass and Not Pass. Joint probabilities at the four leaves are 0.240, 0.160, 0.210, and 0.390, summing to 1.000.">
@@ -2417,7 +2385,7 @@ Figure&nbsp;4.10: Tree diagram for Example 3.7: Tutoring center visits and math 
 <p><span class="theorem-title"><strong>Example 4.24 (Probability of At Least One)</strong></span> A nursing student takes a 5-question multiple choice quiz where each question has 4 options. If the student guesses randomly on every question, what is the probability of getting <strong>at least one</strong> question correct?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-42-contents" aria-controls="callout-42" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-43-contents" aria-controls="callout-43" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2426,7 +2394,7 @@ Figure&nbsp;4.10: Tree diagram for Example 3.7: Tutoring center visits and math 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-42" class="callout-42-contents callout-collapse collapse">
+<div id="callout-43" class="callout-43-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Direct approach:</strong> We would need to add <span class="math inline">\(P(\text{exactly 1 correct}) + P(\text{exactly 2 correct})
 + \ldots + P(\text{exactly 5 correct})\)</span> — that’s five calculations.</p>
@@ -2443,7 +2411,7 @@ Figure&nbsp;4.10: Tree diagram for Example 3.7: Tutoring center visits and math 
 <p><span class="theorem-title"><strong>Example 4.25 (At Least One: A Health Context)</strong></span> A hospital screens patients for a rare genetic marker. The probability that any one patient tests positive is 0.08. If 3 patients are screened independently, what is the probability that <strong>at least one</strong> tests positive?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-43-contents" aria-controls="callout-43" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-44-contents" aria-controls="callout-44" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2452,7 +2420,7 @@ Figure&nbsp;4.10: Tree diagram for Example 3.7: Tutoring center visits and math 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-43" class="callout-43-contents callout-collapse collapse">
+<div id="callout-44" class="callout-44-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The complement of “at least one positive” is “all three negative.”</p>
 <p><span class="math display">\[P(\text{one patient negative}) = 1 - 0.08 = 0.92\]</span></p>
@@ -2531,7 +2499,7 @@ Figure&nbsp;4.10: Tree diagram for Example 3.7: Tutoring center visits and math 
 <li>The dataset Pulse in <a href="Numerical-description-of-Data.html#tbl-Pulse" class="quarto-xref">Table&nbsp;<span>3.7</span></a> contains various variables about a person including their pulse rates before the subject exercised and after the subject ran in place for one minute. Using the Rguroo use the <strong>Tabulation</strong> tool to create a contingency table for <span class="var">smokes</span> (yes/no) and <span class="var">ran</span> (ran/sat). Then:</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">pulse</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">pulse</span>.</p>
 <p><strong>Code book for Dataset pulse</strong> is below <a href="Numerical-description-of-Data.html#tbl-Pulse" class="quarto-xref">Table&nbsp;<span>3.7</span></a>.</p>
 </div>
 <ol type="a">
@@ -2578,7 +2546,7 @@ The Multiplication Rule of Counting
 <p><span class="theorem-title"><strong>Example 4.26 (Building a Meal)</strong></span> A menu offers a choice of 3 salads, 8 main dishes, and 5 desserts. How many different meals consisting of one salad, one main dish, and one dessert are possible?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-45-contents" aria-controls="callout-45" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-46-contents" aria-controls="callout-46" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2587,7 +2555,7 @@ The Multiplication Rule of Counting
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-45" class="callout-45-contents callout-collapse collapse">
+<div id="callout-46" class="callout-46-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>There are three steps: choose a salad, choose a main dish, choose a dessert.</p>
 <p><span class="math display">\[3 \times 8 \times 5 = 120 \text{ possible meals}\]</span></p>
@@ -2599,7 +2567,7 @@ The Multiplication Rule of Counting
 <p><span class="theorem-title"><strong>Example 4.27 (Arranging Letters Without Repetition)</strong></span> How many three-letter arrangements can be made from the letters <strong>a</strong>, <strong>b</strong>, and <strong>c</strong>, with no letter repeating? (The arrangement does not need to be a real word.)</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-46-contents" aria-controls="callout-46" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-47-contents" aria-controls="callout-47" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2608,7 +2576,7 @@ The Multiplication Rule of Counting
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-46" class="callout-46-contents callout-collapse collapse">
+<div id="callout-47" class="callout-47-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Think of three blank slots: _ _ _</p>
 <ul>
@@ -2641,13 +2609,8 @@ Factorial
 </div>
 </div>
 <p>Some examples to build familiarity:</p>
-<div id="tbl-factorial" class="quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing factorial notation, the expanded multiplication, and the resulting value for n equals 3, 5, 7, and 10.">
-<figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;4.12: Selected factorial values
-</figcaption>
-<div aria-describedby="tbl-factorial-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
+<caption>Selected factorial values</caption>
 <colgroup>
 <col style="width: 36%">
 <col style="width: 38%">
@@ -2683,9 +2646,6 @@ Table&nbsp;4.12: Selected factorial values
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
 <p>Factorials grow very quickly. <span class="math inline">\(13!\)</span> is already over 6 billion.</p>
 </section>
 <section id="order-matters-vs.-order-does-not-matter" class="level3" data-number="4.4.3">
@@ -2717,7 +2677,7 @@ Permutation (Distinct Items)
 <p><span class="theorem-title"><strong>Example 4.28 (Electing Officers)</strong></span> A student government association has 12 members. They need to elect a president, a vice president, and a secretary. How many different arrangements of officers are possible?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-51-contents" aria-controls="callout-51" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-52-contents" aria-controls="callout-52" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2726,7 +2686,7 @@ Permutation (Distinct Items)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-51" class="callout-51-contents callout-collapse collapse">
+<div id="callout-52" class="callout-52-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>We are choosing 3 people from 12, <strong>and the order matters</strong>.</p>
 <p>Here <span class="math inline">\(n = 12\)</span>, <span class="math inline">\(r = 3\)</span>:</p>
@@ -2734,7 +2694,7 @@ Permutation (Distinct Items)
 <p>There are 1,320 possible arrangements of officers.</p>
 <p>Click to expand the box below to see how to calculate permutations in Rguroo.</p>
 <div class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Calculating a Permutation Using the Desmos Scientific Calculator">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-50-contents" aria-controls="callout-50" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-51-contents" aria-controls="callout-51" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2743,7 +2703,7 @@ Permutation (Distinct Items)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-50" class="callout-50-contents callout-collapse collapse">
+<div id="callout-51" class="callout-51-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Applets-Calculators</strong> toolbox on the left-hand side of the Rguroo window.</li>
@@ -2754,7 +2714,7 @@ Permutation (Distinct Items)
 <li>The calculator will display the result: <strong>1,320</strong>.</li>
 </ol>
 <div class="callout callout-style-simple callout-note callout-titled" title="Click here to see the Rguroo dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-49-contents" aria-controls="callout-49" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-50-contents" aria-controls="callout-50" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2763,7 +2723,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-49" class="callout-49-contents callout-collapse collapse">
+<div id="callout-50" class="callout-50-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -2784,7 +2744,7 @@ Click here to see the Rguroo dialog
 <p><span class="theorem-title"><strong>Example 4.29 (Batting Order)</strong></span> A baseball team has a 25-person roster. A batting order lists 9 players in sequence. How many different batting orders are possible?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-52-contents" aria-controls="callout-52" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-53-contents" aria-controls="callout-53" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2793,7 +2753,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-52" class="callout-52-contents callout-collapse collapse">
+<div id="callout-53" class="callout-53-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Order matters (batting 1st is very different from batting 9th). Here <span class="math inline">\(n = 25\)</span>, <span class="math inline">\(r = 9\)</span>:</p>
 <p><span class="math display">\[_{25}P_9 = \frac{25!}{(25-9)!} = \frac{25!}{16!} = 25 \times 24 \times 23 \times 22 \times 21 \times 20 \times 19 \times 18 \times 17\]</span></p>
@@ -2834,7 +2794,7 @@ Combination
 <p><span class="theorem-title"><strong>Example 4.30 (Forming a Committee)</strong></span> From a group of 20 students, 7 are chosen to serve on a planning committee. How many ways can the committee be formed?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-56-contents" aria-controls="callout-56" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-57-contents" aria-controls="callout-57" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2843,7 +2803,7 @@ Combination
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-56" class="callout-56-contents callout-collapse collapse">
+<div id="callout-57" class="callout-57-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Order does <strong>not</strong> matter — being chosen 1st or 7th leads to the same committee. Here <span class="math inline">\(n = 20\)</span>, <span class="math inline">\(r = 7\)</span>:</p>
 <p><span class="math display">\[_{20}C_7 = \frac{20!}{7! \cdot 13!} = \frac{20 \times 19 \times 18 \times 17 \times 16 \times 15 \times 14}{7!}
@@ -2851,7 +2811,7 @@ Combination
 <p>There are 77,520 ways to form the committee.</p>
 <p>Click to expand the box below to see how to calculate combinations in Rguroo.</p>
 <div class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Calculating a Combination Using the Desmos Scientific Calculator">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-55-contents" aria-controls="callout-55" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-56-contents" aria-controls="callout-56" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2860,7 +2820,7 @@ Combination
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-55" class="callout-55-contents callout-collapse collapse">
+<div id="callout-56" class="callout-56-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Applets-Calculators</strong> toolbox on the left-hand side of the Rguroo window.</li>
@@ -2871,7 +2831,7 @@ Combination
 <li>The calculator will display the result: <strong>77,520</strong>.</li>
 </ol>
 <div class="callout callout-style-simple callout-note callout-titled" title="Click here to see the Rguroo dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-54-contents" aria-controls="callout-54" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-55-contents" aria-controls="callout-55" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2880,7 +2840,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-54" class="callout-54-contents callout-collapse collapse">
+<div id="callout-55" class="callout-55-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -2901,7 +2861,7 @@ Click here to see the Rguroo dialog
 <p><span class="theorem-title"><strong>Example 4.31 (Drawing Red Balls)</strong></span> An urn contains 5 red balls, 7 yellow balls, and 8 white balls. How many ways can you pick exactly two red balls without replacement?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-57-contents" aria-controls="callout-57" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-58-contents" aria-controls="callout-58" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2910,7 +2870,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-57" class="callout-57-contents callout-collapse collapse">
+<div id="callout-58" class="callout-58-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>We are choosing 2 balls from the 5 red balls. Order does not matter (ball #1 and ball #2 is the same pair as ball #2 and ball #1).</p>
 <p><span class="math display">\[_5C_2 = \frac{5!}{2! \cdot 3!} = \frac{5 \times 4}{2 \times 1} = 10\]</span></p>
@@ -2945,7 +2905,7 @@ Permutation of Non-Distinct Items
 <p><span class="theorem-title"><strong>Example 4.32 (Arrangements of a Word with Repeated Letters)</strong></span> How many distinct arrangements are there of the letters in the word <strong>STATISTICS</strong>?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-61-contents" aria-controls="callout-61" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-62-contents" aria-controls="callout-62" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2954,7 +2914,7 @@ Permutation of Non-Distinct Items
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-61" class="callout-61-contents callout-collapse collapse">
+<div id="callout-62" class="callout-62-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>STATISTICS</strong> has 10 letters. Count the repeats:</p>
 <table class="caption-top table">
@@ -2991,7 +2951,7 @@ Permutation of Non-Distinct Items
 <p>There are 50,400 distinct arrangements of the letters in STATISTICS.</p>
 <p>Click to expand the box below to see how to calculate permutations of non-disctinct items in Rguroo.</p>
 <div class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Calculating Factorials Using the Desmos Scientific Calculator">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-60-contents" aria-controls="callout-60" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-61-contents" aria-controls="callout-61" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3000,7 +2960,7 @@ Permutation of Non-Distinct Items
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-60" class="callout-60-contents callout-collapse collapse">
+<div id="callout-61" class="callout-61-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Applets-Calculators</strong> toolbox on the left-hand side of the Rguroo window.</li>
@@ -3011,7 +2971,7 @@ Permutation of Non-Distinct Items
 <li>Press Enter. The calculator will display the result: <strong>50,400</strong>.</li>
 </ol>
 <div class="callout callout-style-simple callout-note callout-titled" title="Click here to see the Rguroo dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-59-contents" aria-controls="callout-59" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-60-contents" aria-controls="callout-60" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3020,7 +2980,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-59" class="callout-59-contents callout-collapse collapse">
+<div id="callout-60" class="callout-60-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -3042,7 +3002,7 @@ Click here to see the Rguroo dialog
 <p><span class="theorem-title"><strong>Example 4.33 (Scheduling Identical Sessions)</strong></span> A professional development coordinator needs to schedule 8 workshop sessions in a week: 3 identical Excel workshops, 3 identical Communication workshops, and 2 identical Leadership workshops. How many distinct weekly schedules are possible?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-62-contents" aria-controls="callout-62" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-63-contents" aria-controls="callout-63" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3051,7 +3011,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-62" class="callout-62-contents callout-collapse collapse">
+<div id="callout-63" class="callout-63-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Total sessions: <span class="math inline">\(n = 8\)</span>. Repeats: <span class="math inline">\(r_1 = 3\)</span> (Excel), <span class="math inline">\(r_2 = 3\)</span> (Communication), <span class="math inline">\(r_3 = 2\)</span> (Leadership).</p>
 <p><span class="math display">\[\frac{8!}{3! \cdot 3! \cdot 2!} = \frac{40{,}320}{6 \times 6 \times 2} = \frac{40{,}320}{72} = 560\]</span></p>
@@ -3075,7 +3035,7 @@ Click here to see the Rguroo dialog
 <p><span class="theorem-title"><strong>Example 4.34 (Probability Using Permutations)</strong></span> A club of 10 people randomly assigns a president and a vice president. Three of the 10 members are close friends of yours. What is the probability you are named president <strong>and</strong> one of your friends is named vice president?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-65-contents" aria-controls="callout-65" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-66-contents" aria-controls="callout-66" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3084,7 +3044,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-65" class="callout-65-contents callout-collapse collapse">
+<div id="callout-66" class="callout-66-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Sample space:</strong> Number of ways to assign president and VP from 10 people (order matters):</p>
 <p><span class="math display">\[_{10}P_2 = \frac{10!}{8!} = 10 \times 9 = 90\]</span></p>
@@ -3095,7 +3055,7 @@ Click here to see the Rguroo dialog
 <p>There is about a <span class="math inline">\(3.3\%\)</span> chance you are named president and one of your friends is named vice president.</p>
 <p>Click to expand the box below to see how to calculate probabilities using counting techniques in Rguroo.</p>
 <div class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Calculating a Probability Using Counting Techniques in the Desmos Scientific Calculator">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-64-contents" aria-controls="callout-64" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-65-contents" aria-controls="callout-65" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3104,7 +3064,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-64" class="callout-64-contents callout-collapse collapse">
+<div id="callout-65" class="callout-65-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Applets-Calculators</strong> toolbox on the left-hand side of the Rguroo window.</li>
@@ -3115,7 +3075,7 @@ Click here to see the Rguroo dialog
 <li>Press Enter. The calculator will display <strong>0.0333…</strong>, or approximately <strong>0.033</strong>.</li>
 </ol>
 <div class="callout callout-style-simple callout-note callout-titled" title="Click here to see the Rguroo dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-63-contents" aria-controls="callout-63" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-64-contents" aria-controls="callout-64" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3124,7 +3084,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-63" class="callout-63-contents callout-collapse collapse">
+<div id="callout-64" class="callout-64-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -3145,7 +3105,7 @@ Click here to see the Rguroo dialog
 <p><span class="theorem-title"><strong>Example 4.35 (Probability Using Combinations)</strong></span> An urn contains 5 red, 7 yellow, and 8 white balls (20 total). Two balls are selected at random. What is the probability that both balls are red?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-66-contents" aria-controls="callout-66" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-67-contents" aria-controls="callout-67" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3154,7 +3114,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-66" class="callout-66-contents callout-collapse collapse">
+<div id="callout-67" class="callout-67-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Sample space:</strong> Total ways to choose 2 balls from 20 (order does not matter):</p>
 <p><span class="math display">\[_{20}C_2 = \frac{20!}{2! \cdot 18!} = \frac{20 \times 19}{2} = 190\]</span></p>
@@ -3176,7 +3136,7 @@ Click here to see the Rguroo dialog
 <p><span class="theorem-title"><strong>Example 4.36 (Probability in a Lottery)</strong></span> A simple lottery asks players to choose 5 numbers from 1 to 38. The jackpot is won if all 5 numbers match the 5 drawn (in any order). If you buy one ticket, what is your probability of winning the jackpot?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-67-contents" aria-controls="callout-67" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-68-contents" aria-controls="callout-68" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3185,7 +3145,7 @@ Click here to see the Rguroo dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-67" class="callout-67-contents callout-collapse collapse">
+<div id="callout-68" class="callout-68-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Order does not matter, so:</p>
 <p><span class="math display">\[\text{Sample space} = \,_{38}C_5 = \frac{38!}{5! \cdot 33!} = 501{,}492\]</span></p>
@@ -3288,6 +3248,64 @@ document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll('a[href]').forEach(function (link) {
     link.setAttribute("target", "_blank");
     link.setAttribute("rel", "noopener noreferrer");
+  });
+});
+</script>
+<!--
+  accessible-callouts.html
+  Makes Quarto's collapsible callouts usable by keyboard and screen readers.
+  For every collapsible callout header it:
+    1. turns the header into a real button that Tab can reach,
+    2. opens/closes it with Enter or Space (same as a mouse click),
+    3. names the button with the callout's own title instead of "Toggle callout",
+    4. marks icon images in the title as decorative (alt="").
+  Bootstrap already keeps aria-expanded (open/closed) up to date.
+-->
+<style>
+  .callout-header[role="button"]:focus-visible {
+    outline: 3px solid #0072B2;
+    outline-offset: 2px;
+  }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('.callout-header[data-bs-toggle="collapse"]').forEach(function (header) {
+    var titleEl = header.querySelector(".callout-title-container");
+    // Callout title, without emoji (screen readers read 🔎 aloud as "magnifying glass").
+    var title = titleEl ? titleEl.textContent
+      .replace(/[\p{Extended_Pictographic}️]/gu, "")
+      .replace(/\s+/g, " ").trim() : "";
+
+    // A solution callout is named after the example right before it,
+    // e.g. "Solution to Example 4.1", so each one is distinct.
+    var callout = header.closest(".callout");
+    if (callout && callout.classList.contains("solution-callout")) {
+      var prev = callout.previousElementSibling;
+      for (var n = 0; prev && n < 5; n++, prev = prev.previousElementSibling) {
+        if (prev.classList.contains("solution-callout")) break;
+        if (prev.classList.contains("example")) {
+          var t = prev.querySelector(".theorem-title");
+          var m = t && t.textContent.match(/Example\s+[\d.]+/);
+          if (m) title = (title || "Solution") + " to " + m[0];
+          break;
+        }
+      }
+    }
+
+    header.setAttribute("role", "button");
+    header.setAttribute("tabindex", "0");
+    header.setAttribute("aria-label", title || "Show or hide content");
+
+    header.querySelectorAll("img:not([alt])").forEach(function (img) {
+      img.setAttribute("alt", "");
+    });
+
+    header.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        header.click();
+      }
+    });
   });
 });
 </script>

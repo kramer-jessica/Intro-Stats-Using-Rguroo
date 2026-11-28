@@ -17,7 +17,9 @@ format:
     toc-depth: 3
     toc-expand: 3          # ADDED: shows subsections in the right-hand TOC by default
     css: styles.css
-    include-after-body: open-links-new-tab.html
+    include-after-body:
+      - open-links-new-tab.html
+      - accessible-callouts.html   # keyboard + screen-reader access for collapsed callouts
   #pdf:
   #  latex-tinytex: false
   #  pdf-engine: xelatex

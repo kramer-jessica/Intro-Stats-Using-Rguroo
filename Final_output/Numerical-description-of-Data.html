@@ -335,18 +335,13 @@ Chapter 3 Objectives
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
-<li>Open the <strong>Data</strong> toolbox in Rguroo.<br>
-</li>
-<li>From the <span class="dpd">Data Import</span> dropdown, select <span class="fun">Dataset Repository</span>.<br>
-</li>
-<li>In the top search box, type <span class="typein">kozak</span>, then select the <span class="repo">Statistics Using Technology – Kozak</span> repository.<br>
-</li>
-<li>In the middle search box, type the first few letters of the dataset name, and choose your desired dataset name that appears in the lower panel.<br>
-</li>
-<li>Click the <span class="button">Import</span>. The dataset will be imported to your Rguroo account.</li>
-<li>Click <span class="button">Close</span> to exit the dialog.<br>
-</li>
-<li>To view the dataset, double-click the dataset name under the <strong>Data</strong> toolbox list.</li>
+<li>Open the <strong>Data</strong> toolbox in Rguroo.</li>
+<li>From the <span class="dpd">Data Import</span> dropdown, select <span class="fun">Dataset Repository</span>.</li>
+<li>In the <span class="des">Quick Filter</span> textbox, type <span class="typein">stats with rguroo</span>, followed by a space. Then begin typing the dataset name. The results update as you type, so you can stop typing as soon as the dataset appears in the results panel.</li>
+<li>Select the dataset from the results panel.</li>
+<li>Click <span class="button">Import</span> to import the dataset into your Rguroo account.</li>
+<li>Click <span class="button">Close</span> to exit the dialog.</li>
+<li>To view the dataset, double-click its name in the <strong>Data</strong> toolbox list.</li>
 </ol>
 </div>
 </div>
@@ -365,7 +360,7 @@ Chapter 3 Objectives
 <p>Instead, we work with samples and calculate the <strong>sample mean</strong>, denoted by <span class="math inline">\(\bar{x}\)</span> (pronounced ``x-bar”). The sample mean uses the same calculation process as the population mean but with different notation: <span class="math inline">\(\bar{x}=\frac{\sum{x}}{n}\)</span>, where <span class="math inline">\(n\)</span> is the number of values in the sample. Notice that we use a lowercase <span class="math inline">\(n\)</span> for sample size and an uppercase <span class="math inline">\(N\)</span> for population size. The sample mean <span class="math inline">\(\bar{x}\)</span> serves as our best estimate of the unknown population mean <span class="math inline">\(\mu\)</span>. This relationship between sample statistics and population parameters is fundamental to inferential statistics – we use what we observe in a sample to make informed conclusions about the larger population.</p>
 <div id="exm-mean-median-cats" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.1 (Finding the Mean and Median Using Rguroo)</strong></span> Suppose a vet wants to find the average weight of cats. The weights (in kg) of 144 cats are given in a dataset named <span class="data">cats</span>. Find the mean and median of the weight of a cat.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of cats dataset">
 <div id="tbl-Cats" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of cats dataset">
@@ -530,7 +525,7 @@ Figure&nbsp;3.1: Mean and Median Weight of Cats
 </div>
 <div id="exm-mean-median-cats-factor" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.2 (Finding Mean and Median with Factor)</strong></span> Suppose you want to know if male cats weigh more than female cats. Looking at the variables, you notice that there is a variable for the sex of the cat. You can look at the weights of males and females separately.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
@@ -616,7 +611,7 @@ Figure&nbsp;3.2: Mean and Median Weight of Cats by Sex
 <p>There are many different summary statistics that can be found. An example is the minimum and maximum value. In the next example, you will see how to find the min and max values and then filter them out of a dataset to see what effect they have on the mean and median.</p>
 <div id="exm-effect-extreme-values" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.3 (Effect of Extreme Values on Mean and Median)</strong></span> Find the minimum and maximum values of cats weights.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
@@ -1006,7 +1001,7 @@ Figure&nbsp;3.9: Weighted Mean of Faculty Ratings
 <li>Cholesterol levels were collected from patients a certain number of days after they had a heart attack and the first six rows of the data are shown in <a href="mean inference.html#tbl-Cholesterol" class="quarto-xref">Table&nbsp;<span>10.9</span></a>. Find the mean and median for cholesterol levels 2 days after the heart attack.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cholesterol</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cholesterol</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Cholesterol dataset">
 <div id="tbl-Cholesterol" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Cholesterol dataset">
@@ -1019,6 +1014,7 @@ Table&nbsp;3.2: Head of Cholesterol Levels of Patients After Heart Attack
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <thead>
 <tr class="header">
+<th style="text-align: right;">X</th>
 <th style="text-align: right;">patient</th>
 <th style="text-align: right;">day2</th>
 <th style="text-align: right;">day4</th>
@@ -1028,11 +1024,13 @@ Table&nbsp;3.2: Head of Cholesterol Levels of Patients After Heart Attack
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">1</td>
+<td style="text-align: right;">1</td>
 <td style="text-align: right;">270</td>
 <td style="text-align: right;">218</td>
 <td style="text-align: right;">156</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">2</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">236</td>
 <td style="text-align: right;">234</td>
@@ -1040,11 +1038,13 @@ Table&nbsp;3.2: Head of Cholesterol Levels of Patients After Heart Attack
 </tr>
 <tr class="odd">
 <td style="text-align: right;">3</td>
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">210</td>
 <td style="text-align: right;">214</td>
 <td style="text-align: right;">242</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">4</td>
 <td style="text-align: right;">142</td>
 <td style="text-align: right;">116</td>
@@ -1052,11 +1052,13 @@ Table&nbsp;3.2: Head of Cholesterol Levels of Patients After Heart Attack
 </tr>
 <tr class="odd">
 <td style="text-align: right;">5</td>
+<td style="text-align: right;">5</td>
 <td style="text-align: right;">280</td>
 <td style="text-align: right;">200</td>
 <td style="text-align: right;">NA</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">6</td>
 <td style="text-align: right;">6</td>
 <td style="text-align: right;">272</td>
 <td style="text-align: right;">276</td>
@@ -1096,7 +1098,7 @@ Code book for Cholesterol Dataset
 <li>The lengths (in kilometers) of rivers on the South Island of New Zealand and what body of water they flow into are given in a dataset named <span class="data">length</span>. The first six rows of this dataset are listed in <a href="mean inference.html#tbl-Length" class="quarto-xref">Table&nbsp;<span>10.18</span></a> (Lee, 1994). Find the mean and median length of rivers that flow into the Pacific Ocean and the mean and median length of rivers that flow into the Tasman Sea.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">length</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">length</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Length dataset">
 <div id="tbl-Length" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Length dataset">
@@ -1178,7 +1180,7 @@ Code book for Length Dataset
 <li>Print-O-Matic printing company’s employees have salaries that are contained in a dataset named <span class="data">pay</span>. The first six rows of these data are given in <a href="#tbl-Pay" class="quarto-xref">Table&nbsp;<span>3.4</span></a>.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">pay</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">pay</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Pay dataset">
 <div id="tbl-Pay" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Pay dataset">
@@ -1312,7 +1314,7 @@ Click here to see the Dataset Editor filtering process
 <li>Print-O-Matic printing company spends specific amounts on fixed costs every month. These costs are listed in the dataset <span class="data">cost</span>. The first six rows of the data are shown in <a href="#tbl-Cost" class="quarto-xref">Table&nbsp;<span>3.5</span></a>.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cost</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cost</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Cost dataset">
 <div id="tbl-Cost" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Cost dataset">
@@ -1427,7 +1429,7 @@ Code book for Cost Dataset
 <p>The <strong>range</strong> of a set of data is the difference between the highest and lowest data values (the maximum and minimum values). The <strong>interval</strong> refers to the lowest and highest values themselves. The range is a single value while the interval consists of two values.</p>
 <div id="exm-range" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.6 (Calculating the Range)</strong></span> Calculate the range of the body weight of cats.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
@@ -1474,7 +1476,7 @@ Code book for Cost Dataset
 <p>While understanding these formulas is important, in practice you’ll typically use technology (such as Rguroo or statistical software) to calculate variance and standard deviation. These tools handle the computations quickly and accurately, allowing you to focus on interpreting the results.</p>
 <div id="exm-standard-deviation" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.7 (Calculating the Standard Deviation)</strong></span> For the dataset <span class="data">cats</span> find the variance and standard deviation for weight of cats. Then find the variance and standard deviation separated by sex of the cat.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
@@ -1603,7 +1605,7 @@ Figure&nbsp;3.14: Chebyshev’s Rule showing minimum percentages of data within 
 </div>
 <div id="exm-empirical-rule" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.8 (Using the Empirical Rule)</strong></span> In the dataset <span class="data">Tornado_OK</span>, the U.S. Weather Service has provided information about the total monthly/annual number of reported tornadoes in Oklahoma for the years 1950 to 2018 (US Department of Commerce &amp; Noaa, 2016). Find the general interval that contains about 95% of the data.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">Tornado_OK</span>. <a href="#tbl-Tornado" class="quarto-xref">Table&nbsp;<span>3.6</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-tornado">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">Tornado_OK</span>. <a href="#tbl-Tornado" class="quarto-xref">Table&nbsp;<span>3.6</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-tornado">dataset code book</a> that follows.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Tornado dataset">
 <div id="tbl-Tornado" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Tornado dataset">
@@ -1786,7 +1788,7 @@ Code book for Tornado Dataset
 </div>
 <div id="callout-26" class="callout-26-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Import the <span class="data">Tornado_OK</span> dataset from the <span class="repo">Kozak</span> repository into your Data toolbox on Rguroo using these <a href="#Importing-cats-to-Rguroo">directions</a>.</p>
+<p>Import the <span class="data">Tornado_OK</span> dataset from the <span class="repo">stats with rguroo</span> repository into your Data toolbox on Rguroo using these <a href="#Importing-cats-to-Rguroo">directions</a>.</p>
 <p>Variable: <span class="math inline">\(x\)</span> = number of <span class="var">annual</span> tornadoes in Oklahoma</p>
 <p>Find the mean and standard deviation as in <a href="#fig-tornado-ex" class="quarto-xref">Figure&nbsp;<span>3.15</span></a>:</p>
 <div class="cell">
@@ -1854,7 +1856,7 @@ Figure&nbsp;3.15: Mean and Standard Deviation of Annual Tornadoes
 <li>In 1974, there were 45 tornadoes in Oklahoma. Is this value unusual? Why or why not?</li>
 <li>In 1999, there were 145 tornadoes in the Oklahoma. Is this value unusual? Why or why not?</li>
 </ol>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">Tornado_OK</span>. <a href="#tbl-Tornado" class="quarto-xref">Table&nbsp;<span>3.6</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-tornado">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">Tornado_OK</span>. <a href="#tbl-Tornado" class="quarto-xref">Table&nbsp;<span>3.6</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-tornado">dataset code book</a> that follows.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
@@ -1936,7 +1938,7 @@ Figure&nbsp;3.15: Mean and Standard Deviation of Annual Tornadoes
 <li>Which cat is heavier relative to other cats of the same sex?</li>
 <li>Is either cat’s weight unusual for its sex?</li>
 </ol>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a>.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
@@ -1973,35 +1975,35 @@ Figure&nbsp;3.15: Mean and Standard Deviation of Annual Tornadoes
 <li>Cholesterol levels were collected from patients certain days after they had a heart attack and are in <a href="mean inference.html#tbl-Cholesterol" class="quarto-xref">Table&nbsp;<span>10.9</span></a>. Find the mean, median, range, variance, and standard deviation for cholesterol levels 2 days after the heart attack.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cholesterol</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cholesterol</span>.</p>
 <p><strong>Code book for Data Frame Cholesterol</strong> is below <a href="mean inference.html#tbl-Cholesterol" class="quarto-xref">Table&nbsp;<span>10.9</span></a>.</p>
 </div>
 <ol start="2" type="1">
 <li>The lengths (in kilometers) of rivers on the South Island of New Zealand and what body of water they flow into are listed in <a href="mean inference.html#tbl-Length" class="quarto-xref">Table&nbsp;<span>10.18</span></a> (Lee, 1994). Find the mean, median, range, variance, and standard deviation of the length of rivers that flow into the Pacific Ocean and the mean, median, range, variance, and standard deviation of the length of rivers that flow into the Tasman Sea. Compare and contrast the length of rivers that flow to the Pacific Ocean versus the ones that flow into the Tasman Sea using both measures of center and measures of variability.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">length</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">length</span>.</p>
 <p><strong>Code book for dataset Length</strong> is below <a href="mean inference.html#tbl-Length" class="quarto-xref">Table&nbsp;<span>10.18</span></a>.</p>
 </div>
 <ol start="3" type="1">
 <li>Print-O-Matic printing company’s employees have salaries that are contained in <a href="#tbl-Pay" class="quarto-xref">Table&nbsp;<span>3.4</span></a>. Find the mean, median, range, variance, and standard deviation for the salaries of all employees.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">pay</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">pay</span>.</p>
 <p><strong>Code book for dataset Pay</strong> below <a href="#tbl-Pay" class="quarto-xref">Table&nbsp;<span>3.4</span></a>.</p>
 </div>
 <ol start="4" type="1">
 <li>Print-O-Matic printing company spends specific amounts on fixed costs every month. The costs of those fixed costs are in <a href="#tbl-Cost" class="quarto-xref">Table&nbsp;<span>3.5</span></a>. Find the mean, median, range, variance, and standard deviation for the fixed costs.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cost</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cost</span>.</p>
 <p><strong>Code book for Data frame Cost</strong> is below <a href="#tbl-Cost" class="quarto-xref">Table&nbsp;<span>3.5</span></a>.</p>
 </div>
 <ol start="5" type="1">
 <li>The dataset Pulse <a href="#tbl-Pulse" class="quarto-xref">Table&nbsp;<span>3.7</span></a> contains various variables about a person including their pulse rates before the subject exercised and after the subject ran in place for one minute. Create a dataset that contains only males, who drink alcohol, but do not smoke. Then compare the pulse before and the pulse after using the mean and standard deviation. Discuss whether pulse before or pulse after has a higher mean and larger spread. Create the new dataset and save as <span class="data">pulse_males</span> by subsetting the <span class="data">pulse</span> data using the steps described here. See <a href="#fig-subset-pulse" class="quarto-xref">Figure&nbsp;<span>3.16</span></a> for the Data Subset Dialog.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">pulse</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">pulse</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Pulse dataset">
 <div id="tbl-Pulse" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Pulse dataset">
@@ -2299,7 +2301,7 @@ Table&nbsp;3.8: Head of Pulse Rates of Nonsmoking Males Before and After Exercis
 <li><p>To determine if Reiki is an effective method for treating pain, a pilot study was carried out in which a certified second-degree Reiki therapist provided treatment to volunteers. Pain was measured using two scales — a visual analogue scale (VAS) and a Likert scale — immediately before and after the Reiki treatment (Olson &amp; Hanson, 1997). The data are in <a href="mean inference.html#tbl-Reiki" class="quarto-xref">Table&nbsp;<span>10.12</span></a>.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">Reiki_pain</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">Reiki_pain</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Reiki dataset">
 <div id="tbl-Reiki" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Reiki dataset">
@@ -2312,14 +2314,16 @@ Table&nbsp;3.9: Head of Pain Measurements Before and After Reiki Treatment
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <thead>
 <tr class="header">
-<th style="text-align: right;">vas.before</th>
-<th style="text-align: right;">vas.after</th>
-<th style="text-align: right;">likert_before</th>
-<th style="text-align: right;">likert_after</th>
+<th style="text-align: right;">X</th>
+<th style="text-align: right;">VAS.before</th>
+<th style="text-align: right;">VAS.after</th>
+<th style="text-align: right;">Likert.before</th>
+<th style="text-align: right;">Likert.after</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1</td>
 <td style="text-align: right;">6</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: right;">2</td>
@@ -2327,29 +2331,34 @@ Table&nbsp;3.9: Head of Pain Measurements Before and After Reiki Treatment
 </tr>
 <tr class="even">
 <td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">1</td>
 </tr>
 <tr class="odd">
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: right;">0</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">9</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: right;">1</td>
 </tr>
 <tr class="odd">
+<td style="text-align: right;">5</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">0</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">6</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">2</td>
@@ -2442,15 +2451,17 @@ Table&nbsp;3.10: Head of Pain Measurements Before and After Reiki Treatment with
 <table class="do-not-create-environment cell caption-top table table-sm table-striped small">
 <thead>
 <tr class="header">
-<th style="text-align: right;">vas.before</th>
-<th style="text-align: right;">vas.after</th>
-<th style="text-align: right;">likert_before</th>
-<th style="text-align: right;">likert_after</th>
+<th style="text-align: right;">X</th>
+<th style="text-align: right;">VAS.before</th>
+<th style="text-align: right;">VAS.after</th>
+<th style="text-align: right;">Likert.before</th>
+<th style="text-align: right;">Likert.after</th>
 <th style="text-align: right;">vas.diff</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
+<td style="text-align: right;">1</td>
 <td style="text-align: right;">6</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: right;">2</td>
@@ -2459,12 +2470,14 @@ Table&nbsp;3.10: Head of Pain Measurements Before and After Reiki Treatment with
 </tr>
 <tr class="even">
 <td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">1</td>
 </tr>
 <tr class="odd">
+<td style="text-align: right;">3</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">3</td>
@@ -2472,6 +2485,7 @@ Table&nbsp;3.10: Head of Pain Measurements Before and After Reiki Treatment with
 <td style="text-align: right;">2</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">4</td>
 <td style="text-align: right;">9</td>
 <td style="text-align: right;">1</td>
 <td style="text-align: right;">3</td>
@@ -2479,6 +2493,7 @@ Table&nbsp;3.10: Head of Pain Measurements Before and After Reiki Treatment with
 <td style="text-align: right;">8</td>
 </tr>
 <tr class="odd">
+<td style="text-align: right;">5</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: right;">0</td>
 <td style="text-align: right;">2</td>
@@ -2486,6 +2501,7 @@ Table&nbsp;3.10: Head of Pain Measurements Before and After Reiki Treatment with
 <td style="text-align: right;">3</td>
 </tr>
 <tr class="even">
+<td style="text-align: right;">6</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: right;">2</td>
 <td style="text-align: right;">2</td>
@@ -2508,7 +2524,7 @@ Table&nbsp;3.10: Head of Pain Measurements Before and After Reiki Treatment with
 <li>Yearly rainfall amounts (in millimeters) in Sydney, Australia, are in <a href="#tbl-Rainfall" class="quarto-xref">Table&nbsp;<span>3.11</span></a> (Annual maximums of, 2013).</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">rainfall</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">rainfall</span>.</p>
 </div>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Rainfall dataset">
 <div id="tbl-Rainfall" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Rainfall dataset">
@@ -2594,7 +2610,7 @@ Code book for Rainfall Dataset
 </ol></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">pulse</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">pulse</span>.</p>
 <p><strong>Code book for dataset Pulse</strong> is below <a href="#tbl-Pulse" class="quarto-xref">Table&nbsp;<span>3.7</span></a>.</p>
 </div>
 </section>
@@ -2734,7 +2750,7 @@ Figure&nbsp;3.18: Comparing Shapes of Boxplots
 <p>If a boxplot is symmetric with long whiskers relative to the size of the box, the distribution may have a bell shape with data concentrated near the center and thin tails. However, a symmetric boxplot alone is not sufficient to confirm a bell-shaped distribution.</p>
 <div id="exm-fivenumbersummary-boxplots" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.12 (Five-number Summary and Boxplot)</strong></span> Find the five-number summary, the interquartile range (<span class="math inline">\(IQR\)</span>), and draw a box-and-whiskers plot for the weight of cats <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a>.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
@@ -2846,7 +2862,7 @@ Click here to see the Rguroo dialog
 </div>
 <div id="exm-boxplots-factor" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.13 (Separating based on a factor)</strong></span> Find the five-number summary of the weights of cats separated by the sex of the cat. Then create a box plot of the weights of cats for each sex of the cat.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cats</span>. <a href="#tbl-Cats" class="quarto-xref">Table&nbsp;<span>3.1</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-cats">dataset code book</a> that follows.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-39-contents" aria-controls="callout-39" aria-expanded="false" aria-label="Toggle callout">
@@ -2928,7 +2944,7 @@ Click here to see the Rguroo dialog
 </div>
 <div id="exm-putting-it-together" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.14 (Putting it all together)</strong></span> The time (in 1/50 seconds) between successive pulses along a nerve fiber (“Time between nerve,” 2013) are given in <a href="#tbl-Nerve" class="quarto-xref">Table&nbsp;<span>3.12</span></a>.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">nerve</span>. <a href="#tbl-Nerve" class="quarto-xref">Table&nbsp;<span>3.12</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-nerve">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">nerve</span>. <a href="#tbl-Nerve" class="quarto-xref">Table&nbsp;<span>3.12</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-nerve">dataset code book</a> that follows.</p>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Nerve dataset">
 <div id="tbl-Nerve" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Nerve dataset">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -3092,7 +3108,7 @@ Figure&nbsp;3.22: Boxplot of Time Between Successive Nerve Pulses
 <li><p>Cholesterol levels were collected from patients certain days after they had a heart attack and are in table <a href="mean inference.html#tbl-Cholesterol" class="quarto-xref">Table&nbsp;<span>10.9</span></a>.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">cholesterol</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">cholesterol</span>.</p>
 <p><strong>Code book for Data Frame Cholesterol</strong> below <a href="mean inference.html#tbl-Cholesterol" class="quarto-xref">Table&nbsp;<span>10.9</span></a>.</p>
 </div>
 <p>Find the five-number summary and interquartile range (IQR) for the cholesterol level on day 2, and draw a boxplot</p>
@@ -3100,28 +3116,28 @@ Figure&nbsp;3.22: Boxplot of Time Between Successive Nerve Pulses
 <li>The lengths (in kilometers) of rivers on the South Island of New Zealand and what body of water they flow into are listed in table <a href="mean inference.html#tbl-Length" class="quarto-xref">Table&nbsp;<span>10.18</span></a> (Lee, 1994). Find the five-number summary and interquartile range (IQR) for the lengths of rivers that go to the Pacific Ocean and ones that go to the Tasman Sea, and draw a boxplot of both.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">length</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">length</span>.</p>
 <p><strong>Code book for dataset Length</strong> below <a href="mean inference.html#tbl-Length" class="quarto-xref">Table&nbsp;<span>10.18</span></a>.</p>
 </div>
 <ol start="7" type="1">
 <li>Print-O-Matic printing company’s employees have salaries that are contained in <a href="#tbl-Pay" class="quarto-xref">Table&nbsp;<span>3.4</span></a> Find the five number summary and draw a boxplot for the salaries of all employees.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">pay</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">pay</span>.</p>
 <p><strong>Code book for dataset Pay</strong> below <a href="#tbl-Pay" class="quarto-xref">Table&nbsp;<span>3.4</span></a>.</p>
 </div>
 <ol start="8" type="1">
 <li>The dataset Pulse <a href="#tbl-Pulse" class="quarto-xref">Table&nbsp;<span>3.7</span></a> contains various variables about a person including their pulse rates before the subject exercised and after after the subject ran in place for one minute. Create a dataset that contains only people who drink alcohol, but do not smoke. Then find the five number summary and draw a boxplot for both males and females separately.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">pulse</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">pulse</span>.</p>
 <p><strong>Code book for dataset Pulse</strong> below <a href="#tbl-Pulse" class="quarto-xref">Table&nbsp;<span>3.7</span></a>.</p>
 </div>
 <ol start="9" type="1">
 <li>To determine if Reiki is an effective method for treating pain, a pilot study was carried out where a certified second-degree Reiki therapist provided treatment on volunteers. Pain was measured using a visual analogue scale (VAS) and a Likert scale immediately before and after the Reiki treatment (Olson &amp; Hanson, 1997) and the data is in <a href="mean inference.html#tbl-Reiki" class="quarto-xref">Table&nbsp;<span>10.12</span></a>. Find the five number summary for both the before and after VAS scores and draw boxplots of before and after VAS scores. Compare and contrast the before and after VAS scores.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Kozak</span>, with the dataset name <span class="data">Reiki_pain</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">Reiki_pain</span>.</p>
 <p><strong>Code book for dataset Reiki</strong> below <a href="mean inference.html#tbl-Reiki" class="quarto-xref">Table&nbsp;<span>10.12</span></a>.</p>
 </div>
 
@@ -3135,6 +3151,64 @@ document.addEventListener("DOMContentLoaded", function () {
   document.querySelectorAll('a[href]').forEach(function (link) {
     link.setAttribute("target", "_blank");
     link.setAttribute("rel", "noopener noreferrer");
+  });
+});
+</script>
+<!--
+  accessible-callouts.html
+  Makes Quarto's collapsible callouts usable by keyboard and screen readers.
+  For every collapsible callout header it:
+    1. turns the header into a real button that Tab can reach,
+    2. opens/closes it with Enter or Space (same as a mouse click),
+    3. names the button with the callout's own title instead of "Toggle callout",
+    4. marks icon images in the title as decorative (alt="").
+  Bootstrap already keeps aria-expanded (open/closed) up to date.
+-->
+<style>
+  .callout-header[role="button"]:focus-visible {
+    outline: 3px solid #0072B2;
+    outline-offset: 2px;
+  }
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll('.callout-header[data-bs-toggle="collapse"]').forEach(function (header) {
+    var titleEl = header.querySelector(".callout-title-container");
+    // Callout title, without emoji (screen readers read 🔎 aloud as "magnifying glass").
+    var title = titleEl ? titleEl.textContent
+      .replace(/[\p{Extended_Pictographic}️]/gu, "")
+      .replace(/\s+/g, " ").trim() : "";
+
+    // A solution callout is named after the example right before it,
+    // e.g. "Solution to Example 4.1", so each one is distinct.
+    var callout = header.closest(".callout");
+    if (callout && callout.classList.contains("solution-callout")) {
+      var prev = callout.previousElementSibling;
+      for (var n = 0; prev && n < 5; n++, prev = prev.previousElementSibling) {
+        if (prev.classList.contains("solution-callout")) break;
+        if (prev.classList.contains("example")) {
+          var t = prev.querySelector(".theorem-title");
+          var m = t && t.textContent.match(/Example\s+[\d.]+/);
+          if (m) title = (title || "Solution") + " to " + m[0];
+          break;
+        }
+      }
+    }
+
+    header.setAttribute("role", "button");
+    header.setAttribute("tabindex", "0");
+    header.setAttribute("aria-label", title || "Show or hide content");
+
+    header.querySelectorAll("img:not([alt])").forEach(function (img) {
+      img.setAttribute("alt", "");
+    });
+
+    header.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        header.click();
+      }
+    });
   });
 });
 </script>

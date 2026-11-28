@@ -1202,7 +1202,7 @@ A community health clinic screened 500 patients for high blood pressure. The res
 | **Under age 40**    |     30      |      220      |    250    |
 | **Total**           |     150     |      350      |  **500**  |
 
-: Blood pressure screening results for 500 patients
+: Blood pressure screening results for 500 patients {#tbl-bp}
 
 **(a)** If a patient is selected at random, what is the probability the patient has high blood pressure?
 
@@ -1240,7 +1240,7 @@ In plain language: restrict the sample space to only the outcomes where $B$ occu
 ::: {#exm-conditional-table}
 ## Finding Conditional Probability from a Table
 
-Using the blood pressure table @tbl-bp, find:
+Using the blood pressure @tbl-bp, find:
 
 **(a)** $P(\text{High BP} \mid \text{Age 40 or older})$
 
