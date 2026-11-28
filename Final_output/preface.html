@@ -234,6 +234,57 @@ ul.task-list li input[type="checkbox"] {
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content">
+<!--
+  skip-to-content.html
+  Adds a "Skip to main content" link as the very first thing on every page.
+  It is hidden until a keyboard user presses Tab, then appears at the top-left.
+  Activating it moves focus past the header, the chapter list and the
+  table of contents, straight to the chapter text.
+-->
+<style>
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 10000;
+    padding: 0.6rem 1rem;
+    background: #ffffff;
+    color: #0b3d91;
+    border: 3px solid #0072B2;
+    border-radius: 4px;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+  .skip-link:focus {
+    left: 0.5rem;
+    top: 0.5rem;
+  }
+  /* Keep the chapter text clear of the fixed header when we land on it. */
+  #quarto-document-content {
+    scroll-margin-top: 4rem;
+  }
+  #quarto-document-content:focus {
+    outline: none;
+  }
+</style>
+<a class="skip-link" href="#quarto-document-content">Skip to main content</a>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var link = document.querySelector(".skip-link");
+  var main = document.getElementById("quarto-document-content");
+  if (!link || !main) return;
+  // Quarto places this include inside the main area, after the menus,
+  // so move the link to be the first thing in the page.
+  document.body.prepend(link);
+  // Let the main area receive focus, so the next Tab continues from the chapter text.
+  main.setAttribute("tabindex", "-1");
+  link.addEventListener("click", function (e) {
+    e.preventDefault();
+    main.focus({ preventScroll: true });
+    main.scrollIntoView();
+  });
+});
+</script>
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
