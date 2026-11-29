@@ -23,6 +23,7 @@ format:
     include-after-body:
       - open-links-new-tab.html
       - accessible-callouts.html   # keyboard + screen-reader access for collapsed callouts
+      - pronunciation.html         # how screen readers say Rguroo, p0, H0
   #pdf:
   #  latex-tinytex: false
   #  pdf-engine: xelatex

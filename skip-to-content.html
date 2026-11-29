@@ -118,6 +118,17 @@ document.addEventListener("DOMContentLoaded", function () {
     if (el) moveFocusTo(el);
   });
 
+  // Quarto shows a preview popup of a figure/table when its cross-reference
+  // link is hovered OR focused. On focus, VoiceOver reads the whole preview
+  // while you are only moving past the link. Keep the mouse preview, drop the
+  // keyboard trigger: keyboard and screen-reader users press Enter to go to
+  // the figure itself (focus moves there, see below) when they want it.
+  window.addEventListener("load", function () {
+    document.querySelectorAll("a").forEach(function (a) {
+      if (a._tippy) a._tippy.setProps({ trigger: "mouseenter" });
+    });
+  });
+
   // Any link to a spot on this same page: table of contents,
   // cross-references to sections, figures, tables and examples.
   document.addEventListener("click", function (e) {

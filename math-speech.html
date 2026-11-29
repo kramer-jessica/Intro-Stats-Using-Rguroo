@@ -5,8 +5,10 @@
   VoiceOver often skip. Here MathJax's speech engine (SRE) writes a spoken
   version of each formula in ClearSpeak style, e.g. "x over 2 is less than or
   equal to x bar"; "|" is read as "given" and A^c as "A complement".
-  The formula is labelled with it as a single item, so
-  VoiceOver reads it in line with the surrounding text.
+  The spoken words are placed in the sentence as hidden text and the drawn
+  formula is hidden from screen readers, so VoiceOver reads the formula as
+  part of the sentence (not as a separate "image"). Punctuation inside a
+  formula becomes a pause rather than the words "comma"/"period".
   Formulas are also removed from the Tab order (MathJax made every formula a
   Tab stop, about 450 per chapter); right-click still opens MathJax's menu.
 -->
@@ -32,7 +34,7 @@ function labelMath() {
     .then(function () { return sre.sreReady(); })
     .then(function () {
       containers.forEach(function (c) {
-        if (c.hasAttribute("aria-label")) return;
+        if (c.hasAttribute("data-spoken")) return;
         var math = c.querySelector("mjx-assistive-mml math");
         if (!math) return;
         var spoken;
@@ -46,13 +48,27 @@ function labelMath() {
           } else return;
         }
         spoken = spoken
+          .replace(/ sub 0\b/g, " zero")                    // p_0 -> "p zero", H_0 -> "H zero"
           .replace(/ tilde /g, " is distributed as ")      // X ~ N(mu, sigma)
           .replace(/ to the c-th power/g, " complement")   // A^c is the complement of A
           .replace(/the c-th power of (\S+)/g, "$1 complement")   // same, short form
-          .replace(/percent sign/g, "percent");
-        c.setAttribute("role", "img");
-        c.setAttribute("aria-label", spoken);
-        c.querySelector("mjx-assistive-mml").setAttribute("aria-hidden", "true");  // read once
+          .replace(/percent sign/g, "percent")
+          .replace(/\b([pP]) minus values?\b/g, function (m, p) {     // \text{p-value}
+            return /values$/.test(m) ? p + "-values" : p + "-value"; })
+          // Punctuation inside a formula: pause instead of saying "comma"/"period".
+          .replace(/ comma\b/g, ",")
+          .replace(/ period\b/g, ".")
+          .replace(/ colon\b/g, ":")
+          .replace(/ semicolon\b/g, ";");
+        // Put the spoken words in the sentence as hidden text and hide the
+        // drawn formula from screen readers, so it is read in line with the
+        // surrounding text (not announced as a separate "image").
+        var say = document.createElement("span");
+        say.className = "visually-hidden math-speech";
+        say.textContent = spoken;
+        c.parentNode.insertBefore(say, c);
+        c.setAttribute("aria-hidden", "true");
+        c.setAttribute("data-spoken", "");
       });
     })
     .catch(function () { /* if speech fails, MathJax's own MathML is still there */ });
