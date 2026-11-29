@@ -71,6 +71,66 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<!--
+  math-speech.html  (included in the page <head>, before MathJax loads)
+  Makes formulas readable by VoiceOver and other screen readers.
+  MathJax normally exposes each formula as hidden MathML, which Safari +
+  VoiceOver often skip. Here MathJax's speech engine (SRE) writes a spoken
+  version of each formula in ClearSpeak style, e.g. "x over 2 is less than or
+  equal to x bar"; "|" is read as "given" and A^c as "A complement".
+  The formula is labelled with it as a single item, so
+  VoiceOver reads it in line with the surrounding text.
+  Formulas are also removed from the Tab order (MathJax made every formula a
+  Tab stop, about 450 per chapter); right-click still opens MathJax's menu.
+-->
+<script>
+window.MathJax = {
+  loader: { load: ["a11y/semantic-enrich"] },   // brings in the speech engine
+  options: { enableEnrichment: false },         // keep MathJax's own output unchanged
+  startup: {
+    pageReady: function () {
+      return MathJax.startup.defaultPageReady().then(labelMath);
+    }
+  }
+};
+
+function labelMath() {
+  var containers = document.querySelectorAll("mjx-container");
+  containers.forEach(function (c) { c.removeAttribute("tabindex"); });
+
+  var sre = MathJax._ && MathJax._.a11y && MathJax._.a11y.sre && MathJax._.a11y.sre.Sre;
+  if (!sre) return;
+  // ClearSpeak, reading "|" as "given" (P(A | B) = "P of A given B").
+  return sre.setupEngine({ domain: "clearspeak", style: "VerticalLine_Given", locale: "en" })
+    .then(function () { return sre.sreReady(); })
+    .then(function () {
+      containers.forEach(function (c) {
+        if (c.hasAttribute("aria-label")) return;
+        var math = c.querySelector("mjx-assistive-mml math");
+        if (!math) return;
+        var spoken;
+        try { spoken = sre.toSpeech(math.outerHTML); } catch (e) { return; }
+        if (!spoken) {
+          var raw = math.textContent.trim();
+          if (raw === "$") spoken = "dollar";            // prices written as \$1
+          else if (raw === "") {                          // spacing such as \quad
+            c.setAttribute("aria-hidden", "true");
+            return;
+          } else return;
+        }
+        spoken = spoken
+          .replace(/ tilde /g, " is distributed as ")      // X ~ N(mu, sigma)
+          .replace(/ to the c-th power/g, " complement")   // A^c is the complement of A
+          .replace(/the c-th power of (\S+)/g, "$1 complement")   // same, short form
+          .replace(/percent sign/g, "percent");
+        c.setAttribute("role", "img");
+        c.setAttribute("aria-label", spoken);
+        c.querySelector("mjx-assistive-mml").setAttribute("aria-hidden", "true");  // read once
+      });
+    })
+    .catch(function () { /* if speech fails, MathJax's own MathML is still there */ });
+}
+</script>
 
 
 <link rel="stylesheet" href="styles.css">

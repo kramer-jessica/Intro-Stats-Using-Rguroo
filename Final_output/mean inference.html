@@ -68,6 +68,66 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<!--
+  math-speech.html  (included in the page <head>, before MathJax loads)
+  Makes formulas readable by VoiceOver and other screen readers.
+  MathJax normally exposes each formula as hidden MathML, which Safari +
+  VoiceOver often skip. Here MathJax's speech engine (SRE) writes a spoken
+  version of each formula in ClearSpeak style, e.g. "x over 2 is less than or
+  equal to x bar"; "|" is read as "given" and A^c as "A complement".
+  The formula is labelled with it as a single item, so
+  VoiceOver reads it in line with the surrounding text.
+  Formulas are also removed from the Tab order (MathJax made every formula a
+  Tab stop, about 450 per chapter); right-click still opens MathJax's menu.
+-->
+<script>
+window.MathJax = {
+  loader: { load: ["a11y/semantic-enrich"] },   // brings in the speech engine
+  options: { enableEnrichment: false },         // keep MathJax's own output unchanged
+  startup: {
+    pageReady: function () {
+      return MathJax.startup.defaultPageReady().then(labelMath);
+    }
+  }
+};
+
+function labelMath() {
+  var containers = document.querySelectorAll("mjx-container");
+  containers.forEach(function (c) { c.removeAttribute("tabindex"); });
+
+  var sre = MathJax._ && MathJax._.a11y && MathJax._.a11y.sre && MathJax._.a11y.sre.Sre;
+  if (!sre) return;
+  // ClearSpeak, reading "|" as "given" (P(A | B) = "P of A given B").
+  return sre.setupEngine({ domain: "clearspeak", style: "VerticalLine_Given", locale: "en" })
+    .then(function () { return sre.sreReady(); })
+    .then(function () {
+      containers.forEach(function (c) {
+        if (c.hasAttribute("aria-label")) return;
+        var math = c.querySelector("mjx-assistive-mml math");
+        if (!math) return;
+        var spoken;
+        try { spoken = sre.toSpeech(math.outerHTML); } catch (e) { return; }
+        if (!spoken) {
+          var raw = math.textContent.trim();
+          if (raw === "$") spoken = "dollar";            // prices written as \$1
+          else if (raw === "") {                          // spacing such as \quad
+            c.setAttribute("aria-hidden", "true");
+            return;
+          } else return;
+        }
+        spoken = spoken
+          .replace(/ tilde /g, " is distributed as ")      // X ~ N(mu, sigma)
+          .replace(/ to the c-th power/g, " complement")   // A^c is the complement of A
+          .replace(/the c-th power of (\S+)/g, "$1 complement")   // same, short form
+          .replace(/percent sign/g, "percent");
+        c.setAttribute("role", "img");
+        c.setAttribute("aria-label", spoken);
+        c.querySelector("mjx-assistive-mml").setAttribute("aria-hidden", "true");  // read once
+      });
+    })
+    .catch(function () { /* if speech fails, MathJax's own MathML is still there */ });
+}
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -3963,10 +4023,10 @@ Figure&nbsp;10.22: Normal probability plot indicating that the flipper length da
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-SW-test-non-normal" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Output from a Shapiro–Wilk test of normality for penguin flipper lengths for all species. The table reports a W-statistic of 0.915 and a p-value of $3.5    imes 10^{-9}$ (very close to zero), providing strong evidence against the assumption of normality.">
+<div id="fig-SW-test-non-normal" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Output from a Shapiro–Wilk test of normality for penguin flipper lengths for all species. The table reports a W-statistic of 0.915 and a p-value of $3.5\times 10^{-9}$ (very close to zero), providing strong evidence against the assumption of normality.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-SW-test-non-normal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Rguroo_html_output/Mean Inference/QQ_flipper_palmerpenguins_docx/Shapiro_wilk_palmerpenguins.png" class="img-fluid figure-img" style="width:80.0%" alt="Output from a Shapiro–Wilk test of normality for penguin flipper lengths for all species. The table reports a W-statistic of 0.915 and a p-value of $3.5    imes 10^{-9}$ (very close to zero), providing strong evidence against the assumption of normality.">
+<img src="Rguroo_html_output/Mean Inference/QQ_flipper_palmerpenguins_docx/Shapiro_wilk_palmerpenguins.png" class="img-fluid figure-img" style="width:80.0%" alt="Output from a Shapiro–Wilk test of normality for penguin flipper lengths for all species. The table reports a W-statistic of 0.915 and a p-value of $3.5\times 10^{-9}$ (very close to zero), providing strong evidence against the assumption of normality.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-SW-test-non-normal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;10.23: Shapiro–Wilk test results indicating that the flipper length data for all penguins are not consistent with a normal distribution.

@@ -5084,7 +5084,7 @@ Decision: Reject $H_0$ if p-value $< \alpha,$ equivalently if $\hat{p}_1 - \hat{
 ```{r, echo = FALSE}
 #| label: fig-two-tail-test-critical-pvalue
 #| fig-cap: "Critical region and p-value for a two-tailed test"
-#| fig-alt: "Two side-by-side normal curves centered at zero illustrating a two-tailed test. In the left panel, both tails are shaded to represent the critical regions, with each tail labeled $\alpha/2$ and dashed vertical lines at the negative and positive critical values. In the right panel, both tails beyond the observed statistic and its negative (labeled as observed) are shaded to represent the p-value, with dashed vertical lines marking these symmetric observed values."
+#| fig-alt: "Two side-by-side normal curves centered at zero illustrating a two-tailed test. In the left panel, both tails are shaded to represent the critical regions, with each tail labeled $\\alpha/2$ and dashed vertical lines at the negative and positive critical values. In the right panel, both tails beyond the observed statistic and its negative (labeled as observed) are shaded to represent the p-value, with dashed vertical lines marking these symmetric observed values."
 
 knitr::include_graphics("Rguroo_outputs/Proportion_Inference/two-tail-test.png")
 ```
@@ -5240,7 +5240,7 @@ This means that observed differences falling in either tail are sufficiently ext
 
 ```{r}
 #| echo: false
-#| fig-cap: "Critical region for the text messaging example with $\alpha = 0.05.$"
+#| fig-cap: "Critical region for the text messaging example with $\\alpha = 0.05.$"
 #| label: fig-cr-text
 #| fig-alt: "Two side-by-side plots illustrating a two-tailed test at a 5% significance level. The left panel shows the observed data scale for the proportion difference Receive Text minus Standard care with a normal curve centered at 0 and red shaded critical regions in both tails. The critical values are −0.196 and 0.196. The observed difference 0.24 is marked and lies in the right critical region. The right panel shows the standard normal z scale with red shaded critical regions in both tails and critical values −1.96 and 1.96. The observed z statistic 2.4 is marked and lies in the right critical region."
 #| out-width: "100%"
@@ -5376,7 +5376,7 @@ An observed difference that falls in either of these regions leads us to reject 
 
 ```{r}
 #| echo: false
-#| fig-cap: "Critical region for the marijuana legalization example, with $\alpha = 0.05.$"
+#| fig-cap: "Critical region for the marijuana legalization example, with $\\alpha = 0.05.$"
 #| label: fig-cr-GSS
 #| fig-alt: "Plot titled Observed Data Scale with significance level 5 percent showing a normal curve for the sampling distribution of the difference in proportions Female minus Male, centered at 0, with both tails shaded in red indicating the critical regions, a green triangle marking the observed proportion difference of about −0.0648, and labeled critical values at approximately −0.0888 and 0.0888."
 #| out-width: "70%"

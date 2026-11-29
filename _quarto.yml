@@ -18,6 +18,7 @@ format:
     toc-depth: 3
     toc-expand: 3          # ADDED: shows subsections in the right-hand TOC by default
     css: styles.css
+    include-in-header: math-speech.html   # spoken versions of formulas for screen readers
     include-before-body: skip-to-content.html   # "Skip to main content" link for keyboard users
     include-after-body:
       - open-links-new-tab.html

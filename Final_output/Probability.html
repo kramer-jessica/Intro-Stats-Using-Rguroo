@@ -68,6 +68,66 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<!--
+  math-speech.html  (included in the page <head>, before MathJax loads)
+  Makes formulas readable by VoiceOver and other screen readers.
+  MathJax normally exposes each formula as hidden MathML, which Safari +
+  VoiceOver often skip. Here MathJax's speech engine (SRE) writes a spoken
+  version of each formula in ClearSpeak style, e.g. "x over 2 is less than or
+  equal to x bar"; "|" is read as "given" and A^c as "A complement".
+  The formula is labelled with it as a single item, so
+  VoiceOver reads it in line with the surrounding text.
+  Formulas are also removed from the Tab order (MathJax made every formula a
+  Tab stop, about 450 per chapter); right-click still opens MathJax's menu.
+-->
+<script>
+window.MathJax = {
+  loader: { load: ["a11y/semantic-enrich"] },   // brings in the speech engine
+  options: { enableEnrichment: false },         // keep MathJax's own output unchanged
+  startup: {
+    pageReady: function () {
+      return MathJax.startup.defaultPageReady().then(labelMath);
+    }
+  }
+};
+
+function labelMath() {
+  var containers = document.querySelectorAll("mjx-container");
+  containers.forEach(function (c) { c.removeAttribute("tabindex"); });
+
+  var sre = MathJax._ && MathJax._.a11y && MathJax._.a11y.sre && MathJax._.a11y.sre.Sre;
+  if (!sre) return;
+  // ClearSpeak, reading "|" as "given" (P(A | B) = "P of A given B").
+  return sre.setupEngine({ domain: "clearspeak", style: "VerticalLine_Given", locale: "en" })
+    .then(function () { return sre.sreReady(); })
+    .then(function () {
+      containers.forEach(function (c) {
+        if (c.hasAttribute("aria-label")) return;
+        var math = c.querySelector("mjx-assistive-mml math");
+        if (!math) return;
+        var spoken;
+        try { spoken = sre.toSpeech(math.outerHTML); } catch (e) { return; }
+        if (!spoken) {
+          var raw = math.textContent.trim();
+          if (raw === "$") spoken = "dollar";            // prices written as \$1
+          else if (raw === "") {                          // spacing such as \quad
+            c.setAttribute("aria-hidden", "true");
+            return;
+          } else return;
+        }
+        spoken = spoken
+          .replace(/ tilde /g, " is distributed as ")      // X ~ N(mu, sigma)
+          .replace(/ to the c-th power/g, " complement")   // A^c is the complement of A
+          .replace(/the c-th power of (\S+)/g, "$1 complement")   // same, short form
+          .replace(/percent sign/g, "percent");
+        c.setAttribute("role", "img");
+        c.setAttribute("aria-label", spoken);
+        c.querySelector("mjx-assistive-mml").setAttribute("aria-hidden", "true");  // read once
+      });
+    })
+    .catch(function () { /* if speech fails, MathJax's own MathML is still there */ });
+}
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -1336,7 +1396,7 @@ Code book for carprefs Dataset
 <p>The diagram in <a href="#fig-venn-general" class="quarto-xref">Figure&nbsp;<span>4.3</span></a> shows the general setup for two events <span class="math inline">\(A\)</span> and <span class="math inline">\(B\)</span>. Each region has a specific meaning, and we will shade different regions throughout this section to represent different combinations of events.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-general" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram showing two overlapping circles labeled A and B inside a rectangle labeled S. The overlapping region is labeled A and B. The region inside A only is labeled A only. The region inside B only is labeled B only. The region outside both circles is labeled neither A nor B.">
+<div id="fig-venn-general" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram showing two overlapping circles labeled A and B inside a rectangle labeled S. The overlapping region is labeled A and B. The region inside A only is labeled A only. The region inside B only is labeled B only. The region outside both circles is labeled neither A nor B." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-general-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_general.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:55.0%" alt="Venn diagram showing two overlapping circles labeled A and B inside a rectangle labeled S. The overlapping region is labeled A and B. The region inside A only is labeled A only. The region inside B only is labeled B only. The region outside both circles is labeled neither A nor B.">
@@ -1370,7 +1430,7 @@ Key Term: Complement
 <p>On a Venn diagram, the complement <span class="math inline">\(A^c\)</span> is everything <strong>outside</strong> circle <span class="math inline">\(A\)</span> — including the part of circle <span class="math inline">\(B\)</span> that does not overlap with <span class="math inline">\(A\)</span>, and the space outside both circles. Only circle <span class="math inline">\(A\)</span> itself is excluded. This is shown in <a href="#fig-venn-Ac" class="quarto-xref">Figure&nbsp;<span>4.4</span></a>.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-Ac" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. The region outside circle A is shaded gray, representing the complement of A. This includes the B-only region and the area outside both circles.">
+<div id="fig-venn-Ac" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. The region outside circle A is shaded gray, representing the complement of A. This includes the B-only region and the area outside both circles." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-Ac-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_complement.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:55.0%" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. The region outside circle A is shaded gray, representing the complement of A. This includes the B-only region and the area outside both circles.">
@@ -1454,7 +1514,7 @@ The Complement Rule
 <p>Two events are <strong>mutually exclusive</strong> — also called <strong>disjoint</strong> — if they cannot both happen at the same time. On a Venn diagram, mutually exclusive events appear as <strong>circles that do not overlap</strong>, as shown in <a href="#fig-venn-disjoint" class="quarto-xref">Figure&nbsp;<span>4.5</span></a>.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-disjoint" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram showing two circles labeled A and B that do not overlap, inside a rectangle labeled S, illustrating that A and B are mutually exclusive events with no shared outcomes.">
+<div id="fig-venn-disjoint" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram showing two circles labeled A and B that do not overlap, inside a rectangle labeled S, illustrating that A and B are mutually exclusive events with no shared outcomes." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-disjoint-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_disjoint.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:55.0%" alt="Venn diagram showing two circles labeled A and B that do not overlap, inside a rectangle labeled S, illustrating that A and B are mutually exclusive events with no shared outcomes.">
@@ -1512,7 +1572,7 @@ Key Term: Intersection
 </div>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-intersection" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Only the overlapping region is shaded blue, representing A intersect B — outcomes that belong to both A and B.">
+<div id="fig-venn-intersection" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Only the overlapping region is shaded blue, representing A intersect B — outcomes that belong to both A and B." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-intersection-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_intersection.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Only the overlapping region is shaded blue, representing A intersect B — outcomes that belong to both A and B.">
@@ -1530,7 +1590,7 @@ Figure&nbsp;4.6: Venn diagram illustrating the intersection of events A and B.
 <p>Find <span class="math inline">\(P(A \cap B)\)</span>.</p>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-deck-of-cards" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Illustration of a complete 52-card deck arranged in four horizontal rows, one per suit. Each row shows all 13 cards in order from Ace through King. Hearts and Diamonds are red; Spades and Clubs are black.">
+<div id="fig-deck-of-cards" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Illustration of a complete 52-card deck arranged in four horizontal rows, one per suit. Each row shows all 13 cards in order from Ace through King. Hearts and Diamonds are red; Spades and Clubs are black." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-deck-of-cards-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/playing_cards_deck.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%" alt="Illustration of a complete 52-card deck arranged in four horizontal rows, one per suit. Each row shows all 13 cards in order from Ace through King. Hearts and Diamonds are red; Spades and Clubs are black.">
@@ -1592,7 +1652,7 @@ Figure&nbsp;4.7: A standard 52-card deck organized by suit (Hearts, Diamonds, Sp
 </ul>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-enrollment" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram with two overlapping circles labeled Math and English inside a rectangle labeled S representing 40 students. The left region shows 10 for Math only, the center overlap shows 8 for both, the right region shows 14 for English only, and the corner outside both circles shows 8 for neither course.">
+<div id="fig-venn-enrollment" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram with two overlapping circles labeled Math and English inside a rectangle labeled S representing 40 students. The left region shows 10 for Math only, the center overlap shows 8 for both, the right region shows 14 for English only, and the corner outside both circles shows 8 for neither course." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-enrollment-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_enrollment.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:60.0%" alt="Venn diagram with two overlapping circles labeled Math and English inside a rectangle labeled S representing 40 students. The left region shows 10 for Math only, the center overlap shows 8 for both, the right region shows 14 for English only, and the corner outside both circles shows 8 for neither course.">
@@ -1629,7 +1689,7 @@ Key Term: Union
 </div>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-venn-union" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Both circles are fully shaded blue, representing the union A union B — all outcomes that belong to A or B or both.">
+<div id="fig-venn-union" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Both circles are fully shaded blue, representing the union A union B — all outcomes that belong to A or B or both." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-venn-union-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_venn_union.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:70.0%" alt="Venn diagram with two overlapping circles labeled A and B inside a rectangle labeled S. Both circles are fully shaded blue, representing the union A union B — all outcomes that belong to A or B or both.">
@@ -2486,7 +2546,7 @@ The General Multiplication Rule
 </ul>
 <div class="cell" data-layout-align="center">
 <div class="cell-output-display">
-<div id="fig-tree-ex37" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" alt="Tree diagram with two primary branches (Visit with probability 0.40, No Visit with probability 0.60), each splitting into Pass and Not Pass. Joint probabilities at the four leaves are 0.240, 0.160, 0.210, and 0.390, summing to 1.000.">
+<div id="fig-tree-ex37" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Tree diagram with two primary branches (Visit with probability 0.40, No Visit with probability 0.60), each splitting into Pass and Not Pass. Joint probabilities at the four leaves are 0.240, 0.160, 0.210, and 0.390, summing to 1.000." data-fig-align="center">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-tree-ex37-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/fig_tree_ex37.png" class="img-fluid quarto-figure quarto-figure-center figure-img" style="width:95.0%" alt="Tree diagram with two primary branches (Visit with probability 0.40, No Visit with probability 0.60), each splitting into Pass and Not Pass. Joint probabilities at the four leaves are 0.240, 0.160, 0.210, and 0.390, summing to 1.000.">

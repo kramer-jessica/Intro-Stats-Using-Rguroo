@@ -2830,7 +2830,7 @@ It is instructive to see an example of a normal probability plot and Shapiro-Wil
 knitr::include_graphics('Rguroo_html_output/Mean Inference/QQ_flipper_palmerpenguins_docx/G_NormalProbPlot1.svg')
 ```
 ```{r,echo=FALSE}
-#| fig-alt: "Output from a Shapiro–Wilk test of normality for penguin flipper lengths for all species. The table reports a W-statistic of 0.915 and a p-value of $3.5\times 10^{-9}$ (very close to zero), providing strong evidence against the assumption of normality."
+#| fig-alt: "Output from a Shapiro–Wilk test of normality for penguin flipper lengths for all species. The table reports a W-statistic of 0.915 and a p-value of $3.5\\times 10^{-9}$ (very close to zero), providing strong evidence against the assumption of normality."
 #| fig-cap: "Shapiro–Wilk test results indicating that the flipper length data for all penguins are not consistent with a normal distribution."
 #| label: fig-SW-test-non-normal
 #| out-width: "80%"

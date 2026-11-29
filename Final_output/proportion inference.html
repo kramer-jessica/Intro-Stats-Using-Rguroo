@@ -68,6 +68,66 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<!--
+  math-speech.html  (included in the page <head>, before MathJax loads)
+  Makes formulas readable by VoiceOver and other screen readers.
+  MathJax normally exposes each formula as hidden MathML, which Safari +
+  VoiceOver often skip. Here MathJax's speech engine (SRE) writes a spoken
+  version of each formula in ClearSpeak style, e.g. "x over 2 is less than or
+  equal to x bar"; "|" is read as "given" and A^c as "A complement".
+  The formula is labelled with it as a single item, so
+  VoiceOver reads it in line with the surrounding text.
+  Formulas are also removed from the Tab order (MathJax made every formula a
+  Tab stop, about 450 per chapter); right-click still opens MathJax's menu.
+-->
+<script>
+window.MathJax = {
+  loader: { load: ["a11y/semantic-enrich"] },   // brings in the speech engine
+  options: { enableEnrichment: false },         // keep MathJax's own output unchanged
+  startup: {
+    pageReady: function () {
+      return MathJax.startup.defaultPageReady().then(labelMath);
+    }
+  }
+};
+
+function labelMath() {
+  var containers = document.querySelectorAll("mjx-container");
+  containers.forEach(function (c) { c.removeAttribute("tabindex"); });
+
+  var sre = MathJax._ && MathJax._.a11y && MathJax._.a11y.sre && MathJax._.a11y.sre.Sre;
+  if (!sre) return;
+  // ClearSpeak, reading "|" as "given" (P(A | B) = "P of A given B").
+  return sre.setupEngine({ domain: "clearspeak", style: "VerticalLine_Given", locale: "en" })
+    .then(function () { return sre.sreReady(); })
+    .then(function () {
+      containers.forEach(function (c) {
+        if (c.hasAttribute("aria-label")) return;
+        var math = c.querySelector("mjx-assistive-mml math");
+        if (!math) return;
+        var spoken;
+        try { spoken = sre.toSpeech(math.outerHTML); } catch (e) { return; }
+        if (!spoken) {
+          var raw = math.textContent.trim();
+          if (raw === "$") spoken = "dollar";            // prices written as \$1
+          else if (raw === "") {                          // spacing such as \quad
+            c.setAttribute("aria-hidden", "true");
+            return;
+          } else return;
+        }
+        spoken = spoken
+          .replace(/ tilde /g, " is distributed as ")      // X ~ N(mu, sigma)
+          .replace(/ to the c-th power/g, " complement")   // A^c is the complement of A
+          .replace(/the c-th power of (\S+)/g, "$1 complement")   // same, short form
+          .replace(/percent sign/g, "percent");
+        c.setAttribute("role", "img");
+        c.setAttribute("aria-label", spoken);
+        c.querySelector("mjx-assistive-mml").setAttribute("aria-hidden", "true");  // read once
+      });
+    })
+    .catch(function () { /* if speech fails, MathJax's own MathML is still there */ });
+}
+</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
@@ -1646,7 +1706,7 @@ Rguroo One-Population Proportion dialog
 <div aria-describedby="fig-GSS2024-rguroo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-GSS2024_prop_normal_dialog" class="quarto-float quarto-figure quarto-figure-center anchored" width="85%" alt="Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative.">
+<div id="fig-GSS2024_prop_normal_dialog" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative." width="85%">
 <figure class="quarto-float quarto-subfloat-fig figure">
 <div aria-describedby="fig-GSS2024_prop_normal_dialog-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="Rguroo_dialogs/Proportion_inference/GSS2024_prop_normal_dialog.png" id="fig-GSS2024_prop_normal_dialog" class="img-fluid figure-img" style="width:85.0%" data-ref-parent="fig-GSS2024-rguroo" alt="Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative.">
@@ -6270,10 +6330,10 @@ Figure&nbsp;9.58: p-value for the Smoking Cessation study.
 </div>
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-two-tail-test-critical-pvalue" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two side-by-side normal curves centered at zero illustrating a two-tailed test. In the left panel, both tails are shaded to represent the critical regions, with each tail labeled $lpha/2$ and dashed vertical lines at the negative and positive critical values. In the right panel, both tails beyond the observed statistic and its negative (labeled as observed) are shaded to represent the p-value, with dashed vertical lines marking these symmetric observed values.">
+<div id="fig-two-tail-test-critical-pvalue" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Two side-by-side normal curves centered at zero illustrating a two-tailed test. In the left panel, both tails are shaded to represent the critical regions, with each tail labeled $\alpha/2$ and dashed vertical lines at the negative and positive critical values. In the right panel, both tails beyond the observed statistic and its negative (labeled as observed) are shaded to represent the p-value, with dashed vertical lines marking these symmetric observed values.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-two-tail-test-critical-pvalue-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Rguroo_outputs/Proportion_Inference/two-tail-test.png" class="img-fluid figure-img" alt="Two side-by-side normal curves centered at zero illustrating a two-tailed test. In the left panel, both tails are shaded to represent the critical regions, with each tail labeled $lpha/2$ and dashed vertical lines at the negative and positive critical values. In the right panel, both tails beyond the observed statistic and its negative (labeled as observed) are shaded to represent the p-value, with dashed vertical lines marking these symmetric observed values.">
+<img src="Rguroo_outputs/Proportion_Inference/two-tail-test.png" class="img-fluid figure-img" alt="Two side-by-side normal curves centered at zero illustrating a two-tailed test. In the left panel, both tails are shaded to represent the critical regions, with each tail labeled $\alpha/2$ and dashed vertical lines at the negative and positive critical values. In the right panel, both tails beyond the observed statistic and its negative (labeled as observed) are shaded to represent the p-value, with dashed vertical lines marking these symmetric observed values.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-two-tail-test-critical-pvalue-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;9.59: Critical region and p-value for a two-tailed test
@@ -6463,7 +6523,7 @@ P(\hat{p}_1 - \hat{p}_2 \leq c_1 \text{ or }  \hat{p}_1 - \hat{p}_2 \geq c_2) = 
 <img src="Rguroo_html_output/Proportion Inference/text_prop2_cr_docx/G_crTestPropz12.svg" class="img-fluid figure-img" style="width:100.0%" alt="Two side-by-side plots illustrating a two-tailed test at a 5% significance level. The left panel shows the observed data scale for the proportion difference Receive Text minus Standard care with a normal curve centered at 0 and red shaded critical regions in both tails. The critical values are −0.196 and 0.196. The observed difference 0.24 is marked and lies in the right critical region. The right panel shows the standard normal z scale with red shaded critical regions in both tails and critical values −1.96 and 1.96. The observed z statistic 2.4 is marked and lies in the right critical region.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cr-text-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;9.63: Critical region for the text messaging example with <span class="math inline">\(lpha = 0.05.\)</span>
+Figure&nbsp;9.63: Critical region for the text messaging example with <span class="math inline">\(\alpha = 0.05.\)</span>
 </figcaption>
 </figure>
 </div>
@@ -6627,7 +6687,7 @@ P(\hat{p}_1 - \hat{p}_2 \leq c_1 \text{ or }  \hat{p}_1 - \hat{p}_2 \geq c_2)= 0
 <img src="Rguroo_outputs/Proportion_Inference/fig-cr-GSS.png" class="img-fluid figure-img" style="width:70.0%" alt="Plot titled Observed Data Scale with significance level 5 percent showing a normal curve for the sampling distribution of the difference in proportions Female minus Male, centered at 0, with both tails shaded in red indicating the critical regions, a green triangle marking the observed proportion difference of about −0.0648, and labeled critical values at approximately −0.0888 and 0.0888.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-cr-GSS-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;9.65: Critical region for the marijuana legalization example, with <span class="math inline">\(lpha = 0.05.\)</span>
+Figure&nbsp;9.65: Critical region for the marijuana legalization example, with <span class="math inline">\(\alpha = 0.05.\)</span>
 </figcaption>
 </figure>
 </div>
