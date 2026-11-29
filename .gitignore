@@ -23,7 +23,7 @@ Icon?
 # Generated outputs
 Final_output/book.pdf
 Final_output/search.json
-Final_output/styles.css
+# Final_output/styles.css is kept: the published pages load it for the book's styling
 
 # Scripts/local files
 make-pdf.sh

@@ -53,7 +53,9 @@ a:hover {
 /* ---------- Macro Classes (inline styling) ---------- */
 /* Okabe–Ito palette:
    Blue #0072B2, Sky Blue #56B4E9, Bluish Green #009E73,
-   Orange #E69F00, Vermillion #D55E00, Reddish Purple #CC79A7, Black #000000 */
+   Orange #E69F00, Vermillion #D55E00, Reddish Purple #CC79A7, Black #000000
+   Text colours below are darker shades of these hues so they meet the WCAG
+   4.5:1 contrast minimum on white and on the light callout backgrounds. */
 .var {
   color: #0072B2;
   font-style: italic;
@@ -61,13 +63,13 @@ a:hover {
 
 /* Variables */
 .def {
-  color: #CC79A7;
+  color: #B64584;   /* darker reddish purple (was #CC79A7, 3.1:1) */
   font-style: italic;
 }
 
 /* Defined terms */
 .des {
-  color: #E69F00;
+  color: #946700;   /* darker orange (was #E69F00, 2.3:1) */
 }
 
 /* Descriptors / UI labels */
@@ -78,13 +80,13 @@ a:hover {
 
 /* Datasets */
 .dpd {
-  color: #009E73;
+  color: #007F5D;   /* darker bluish green (was #009E73, 3.4:1) */
   font-style: italic;
 }
 
 /* Dropdown selections */
 .fun {
-  color: #D55E00;
+  color: #B65000;   /* darker vermillion (was #D55E00, 3.9:1) */
   font-style: italic;
 }
 
@@ -96,7 +98,7 @@ a:hover {
 
 /* Dialog names */
 .repo {
-  color: #009E73;
+  color: #007F5D;   /* darker bluish green (was #009E73, 3.4:1) */
   font-weight: 700;
   font-style: italic;
 }
@@ -409,7 +411,7 @@ width: 26px;
 height: 26px;
 border: 2px solid #ff0000;
 border-radius: 50%;
-color: #ff0000;
+color: #E00000;   /* slightly darker red text (was #ff0000, 4.0:1) */
 font-weight: bold;
 font-size: 16px;
 line-height: 1;
