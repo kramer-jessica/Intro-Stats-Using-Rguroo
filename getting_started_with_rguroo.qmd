@@ -617,12 +617,12 @@ knitr::include_graphics("Rguroo_outputs/Chapter_0/dataset_summary_output_covid.p
 
 A sleep study collected information from college students about their sleep habits, academic experiences, and overall well-being. Variables include sleep and wake times, average amount of sleep, class schedules, GPA, classes missed, and measures related to cognition, stress, anxiety, depression, and happiness. Import and inspect the data.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset is available in the Rguroo dataset repository, with the dataset name [SleepStudy]{.data}. @tbl-sleep shows the variables and the first 6 rows of the data set. A complete description of the variables is provided in the [dataset code book](#code-book-sleep) that follows. 
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset is available in the Rguroo dataset repository, with the dataset name [SleepStudy]{.data}. @tbl-sleep-gs shows the variables and the first 6 rows of the data set. A complete description of the variables is provided in the [dataset code book](#code-book-sleep) that follows. 
 
 
 ```{r,echo=FALSE}
 #| tbl-alt: "Table showing first 6 rows of SleepStudy"
-#| label: tbl-sleep
+#| label: tbl-sleep-gs
 #| tbl-cap: "Sleep Study"
 SleepStudy <- read.csv("https://krkozak.github.io/MAT160/SleepStudy.csv")
 knitr::kable(head(SleepStudy))
