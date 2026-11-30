@@ -136,6 +136,7 @@ Before using any continuous distribution, confirm that the variable is indeed co
 
 
 :::{#exm-classify-variables}
+## Classifying Variables as Discrete or Continuous
 
 Classify each variable below as discrete or continuous.
 
@@ -266,6 +267,7 @@ $$
 The mean is the midpoint of the interval, and the standard deviation measures how spread out the values are across that interval.
 
 :::{#exm-uniform-dist}
+## Waiting Time for a Bus
 
 A city bus arrives at a particular stop every 20 minutes. If you arrive at the stop at a random time, your waiting time $X$ is uniformly distributed on the interval $[0, 20]$ minutes.
 
@@ -373,6 +375,7 @@ Below is the graphical output from Rguroo if you select the graph checkbox.
 :::
 
 :::{#exm-battery-life}
+## Smartphone Battery Life
 
 A particular smartphone model has a battery life that is approximately uniformly distributed between 8 and 14 hours.
 

@@ -223,7 +223,7 @@ Because large values provide evidence against the null hypothesis, the p-value f
 The following example presents a complete one-way ANOVA analysis of the plant growth data using Rguroo, from stating the hypotheses to making a decision and interpreting the results in context.
 
 :::{#exm-anova-plant-growth .callout-example}
-## Comparing mean dried weights of plants under three experimental conditions
+## Plant Growth: One-Way ANOVA
 
 Consider the [PlantGrowth]{.data} dataset, which contains dried plant weights under a control condition and two treatment conditions. The dataset includes 30 observations, with 10 observations in each group. We want to determine whether there is evidence that the mean dried weight differs among the three experimental conditions. Denoting the population mean dried weights of plants grown under the control condition, treatment 1, and treatment 2 as $\mu_1$, $\mu_2$, and $\mu_3$, respectively, we stated the null and alternative hypotheses as
 $$
@@ -325,7 +325,7 @@ investigate this question.
 The following example uses Rguroo to compare the mean body mass of Adélie penguins across three islands, from exploring the data to conducting a one-way ANOVA test and interpreting the results.
 
 ::: {#exm-anova-adelie .callout-example}
-## Comparing mean body mass of Adélie penguins across three islands
+## Adélie Penguin Body Mass: One-Way ANOVA
 
 Consider the [palmerpenguins_Adelie]{.data} dataset, available in the [Intro to Stats with Rguroo]{.repo} repository. This dataset contains measurements of Adélie penguins observed on Biscoe, Dream, and Torgersen islands near Palmer Station, Antarctica. The variables [body_mass_g]{.var} and [island]{.var} give each penguin's body mass in grams and the island where it was observed.
 
@@ -460,7 +460,7 @@ e\. Since the p-value of 0.968 is greater than the significance level $\alpha = 
 The following example uses the [ChickWeight21]{.data} dataset to compare the mean weights of chicks fed fours different diets, from exploring the data to conducting a one-way ANOVA test and interpreting the results.
 
 ::: {#exm-anova-chickweight21 .callout-example}
-## Comparing mean chick body weights under four protein diets
+## Chick Diets: One-Way ANOVA
 
 Consider the [ChickWeight21]{.data} dataset, available in the [Intro to Stats with Rguroo]{.repo} repository. This dataset contains body weights of chicks at 21 days of age from an experiment comparing four protein diets. The variables [weight]{.var} and [Diet]{.var} give each chick's body weight in grams and the diet it received. Each chick contributes one observation.
 
@@ -630,7 +630,7 @@ Because these data come from an experiment, if the chicks were randomly assigned
 The following example uses the [Cholesterol]{.data} dataset to compare mean cholesterol reduction under three dosing schedules of the same drug, from exploring the data to conducting a one-way ANOVA test and interpreting the results.
 
 ::: {#exm-anova-cholesterol .callout-example}
-## Comparing mean cholesterol reduction under three dosing schedules
+## Cholesterol Reduction: One-Way ANOVA
 
 Consider the [Cholesterol]{.data} dataset, available in the [Intro to Stats with Rguroo]{.repo} repository. This dataset contains cholesterol reductions from a clinical study comparing three dosing schedules of the same drug:
 
@@ -1069,7 +1069,7 @@ The adjusted p-values and the confidence intervals always lead to the same concl
 The following two examples illustrate how to perform and interpret Tukey’s HSD comparisons in Rguroo, first for the [PlantGrowth]{.data} dataset at the 5% significance level and then for the [ChickWeight21]{.data} dataset at the 1% significance level.
 
 ::: {#exm-tukey-plant-growth .callout-example}
-## Comparing pairs of mean dried plant weights
+## Plant Growth: Pairwise Comparisons
 
 In @exm-anova-plant-growth, the one-way ANOVA test provided evidence at the 5% significance level that not all three experimental conditions have the same population mean dried plant weight. We now use the [PlantGrowth]{.data} dataset to investigate which population means differ.
 
@@ -1175,7 +1175,7 @@ These are **simultaneous confidence intervals**: the 95% confidence level applie
 
 
 ::: {#exm-tukey-chickweight21 .callout-example}
-## Comparing pairs of mean chick body weights
+## Chick Diets: Pairwise Comparisons
 
 In @exm-anova-chickweight21, the one-way ANOVA test provided evidence at the 1% significance level that the population mean chick body weight at 21 days is not the same under all four diets. We now use the [ChickWeight21]{.data} dataset to investigate which diets differ in population mean body weight.
 
@@ -1278,7 +1278,7 @@ The remaining five intervals include zero, so they do not provide sufficient evi
 ::::
 
 ::: {#exm-tukey-cholesterol .callout-example}
-## Comparing pairs of mean cholesterol reductions
+## Cholesterol Reduction: Pairwise Comparisons
 
 In @exm-anova-cholesterol, the one-way ANOVA test provided evidence at the 5% significance level that population mean cholesterol reduction is not the same under all three dosing schedules. We now use the [Cholesterol]{.data} dataset to investigate which schedules differ in population mean cholesterol reduction.
 
@@ -1515,7 +1515,7 @@ We will illustrate how to check the assumptions using three datasets used earlie
 
 
 ::: {#exm-anova-assumptions-plant-growth .callout-example}
-## Checking ANOVA assumptions for dried plant weights
+## Plant Growth: Checking ANOVA Assumptions
 
 In @exm-anova-plant-growth, we compared population mean dried plant weights under a control condition and two treatment conditions. We now examine whether the assumptions underlying that analysis are reasonable.
 
@@ -1667,7 +1667,7 @@ We can proceed with the ANOVA and Tukey comparisons as an approximate analysis, 
 ::::
 
 ::: {#exm-anova-assumptions-chickweight21 .callout-example}
-## Checking ANOVA assumptions for chick body weights
+## Chick Diets: Checking ANOVA Assumptions
 
 In @exm-anova-chickweight21, we compared population mean chick body weights at 21 days under four protein diets. We now examine whether the assumptions underlying that analysis are reasonable.
 
@@ -1819,7 +1819,7 @@ Independence remains uncertain because the available description does not explai
 ::::
 
 ::: {#exm-anova-assumptions-adelie .callout-example}
-## Checking ANOVA assumptions for Adélie penguin body mass
+## Adélie Penguin Body Mass: Checking ANOVA Assumptions
 
 In @exm-anova-adelie, we compared population mean body masses of Adélie penguins on Biscoe, Dream, and Torgersen islands. We now examine whether the assumptions underlying that analysis are reasonable.
 

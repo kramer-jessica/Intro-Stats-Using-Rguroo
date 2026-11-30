@@ -57,7 +57,7 @@ Before we can study a relationship between two variables, we need to identify th
 A useful first step in exploring the relationship between two quantitative variables is to construct a **scatterplot**. A scatterplot allows us to see whether the variables appear to be related and, in particular, whether the relationship appears to follow a linear pattern. We begin with an example involving the alcohol content and number of calories in beer.
 
 ::: {#exm-determine-relationship}
-## Determining if There is a Relationship
+## Determining If There Is a Relationship
 The dataset [beer_data]{.data} contains information on 227 different 12-ounce beers, including alcohol content and number of calories for each beer. The data were obtained from the [Beer100](https://www.beer100.com/beer-calories/){target=”_blank” rel=“noopener”} website.
 
 a. Using the data in [beer_data]{.data}, construct a scatterplot with alcohol content as the predictor variable and number of calories as the response variable.
@@ -1288,7 +1288,7 @@ When we use a regression equation to make a prediction, the predicted value is o
 Because of this variability, it is usually more informative to give a range of plausible values for the response variable rather than a single predicted value. A **prediction interval** provides such a range. It gives an interval of values that is likely to contain the response value for a new observation with specified predictor variable values, along with a stated level of confidence.
 
 ::: {#exm-find-pred-interval}
-### Obtaining a Prediction Interval
+## Obtaining a Prediction Interval
 
 The [beer]{.data} dataset contains information on the alcohol content and number of calories for a sample of 12-ounce beers. The first six rows of this dataset are shown in @tbl-Beer.
 

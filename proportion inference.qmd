@@ -607,7 +607,7 @@ Recall that a small p-value means that $\hat{p}_{\text{obs}}$ and values at leas
 The p-value approach also indicates the strength of the evidence: a very small p-value indicates strong evidence against $H_0,$ while a p-value just below $\alpha$ indicates weaker evidence.
 
 :::{#exm-inactivity-large-sample}
-## Physical Inactivity Among Adults - p-value Approach
+## Physical Inactivity Among Adults: p-Value Approach
 
 Recall @exm-physical-inactivity-ppss. A national health agency hopes that
 fewer than 35% of adults in its country are physically inactive. A random
@@ -731,7 +731,7 @@ knitr::include_graphics("Rguroo_outputs/Proportion_Inference/pvalue_inactivity.s
 :::
 
 :::{#exm-social-media-pvalue-large-sample}
-## Social Media as a Primary News Source - p-value Approach 
+## Social Media as a Primary News Source: p-Value Approach
 
 Recall @exm-social-media-news-ppss, where a Pew Research Center report stated that 36% of U.S. adults ages 18–29 say they regularly get news from social media. A university administration was unsure whether the same percentage applied to students at their university. Thus, they set out to test the hypotheses
 $$
@@ -1107,7 +1107,7 @@ In practice, we will use Rguroo's [One-Population Proportion]{.fun} inference fu
 
 
 :::{#exm-inactivity-large-sample-cr}
-## Physical Inactivity Among Adults - Critical Region Approach
+## Physical Inactivity Among Adults: Critical Region Approach
 
 Recall @exm-physical-inactivity-ppss. A national health agency hopes that fewer than 35% of adults in its country are physically inactive. A random sample of $n = 50$ adults was selected and $x_{\text{obs}} = 10$ were found to be physically inactive. The hypotheses are:
 $$
@@ -1176,7 +1176,7 @@ knitr::include_graphics("Rguroo_html_output/Proportion Inference/Physical_inacti
 :::
 
 :::{#exm-gss-large-sample-cr}
-## Marijuana Legalization - Critical Region Approach
+## Marijuana Legalization: Critical Region Approach
 
 Recall @exm-gss-marijuana-pvalue. A researcher claims that more than 70% of American adults support the legalization of marijuana. Using the [GSS2024]{.data} dataset, which contains responses from $n = 388$ respondents, test the researcher's claim. 
 
@@ -1580,7 +1580,7 @@ knitr::include_graphics('Rguroo_html_output/Proportion Inference/Physical_inacti
 
 ::: {#exm-esp-pvalue}
 
-## ESP Card-Guessing Experiment - Exact Binomial (P-value)
+## ESP Card-Guessing Experiment: Exact Binomial (p-Value)
 
 In a classic test of extrasensory perception (ESP), a participant tries to identify which of five symbols (a star, a circle, a square, a cross, or wavy lines) appears on a hidden card, without seeing it. If the participant has no real ability to sense the symbol and is simply guessing, the probability of a correct guess on any single trial is $p = 0.20$.
 
@@ -1648,7 +1648,7 @@ Since the p-value is greater than $\alpha = 0.05$, we fail to reject $H_0$. Ther
 ::::
 
 :::{#exm-social-pvalue}
-## Social Media as a Primary News - Source Exact Binomial (P-value)
+## Social Media as a Primary News Source: Exact Binomial (p-Value)
 
 Recall @exm-social-media-news-ppss. A university administration wants to determine whether the proportion of students who get most of their news from social media differs from 36%, that is, $H_a: p \neq 0.36.$ A random sample of $n = 15$ students is selected, and $x_{\text{obs}} = 9$ report using social media as their primary news source. The hypotheses are
 $$
@@ -1789,7 +1789,7 @@ knitr::include_graphics("Rguroo_html_output/Proportion Inference/GSS2024Prop_doc
 -->
 
 :::{#exm-penguins-heavy-pvalue-binomial}
-## Heavy Chinstrap Penguins - Exact Binomial (P-value)
+## Heavy Chinstrap Penguins: Exact Binomial (p-Value)
 
 The Palmer Station Antarctica LTER penguins data include body-mass measurements for three penguin species. Here we restrict attention to a sample of $n = 34$ Chinstrap penguins, given in the [palmer_penguins_Chinstrap]{.data} dataset. A Chinstrap penguin is classified as *heavy* if its body mass is 4400 grams or more. The variable [Heavy]{.var} records this classification, with possible values *Yes* (heavy) or *No* (not heavy).
 
@@ -1940,7 +1940,7 @@ In practice, we use Rguroo's [One-Population Proportion]{.fun} inference functio
 
 
 :::{#exm-youtube-rejection}
-## Daily YouTube Use Among Teens - Exact Binomial (Critical Region)
+## Daily YouTube Use Among Teens: Exact Binomial (Critical Region)
 
 Recall @exm-youtube-ppss and @exm-youtube-pvalue. We test
 $$
@@ -2093,7 +2093,7 @@ knitr::include_graphics('Rguroo_html_output/Proportion Inference/Physical_inacti
 -->
 
 :::{#exm-esp-rejection}
-## ESP Card-Guessing Experiment  - Exact Binomial (Critical Region)
+## ESP Card-Guessing Experiment: Exact Binomial (Critical Region)
 
 Recall @exm-esp-pvalue. We test
 $$
@@ -2174,7 +2174,7 @@ knitr::include_graphics('Rguroo_html_output/Proportion Inference/ESP_CardGuessin
 ::::
 
 :::{#exm-social-rejection}
-## Social Media as a Primary News Source  - Exact Binomial (Critical Region)
+## Social Media as a Primary News Source: Exact Binomial (Critical Region)
 
 Recall @exm-social-media-news-ppss and @exm-social-pvalue. We test
 $$
@@ -2328,7 +2328,7 @@ knitr::include_graphics('Rguroo_html_output/Proportion Inference/GSS2024PropCR_d
 We close with the heavy Chinstrap penguins example, which uses raw data on body mass.
 
 :::{#exm-penguins-heavy-rejection}
-## Heavy Chinstrap Penguins:  - Exact Binomial (Critical Region)
+## Heavy Chinstrap Penguins: Exact Binomial (Critical Region)
 
 Using the [palmer_penguins_Chinstrap]{.data} dataset (see @exm-penguins-heavy-pvalue-binomial for the full setup and the code book), test whether more than 10% of Chinstrap penguins are heavy ($H_a: p > 0.10$), using the **critical region approach** at significance level $\alpha = 0.05.$
 
@@ -4681,7 +4681,7 @@ knitr::include_graphics("Rguroo_outputs/Proportion_Inference/right-tail-test.png
 ```
 
 :::{#exm-schema-test-pvalue}
-## Schema-Based Instruction: Hypothesis Test - p-Value Example
+## Schema-Based Instruction: Hypothesis Test (p-Value Approach)
 
 For the schema-based instruction study, we want to test whether the new approach has a higher mastery rate than the traditional approach. Recall:
 
@@ -4795,7 +4795,7 @@ Since the $p$-value is $0.021 < 0.05,$ we reject $H_0$ at the significance level
 
 
 :::{#exm-schema-test-cr}
-## Schema-Based Instruction: Hypothesis Test - Critical Region Example
+## Schema-Based Instruction: Hypothesis Test (Critical Region Approach)
 
 For the schema-based instruction study, we want to test whether the new approach ihas a higher mastery rate than the traditional approach. Recall:
 
@@ -4941,7 +4941,7 @@ Decision Rule:
   - Fail to reject $H_0$ if $\hat{p}_1 - \hat{p}_2 \geq c$ (observed difference does not strongly support $H_a$).
 
 :::{#exm-smoking-test-pvalue}
-## Smoking Cessation: Hypothesis Test - p-Value Example
+## Smoking Cessation: Hypothesis Test (p-Value Approach)
 
 For the smoking cessation study, we want to test whether the self-guided approach has a higher quit-smoking rate than the nicotine patch approach.  Recall:
 
@@ -5012,7 +5012,7 @@ Although the observed difference of $-0.10$ is in the direction of $H_a$  (the s
 ::::
 
 :::{#exm-smoking-test-cr}
-## Smoking Cessation: Hypothesis Test - Critical Region Example
+## Smoking Cessation: Hypothesis Test (Critical Region Approach)
 
 For the smoking cessation study, we want to test whether the self-guided approach has a higher quit-smoking rate than the nicotine patch approach. Recall:
 
@@ -5120,7 +5120,7 @@ Decision Rule:
   - Fail to reject $H_0$ if $c_1 \leq \hat{p}_1 - \hat{p}_2 \leq c_2$ (observed difference does not strongly support $H_a$).
 
 :::{#exm-text-test-pvalue}
-## Text Message Reminders: Hypothesis Test - p-Value Example
+## Text Message Reminders: Hypothesis Test (p-Value Approach)
 
 For the text message reminder study, we want to test whether adherence rates differ. Recall:
 
@@ -5190,7 +5190,7 @@ Since the p-value is $0.016 < 0.05,$ we reject $H_0$ at the significance level $
 ::::
 
 :::{#exm-text-test-cr}
-## Text Message Reminders: Hypothesis Test - Critical Region Example
+## Text Message Reminders: Hypothesis Test (Critical Region Approach)
 
 For the text message reminder study, we want to test whether adherence rates differ. Recall:
 
@@ -5698,7 +5698,7 @@ From the Rguroo output, the 95% confidence interval for $p_1 - p_2$ is $(-0.2771
 ::::
 
 :::{#exm-gss-ci}
-## GSS 2024: Gender and Marijuana Legalization - Confidence Interval Using Raw Data
+## GSS 2024: Confidence Interval Using Raw Data
 
 Recall @exm-gss-test. The GSS 2024 sample included $n_1=204$ females, of whom 142 support marijuana legalization ($\hat{p}_1 \approx 0.696$), and $n_2=184$ males, of whom 140 support legalization ($\hat{p}_2 \approx 0.761$).
 

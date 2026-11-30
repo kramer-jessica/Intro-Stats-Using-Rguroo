@@ -1186,6 +1186,7 @@ There are many other types of graphs. Some of the more common ones are the scatt
 Sometimes you have two numerical variables, and you want to see if they are related. A scatterplot helps you visualize the relationship between the two variables. A scatterplot displays ordered pairs on a coordinate system, with one variable plotted on the horizontal (x) axis and the other on the vertical (y) axis.
 
 ::: {#exm-scatter-plot}
+## Drawing a Scatterplot of Abrasion Loss and Hardness
 A study was conducted on tire rubber and recorded the abrasion loss, the hardness of the rubber, and tensile strength. Suppose you are interested in visualizing the relationship of the rubber abrasion loss versus the hardness of the rubber. Create a scatterplot of the variables [loss]{.var} and [hard]{.var}. Describe the relationship, if any exists.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Rubber]{.data}. @tbl-rubber displays the first five rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-rubber) that follows.

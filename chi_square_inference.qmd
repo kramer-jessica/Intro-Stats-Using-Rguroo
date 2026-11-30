@@ -246,7 +246,7 @@ If the p-value is less than $\alpha$, we reject the null hypothesis; otherwise, 
 :::
 
 ::: {#exm-modality-gof-test-pvalue}
-## GOF Test for Modality - Using P-value Approach
+## GOF Test for Modality: p-Value Approach
 
 We will revisit @exm-modality-exp-counts. A college states that 40% of its students prefer in-person courses, 35% prefer online courses, and 25% prefer hybrid courses. A random sample of 120 students was asked to identify their preferred course modality. The results are shown below.
 
@@ -344,7 +344,7 @@ There is sufficient evidence to support the claim that the population does not f
 :::
 
 ::: {#exm-car-preference} 
-## GOF Test for Car Preference - Using P-value Approach
+## GOF Test for Car Preference: p-Value Approach
 
 A project conducted by the Australian Federal Office of Road Safety randomly surveyed 300 people and asked them many questions about their cars. One question was the reason that a person chooses a given car, and that data is in @tbl-Car_table ("Car preferences," 2013). Do the data show that the frequencies observed substantiate the claim that the reasons for choosing a car are equally likely? Test at the $\alpha=0.05$ level of significance. 
 
@@ -495,7 +495,7 @@ There is sufficient evidence to support the claim that the reasons for choosing 
 :::
 
 ::: {#exm-payment-gof-test-pvalue}
-## GOF Test for Method of Payment - Using P-value Approach
+## GOF Test for Method of Payment: p-Value Approach
 
 A retail company reports that customers typically use the following methods of payment: 50% use a credit or debit card, 30% use a mobile payment method, 20% use cash.
 
@@ -608,7 +608,7 @@ knitr::include_graphics("Rguroo_outputs/Chi-Square/chi-square-dist.png")
 @fig-chi-square-dist shows the critical value, $\chi^2_\alpha$, that separates the chi-square distribution into the noncritical region and the critical region. The critical region, shown in the right tail (shaded), has an area equal to $\alpha$. If the chi-square test statistic is greater than the critical value, we reject the null hypothesis.
 
 ::: {#exm-modality-gof-test-critical-region}
-## GOF Test for Modality - Using Critical Region Approach
+## GOF Test for Modality: Critical Region Approach
 
 We will revisit @exm-modality-gof-test-pvalue and show how to conduct the same hypothesis test using the critical region approach. A college states that 40% of its students prefer in-person courses, 35% prefer online courses, and 25% prefer hybrid courses. A random sample of 120 students was asked to identify their preferred course modality. The results are shown below.
 
@@ -665,7 +665,7 @@ Notice that the test results, no matter the approach, will yield the same decisi
 :::
 
 ::: {#exm-car-preference-critical-region} 
-## GOF Test for Car Preference - Using Critical Region Approach
+## GOF Test for Car Preference: Critical Region Approach
 
 We will revisit @exm-car-preference and show how to conduct the same hypothesis test using the critical region approach. A project conducted by the Australian Federal Office of Road Safety randomly surveyed 300 people and asked them many questions about their cars. One question was the reason that a person chooses a given car, and that data is in @tbl-Car_table ("Car preferences," 2013). Do the data show that the frequencies observed substantiate the claim that the reasons for choosing a car are equally likely? Test at the $\alpha=0.05$ level of significance.
 
@@ -716,7 +716,7 @@ Again, notice that this is the same decision and conclusion as with the p-value 
 :::
 
 ::: {#exm-transportation-gof-test-critical-region}
-## GOF Test for Transportation Methods - Using Critical Region Approach
+## GOF Test for Transportation Methods: Critical Region Approach
 
 A college reports that students typically use the following methods to travel to campus: 50% drive, 20% carpool, 15% use public transportation, and 15% walk or bike.
 
@@ -945,6 +945,7 @@ $H_a:$ Class year and preferred study location are associated.
 :::
 
 :::{#exm-exercise-sleep-independence}
+## Exercise and Sleep Quality: Stating Hypotheses
 
 A researcher wants to determine whether exercise frequency is associated with sleep quality. A random sample of 180 adults was asked to classify exercise frequency as Rarely, Sometimes, or Often and sleep quality as Poor, Fair, or Good.
 
@@ -991,6 +992,7 @@ In both chi-squared tests, expected counts describe what we would expect to obse
 :::
 
 :::{#exm-exercise-sleep-independence-exp-counts}
+## Exercise and Sleep Quality: Expected Counts
 
 Let's revisit @exm-exercise-sleep-independence. A researcher wants to determine whether exercise frequency is associated with sleep quality. A random sample of adults is asked to classify exercise frequency as Rarely, Sometimes, or Often and sleep quality as Poor, Fair, or Good.
 
@@ -1052,7 +1054,7 @@ The p-value approach for a test of independence follows the same process used fo
 The p-value is then compared to the significance level, $\alpha$. If the p-value is less than $\alpha$, we reject the null hypothesis. Otherwise, we fail to reject the null hypothesis.
 
 ::: {#exm-year-study-location-independence-p-value}
-## Study Location Preference by Class Year - P-value Approach
+## Study Location Preference by Class Year: p-Value Approach
 
 Let's revisit @exm-year-study-location-independence. A college wants to determine whether a student's class year is associated with the student's preferred study location. A random sample of 200 students is surveyed and each student is classified by class year (Freshman, Sophomore, Junior, or Senior) and preferred study location (Home, Library, or Coffee Shop).
 
@@ -1159,7 +1161,7 @@ There is sufficient evidence to support the claim that class year and preferred 
 :::
 
 :::{#exm-sleep-study-test-independence-p-value}
-## Stress and Depression - P-value Approach
+## Stress and Depression: p-Value Approach
 
 A sleep study collected information from college students about their sleep habits, academic experiences, and overall well-being. Variables include sleep and wake times, average amount of sleep, class schedules, GPA, classes missed, and measures related to cognition, stress, anxiety, depression, and happiness. Do the data indicate that stress and depression status are associated at the $\alpha=0.01$ level of significance? If the level of significance was different, would that affect the outcome of the test? Explain. 
 
@@ -1309,7 +1311,7 @@ There is sufficient evidence to support the claim that stress and depression lev
 :::
 
 ::: {#exm-study-time-major-p-value}
-## Test of Independence for Study Time and Academic Major - P-value Approach
+## Test of Independence for Study Time and Academic Major: p-Value Approach
  
 A college administrator is interested in determining whether the amount of time students spend studying each week is associated with their academic major. A random sample of 240 students is selected and each student is classified according to their academic major and weekly study time.
 
@@ -1413,7 +1415,7 @@ The critical region approach for a test of independence is also very similar to 
 If the test statistic falls within the critical region, we reject the null hypothesis. Otherwise, we fail to reject the null hypothesis.
 
 ::: {#exm-year-study-location-independence-critical-region}
-## Modality Preference - Critical Region Approach
+## Modality Preference: Critical Region Approach
 
 Let's revisit @exm-year-study-location-independence-p-value but use the critical region approach. A college wants to determine whether a student's class year is associated with the student's preferred study location. A random sample of 200 students is surveyed and each student is classified by class year (Freshman, Sophomore, Junior, or Senior) and preferred study location (Home, Library, or Coffee Shop).
 
@@ -1473,7 +1475,7 @@ Again, notice that the test results, no matter the approach, will yield the same
 :::
 
 :::{#exm-sleep-study-test-independence-critical-region}
-## Stress and Depression - Critical Region Approach
+## Stress and Depression: Critical Region Approach
 
 Let's revisit @exm-sleep-study-test-independence-p-value but use the critical region approach. A sleep study collected information from college students about their sleep habits, academic experiences, and overall well-being. Variables include sleep and wake times, average amount of sleep, class schedules, GPA, classes missed, and measures related to cognition, stress, anxiety, depression, and happiness. Do the data indicate that stress and depression level are associated at the $\alpha=0.01$ level of significance? 
 
@@ -1524,7 +1526,7 @@ There is sufficient evidence to support the claim that stress and depression sta
 :::
 
 ::: {#exm-exercise-program-gender-critical-region}
-## Test of Independence for Exercise Program and Class Standing - Critical Region Approach
+## Test of Independence for Exercise Program and Class Standing: Critical Region Approach
 
 A fitness center at a college would like to determine whether participation in an exercise program is associated with a student's class standing. A random sample of 250 students is selected and each student is classified according to class standing and whether they regularly participate in the college's exercise program.
  
@@ -1864,7 +1866,7 @@ To prepare for the following examples, review the following:
 - [Create a Two-Way Table in Rguroo](#create-tables)
 
 ::: {#exm-customer-satisfaction-p-value}
-## Customer Satisfaction - P-value Approach
+## Customer Satisfaction: p-Value Approach
 
 A company operates three retail store locations and wants to compare customer satisfaction among the stores. A random sample of customers is selected from each location and asked to rate their overall experience as satisfied, neutral, or dissatisfied. The results are summarized in the table below.
 
@@ -1965,7 +1967,7 @@ There is sufficient evidence to support the claim that at least one distribution
 :::
 
 :::{#exm-sleep-study-homogeneity-p-value}
-## Alcohol Use by Gender - P-value Approach
+## Alcohol Use by Gender: p-Value Approach
 
 Let's revisit @exm-sleep-study-test-independence-p-value. A sleep study collected information from college students about their sleep habits, academic experiences, and overall well-being. Variables include sleep and wake times, average amount of sleep, class schedules, GPA, classes missed, and measures related to cognition, stress, anxiety, alcohol use, depression, and happiness. Do the data indicate that alcohol use is the same for males and females at the $\alpha=0.05$ level of significance? 
 
@@ -2057,7 +2059,7 @@ The critical region approach for a chi-square test for homogeneity is identical 
 Just as with the p-value approach, rejecting the null hypothesis provides evidence that the distribution of the categorical variable differs among the populations or groups being compared and failing to reject the null hypothesis indicates that there is insufficient evidence to conclude that the distributions differ.
 
 :::{#exm-customer-satisfaction-critical-region}
-## Customer Satisfaction - Critical Region Approach
+## Customer Satisfaction: Critical Region Approach
 
 Let's revisit @exm-customer-satisfaction-p-value, but use the critical region approach. A company operates three retail store locations and wants to compare customer satisfaction among the stores. A random sample of customers is selected from each location and asked to rate their overall experience as satisfied, neutral, or dissatisfied. The results are summarized in the table below.
 
@@ -2121,6 +2123,7 @@ There is sufficient evidence to support the claim that at least one distribution
 :::
 
 :::{#exm-survival-gender-critical-region}
+## Melanoma Survival by Gender: Critical Region Approach
 
 Researchers studying patients diagnosed with malignant melanoma in Denmark want to determine whether the distribution of survival outcomes is the same for male and female patients. The patients are classified according to their survival status: died from melanoma, alive at follow-up, or died from other causes. Is the distribution of survival status the same for male and female melanoma patients at the $\alpha=0.01$ level of significance?
 
@@ -2363,7 +2366,7 @@ Throughout this chapter, we have examined three different chi-square tests: the 
 :::
 
 :::{#exm-determine-type-of-chi-squared-test}
-## Determine the Appropriate Chi-squared Test
+## Determine the Appropriate Chi-Squared Test
 
 For each scenario below, determine whether a chi-square goodness-of-fit test, test of independence, or test of homogeneity should be used. Explain your choice.
 

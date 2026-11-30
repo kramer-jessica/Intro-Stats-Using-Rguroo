@@ -1272,7 +1272,7 @@ knitr::include_graphics(c("images/boxplot_comparison.png","images/boxplot_histog
 If a boxplot is symmetric with long whiskers relative to the size of the box, the distribution may have a bell shape with data concentrated near the center and thin tails. However, a symmetric boxplot alone is not sufficient to confirm a bell-shaped distribution.
 
 ::: {#exm-fivenumbersummary-boxplots}
-## Five-number Summary and Boxplot
+## Five-Number Summary and Boxplot
 
 Find the five-number summary, the interquartile range ($IQR$), and draw a box-and-whiskers plot for the weight of cats @tbl-Cats.
 
@@ -1339,7 +1339,7 @@ There are no outliers since there are no dots outside of the fences.
 ::::
 
 ::: {#exm-boxplots-factor}
-## Separating based on a factor
+## Separating Based on a Factor
 
 Find the five-number summary of the weights of cats separated by the sex of the cat. Then create a box plot of the weights of cats for each sex of the cat.
 
@@ -1397,7 +1397,7 @@ Notice that the weights of female cats has a median less than male cats, and in 
 ::::
 
 ::: {#exm-putting-it-together}
-## Putting it all together
+## Putting It All Together
 
 The time (in 1/50 seconds) between successive pulses along a nerve fiber ("Time between nerve," 2013) are given in @tbl-Nerve.
 

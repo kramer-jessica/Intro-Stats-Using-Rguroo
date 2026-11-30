@@ -3150,7 +3150,7 @@ To analyze paired data in Rguroo, we can either provide the raw data and let Rgu
 : Example of paired data {#tbl-paired-wide}
 
 :::{#exm-blood-pressure-paired-pvalue}
-## Blood Pressure and Exercise: Paired t-Test (P-Value Approach)
+## Blood Pressure and Exercise: Paired t-Test (p-Value Approach)
 A researcher wants to determine whether a 6-week exercise program lowers systolic blood pressure. Ten participants are selected, and each person's blood pressure is measured before the program and again after completing the program. The dataset [BP_Paired_wide]{.data} contains these data in wide format, with the variables [Before]{.var} and [After]{.var} recording the blood pressure measurements before and after the exercise program, respectively. The first three rows of the dataset are shown in @tbl-paired-wide. The dataset is available in the book's Rguroo dataset repository.
 
 Define the difference for each participant as
@@ -3268,7 +3268,7 @@ e\. Since the p-value of 0.0639 is greater than the significance level of 0.05, 
 ::::
 
 :::{#exm-blood-pressure-paired-critical}
-## Blood Pressure and Exercise: Paired t-Test (Critical-Region Approach)
+## Blood Pressure and Exercise: Paired t-Test (Critical Region Approach)
 A researcher wants to determine whether a 6-week exercise program lowers systolic blood pressure. Ten participants are selected, and each person's blood pressure is measured before the program and again after completing the program. The dataset [BP_Paired_wide]{.data} contains these data in wide format, with the variables [Before]{.var} and [After]{.var} recording the blood pressure measurements before and after the exercise program, respectively. The first three rows of the dataset are shown in @tbl-paired-wide. The dataset is available in the book's Rguroo dataset repository.
 
 Define the difference for each participant as
@@ -4032,7 +4032,7 @@ In Rguroo, the choice between the two methods is made with a single checkbox. Th
 
 :::{#exm-two-mean-unknown-sigma}
 
-## Comparing Two Independent Means - Marijuana Legalization and Age
+## Marijuana Legalization and Age: Comparing Two Independent Means
 
 Recall the GSS2024 dataset, a subset of the 2024 General Social Survey (GSS) conducted by NORC at the University of Chicago. After removing observations with missing values, the dataset contains information on $n = 399$ individuals.
 
@@ -4136,7 +4136,7 @@ f\. We reject the null hypothesis and conclude that there is sufficient evidence
 
 :::{#exm-two-mean-unknown-sigma-ci}
 
-## Comparing Two Independent Means Using Summary Statistics — Marijuana Legalization and Age
+## Marijuana Legalization and Age: Comparing Two Independent Means Using Summary Statistics
 
 In @exm-two-mean-unknown-sigma we carried out a hypothesis test from the raw GSS2024 data. We now construct a confidence interval for the same comparison, and in doing so we illustrate a second way to enter data into Rguroo: directly from **summary statistics**. When the raw data are not available — for example, when only the group means, standard deviations, and sample sizes are reported in a published study — we can still carry out the analysis by entering these summaries.
 

@@ -686,7 +686,7 @@ knitr::include_graphics("images/fig_venn_intersection.png")
 Notice the connection to the previous subsection: if $A$ and $B$ are **mutually exclusive**, the overlapping region is empty, and $P(A \cap B) = 0$.
 
 ::: {#exm-intersection-card}
-## Finding an Intersection — Card Draw
+## Finding an Intersection: Card Draw
 
 A single card is drawn at random from a standard 52-card deck shown in @fig-deck-of-cards. Let $A$ = the card is a heart, and $B$ = the card is a face card (Jack, Queen, or King).
 
@@ -717,7 +717,7 @@ There is about a 5.8% chance of drawing a card that is both a heart and a face c
 :::
 
 ::: {#exm-intersection-enrollment}
-## Finding an Intersection — Enrollment Overlap
+## Finding an Intersection: Enrollment Overlap
 
 In a group of 40 students, 18 are enrolled in math, 22 are enrolled in English, and 8 are enrolled in **both**. One student is selected at random.
 

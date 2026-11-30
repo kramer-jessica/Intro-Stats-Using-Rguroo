@@ -209,7 +209,7 @@ Type of variable: This is numerical data since the doctor is recording survival 
 Numerical variables can be further classified into two types: discrete and continuous. **Discrete variables** are numerical variables that take on countable, separate values; they are typically things that you count. For example, the number of students in a classroom; it can be 25 or 26, but not 25.3. **Continuous variables**, on the other hand, can take on any value within a range, including decimals and fractions; they are typically things you measure. For example, the height of a person could be any value, such as 165.4 cm or 172.85 cm.
 
 ::: {#exm-key-temrs-discrete-continuous}
-## Determining if a Variable is Discrete or Continuous
+## Determining If a Variable Is Discrete or Continuous
 
 Classify the numerical variable as discrete or continuous.
 
@@ -329,7 +329,7 @@ The simplest type of sampling is a **simple random sample (SRS)**. A simple rand
 However, chance alone doesn't guarantee perfect representation; just by random variation, the sample might not represent the population perfectly. This type of sample can also be hard to collect in practice. To ensure every individual has an equal chance of selection, you need a **sampling frame**, a complete list of everyone or everything in the population. A sampling frame can be difficult to obtain. For example, there's no complete list of all adults in the United States, or may not even be a complete list of people in a particular city. On the other hand, if a university wants to do a survey of its students, it can use the official enrollment list as a sampling frame that is available to the university.
 
 ::: {#exm-srs}
-# Taking a Simple Random Sample
+## Taking a Simple Random Sample
 
 You would like to sample 5 students out of a class of 30 (treating the students in the class as the population). Describe how you could take a simple random sample with and without technology.
 :::
@@ -453,7 +453,7 @@ Notice that the sample (using a seed of 106) is different, resulting in 2 males 
 A **stratified sample** is collected by first dividing the population into groups, called **strata**, based on a shared characteristic such as gender, age, or grade level. Then, a random sample is taken from each group. This method ensures that all important groups in the population are represented in the sample. Stratified sampling is especially useful when groups differ in meaningful ways and when accurate representation of those groups is important. As a result, stratified samples often produce more accurate and reliable results than simple random samples. For example, if a school has freshmen, sophomores, juniors, and seniors, you could randomly sample students from each grade (a stratified sample) instead of sampling from the entire school (a simple random sample). This approach ensures that all grade levels are represented in the sample.
 
 ::: {#exm-stratified-simple}
-# Taking a Stratified Sample
+## Taking a Stratified Sample
 
 Use the [class_survey1]{.data} dataset to take a stratified sample of size 5 of [vehicle]{.var} using [gender]{.var} as the strata. Use a seed of 35 and take the sample without replacement.
 
@@ -506,7 +506,7 @@ A **cluster sample** is a sampling method in which the population is divided int
 However, if the selected clusters are not representative of the population, the results may be biased. For example, suppose a district wants to study student performance and selects a few schools as clusters. If each selected school has a mix of high- and low-performing students similar to the entire district, the sample can work well. However, if the selected schools are all high-performing schools, the results will likely overestimate student performance for the district.
 
 ::: {#exm-cluster}
-# Taking a Cluster Sample
+## Taking a Cluster Sample
 
 Los Angeles county wants to estimate the average price of 87 octane gasoline. Surveying every gas station is too expensive, so the county decides to use a cluster sample.
 
@@ -556,7 +556,7 @@ A **systematic sample** is a sampling method where individuals are selected by c
 To conduct a systematic sample, we first find $k$ by computing $N/n$, where $N$ is the population size (or approximate population size) and $n$ is the desired sample size. If you get a decimal when dividing, round down to the nearest whole number. Then, we pick a random starting place between 1 and $k$.
 
 ::: {#exm-systematic-simple}
-# Taking a Systematic Sample
+## Taking a Systematic Sample
 
 The school library wants to survey its visitors to estimate how many hours per week they spend reading. On a particular day, approximately 300 people enter the library, and the librarian wants a sample of 30 visitors. Describe how a systematic sample could be taken.
 :::
@@ -568,7 +568,7 @@ To create a systematic sample, the librarian would first calculate the sampling 
 :::
 
 ::: {#exm-systematic-technology}
-# Taking a Systematic Sample
+## Taking a Systematic Sample
 
 Use the [class_survey1]{.data} dataset to take a systematic sample of size 5 and record [gender]{.var}. Use a seed of 103.
 

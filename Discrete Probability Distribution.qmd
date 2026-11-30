@@ -488,7 +488,7 @@ This means, on average (in the long run), males are expected to have about 0.88 
 Imagine flipping a fair coin 10 times and getting heads every single time. While it is possible, it is extremely unlikely and would make most people question whether the coin is truly fair. In statistics, this type of outcome is called an **unusual event**, meaning it has a very low probability of occurring under normal conditions. Typically, events with a probability of 5% (or 0.05) or less are considered unusual, and those with a probability of 1% (or 0.01) or less are considered very unusual. Recognizing unusual events helps statisticians determine whether a result is simply due to chance or if there may be an underlying factor influencing the outcome.
 
 ::: {#exm-unusual1}
-## Determining if an Event is Unusual
+## Determining If an Event Is Unusual
 
 Use the 2010 U.S. Census for household size to answer the following questions. The data is in @tbl-Household (\\"Households by age,\\" 2013).
 
@@ -606,7 +606,7 @@ Question twenty people in class, and look for the probability of more than half 
 Shoot five arrows at a target, and find the probability of hitting it five times?
 
 ::: {#exm-binomial-conditions}
-## Verify if Experiment is Binomial
+## Verifying If an Experiment Is Binomial
 
 Determine if the following represent a binomial experiment.  If it is not binomial, explain why.
 

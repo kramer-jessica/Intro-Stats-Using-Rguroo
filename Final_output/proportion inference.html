@@ -1172,7 +1172,7 @@ p-value for the Large Sample Test
 \]</span> Recall that a small p-value means that <span class="math inline">\(\hat{p}_{\text{obs}}\)</span> and values at least as supportive of <span class="math inline">\(H_a\)</span> would be unlikely to occur if <span class="math inline">\(H_0\)</span> were true. Thus, a small p-value provides evidence against <span class="math inline">\(H_0\)</span> and in favor of <span class="math inline">\(H_a.\)</span></p>
 <p>The p-value approach also indicates the strength of the evidence: a very small p-value indicates strong evidence against <span class="math inline">\(H_0,\)</span> while a p-value just below <span class="math inline">\(\alpha\)</span> indicates weaker evidence.</p>
 <div id="exm-inactivity-large-sample" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.7 (Physical Inactivity Among Adults - p-value Approach)</strong></span> Recall <a href="#exm-physical-inactivity-ppss" class="quarto-xref">Example&nbsp;<span>9.2</span></a>. A national health agency hopes that fewer than 35% of adults in its country are physically inactive. A random sample of <span class="math inline">\(n = 50\)</span> adults was selected and <span class="math inline">\(x_{\text{obs}} = 10\)</span> were found to be physically inactive. The hypotheses are: <span class="math display">\[
+<p><span class="theorem-title"><strong>Example 9.7 (Physical Inactivity Among Adults: p-Value Approach)</strong></span> Recall <a href="#exm-physical-inactivity-ppss" class="quarto-xref">Example&nbsp;<span>9.2</span></a>. A national health agency hopes that fewer than 35% of adults in its country are physically inactive. A random sample of <span class="math inline">\(n = 50\)</span> adults was selected and <span class="math inline">\(x_{\text{obs}} = 10\)</span> were found to be physically inactive. The hypotheses are: <span class="math display">\[
 \begin{cases}
 H_0: p \geq 0.35 \\
 H_a: p &lt; 0.35
@@ -1331,7 +1331,7 @@ Figure&nbsp;9.5: A Portion of Rguroo Output: p-value Graph for the Physical Inac
 </div>
 </div>
 <div id="exm-social-media-pvalue-large-sample" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.8 (Social Media as a Primary News Source - p-value Approach)</strong></span> Recall <a href="#exm-social-media-news-ppss" class="quarto-xref">Example&nbsp;<span>9.3</span></a>, where a Pew Research Center report stated that 36% of U.S. adults ages 18–29 say they regularly get news from social media. A university administration was unsure whether the same percentage applied to students at their university. Thus, they set out to test the hypotheses <span class="math display">\[
+<p><span class="theorem-title"><strong>Example 9.8 (Social Media as a Primary News Source: p-Value Approach)</strong></span> Recall <a href="#exm-social-media-news-ppss" class="quarto-xref">Example&nbsp;<span>9.3</span></a>, where a Pew Research Center report stated that 36% of U.S. adults ages 18–29 say they regularly get news from social media. A university administration was unsure whether the same percentage applied to students at their university. Thus, they set out to test the hypotheses <span class="math display">\[
 \begin{cases}
 H_0: p = 0.36 \\
 H_a: p \neq 0.36.
@@ -1911,7 +1911,7 @@ Critical Region for the Large Sample Test
 </div>
 <p>In practice, we will use Rguroo’s <span class="fun">One-Population Proportion</span> inference function to find the critical region, as shown in the following examples.</p>
 <div id="exm-inactivity-large-sample-cr" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.10 (Physical Inactivity Among Adults - Critical Region Approach)</strong></span> Recall <a href="#exm-physical-inactivity-ppss" class="quarto-xref">Example&nbsp;<span>9.2</span></a>. A national health agency hopes that fewer than 35% of adults in its country are physically inactive. A random sample of <span class="math inline">\(n = 50\)</span> adults was selected and <span class="math inline">\(x_{\text{obs}} = 10\)</span> were found to be physically inactive. The hypotheses are: <span class="math display">\[
+<p><span class="theorem-title"><strong>Example 9.10 (Physical Inactivity Among Adults: Critical Region Approach)</strong></span> Recall <a href="#exm-physical-inactivity-ppss" class="quarto-xref">Example&nbsp;<span>9.2</span></a>. A national health agency hopes that fewer than 35% of adults in its country are physically inactive. A random sample of <span class="math inline">\(n = 50\)</span> adults was selected and <span class="math inline">\(x_{\text{obs}} = 10\)</span> were found to be physically inactive. The hypotheses are: <span class="math display">\[
 \begin{cases}
 H_0: p \geq 0.35 \\
 H_a: p &lt; 0.35
@@ -2005,7 +2005,7 @@ Figure&nbsp;9.14: Left-tailed critical regions for a large-sample proportion tes
 </div>
 </div>
 <div id="exm-gss-large-sample-cr" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.11 (Marijuana Legalization - Critical Region Approach)</strong></span> Recall <a href="#exm-gss-marijuana-pvalue" class="quarto-xref">Example&nbsp;<span>9.9</span></a>. A researcher claims that more than 70% of American adults support the legalization of marijuana. Using the <span class="data">GSS2024</span> dataset, which contains responses from <span class="math inline">\(n = 388\)</span> respondents, test the researcher’s claim.</p>
+<p><span class="theorem-title"><strong>Example 9.11 (Marijuana Legalization: Critical Region Approach)</strong></span> Recall <a href="#exm-gss-marijuana-pvalue" class="quarto-xref">Example&nbsp;<span>9.9</span></a>. A researcher claims that more than 70% of American adults support the legalization of marijuana. Using the <span class="data">GSS2024</span> dataset, which contains responses from <span class="math inline">\(n = 388\)</span> respondents, test the researcher’s claim.</p>
 <p>State the null and alternative hypotheses and use Rguroo’s <span class="fun">Proportion Inference</span> function to obtain the critical region. Finally, state your conclusion in the context of the problem using significance level <span class="math inline">\(\alpha = 0.05.\)</span></p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
@@ -2434,7 +2434,7 @@ Click to expand the box below to see the Rguroo output.
 
 -->
 <div id="exm-esp-pvalue" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.13 (ESP Card-Guessing Experiment - Exact Binomial (P-value))</strong></span> In a classic test of extrasensory perception (ESP), a participant tries to identify which of five symbols (a star, a circle, a square, a cross, or wavy lines) appears on a hidden card, without seeing it. If the participant has no real ability to sense the symbol and is simply guessing, the probability of a correct guess on any single trial is <span class="math inline">\(p = 0.20\)</span>.</p>
+<p><span class="theorem-title"><strong>Example 9.13 (ESP Card-Guessing Experiment: Exact Binomial (p-Value))</strong></span> In a classic test of extrasensory perception (ESP), a participant tries to identify which of five symbols (a star, a circle, a square, a cross, or wavy lines) appears on a hidden card, without seeing it. If the participant has no real ability to sense the symbol and is simply guessing, the probability of a correct guess on any single trial is <span class="math inline">\(p = 0.20\)</span>.</p>
 <p>A researcher wants to test whether a particular participant performs worse than random guessing, a phenomenon some parapsychology researchers have called “psi-missing” and attributed to an unconscious avoidance of the correct answer. The participant completes <span class="math inline">\(n = 20\)</span> trials, and <span class="math inline">\(x_{\text{obs}} = 1\)</span> of the guesses is correct. Test, at the <span class="math inline">\(\alpha = 0.05\)</span> level, whether these results provide evidence that the participant’s true probability of a correct guess is below <span class="math inline">\(0.20\)</span>.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
@@ -2514,7 +2514,7 @@ Figure&nbsp;9.21: P-value graph for the exact binomial test of the ESP card-gues
 </div>
 </div>
 <div id="exm-social-pvalue" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.14 (Social Media as a Primary News - Source Exact Binomial (P-value))</strong></span> Recall <a href="#exm-social-media-news-ppss" class="quarto-xref">Example&nbsp;<span>9.3</span></a>. A university administration wants to determine whether the proportion of students who get most of their news from social media differs from 36%, that is, <span class="math inline">\(H_a: p \neq 0.36.\)</span> A random sample of <span class="math inline">\(n = 15\)</span> students is selected, and <span class="math inline">\(x_{\text{obs}} = 9\)</span> report using social media as their primary news source. The hypotheses are <span class="math display">\[
+<p><span class="theorem-title"><strong>Example 9.14 (Social Media as a Primary News Source: Exact Binomial (p-Value))</strong></span> Recall <a href="#exm-social-media-news-ppss" class="quarto-xref">Example&nbsp;<span>9.3</span></a>. A university administration wants to determine whether the proportion of students who get most of their news from social media differs from 36%, that is, <span class="math inline">\(H_a: p \neq 0.36.\)</span> A random sample of <span class="math inline">\(n = 15\)</span> students is selected, and <span class="math inline">\(x_{\text{obs}} = 9\)</span> report using social media as their primary news source. The hypotheses are <span class="math display">\[
 \begin{cases}
 H_0: p = 0.36 \\
 H_a: p \neq 0.36
@@ -2676,7 +2676,7 @@ Since the p-value $0.136 > \alpha = 0.10,$ we fail to reject $H_0.$ The data do 
 
 -->
 <div id="exm-penguins-heavy-pvalue-binomial" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.15 (Heavy Chinstrap Penguins - Exact Binomial (P-value))</strong></span> The Palmer Station Antarctica LTER penguins data include body-mass measurements for three penguin species. Here we restrict attention to a sample of <span class="math inline">\(n = 34\)</span> Chinstrap penguins, given in the <span class="data">palmer_penguins_Chinstrap</span> dataset. A Chinstrap penguin is classified as <em>heavy</em> if its body mass is 4400 grams or more. The variable <span class="var">Heavy</span> records this classification, with possible values <em>Yes</em> (heavy) or <em>No</em> (not heavy).</p>
+<p><span class="theorem-title"><strong>Example 9.15 (Heavy Chinstrap Penguins: Exact Binomial (p-Value))</strong></span> The Palmer Station Antarctica LTER penguins data include body-mass measurements for three penguin species. Here we restrict attention to a sample of <span class="math inline">\(n = 34\)</span> Chinstrap penguins, given in the <span class="data">palmer_penguins_Chinstrap</span> dataset. A Chinstrap penguin is classified as <em>heavy</em> if its body mass is 4400 grams or more. The variable <span class="var">Heavy</span> records this classification, with possible values <em>Yes</em> (heavy) or <em>No</em> (not heavy).</p>
 <p>We wish to test the claim that more than 10% of Chinstrap penguins in the island are heavy. That is, test the hypotheses <span class="math display">\[
 \begin{cases}
 H_0: p \leq 0.10 \\
@@ -2954,7 +2954,7 @@ Sometimes the Actual Significance Level Is Less Than <span class="math inline">\
 </div>
 <p>In practice, we use Rguroo’s <span class="fun">One-Population Proportion</span> inference function to find this critical region.</p>
 <div id="exm-youtube-rejection" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.16 (Daily YouTube Use Among Teens - Exact Binomial (Critical Region))</strong></span> Recall <a href="#exm-youtube-ppss" class="quarto-xref">Example&nbsp;<span>9.1</span></a> and <a href="#exm-youtube-pvalue" class="quarto-xref">Example&nbsp;<span>9.12</span></a>. We test <span class="math display">\[
+<p><span class="theorem-title"><strong>Example 9.16 (Daily YouTube Use Among Teens: Exact Binomial (Critical Region))</strong></span> Recall <a href="#exm-youtube-ppss" class="quarto-xref">Example&nbsp;<span>9.1</span></a> and <a href="#exm-youtube-pvalue" class="quarto-xref">Example&nbsp;<span>9.12</span></a>. We test <span class="math display">\[
 \begin{cases}
 H_0: p \leq 0.70 \\
 H_a: p &gt; 0.70
@@ -3131,7 +3131,7 @@ Since $x_{\text{obs}} = 10$ falls in the rejection region, we reject $H_0$ in fa
 
 -->
 <div id="exm-esp-rejection" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.17 (ESP Card-Guessing Experiment - Exact Binomial (Critical Region))</strong></span> Recall <a href="#exm-esp-pvalue" class="quarto-xref">Example&nbsp;<span>9.13</span></a>. We test <span class="math display">\[
+<p><span class="theorem-title"><strong>Example 9.17 (ESP Card-Guessing Experiment: Exact Binomial (Critical Region))</strong></span> Recall <a href="#exm-esp-pvalue" class="quarto-xref">Example&nbsp;<span>9.13</span></a>. We test <span class="math display">\[
 \begin{cases}
 H_0: p \geq 0.20 \\
 H_a: p &lt; 0.20
@@ -3233,7 +3233,7 @@ Figure&nbsp;9.31: Rguroo Output: Binomial null distribution with observed count 
 </div>
 </div>
 <div id="exm-social-rejection" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.18 (Social Media as a Primary News Source - Exact Binomial (Critical Region))</strong></span> Recall <a href="#exm-social-media-news-ppss" class="quarto-xref">Example&nbsp;<span>9.3</span></a> and <a href="#exm-social-pvalue" class="quarto-xref">Example&nbsp;<span>9.14</span></a>. We test <span class="math display">\[
+<p><span class="theorem-title"><strong>Example 9.18 (Social Media as a Primary News Source: Exact Binomial (Critical Region))</strong></span> Recall <a href="#exm-social-media-news-ppss" class="quarto-xref">Example&nbsp;<span>9.3</span></a> and <a href="#exm-social-pvalue" class="quarto-xref">Example&nbsp;<span>9.14</span></a>. We test <span class="math display">\[
 \begin{cases}
 H_0: p = 0.36 \\
 H_a: p \neq 0.36
@@ -3410,7 +3410,7 @@ Since $x_{\text{obs}} = 282$ does not fall in the rejection region, we fail to r
 -->
 <p>We close with the heavy Chinstrap penguins example, which uses raw data on body mass.</p>
 <div id="exm-penguins-heavy-rejection" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.19 (Heavy Chinstrap Penguins: - Exact Binomial (Critical Region))</strong></span> Using the <span class="data">palmer_penguins_Chinstrap</span> dataset (see <a href="#exm-penguins-heavy-pvalue-binomial" class="quarto-xref">Example&nbsp;<span>9.15</span></a> for the full setup and the code book), test whether more than 10% of Chinstrap penguins are heavy (<span class="math inline">\(H_a: p &gt; 0.10\)</span>), using the <strong>critical region approach</strong> at significance level <span class="math inline">\(\alpha = 0.05.\)</span></p>
+<p><span class="theorem-title"><strong>Example 9.19 (Heavy Chinstrap Penguins: Exact Binomial (Critical Region))</strong></span> Using the <span class="data">palmer_penguins_Chinstrap</span> dataset (see <a href="#exm-penguins-heavy-pvalue-binomial" class="quarto-xref">Example&nbsp;<span>9.15</span></a> for the full setup and the code book), test whether more than 10% of Chinstrap penguins are heavy (<span class="math inline">\(H_a: p &gt; 0.10\)</span>), using the <strong>critical region approach</strong> at significance level <span class="math inline">\(\alpha = 0.05.\)</span></p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-58-contents" aria-controls="callout-58" aria-expanded="false" aria-label="Toggle callout">
@@ -5861,7 +5861,7 @@ Figure&nbsp;9.51: Critical region and p-value for a right-tailed test
 </div>
 </div>
 <div id="exm-schema-test-pvalue" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.40 (Schema-Based Instruction: Hypothesis Test - p-Value Example)</strong></span> For the schema-based instruction study, we want to test whether the new approach has a higher mastery rate than the traditional approach. Recall:</p>
+<p><span class="theorem-title"><strong>Example 9.40 (Schema-Based Instruction: Hypothesis Test (p-Value Approach))</strong></span> For the schema-based instruction study, we want to test whether the new approach has a higher mastery rate than the traditional approach. Recall:</p>
 <ul>
 <li><span class="math inline">\(n_1 = 50,\)</span> <span class="math inline">\(X_1 = 34,\)</span> <span class="math inline">\(\hat{p}_1 = 0.68\)</span></li>
 <li><span class="math inline">\(n_2 = 50,\)</span> <span class="math inline">\(X_2 = 24,\)</span> <span class="math inline">\(\hat{p}_2 = 0.48\)</span></li>
@@ -6012,7 +6012,7 @@ Figure&nbsp;9.52: p-value for the schema-based instruction study.
 </div>
 </div>
 <div id="exm-schema-test-cr" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.41 (Schema-Based Instruction: Hypothesis Test - Critical Region Example)</strong></span> For the schema-based instruction study, we want to test whether the new approach ihas a higher mastery rate than the traditional approach. Recall:</p>
+<p><span class="theorem-title"><strong>Example 9.41 (Schema-Based Instruction: Hypothesis Test (Critical Region Approach))</strong></span> For the schema-based instruction study, we want to test whether the new approach ihas a higher mastery rate than the traditional approach. Recall:</p>
 <ul>
 <li><span class="math inline">\(n_1 = 50,\)</span> <span class="math inline">\(X_1 = 34,\)</span> <span class="math inline">\(\hat{p}_1 = 0.68\)</span></li>
 <li><span class="math inline">\(n_2 = 50,\)</span> <span class="math inline">\(X_2 = 24,\)</span> <span class="math inline">\(\hat{p}_2 = 0.48\)</span></li>
@@ -6203,7 +6203,7 @@ Figure&nbsp;9.54: Critical region and p-value for a left-tailed test
 <li>Fail to reject <span class="math inline">\(H_0\)</span> if <span class="math inline">\(\hat{p}_1 - \hat{p}_2 \geq c\)</span> (observed difference does not strongly support <span class="math inline">\(H_a\)</span>).</li>
 </ul>
 <div id="exm-smoking-test-pvalue" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.42 (Smoking Cessation: Hypothesis Test - p-Value Example)</strong></span> For the smoking cessation study, we want to test whether the self-guided approach has a higher quit-smoking rate than the nicotine patch approach. Recall:</p>
+<p><span class="theorem-title"><strong>Example 9.42 (Smoking Cessation: Hypothesis Test (p-Value Approach))</strong></span> For the smoking cessation study, we want to test whether the self-guided approach has a higher quit-smoking rate than the nicotine patch approach. Recall:</p>
 <ul>
 <li><span class="math inline">\(n_1 = 60,\)</span> <span class="math inline">\(X_1 = 24,\)</span> <span class="math inline">\(\hat{p}_1 = 0.40\)</span></li>
 <li><span class="math inline">\(n_2 = 60,\)</span> <span class="math inline">\(X_2 = 30,\)</span> <span class="math inline">\(\hat{p}_2 = 0.50\)</span></li>
@@ -6291,7 +6291,7 @@ Figure&nbsp;9.56: p-value for the Smoking Cessation study.
 </div>
 </div>
 <div id="exm-smoking-test-cr" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.43 (Smoking Cessation: Hypothesis Test - Critical Region Example)</strong></span> For the smoking cessation study, we want to test whether the self-guided approach has a higher quit-smoking rate than the nicotine patch approach. Recall:</p>
+<p><span class="theorem-title"><strong>Example 9.43 (Smoking Cessation: Hypothesis Test (Critical Region Approach))</strong></span> For the smoking cessation study, we want to test whether the self-guided approach has a higher quit-smoking rate than the nicotine patch approach. Recall:</p>
 <ul>
 <li><span class="math inline">\(n_1 = 60,\)</span> <span class="math inline">\(X_1 = 24,\)</span> <span class="math inline">\(\hat{p}_1 = 0.40\)</span></li>
 <li><span class="math inline">\(n_2 = 60,\)</span> <span class="math inline">\(X_2 = 30,\)</span> <span class="math inline">\(\hat{p}_2 = 0.50\)</span></li>
@@ -6422,7 +6422,7 @@ Figure&nbsp;9.59: Critical region and p-value for a two-tailed test
 <li>Fail to reject <span class="math inline">\(H_0\)</span> if <span class="math inline">\(c_1 \leq \hat{p}_1 - \hat{p}_2 \leq c_2\)</span> (observed difference does not strongly support <span class="math inline">\(H_a\)</span>).</li>
 </ul>
 <div id="exm-text-test-pvalue" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.44 (Text Message Reminders: Hypothesis Test - p-Value Example)</strong></span> For the text message reminder study, we want to test whether adherence rates differ. Recall:</p>
+<p><span class="theorem-title"><strong>Example 9.44 (Text Message Reminders: Hypothesis Test (p-Value Approach))</strong></span> For the text message reminder study, we want to test whether adherence rates differ. Recall:</p>
 <ul>
 <li><span class="math inline">\(n_1 = 40,\)</span> <span class="math inline">\(X_1 = 32,\)</span> <span class="math inline">\(\hat{p}_1 = 0.80\)</span></li>
 <li><span class="math inline">\(n_2 = 50,\)</span> <span class="math inline">\(X_2 = 28,\)</span> <span class="math inline">\(\hat{p}_2 = 0.56\)</span></li>
@@ -6509,7 +6509,7 @@ Figure&nbsp;9.61: p-value for the Text Message study.
 </div>
 </div>
 <div id="exm-text-test-cr" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.45 (Text Message Reminders: Hypothesis Test - Critical Region Example)</strong></span> For the text message reminder study, we want to test whether adherence rates differ. Recall:</p>
+<p><span class="theorem-title"><strong>Example 9.45 (Text Message Reminders: Hypothesis Test (Critical Region Approach))</strong></span> For the text message reminder study, we want to test whether adherence rates differ. Recall:</p>
 <ul>
 <li><span class="math inline">\(n_1 = 40,\)</span> <span class="math inline">\(X_1 = 32,\)</span> <span class="math inline">\(\hat{p}_1 = 0.80\)</span></li>
 <li><span class="math inline">\(n_2 = 50,\)</span> <span class="math inline">\(X_2 = 28,\)</span> <span class="math inline">\(\hat{p}_2 = 0.56\)</span></li>
@@ -7115,7 +7115,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Smoking Cessation
 </div>
 </div>
 <div id="exm-gss-ci" class="theorem example">
-<p><span class="theorem-title"><strong>Example 9.50 (GSS 2024: Gender and Marijuana Legalization - Confidence Interval Using Raw Data)</strong></span> Recall <a href="#exm-gss-test" class="quarto-xref">Example&nbsp;<span>9.46</span></a>. The GSS 2024 sample included <span class="math inline">\(n_1=204\)</span> females, of whom 142 support marijuana legalization (<span class="math inline">\(\hat{p}_1 \approx 0.696\)</span>), and <span class="math inline">\(n_2=184\)</span> males, of whom 140 support legalization (<span class="math inline">\(\hat{p}_2 \approx 0.761\)</span>).</p>
+<p><span class="theorem-title"><strong>Example 9.50 (GSS 2024: Confidence Interval Using Raw Data)</strong></span> Recall <a href="#exm-gss-test" class="quarto-xref">Example&nbsp;<span>9.46</span></a>. The GSS 2024 sample included <span class="math inline">\(n_1=204\)</span> females, of whom 142 support marijuana legalization (<span class="math inline">\(\hat{p}_1 \approx 0.696\)</span>), and <span class="math inline">\(n_2=184\)</span> males, of whom 140 support legalization (<span class="math inline">\(\hat{p}_2 \approx 0.761\)</span>).</p>
 <ol type="a">
 <li>Check whether the large sample conditions are satisfied for constructing a confidence interval.</li>
 <li>Use Rguroo’s <span class="fun">Two-Population Proportion</span> inference function with the <span class="data">GSS2024</span> dataset to construct a 95% confidence interval for the true difference in support for marijuana legalization between females and males, and interpret the interval in the context of the problem.</li>
