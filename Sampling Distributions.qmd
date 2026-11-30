@@ -446,7 +446,7 @@ $$\hat{p} \sim N\left(p,\sqrt{\frac{p(1-p)}{n}}\right)$$
 This normal approximation makes it possible to construct confidence intervals and perform hypothesis tests about population proportions, which we will learn about in in the next few chapters. This makes the sampling distribution of the sample proportion a fundamental concept in statistical inference.
 
 ::: {#exm-describe-sampling-distribution-p-hat}
-## Desribe the Sampling Distribution
+## Describe the Sampling Distribution
 
 A large online retailer wants to estimate the proportion of customers who are satisfied with their shopping experience. Company records show that approximately 70% of all customers are satisfied. Instead of surveying every customer, the retailer randomly selects 100 customers and records whether each customer is satisfied or not. Describe the sampling distribution of the sample proportion.
 :::

@@ -311,10 +311,6 @@ The alternative hypothesis represents the planner's claim that the city's mean c
 
 ::::
 
-<!---
-For instance, asking whether *more than* 70% of students use YouTube daily, or whether mean math SAT scores are *higher than* the national mean of 508, gives a Case 1 alternative; asking whether *fewer than* 35% of adults are physically inactive, or whether mean nightly sleep is *less than* 7 hours, gives a Case 2 alternative; asking whether the proportion getting their news from social media *differs from* 36%, or whether mean commute time *differs from* the national figure, gives a two-sided Case 3 alternative.
--->
-
 ### Why the Boundary Value Matters {#sec-foundations-boundary}
 
 As noted earlier, a hypothesis test begins by assuming the null hypothesis is true and asking how the sample statistic would behave under that assumption. For this we need to work with one specific value of the parameter. In the two-sided Case 3 the answer is immediate: the null hypothesis $H_0: p = p_0$ (or $H_0: \mu = \mu_0$) names a single value, so "$H_0$ is true" means the parameter equals that one value, so there is no question about which value to use. In the one-sided Cases 1 and 2, however, the null hypothesis is not a single value but a whole range — for example, $H_0: p \leq 0.70$ allows any proportion at or below 0.70. In principle, we can assume any value in this range as the true population proportion. Fortunately, there is a natural choice that serves as the basis for the hypothesis test. So what is this choice?
@@ -519,14 +515,6 @@ A **Type I error** occurs if we reject $H_0$ and conclude that the mean SAT scor
 
 A **Type II error** occurs if we fail to reject $H_0$ and therefore do not conclude that the mean exceeds 508, when in fact the true mean is greater than 508 ($H_a$ is true). We would be missing a genuine difference.
 :::
-
-<!--
-### "Fail to Reject" Is Not "Accept" {#sec-foundations-fail-to-reject}
-
-Throughout these chapters we say "fail to reject $H_0$" rather than "accept $H_0$," and the distinction is deliberate. A hypothesis test is designed to look for evidence *against* the null hypothesis, not to confirm it. When the evidence is insufficient, we have simply failed to find grounds to reject $H_0$; we have not shown it to be true.
-
-A courtroom analogy is helpful. A jury that returns a verdict of "not guilty" is not declaring the defendant innocent — it is saying the evidence was not strong enough to establish guilt beyond a reasonable doubt. In the same way, failing to reject $H_0$ means the data were not strong enough to rule it out, not that $H_0$ is correct.
--->
 
 ### The Trade-Off Between the Two Errors {#sec-foundations-tradeoff}
 
@@ -800,9 +788,9 @@ A $(1-\alpha)\times 100\%$ confidence interval for a parameter (a proportion $p$
 The confidence level and the significance level are complementary: $\alpha = 0.05$ corresponds to a 95% confidence interval, $\alpha = 0.10$ to a 90% interval, and so on.
 :::
 
-To picture the inversion, imagine sweeping a candidate value along the number line and testing each one, as in @fig-ci-inversion. Consider the SAT example, where a sample of math SAT scores has an observed mean of $\bar{x}_{\text{obs}} = 542$. Each dot marks a candidate value for the population mean $\mu$. A two-sided test rejects candidate values far from 542 (coral) and fails to reject those close to it (teal). The stretch of non-rejected values between the two switching points — marked by the bracket — is the confidence interval: the band of mean values the data deem plausible. (No computation is shown here; the figure simply records, for a grid of candidate values, which ones a test would reject.)
+To picture the inversion, imagine sweeping a candidate value along the number line and testing each one, as in @fig-ci-inversion. Consider the SAT example, where a sample of math SAT scores has an observed mean of $\bar{x}_{\text{obs}} = 542$. Each dot marks a candidate value for the population mean $\mu$. A two-sided test rejects candidate values far from 542 (orange) and fails to reject those close to it(green). The stretch of non-rejected values between the two switching points — marked by the bracket — is the confidence interval: the band of mean values the data deem plausible. (No computation is shown here; the figure simply records, for a grid of candidate values, which ones a test would reject.)
 
-![A confidence interval as an inverted test, illustrated for the mean math SAT score.](Rguroo_outputs/Foundations_of_Inference/ci-by-inversion-mean.svg){#fig-ci-inversion width="100%" fig-alt="Number line of candidate values for the mean from 500 to 590, with the observed mean 542 marked. Candidates 500, 510, and 590 are rejected (coral). Candidates 520 through 580 are not rejected (teal), and a bracket over them is labeled as the approximate confidence interval."}
+![A confidence interval as an inverted test, illustrated for the mean math SAT score.](Rguroo_outputs/Foundations_of_Inference/ci-by-inversion-mean.svg){#fig-ci-inversion width="100%" fig-alt="Number line illustrating hypothesis testing for candidate values of the population mean, μ, from 500 to 590 in increments of 10. The observed sample mean is 542, marked by a gold diamond. Green dots at 510, 520, 530, 550, 560, and 570 represent values for which the null hypothesis is not rejected. Orange dots at 500, 580, and 590 represent rejected values. A green bracket extending from 510 to 570 identifies the approximate confidence interval. The horizontal number line is black, and a legend explains the colored markers."}
 
 This construction also explains what the confidence level *means* — and the idea is easy to misstate, so it's worth stating carefully.
 
@@ -819,53 +807,6 @@ Two consequences of this relationship between tests and intervals are worth high
 First, a confidence interval can stand in for a two-sided test. To test whether a particular value (say $p_0$ or $\mu_0$) is consistent with the data at level $\alpha$, simply check whether that value lies inside the $(1-\alpha)\times 100\%$ confidence interval. If the value falls *outside* the interval, it would have been rejected, so we reject $H_0$. If it falls *inside* the interval, we fail to reject $H_0$.
 
 Second, the interval is generally more informative than the test alone. A test tells us only whether a single value is or is not consistent with the data. The interval reports the entire collection of consistent values, and so conveys both the likely magnitude and the direction of the effect — not merely whether an effect is present.
-
-<!--
-## From Hypothesis Tests to Confidence Intervals {#sec-foundations-confidence-intervals}
-
-A hypothesis test answers a yes-or-no question about a *single* candidate value of the parameter: is that value (call it the boundary value, $p_0$ or $\mu_0$) consistent with the data, or not? Often, though, we want something more informative — not a verdict on one value, but a whole range of values that the data find plausible. This is the role of a **confidence interval**.
-
-Confidence intervals and hypothesis tests answer different questions but are built from the same sampling distributions. A hypothesis test asks whether one particular value is plausible, whereas a confidence interval identifies all values that are plausible.
-
-Before explaining how confidence intervals are constructed, let's first see what one looks like and how to interpret it. Suppose we survey $n = 400$ registered voters and find that $\hat{p}_{\text{obs}} = 0.55$ support a proposed policy. Rather than testing a single hypothesized value of $p$, we might instead ask: what range of values of $p$ are plausible given our data? A calculation we will develop in the next chapter might give us the interval $(0.50, 0.60)$, along with a **confidence level** of 95%. We would report this as: "we are 95% confident that the true proportion of voters who support the policy is between 0.50 and 0.60."
-
-The same reasoning applies to a population mean. Instead of estimating a population proportion, suppose a sample of $n=50$ employees has an average commute time of $\bar{x}_{\text{obs}} = 27.3$ minutes. A 95% confidence interval for the true mean commute time $\mu$ might be $(25.1, 29.5)$ minutes — we are 95% confident that the true average commute time falls in this range.
-
-Both examples report a 95% confidence interval, but what does the phrase "95% confident" actually mean? The answer is subtle. The confidence level does not describe our certainty about this particular interval. Instead, it describes the reliability of the method used to construct the interval.
-If we repeated the sampling process many times and built an interval the same way each time, about 95% of those intervals would capture the true parameter. We will make this idea precise shortly. For now, notice something familiar in both examples: each interval consists of the observed statistic ($\hat{p}_{\text{obs}} = 0.55$, $\bar{x}_{\text{obs}} = 27.3$) and extends some distance in each direction — a structure that will turn out to be closely connected to the hypothesis tests.
-
-At first glance, confidence intervals and hypothesis tests may seem like different inferential tools. In reality, they are two sides of the same idea. The key realization is that we already possess everything needed to build such a range. A two-sided hypothesis test is, in effect, a *consistency check* for a proposed value: test the parameter against that single value, and if we fail to reject, the value is consistent with our data; if we reject, it is not. Nothing stops us from running that check not for one candidate value but for *every* candidate value. Collect all the values that survive — all the values we would fail to reject — and the resulting set is a confidence interval. 
-This connection can be summarized in a simple rule, called **inverting a test**.
-
-::: {.callout-note}
-## Confidence Interval by Inverting a Test
-
-A $(1-\alpha)\times 100\%$ confidence interval for a parameter (a proportion $p$ or a mean $\mu$) consists of **all candidate values that would *not* be rejected** by a two-sided test of that value at significance level $\alpha$.
-
-The confidence level and the significance level are complementary: $\alpha = 0.05$ corresponds to a 95% confidence interval, $\alpha = 0.10$ to a 90% interval, and so on.
-:::
-
-To picture the inversion, imagine sweeping a candidate value along the number line and testing each one, as in @fig-ci-inversion. We illustrate with the SAT example, where the observed sample mean is $\bar{x}_{\text{obs}} = 542$. Each dot is a candidate value for the population mean $\mu$. A two-sided test rejects candidate values far from the observed mean (coral) and fails to reject those near it (teal). The band of non-rejected values, marked by the bracket, is the approximate $(1-\alpha)\times 100\%$ confidence interval for $\mu$. For each candidate value of the mean we ask: would a two-sided test reject this value, or not? Candidate values close to the observed mean of 542 are consistent with the data, and the test fails to reject them (teal). Candidate values far from 542, in either direction, are inconsistent, and the test rejects them (coral). The stretch of non-rejected values between the two switching points *is* the confidence interval — the band of mean values the data deem plausible. (No computation is shown here; the figure simply records, for a grid of candidate values, which ones a test would reject.)
-
-![A confidence interval as an inverted test, illustrated for the mean math SAT score.](Rguroo_outputs/Foundations_of_Inference/ci-by-inversion-mean.svg){#fig-ci-inversion width="100%" fig-alt="Number line of candidate values for the mean from 500 to 590, with the observed mean 542 marked. Candidates 500, 510, and 590 are rejected (coral). Candidates 520 through 580 are not rejected (teal), and a bracket over them is labeled as the approximate confidence interval."}
-
-This construction also explains what the confidence level *means*, and it is worth being careful here because the idea is easy to misstate. The confidence level describes the long-run reliability of the *method*, not the certainty of any one interval.
-
-::: {.callout-note}
-## Interpreting the Confidence Level
-
-Imagine repeating the whole study many times: each time we draw a fresh random sample and build an interval by this method. Because of sampling variability, the intervals shift from sample to sample, and some capture the true parameter while others miss it. The **confidence level** is the long-run percentage of intervals that capture the true value. A 95% confidence interval comes from a method that succeeds in 95% of such repetitions.
-
-In practice we collect a single sample and build a single interval. That one interval either contains the true parameter or it does not — we cannot know which. What we *can* say is that it was produced by a method with a known, high success rate over the long run.
-:::
-
-Two consequences of this relationship between tests and intervals are worth highlighting, because they will reappear in both later chapters.
-
-First, a confidence interval can stand in for a two-sided test. To test whether a particular value (say $p_0$ or $\mu_0$) is consistent with the data at level $\alpha$, simply check whether that value lies inside the $(1-\alpha)\times 100\%$ confidence interval. If the value falls *outside* the interval, it would have been rejected, so we reject $H_0$. If it falls *inside* the interval, we fail to reject $H_0$.
-
-Second, the interval is generally more informative than the test alone. A test tells us only whether a single value is or is not consistent with the data. The interval reports the entire collection of consistent values, and so conveys both the likely magnitude and the direction of the effect — not merely whether an effect is present.
-
--->
 
 ### Homework for @sec-foundations-pvalue, @sec-foundations-critical-region, and @sec-foundations-confidence-intervals {#sec-foundations-decision-hw}
 
