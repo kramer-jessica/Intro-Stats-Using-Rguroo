@@ -35,7 +35,7 @@ By the end of Chapter 3, you should be able to:
 
 Chapter 1 discussed what a population, sample, parameter, and statistic are, as well as how to take different types of samples. Chapter 2 discussed ways to graphically display data. There was also a discussion of important characteristics: center, variations, distribution, outliers, and changing characteristics of the data over time. Distributions and outliers can be identified using graphical means. Finding the center and variation can be done using numerical methods that will be discussed in this chapter. Both graphical and numerical methods are part of a branch of statistics known as **descriptive statistics**. Later, descriptive statistics will be used to make decisions and/or estimate population parameters using methods that are part of the branch called **inferential statistics**.
 
-## Measures of Center
+## Measures of Center {#sec-measures-of-center}
 
 This section focuses on measures of central tendency. Many times you are asking what to expect on average. For example, when you pick a major, you would probably ask how much you can expect to earn in that field. If you are thinking of relocating to a new town, you might ask how much you can expect to pay for housing. If you are planting vegetables in the spring, you might want to know how long it will be until you can harvest. These questions, and many more, can be answered by knowing the center of the data. There are three measures of the "center" of the data: the mode, median, and mean. Any of the values can be referred to as an "average."
 
@@ -58,7 +58,7 @@ Instead, we work with samples and calculate the **sample mean**, denoted by $\ba
 
 Suppose a vet wants to find the average weight of cats. The weights (in kg) of 144 cats are given in a dataset named [cats]{.data}. Find the mean and median of the weight of a cat.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
 :::
 
 ```{r cats5-data, echo = FALSE}
@@ -71,7 +71,7 @@ knitr::kable(head(cats))
 Looking at the dataset for cats weights, @tbl-Cats, you see that there are several variables. The code book for the [cats]{.data} is below.
 
 ::: {#code-book-cats .callout-tip .codebook collapse="true"}
-## Code book for cats Dataset
+## Code book for Dataset cats
 
 **Description:** The heart and body weights of samples of male and female cats used for digitalis experiments. The cats were all adult, over 2 kg body weight.
 
@@ -135,7 +135,7 @@ The median weight is 2.7 kg also. It appears the average weight of all cats in t
 
 Suppose you want to know if male cats weigh more than female cats. Looking at the variables, you notice that there is a variable for the sex of the cat. You can look at the weights of males and females separately.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
 :::
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
@@ -181,7 +181,7 @@ There are many different summary statistics that can be found. An example is the
 
 Find the minimum and maximum values of cats weights.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
 :::
 
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
@@ -399,14 +399,14 @@ c\. Which faculty member had the higher average evaluation?
 The second faculty member has a higher average evaluation.
 ::::
 
-### Homework for Measures of Center Section
+### Homework for @sec-measures-of-center
 
 **Use Rguroo on all problems. State the variable on all problems.**
 
-1.  Cholesterol levels were collected from patients a certain number of days after they had a heart attack and the first six rows of the data are shown in @tbl-Cholesterol. Find the mean and median for cholesterol levels 2 days after the heart attack.
+1.  **Cholesterol After a Heart Attack** Cholesterol levels were collected from patients a certain number of days after they had a heart attack and the first six rows of the data are shown in @tbl-Cholesterol. Find the mean and median for cholesterol levels 2 days after the heart attack.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cholesterol]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cholesterol]{.data}.
 :::
 
 ```{r cholesterol2-data,echo = FALSE}
@@ -418,7 +418,7 @@ knitr::kable(head(Cholesterol))
 ```
 
 ::: {#code-book-cholesterol .callout-tip .codebook collapse="true"}
-## Code book for Cholesterol Dataset
+## Code book for Dataset Cholesterol
 
 **Description** A study was conducted at a major north eastern American medical centre regarding blood cholesterol levels and heart-attack incidents. A total of 28 heart-attack patients had their cholesterol levels measured two days, 4 days, and 14 days after the attack. In addition, cholesterol levels were recorded for a control group of 30 people who had not had a heart attack. The units of cholesterol measurement are not given in the original reference but are presumably mg/dL of blood.
 
@@ -437,10 +437,10 @@ This dataset contains the following columns:
 References Ryan, Joiner & Ryan, Jr, 1985
 :::
 
-2.  The lengths (in kilometers) of rivers on the South Island of New Zealand and what body of water they flow into are given in a dataset named [length]{.data}. The first six rows of this dataset are listed in @tbl-Length (Lee, 1994). Find the mean and median length of rivers that flow into the Pacific Ocean and the mean and median length of rivers that flow into the Tasman Sea.
+2.  **New Zealand River Lengths** The lengths (in kilometers) of rivers on the South Island of New Zealand and what body of water they flow into are given in a dataset named [length]{.data}. The first six rows of this dataset are listed in @tbl-Length (Lee, 1994). Find the mean and median length of rivers that flow into the Pacific Ocean and the mean and median length of rivers that flow into the Tasman Sea.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [length]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [length]{.data}.
 :::
 
 ```{r length2-data, echo = FALSE}
@@ -452,7 +452,7 @@ knitr::kable(head(Length))
 ```
 
 ::: {#code-book-length .callout-tip .codebook collapse="true"}
-## Code book for Length Dataset
+## Code book for Dataset Length
 
 **Description** The data records the length of rivers in the South Island of New Zealand. The lengths are given in kilometres. The second variable, FlowsInto, indicates whether the river flows into the Pacific Ocean or the Tasman Sea.
 
@@ -469,126 +469,126 @@ This dataset contains the following columns:
 References Lee, A. (1994). Data analysis: An introduction based on r. Auckland.
 :::
 
-3.  Print-O-Matic printing company's employees have salaries that are contained in a dataset named [pay]{.data}. The first six rows of these data are given in @tbl-Pay.
+3.  **Print-O-Matic Salaries** Print-O-Matic printing company's employees have salaries that are contained in a dataset named [pay]{.data}. The first six rows of these data are given in @tbl-Pay.
 
-::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [pay]{.data}.
-:::
+    ::: {tabindex="0" style="width:85%; margin:auto;"}
+    ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [pay]{.data}.
+    :::
 
-```{r pay2-data, echo = FALSE}
-#| tbl-alt: "Table showing first 6 rows of Pay dataset"
-#| label: tbl-Pay
-#| tbl-cap: "Head of Salaries of Print-O-Matic Printing Company Employees"
-Pay<-read.csv( "FJK_datasets/pay.csv") 
-knitr::kable(head(Pay))
-```
+    ```{r pay2-data, echo = FALSE}
+    #| tbl-alt: "Table showing first 6 rows of Pay dataset"
+    #| label: tbl-Pay
+    #| tbl-cap: "Head of Salaries of Print-O-Matic Printing Company Employees"
+    Pay<-read.csv( "FJK_datasets/pay.csv") 
+    knitr::kable(head(Pay))
+    ```
 
-::: {#code-book-pay .callout-tip .codebook collapse="true"}
-## Code book for Pay Dataset
+    ::: {#code-book-pay .callout-tip .codebook collapse="true"}
+    ## Code book for Dataset Pay
 
-**Description** Salaries of Print-O-Matic printing company's employees
+    **Description** Salaries of Print-O-Matic printing company's employees
 
-This dataset contains the following columns:
+    This dataset contains the following columns:
 
-[employee]{.var}:employees position in the company
+    [employee]{.var}:employees position in the company
 
-[salary]{.var}: salary of that employee (Australian dollars (AUD))
+    [salary]{.var}: salary of that employee (Australian dollars (AUD))
 
-Source John Matic provided the data from a company he worked with. The company's name is fictitious, but the data is from an actual company.
+    Source John Matic provided the data from a company he worked with. The company's name is fictitious, but the data is from an actual company.
 
-References John Matic (2013)
-:::
+    References John Matic (2013)
+    :::
 
-a.  Find the mean and median.
+    a. Find the mean and median.
 
-b.  Find the mean and median with the CEOs salaries removed. Hint: You can filter the dataset to remove the CEOs' salaries either by using the Rguroo [Subset]{.fun} function following similar [instructions for subsetting a dataset](#Subsetting-Data-in-Rguroo) or more simply using the dataset editor as shown below.
+    b. Find the mean and median with the CEOs salaries removed. Hint: You can filter the dataset to remove the CEOs' salaries either by using the Rguroo [Subset]{.fun} function following similar [instructions for subsetting a dataset](#Subsetting-Data-in-Rguroo) or more simply using the dataset editor as shown below.
 
-:::: {#filter-in-editor .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Filtering the pay Dataset in the Dataset Editor"}
-**Before you begin:** Make sure you have already imported the [pay]{.data} dataset into your **Data** Toolbox.
+    :::: {#filter-in-editor .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Filtering the pay Dataset in the Dataset Editor"}
+    **Before you begin:** Make sure you have already imported the [pay]{.data} dataset into your **Data** Toolbox.
 
-1.  Open the **Data** toolbox.\
-2.  Double click on the [pay]{.data} dataset to open it in the dataset editor.\
-3.  Click on the filter icon ![filter icon](Rguroo_Icons/filters.png) shown in the right margin of the dataset editor to open the list of variables.\
-4.  From the list of variables, click on the [employee]{.var} variable to open the filter dialog for that variable.\
-5.  In the filter dialog, uncheck the box for [CEO]{.des} to exclude the CEO from the dataset.\
-6.  In Save As... textbox, name the new dataset [pay_no_CEO]{.typein} and click the [Save As...]{.button} button.
+    1.  Open the **Data** toolbox.\
+    2.  Double click on the [pay]{.data} dataset to open it in the dataset editor.\
+    3.  Click on the filter icon ![filter icon](Rguroo_Icons/filters.png) shown in the right margin of the dataset editor to open the list of variables.\
+    4.  From the list of variables, click on the [employee]{.var} variable to open the filter dialog for that variable.\
+    5.  In the filter dialog, uncheck the box for [CEO]{.des} to exclude the CEO from the dataset.\
+    6.  In Save As... textbox, name the new dataset [pay_no_CEO]{.typein} and click the [Save As...]{.button} button.
 
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo Dataset Editor: filtering the CEO out of the pay dataset"}
-![Dataset editor showing the filtering function](Rguroo_dialogs/Numerical_description/filter_ceo.png){width="700px" fig-alt="Rguroo dataset editor for the pay dataset with the Filters panel open for the employee column. Every job title is checked except CEO, and the Save As box contains pay_no_CEO."}
-:::
-::::
+    ::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo Dataset Editor: filtering the CEO out of the pay dataset"}
+    ![Dataset editor showing the filtering function](Rguroo_dialogs/Numerical_description/filter_ceo.png){width="700px" fig-alt="Rguroo dataset editor for the pay dataset with the Filters panel open for the employee column. Every job title is checked except CEO, and the Save As box contains pay_no_CEO."}
+    :::
+    ::::
 
-c.  What happened to the mean and median when the CEO's salary was removed? Why?
+    c. What happened to the mean and median when the CEO's salary was removed? Why?
 
-d.  If you were the CEO, who is answering concerns from the union that employees are underpaid, which average (mean or median) of the complete dataset would you prefer? Why?
+    d. If you were the CEO, who is answering concerns from the union that employees are underpaid, which average (mean or median) of the complete dataset would you prefer? Why?
 
-e.  If you were a platen worker, who believes that the employees need a raise, which average (mean or median) using the complete dataset would you prefer? Why?
-
-<!-- -->
-
-4.  Print-O-Matic printing company spends specific amounts on fixed costs every month. These costs are listed in the dataset [cost]{.data}. The first six rows of the data are shown in @tbl-Cost.
-
-::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cost]{.data}.
-:::
-
-```{r cost-data, echo = FALSE}
-#| tbl-alt: "Table showing first 6 rows of Cost dataset"
-#| label: tbl-Cost
-#| tbl-cap: "Fixed Costs for Print-O-Matic Printing Company"
-Cost<-read.csv( "FJK_datasets/cost.csv") 
-knitr::kable(head(Cost))
-```
-
-::: {#code-book-cost .callout-tip .codebook collapse="true"}
-## Code book for Cost Dataset
-
-**Description** fixed monthly charges for Print-0-Matic printing company
-
-This dataset contains the following columns:
-
-[charges]{.var}: Categories of monthly fixed charges
-
-[cost]{.var}: fixed month costs (AUD)
-
-Source John Matic provided the data from a company he worked with. The company's name is fictitious, but the data is from an actual company.
-
-References John Matic (2013)
-:::
-
-a.  Find the mean and median.
-
-b.  Find the mean and median with the bank charges removed.
-
-c.  What happened to the mean and median when the bank charges were removed? Why?
-
-d.  If it is your job to oversee the fixed costs, which average (mean or median) using the complete dataset would you prefer to use when submitting a report to administration to show that costs are low? Why?
-
-e.  If it is your job to find places in the budget to reduce costs, which average (mean or median) using the complete dataset would you prefer to use when submitting a report to administration to show that fixed costs need to be reduced? Why?
+    e. If you were a platen worker, who believes that the employees need a raise, which average (mean or median) using the complete dataset would you prefer? Why?
 
 <!-- -->
 
-5.  Looking at graph 3.1.2, state if the graph is skewed left, skewed right, or symmetric and then state which is larger, the mean or the median?
+4.  **Print-O-Matic Fixed Costs** Print-O-Matic printing company spends specific amounts on fixed costs every month. These costs are listed in the dataset [cost]{.data}. The first six rows of the data are shown in @tbl-Cost.
+
+    ::: {tabindex="0" style="width:85%; margin:auto;"}
+    ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cost]{.data}.
+    :::
+
+    ```{r cost-data, echo = FALSE}
+    #| tbl-alt: "Table showing first 6 rows of Cost dataset"
+    #| label: tbl-Cost
+    #| tbl-cap: "Fixed Costs for Print-O-Matic Printing Company"
+    Cost<-read.csv( "FJK_datasets/cost.csv") 
+    knitr::kable(head(Cost))
+    ```
+
+    ::: {#code-book-cost .callout-tip .codebook collapse="true"}
+    ## Code book for Dataset Cost
+
+    **Description** fixed monthly charges for Print-0-Matic printing company
+
+    This dataset contains the following columns:
+
+    [charges]{.var}: Categories of monthly fixed charges
+
+    [cost]{.var}: fixed month costs (AUD)
+
+    Source John Matic provided the data from a company he worked with. The company's name is fictitious, but the data is from an actual company.
+
+    References John Matic (2013)
+    :::
+
+    a. Find the mean and median.
+
+    b. Find the mean and median with the bank charges removed.
+
+    c. What happened to the mean and median when the bank charges were removed? Why?
+
+    d. If it is your job to oversee the fixed costs, which average (mean or median) using the complete dataset would you prefer to use when submitting a report to administration to show that costs are low? Why?
+
+    e. If it is your job to find places in the budget to reduce costs, which average (mean or median) using the complete dataset would you prefer to use when submitting a report to administration to show that fixed costs need to be reduced? Why?
+
+<!-- -->
+
+5.  **Shape and Center I** Looking at graph 3.1.2, state if the graph is skewed left, skewed right, or symmetric and then state which is larger, the mean or the median?
 
 **Graph 3.1.2: Skewed or Symmetric Graph**
 
 ![Graph 3.1.2](/Rguroo_outputs/Numerical_Description/skewed_right_hist.png){fig-alt="histogram with bars on left tallest and then gradually getting shorter as you go to the right"}
 
-6.  Looking at graph 3.1.3, state if the graph is skewed left, skewed right, or symmetric and then state which is larger, the mean or the median?
+6.  **Shape and Center II** Looking at graph 3.1.3, state if the graph is skewed left, skewed right, or symmetric and then state which is larger, the mean or the median?
 
 **Graph 3.1.3: Skewed or Symmetric Graph**
 
 ![Graph 3.1.3](Rguroo_outputs/Numerical_Description/skewed_left_hist.png){fig-alt="histogram with bars on left shortest and then gradually getting taller as you go to the right"}
 
-7.  An employee at Coconino Community College (CCC) is evaluated based on goal setting and accomplishments toward the goals, job effectiveness, competencies, and CCC core values. Suppose for a specific employee, goal 1 has a weight of 30%, goal 2 has a weight of 20%, job effectiveness has a weight of 25%, competency 1 has a weight of 4%, competency 2 has a weight of 3%, competency 3 has a weight of 3%, competency 4 has a weight of 3%, competency 5 has a weight of 2%, and core values has a weight of 10%. Suppose the employee has scores of 3.0 for goal 1, 3.0 for goal 2, 2.0 for job effectiveness, 3.0 for competency 1, 2.0 for competency 2, 2.0 for competency 3, 3.0 for competency 4, 4.0 for competency 5, and 3.0 for core values. Find the weighted average score for this employee. If an employee has a score less than 2.5, they must have a Performance Enhancement Plan written. Does this employee need a plan?
+7.  **Employee Evaluation Score I** An employee at Coconino Community College (CCC) is evaluated based on goal setting and accomplishments toward the goals, job effectiveness, competencies, and CCC core values. Suppose for a specific employee, goal 1 has a weight of 30%, goal 2 has a weight of 20%, job effectiveness has a weight of 25%, competency 1 has a weight of 4%, competency 2 has a weight of 3%, competency 3 has a weight of 3%, competency 4 has a weight of 3%, competency 5 has a weight of 2%, and core values has a weight of 10%. Suppose the employee has scores of 3.0 for goal 1, 3.0 for goal 2, 2.0 for job effectiveness, 3.0 for competency 1, 2.0 for competency 2, 2.0 for competency 3, 3.0 for competency 4, 4.0 for competency 5, and 3.0 for core values. Find the weighted average score for this employee. If an employee has a score less than 2.5, they must have a Performance Enhancement Plan written. Does this employee need a plan?
 
-8.  An employee at Coconino Community College (CCC) is evaluated based on goal setting and accomplishments toward goals, job effectiveness, competencies, CCC core values. Suppose for a specific employee, goal 1 has a weight of 20%, goal 2 has a weight of 20%, goal 3 has a weight of 10%, job effectiveness has a weight of 25%, competency 1 has a weight of 4%, competency 2 has a weight of 3%, competency 3 has a weight of 3%, competency 4 has a weight of 5%, and core values has a weight of 10%. Suppose the employee has scores of 2.0 for goal 1, 2.0 for goal 2, 3.0 for goal 3, 2.0 for job effectiveness, 2.0 for competency 1, 3.0 for competency 2, 2.0 for competency 3, 3.0 for competency 4, and 4.0 for core values. Find the weighted average score for this employee. If an employee has a score less than 2.5, they must have a Performance Enhancement Plan written. Does this employee need a plan?
+8.  **Employee Evaluation Score II** An employee at Coconino Community College (CCC) is evaluated based on goal setting and accomplishments toward goals, job effectiveness, competencies, CCC core values. Suppose for a specific employee, goal 1 has a weight of 20%, goal 2 has a weight of 20%, goal 3 has a weight of 10%, job effectiveness has a weight of 25%, competency 1 has a weight of 4%, competency 2 has a weight of 3%, competency 3 has a weight of 3%, competency 4 has a weight of 5%, and core values has a weight of 10%. Suppose the employee has scores of 2.0 for goal 1, 2.0 for goal 2, 3.0 for goal 3, 2.0 for job effectiveness, 2.0 for competency 1, 3.0 for competency 2, 2.0 for competency 3, 3.0 for competency 4, and 4.0 for core values. Find the weighted average score for this employee. If an employee has a score less than 2.5, they must have a Performance Enhancement Plan written. Does this employee need a plan?
 
-9.  A statistics class has the following activities and weights for determining a grade in the course: test 1 worth 15% of the grade, test 2 worth 15% of the grade, test 3 worth 15% of the grade, homework worth 10% of the grade, semester project worth 20% of the grade, and the final exam worth 25% of the grade. If a student receives an 85 on test 1, a 76 on test 2, an 83 on test 3, a 74 on the homework, a 65 on the project, and a 79 on the final, what grade did the student earn in the course?
+9.  **Course Grade I** A statistics class has the following activities and weights for determining a grade in the course: test 1 worth 15% of the grade, test 2 worth 15% of the grade, test 3 worth 15% of the grade, homework worth 10% of the grade, semester project worth 20% of the grade, and the final exam worth 25% of the grade. If a student receives an 85 on test 1, a 76 on test 2, an 83 on test 3, a 74 on the homework, a 65 on the project, and a 79 on the final, what grade did the student earn in the course?
 
-10. A statistics class has the following activities and weights for determining a grade in the course: test 1 worth 15% of the grade, test 2 worth 15% of the grade, test 3 worth 15% of the grade, homework worth 10% of the grade, semester project worth 20% of the grade, and the final exam worth 25% of the grade. If a student receives a 92 on test 1, an 85 on test 2, a 95 on test 3, a 92 on the homework, a 55 on the project, and an 83 on the final, what grade did the student earn in the course?
+10. **Course Grade II** A statistics class has the following activities and weights for determining a grade in the course: test 1 worth 15% of the grade, test 2 worth 15% of the grade, test 3 worth 15% of the grade, homework worth 10% of the grade, semester project worth 20% of the grade, and the final exam worth 25% of the grade. If a student receives a 92 on test 1, an 85 on test 2, a 95 on test 3, a 92 on the homework, a 55 on the project, and an 83 on the final, what grade did the student earn in the course?
 
-## Measures of Spread
+## Measures of Spread {#sec-measures-of-spread}
 
 Variability is a fundamental concept in statistics that describes how spread out data values are from each other. Consider measuring the height of everyone in your classroom -- you'll quickly notice that not everyone has the same height. Some students are taller, some are shorter, and there's a range of heights in between. This spread in the data is what we call variability. The same principle applies to other measurements. If you sampled the income levels of people in a town, you'd find that incomes vary widely from person to person.
 
@@ -605,7 +605,7 @@ The **range** of a set of data is the difference between the highest and lowest 
 
 Calculate the range of the body weight of cats.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
 :::
 
 :::{.callout-tip .solution-callout collapse="true" icon=false}
@@ -663,7 +663,7 @@ While understanding these formulas is important, in practice you'll typically us
 
 For the dataset [cats]{.data} find the variance and standard deviation for weight of cats. Then find the variance and standard deviation separated by sex of the cat.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
 :::
 
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
@@ -745,7 +745,7 @@ knitr::include_graphics("images/chebyshev_rule.png")
 
 In the dataset [Tornado_OK]{.data}, the U.S. Weather Service has provided information about the total monthly/annual number of reported tornadoes in Oklahoma for the years 1950 to 2018 (US Department of Commerce & Noaa, 2016). Find the general interval that contains about 95% of the data.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [Tornado_OK]{.data}. @tbl-Tornado displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-tornado) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Tornado_OK]{.data}. @tbl-Tornado displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-tornado) that follows.
 :::
 
 ```{r tornado-data, echo = FALSE}
@@ -757,7 +757,7 @@ knitr::kable(head(Tornado))
 ```
 
 ::: {#code-book-tornado .callout-tip .codebook collapse="true"}
-## Code book for Tornado Dataset
+## Code book for Dataset Tornado
 
 **Description** The U.S. Weather Service has collected data on the monthly and annual number of tornadoes in Oklahoma.
 
@@ -777,7 +777,7 @@ References The data was supplied by The U.S. Weather Service
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-Import the [Tornado_OK]{.data} dataset from the [stats with rguroo]{.repo} repository into your Data toolbox on Rguroo using these [directions](#Importing-cats-to-Rguroo).
+Import the [Tornado_OK]{.data} dataset from the [Intro to Statistics using Rguroo]{.repo} repository into your Data toolbox on Rguroo using these [directions](#Importing-cats-to-Rguroo).
 
 Variable: $x$ = number of [annual]{.var} tornadoes in Oklahoma
 
@@ -833,7 +833,7 @@ a. In 1974, there were 45 tornadoes in Oklahoma. Is this value unusual? Why or w
 
 b. In 1999, there were 145 tornadoes in the Oklahoma. Is this value unusual? Why or why not?
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [Tornado_OK]{.data}. @tbl-Tornado displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-tornado) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Tornado_OK]{.data}. @tbl-Tornado displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-tornado) that follows.
 :::
 
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
@@ -906,7 +906,7 @@ b. Which cat is heavier relative to other cats of the same sex?
 
 c. Is either cat's weight unusual for its sex?
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats).
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats).
 :::
 
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
@@ -933,46 +933,46 @@ c\. The female cat's $z$-score of 2.37 is greater than 2, so her weight is unusu
 This example shows why $z$-scores are useful. Comparing the raw weights suggests the male cat stands out more, but comparing the $z$-scores shows that the female cat is the one who is unusually heavy for her group.
 ::::
 
-### Homework for Measures of Spread Section
+### Homework for @sec-measures-of-spread
 
 **Use Rguroo on all problems. State the variable on all problems.**
 
-1.  Cholesterol levels were collected from patients certain days after they had a heart attack and are in @tbl-Cholesterol. Find the mean, median, range, variance, and standard deviation for cholesterol levels 2 days after the heart attack.
+1.  **Cholesterol After a Heart Attack** Cholesterol levels were collected from patients certain days after they had a heart attack and are in @tbl-Cholesterol. Find the mean, median, range, variance, and standard deviation for cholesterol levels 2 days after the heart attack.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cholesterol]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cholesterol]{.data}.
 
-**Code book for Data Frame Cholesterol** is below @tbl-Cholesterol.
+**Code book for Dataset Cholesterol** is below @tbl-Cholesterol.
 :::
 
-2.  The lengths (in kilometers) of rivers on the South Island of New Zealand and what body of water they flow into are listed in @tbl-Length (Lee, 1994). Find the mean, median, range, variance, and standard deviation of the length of rivers that flow into the Pacific Ocean and the mean, median, range, variance, and standard deviation of the length of rivers that flow into the Tasman Sea. Compare and contrast the length of rivers that flow to the Pacific Ocean versus the ones that flow into the Tasman Sea using both measures of center and measures of variability.
+2.  **New Zealand River Lengths** The lengths (in kilometers) of rivers on the South Island of New Zealand and what body of water they flow into are listed in @tbl-Length (Lee, 1994). Find the mean, median, range, variance, and standard deviation of the length of rivers that flow into the Pacific Ocean and the mean, median, range, variance, and standard deviation of the length of rivers that flow into the Tasman Sea. Compare and contrast the length of rivers that flow to the Pacific Ocean versus the ones that flow into the Tasman Sea using both measures of center and measures of variability.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [length]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [length]{.data}.
 
-**Code book for dataset Length** is below @tbl-Length.
+**Code book for Dataset Length** is below @tbl-Length.
 :::
 
-3.  Print-O-Matic printing company's employees have salaries that are contained in @tbl-Pay. Find the mean, median, range, variance, and standard deviation for the salaries of all employees.
+3.  **Print-O-Matic Salaries** Print-O-Matic printing company's employees have salaries that are contained in @tbl-Pay. Find the mean, median, range, variance, and standard deviation for the salaries of all employees.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [pay]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [pay]{.data}.
 
-**Code book for dataset Pay** below @tbl-Pay.
+**Code book for Dataset Pay** below @tbl-Pay.
 :::
 
-4.  Print-O-Matic printing company spends specific amounts on fixed costs every month. The costs of those fixed costs are in @tbl-Cost. Find the mean, median, range, variance, and standard deviation for the fixed costs.
+4.  **Print-O-Matic Fixed Costs** Print-O-Matic printing company spends specific amounts on fixed costs every month. The costs of those fixed costs are in @tbl-Cost. Find the mean, median, range, variance, and standard deviation for the fixed costs.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cost]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cost]{.data}.
 
-**Code book for Data frame Cost** is below @tbl-Cost.
+**Code book for Dataset Cost** is below @tbl-Cost.
 :::
 
-5.  The dataset Pulse @tbl-Pulse contains various variables about a person including their pulse rates before the subject exercised and after the subject ran in place for one minute. Create a dataset that contains only males, who drink alcohol, but do not smoke. Then compare the pulse before and the pulse after using the mean and standard deviation. Discuss whether pulse before or pulse after has a higher mean and larger spread. Create the new dataset and save as [pulse_males]{.data} by subsetting the [pulse]{.data} data using the steps described here. See @fig-subset-pulse for the Data Subset Dialog.
+5.  **Pulse Rates of Men Who Drink but Do Not Smoke** The dataset Pulse @tbl-Pulse contains various variables about a person including their pulse rates before the subject exercised and after the subject ran in place for one minute. Create a dataset that contains only males, who drink alcohol, but do not smoke. Then compare the pulse before and the pulse after using the mean and standard deviation. Discuss whether pulse before or pulse after has a higher mean and larger spread. Create the new dataset and save as [pulse_males]{.data} by subsetting the [pulse]{.data} data using the steps described here. See @fig-subset-pulse for the Data Subset Dialog.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [pulse]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [pulse]{.data}.
 :::
 
 ```{r pulse-data, echo = FALSE}
@@ -984,7 +984,7 @@ knitr::kable(head(Pulse))
 ```
 
 ::: {#code-book-pulse .callout-tip .codebook collapse="true"}
-## Code book for Pulse Dataset
+## Code book for Dataset Pulse
 
 **Description:** Students in an introductory statistics class (MS212 taught by Professor John Eccleston and Dr Richard Wilson at The University of Queensland) participated in a simple experiment. The students took their own pulse rate. They were then asked to flip a coin. If the coin came up heads, they were to run in place for one minute. Otherwise they sat for one minute. Then everyone took their pulse again. The pulse rates and other physiological and lifestyle data are given in the data.
 
@@ -1037,129 +1037,138 @@ Males<- Pulse |>
 knitr::kable(head(Males))
 ```
 
-6.  The dataset Pulse @tbl-Pulse contains various variables about a person including their pulse rates before the subject exercised and after the subject ran in place for one minute. Create a dataset that contains females, who do not smoke but do drink alcohol. Compare the pulse rate before and after exercise using the mean and standard deviation. Discuss whether pulse before or pulse after has a higher mean and larger spread.
+6.  **Pulse Rates of Women Who Drink but Do Not Smoke** The dataset Pulse @tbl-Pulse contains various variables about a person including their pulse rates before the subject exercised and after the subject ran in place for one minute. Create a dataset that contains females, who do not smoke but do drink alcohol. Compare the pulse rate before and after exercise using the mean and standard deviation. Discuss whether pulse before or pulse after has a higher mean and larger spread.
 
-7.  To determine if Reiki is an effective method for treating pain, a pilot study was carried out in which a certified second-degree Reiki therapist provided treatment to volunteers. Pain was measured using two scales — a visual analogue scale (VAS) and a Likert scale — immediately before and after the Reiki treatment (Olson & Hanson, 1997). The data are in @tbl-Reiki.
+7.  **Reiki and Pain** To determine if Reiki is an effective method for treating pain, a pilot study was carried out in which a certified second-degree Reiki therapist provided treatment to volunteers. Pain was measured using two scales — a visual analogue scale (VAS) and a Likert scale — immediately before and after the Reiki treatment (Olson & Hanson, 1997). The data are in @tbl-Reiki.
+
+    ::: {tabindex="0" style="width:85%; margin:auto;"}
+    ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Reiki_pain]{.data}.
+    :::
+
+    ```{r reiki-data, echo = FALSE}
+    #| tbl-alt: "Table showing first 6 rows of Reiki dataset"
+    #| label: tbl-Reiki
+    #| tbl-cap: "Head of Pain Measurements Before and After Reiki Treatment"
+    Reiki<- read.csv("FJK_datasets/reiki.csv") 
+    knitr::kable(head(Reiki))
+    ```
+
+    ::: {#code-book-reiki .callout-tip .codebook collapse="true"}
+    ## Code book for Dataset Reiki
+
+    **Description** The purpose of this study was to explore the usefulness of Reiki as an adjuvant to opioid therapy in the management of pain. Since no studies in this area could be found, a pilot study was carried out involving 20 volunteers experiencing pain at 55 sites for a variety of reasons, including cancer. All Reiki treatments were provided by a certified second-degree Reiki therapist. Pain was measured using both a visual analogue scale (VAS) and a Likert scale immediately before and after the Reiki treatment. Both instruments showed a highly significant (p \< 0.0001) reduction in pain following the Reiki treatment.
+
+    This dataset contains the following columns:
+
+    [VAS.before]{.var}: pain measured using a visual analogue scale (VAS) before Reiki treatment
+
+    [VAS.after]{.var}: pain measured using a visual analogue scale (VAS) after Reiki treatment
+
+    [likert_before]{.var}: pain measured using a likert before Reiki treatment
+
+    [likert_after]{.var}: pain measured using a likert after Reiki treatment
+
+    [Source](http://www.ncbi.nlm.nih.gov/pubmed/9765732) Olson, K., & Hanson, J. (1997). Using reiki to manage pain: a preliminary report. Cancer Prev Control, 1(2), 108-13.
+
+    References: Using Reiki to manage pain: a preliminary report. Olson K1, Hanson J., Cancer Prev Control 1997, Jun; 1(2): 108-13.
+    :::
+
+    Since pain was measured on the same individuals both before and after treatment, this is **paired data**. To analyze paired data, we calculate the difference between the before and after measurements for each person. This difference represents the effect of the treatment.
+
+    :::: {#Transforming-Data-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a New Variable in the Reiki_pain Dataset"}
+    **Before you begin:** Make sure you have already imported the [Reiki_pain]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-cats-to-Rguroo).
+
+    1.  Open the **Data** toolbox.\
+    2.  Click on the [Functions]{.dpd} dropdown, and select [Transform]{.fun}. This opens the [Data Transform]{.dialog} dialog.\
+    3.  From the [Dataset]{.dpd} dropdown, select the [Reiki_pain]{.data} dataset.\
+    4.  Click on the plus sign icon ![plus icon](Rguroo_Icons/add.png) in the Variable column and type [vas.diff]{.var}. The variable’s name appears in the list labeled Returned Variable on the right side.\
+    5.  In the middle text field type your R function (transformation). To write a variable name, you can either type it or double-click on the variable name in the Returned Variable list. Double click [VAS.before]{.var} enter minus(-) and double click [VAS.after]{.var}.
+    6.  When you are done with your selection, click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the transformed dataset.
+    7.  In Save As... name the new dataset Newreiki and click the [Save As...]{.button}.
+
+    ::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: creating the vas.diff variable"}
+    ![Rguroo Data Transform dialog with the Reiki_pain dataset; the new variable vas.diff is defined as VAS.before-VAS.after.](Rguroo_dialogs/Numerical_description/transform_dialog.png){width="500px"} ![Save As... Dataset View](Rguroo_outputs/Numerical_Description/newreiki_dataset.png)
+    :::
+    ::::
+
+    ```{r newreiki-data, echo = FALSE}
+    #| tbl-alt: "Table showing first 6 rows of New Reiki dataset"
+    #| label: tbl-Newreiki
+    #| tbl-cap: "Head of Pain Measurements Before and After Reiki Treatment with Difference column"
+    Newreiki<-Reiki |>
+      mutate(vas.diff=VAS.before-VAS.after) 
+    knitr::kable(head(Newreiki))
+    ```
+
+    a. Create a new dataset called [Newreiki]{.data} that adds a column for the difference between the before and after VAS scores. Name this new variable [vas.diff]{.var}. Then find the mean and standard deviation of [vas.diff]{.var}.
+
+    b. Using the same approach, create a variable called [likert.diff]{.var} for the difference between the before and after Likert scores. Find the mean and standard deviation of [likert.diff]{.var}.
+
+    c. Compare the results from Part (a) and Part (b). What do the mean differences tell you about the effectiveness of the Reiki treatment? Do the VAS and Likert scales give similar conclusions?
+
+8.  **Sydney Rainfall** Yearly rainfall amounts (in millimeters) in Sydney, Australia, are in @tbl-Rainfall (Annual maximums of, 2013). 
+
+
+
+    ::: {tabindex="0" style="width:85%; margin:auto;"}
+    ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [rainfall]{.data}.
+    :::
+
+    ```{r rainfall-data, echo = FALSE}
+    #| tbl-alt: "Table showing first 6 rows of Rainfall dataset"
+    #| label: tbl-Rainfall
+    #| tbl-cap: "Head of Yearly rainfall amounts in Sydney, Australia"
+    Rainfall<-read.csv("FJK_datasets/rainfall.csv") 
+    knitr::kable(head(Rainfall))
+    ```
+
+    ::: {#code-book-rainfall .callout-tip .codebook collapse="true"}
+    ## Code book for Dataset Rainfall
+
+    **Description** Daily rainfall (in millimeters) was recorded over a 47-year period in Turramurra, Sydney, Australia. For each year, the wettest day was identified (that having the greatest rainfall). The data show the rainfall recorded for the 47 annual maxima.
+
+    This dataset contains the following columns:
+
+    [amount]{.var}: daily rainfall (mm)
+
+    [Source](https://gksmyth.github.io/ozdasl/oz/sydrain.html) Annual maximums of daily rainfall in Sydney. (2013, September 25).
+
+    References Rayner J.C.W. and Best D.J. (1989) Smooth tests of goodness of fit. Oxford: Oxford University Press. Hand D.J., Daly F., Lunn A.D., McConway K.J., Ostrowski E. (1994). A Handbook of Small datasets. London: Chapman & Hall. dataset 157. Thanks to Jim Irish of the University of Technology, Sydney, for assistance in identifying the correct units for this data.
+    :::
+
+    a. Calculate the mean and standard deviation.
+
+    b. Suppose Sydney, Australia received 300 mm of rainfall in a year. Would this be unusual?
+
+9.  **Phoenix and Anchorage Temperatures** Suppose the mean high temperature in Phoenix, Arizona, in July is 106°F with a standard deviation of 3°F, and the mean high temperature in Anchorage, Alaska, in July is 65°F with a standard deviation of 5°F. On one July day, Phoenix reached 112°F and Anchorage reached 78°F.
+
+    a. Find the $z$-score for each temperature.
+
+    b. Which city's temperature was more unusual for that city? Explain.
+
+    c. Is either temperature unusual based on the rule that values with $z$-scores less than $-2$ or greater than 2 are unusual?
+
+10. **ACT and SAT Scores** Suppose Marcus and Elena are both applying to the same nursing program. Marcus scored 29 on the ACT, where the mean score was 21 and the standard deviation was 5. Elena scored 1320 on the SAT, where the mean score was 1050 and the standard deviation was 200.
+
+    a. Find the $z$-score for each student's test score.
+
+    b. Which student performed better relative to other test takers? Explain.
+
+11. **Pulse Rates After Running or Sitting** The dataset [pulse]{.data} (@tbl-Pulse) contains pulse rates for students who either ran in place or sat for one minute. A student who ran had a pulse rate after the activity ([pulse_after]{.var}) of 130 bpm, and a student who sat had a pulse rate after the activity of 90 bpm.
+
+    a. Use Rguroo to find the mean and standard deviation of [pulse_after]{.var} using [ran]{.var} as the factor.
+
+    b. Find the $z$-score for each student using the mean and standard deviation of their own group.
+
+    c. Which student's pulse rate was higher relative to their own group? Is either pulse rate unusual? Explain.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [Reiki_pain]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [pulse]{.data}.
+
+**Code book for Dataset Pulse** is below @tbl-Pulse.
 :::
 
-```{r reiki-data, echo = FALSE}
-#| tbl-alt: "Table showing first 6 rows of Reiki dataset"
-#| label: tbl-Reiki
-#| tbl-cap: "Head of Pain Measurements Before and After Reiki Treatment"
-Reiki<- read.csv("FJK_datasets/reiki.csv") 
-knitr::kable(head(Reiki))
-```
-
-::: {#code-book-reiki .callout-tip .codebook collapse="true"}
-## Code book for Reiki Dataset
-
-**Description** The purpose of this study was to explore the usefulness of Reiki as an adjuvant to opioid therapy in the management of pain. Since no studies in this area could be found, a pilot study was carried out involving 20 volunteers experiencing pain at 55 sites for a variety of reasons, including cancer. All Reiki treatments were provided by a certified second-degree Reiki therapist. Pain was measured using both a visual analogue scale (VAS) and a Likert scale immediately before and after the Reiki treatment. Both instruments showed a highly significant (p \< 0.0001) reduction in pain following the Reiki treatment.
-
-This dataset contains the following columns:
-
-[VAS.before]{.var}: pain measured using a visual analogue scale (VAS) before Reiki treatment
-
-[VAS.after]{.var}: pain measured using a visual analogue scale (VAS) after Reiki treatment
-
-[likert_before]{.var}: pain measured using a likert before Reiki treatment
-
-[likert_after]{.var}: pain measured using a likert after Reiki treatment
-
-[Source](http://www.ncbi.nlm.nih.gov/pubmed/9765732) Olson, K., & Hanson, J. (1997). Using reiki to manage pain: a preliminary report. Cancer Prev Control, 1(2), 108-13.
-
-References: Using Reiki to manage pain: a preliminary report. Olson K1, Hanson J., Cancer Prev Control 1997, Jun; 1(2): 108-13.
-:::
-
-Since pain was measured on the same individuals both before and after treatment, this is **paired data**. To analyze paired data, we calculate the difference between the before and after measurements for each person. This difference represents the effect of the treatment.
-
-:::: {#Transforming-Data-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a New Variable in the Reiki_pain Dataset"}
-**Before you begin:** Make sure you have already imported the [Reiki_pain]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-cats-to-Rguroo).
-
-1.  Open the **Data** toolbox.\
-2.  Click on the [Functions]{.dpd} dropdown, and select [Transform]{.fun}. This opens the [Data Transform]{.dialog} dialog.\
-3.  From the [Dataset]{.dpd} dropdown, select the [Reiki_pain]{.data} dataset.\
-4.  Click on the plus sign icon ![plus icon](Rguroo_Icons/add.png) in the Variable column and type [vas.diff]{.var}. The variable’s name appears in the list labeled Returned Variable on the right side.\
-5.  In the middle text field type your R function (transformation). To write a variable name, you can either type it or double-click on the variable name in the Returned Variable list. Double click [VAS.before]{.var} enter minus(-) and double click [VAS.after]{.var}.
-6.  When you are done with your selection, click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to see the transformed dataset.
-7.  In Save As... name the new dataset Newreiki and click the [Save As...]{.button}.
-
-::: {.callout-note appearance="simple" collapse="true" icon="none" title="Rguroo dialog: creating the vas.diff variable"}
-![Rguroo Data Transform dialog with the Reiki_pain dataset; the new variable vas.diff is defined as VAS.before-VAS.after.](Rguroo_dialogs/Numerical_description/transform_dialog.png){width="500px"} ![Save As... Dataset View](Rguroo_outputs/Numerical_Description/newreiki_dataset.png)
-:::
-::::
-
-```{r newreiki-data, echo = FALSE}
-#| tbl-alt: "Table showing first 6 rows of New Reiki dataset"
-#| label: tbl-Newreiki
-#| tbl-cap: "Head of Pain Measurements Before and After Reiki Treatment with Difference column"
-Newreiki<-Reiki |>
-  mutate(vas.diff=VAS.before-VAS.after) 
-knitr::kable(head(Newreiki))
-```
-
-  a. Create a new dataset called [Newreiki]{.data} that adds a column for the difference between the before and after VAS scores. Name this new variable [vas.diff]{.var}. Then find the mean and standard deviation of [vas.diff]{.var}.
-  b. Using the same approach, create a variable called [likert.diff]{.var} for the difference between the before and after Likert scores. Find the mean and standard deviation of [likert.diff]{.var}.
-  c. Compare the results from Part (a) and Part (b). What do the mean differences tell you about the effectiveness of the Reiki treatment? Do the VAS and Likert scales give similar conclusions?
-
-8.  Yearly rainfall amounts (in millimeters) in Sydney, Australia, are in @tbl-Rainfall (Annual maximums of, 2013). 
-
-
-
-::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [rainfall]{.data}.
-:::
-
-```{r rainfall-data, echo = FALSE}
-#| tbl-alt: "Table showing first 6 rows of Rainfall dataset"
-#| label: tbl-Rainfall
-#| tbl-cap: "Head of Yearly rainfall amounts in Sydney, Australia"
-Rainfall<-read.csv("FJK_datasets/rainfall.csv") 
-knitr::kable(head(Rainfall))
-```
-
-::: {#code-book-rainfall .callout-tip .codebook collapse="true"}
-## Code book for Rainfall Dataset
-
-**Description** Daily rainfall (in millimeters) was recorded over a 47-year period in Turramurra, Sydney, Australia. For each year, the wettest day was identified (that having the greatest rainfall). The data show the rainfall recorded for the 47 annual maxima.
-
-This dataset contains the following columns:
-
-[amount]{.var}: daily rainfall (mm)
-
-[Source](https://gksmyth.github.io/ozdasl/oz/sydrain.html) Annual maximums of daily rainfall in Sydney. (2013, September 25).
-
-References Rayner J.C.W. and Best D.J. (1989) Smooth tests of goodness of fit. Oxford: Oxford University Press. Hand D.J., Daly F., Lunn A.D., McConway K.J., Ostrowski E. (1994). A Handbook of Small datasets. London: Chapman & Hall. dataset 157. Thanks to Jim Irish of the University of Technology, Sydney, for assistance in identifying the correct units for this data.
-:::
-  a. Calculate the mean and standard deviation. 
-  b. Suppose Sydney, Australia received 300 mm of rainfall in a year. Would this be unusual?
-
-9.  Suppose the mean high temperature in Phoenix, Arizona, in July is 106°F with a standard deviation of 3°F, and the mean high temperature in Anchorage, Alaska, in July is 65°F with a standard deviation of 5°F. On one July day, Phoenix reached 112°F and Anchorage reached 78°F.
-
-    a.  Find the $z$-score for each temperature.
-    b.  Which city's temperature was more unusual for that city? Explain.
-    c.  Is either temperature unusual based on the rule that values with $z$-scores less than $-2$ or greater than 2 are unusual?
-
-10. Suppose Marcus and Elena are both applying to the same nursing program. Marcus scored 29 on the ACT, where the mean score was 21 and the standard deviation was 5. Elena scored 1320 on the SAT, where the mean score was 1050 and the standard deviation was 200.
-
-    a.  Find the $z$-score for each student's test score.
-    b.  Which student performed better relative to other test takers? Explain.
-
-11. The dataset [pulse]{.data} (@tbl-Pulse) contains pulse rates for students who either ran in place or sat for one minute. A student who ran had a pulse rate after the activity ([pulse_after]{.var}) of 130 bpm, and a student who sat had a pulse rate after the activity of 90 bpm.
-
-    a.  Use Rguroo to find the mean and standard deviation of [pulse_after]{.var} using [ran]{.var} as the factor.
-    b.  Find the $z$-score for each student using the mean and standard deviation of their own group.
-    c.  Which student's pulse rate was higher relative to their own group? Is either pulse rate unusual? Explain.
-
-::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [pulse]{.data}.
-
-**Code book for dataset Pulse** is below @tbl-Pulse.
-:::
-
-## Ranking
+## Ranking {#sec-ranking}
 
 Along with the center and the variability, another useful numerical measure is the ranking of a number. A **percentile** is a measure of ranking. It represents a location measurement of a data value to the rest of the values. Many standardized tests give the results as a percentile. Doctors also use percentiles to track a child's growth.
 
@@ -1281,7 +1290,7 @@ If a boxplot is symmetric with long whiskers relative to the size of the box, th
 
 Find the five-number summary, the interquartile range ($IQR$), and draw a box-and-whiskers plot for the weight of cats @tbl-Cats.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
 :::
 
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
@@ -1348,7 +1357,7 @@ There are no outliers since there are no dots outside of the fences.
 
 Find the five-number summary of the weights of cats separated by the sex of the cat. Then create a box plot of the weights of cats for each sex of the cat.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats) that follows.
 :::
 
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
@@ -1406,7 +1415,7 @@ Notice that the weights of female cats has a median less than male cats, and in 
 
 The time (in 1/50 seconds) between successive pulses along a nerve fiber ("Time between nerve," 2013) are given in @tbl-Nerve.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [nerve]{.data}. @tbl-Nerve displays the first six rows of the dataset. A complete description of the variables is provided in the dataset code book that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [nerve]{.data}. @tbl-Nerve displays the first six rows of the dataset. A complete description of the variables is provided in the dataset code book that follows.
 
 ```{r nerve-data, echo = FALSE}
 #| tbl-alt: "Table showing first 6 rows of Nerve dataset"
@@ -1486,56 +1495,56 @@ knitr::include_graphics("Rguroo_outputs/Numerical_Description/nerve_boxplot_outp
 The boxplot reveals multiple high outliers above the upper fence. The IQR is Q3 − Q1 = 15 − 3.5 = 11.5 (1/50 seconds), indicating substantial variability. The outliers and the right skew visible in both the density plot and the boxplot confirm that the median is the better measure of center for this dataset — the extreme values pull the mean higher but do not affect the median.
 ::::
 
-### Homework for Ranking Section
+### Homework for @sec-ranking
 
 **Use Rguroo on all problems. State the variable on all problems.**
 
-1.  Suppose you take a standardized test and you are in the $10^{th}$ percentile. What does this percentile mean? Can you say that you failed the test? Explain.
+1.  **Tenth Percentile Test Score** Suppose you take a standardized test and you are in the $10^{th}$ percentile. What does this percentile mean? Can you say that you failed the test? Explain.
 
-2.  Suppose your child takes a standardized test in mathematics and scores in the $96^{th}$ percentile. What does this percentile mean? Can you say your child passed the test? Explain.
+2.  **96th Percentile Math Score** Suppose your child takes a standardized test in mathematics and scores in the $96^{th}$ percentile. What does this percentile mean? Can you say your child passed the test? Explain.
 
-3.  Suppose your child is in the $83^{rd}$ percentile in height and $24^{th}$ percentile in weight. Describe what this tells you about your child's stature.
+3.  **Height and Weight Percentiles** Suppose your child is in the $83^{rd}$ percentile in height and $24^{th}$ percentile in weight. Describe what this tells you about your child's stature.
 
-4.  Suppose your work evaluates the employees and places them on a percentile ranking. If your evaluation is in the $65^{th}$ percentile, do you think you are working hard enough? Explain.
+4.  **Employee Percentile Ranking** Suppose your work evaluates the employees and places them on a percentile ranking. If your evaluation is in the $65^{th}$ percentile, do you think you are working hard enough? Explain.
 
-5.  Cholesterol levels were collected from patients certain days after they had a heart attack and are in table @tbl-Cholesterol.
+5.  **Cholesterol After a Heart Attack** Cholesterol levels were collected from patients certain days after they had a heart attack and are in table @tbl-Cholesterol.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cholesterol]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cholesterol]{.data}.
 
-**Code book for Data Frame Cholesterol** below @tbl-Cholesterol.
+**Code book for Dataset Cholesterol** below @tbl-Cholesterol.
 :::
 
 Find the five-number summary and interquartile range (IQR) for the cholesterol level on day 2, and draw a boxplot
 
-6.  The lengths (in kilometers) of rivers on the South Island of New Zealand and what body of water they flow into are listed in table @tbl-Length (Lee, 1994). Find the five-number summary and interquartile range (IQR) for the lengths of rivers that go to the Pacific Ocean and ones that go to the Tasman Sea, and draw a boxplot of both.
+6.  **New Zealand River Lengths** The lengths (in kilometers) of rivers on the South Island of New Zealand and what body of water they flow into are listed in table @tbl-Length (Lee, 1994). Find the five-number summary and interquartile range (IQR) for the lengths of rivers that go to the Pacific Ocean and ones that go to the Tasman Sea, and draw a boxplot of both.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [length]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [length]{.data}.
 
-**Code book for dataset Length** below @tbl-Length.
+**Code book for Dataset Length** below @tbl-Length.
 :::
 
-7.  Print-O-Matic printing company's employees have salaries that are contained in @tbl-Pay Find the five number summary and draw a boxplot for the salaries of all employees.
+7.  **Print-O-Matic Salaries** Print-O-Matic printing company's employees have salaries that are contained in @tbl-Pay Find the five number summary and draw a boxplot for the salaries of all employees.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [pay]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [pay]{.data}.
 
-**Code book for dataset Pay** below @tbl-Pay.
+**Code book for Dataset Pay** below @tbl-Pay.
 :::
 
-8.  The dataset Pulse @tbl-Pulse contains various variables about a person including their pulse rates before the subject exercised and after after the subject ran in place for one minute. Create a dataset that contains only people who drink alcohol, but do not smoke. Then find the five number summary and draw a boxplot for both males and females separately.
+8.  **Pulse Rates of Drinkers Who Do Not Smoke** The dataset Pulse @tbl-Pulse contains various variables about a person including their pulse rates before the subject exercised and after after the subject ran in place for one minute. Create a dataset that contains only people who drink alcohol, but do not smoke. Then find the five number summary and draw a boxplot for both males and females separately.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [pulse]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [pulse]{.data}.
 
-**Code book for dataset Pulse** below @tbl-Pulse.
+**Code book for Dataset Pulse** below @tbl-Pulse.
 :::
 
-9.  To determine if Reiki is an effective method for treating pain, a pilot study was carried out where a certified second-degree Reiki therapist provided treatment on volunteers. Pain was measured using a visual analogue scale (VAS) and a Likert scale immediately before and after the Reiki treatment (Olson & Hanson, 1997) and the data is in @tbl-Reiki. Find the five number summary for both the before and after VAS scores and draw boxplots of before and after VAS scores. Compare and contrast the before and after VAS scores.
+9.  **Reiki and Pain** To determine if Reiki is an effective method for treating pain, a pilot study was carried out where a certified second-degree Reiki therapist provided treatment on volunteers. Pain was measured using a visual analogue scale (VAS) and a Likert scale immediately before and after the Reiki treatment (Olson & Hanson, 1997) and the data is in @tbl-Reiki. Find the five number summary for both the before and after VAS scores and draw boxplots of before and after VAS scores. Compare and contrast the before and after VAS scores.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [Reiki_pain]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Reiki_pain]{.data}.
 
-**Code book for dataset Reiki** below @tbl-Reiki.
+**Code book for Dataset Reiki** below @tbl-Reiki.
 :::

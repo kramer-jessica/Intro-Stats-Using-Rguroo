@@ -17,7 +17,7 @@ By the end of Chapter 7, you should be able to:
 - Calculate and interpret probabilities involving a sample mean or a sample proportion using the normal distribution and Rguroo.
 :::
 
-## Sampling Distribution of the Mean
+## Sampling Distribution of the Mean {#sec-sampling-dist-mean}
 
 Earlier chapters treated a sample as a single snapshot of a population, one sample mean calculated once and reported. But if a different random sample were drawn from the same population, a different sample mean would very likely result. This raises an important question: how much does the sample mean vary from sample to sample, and what pattern does that variation follow? Answering this question is the foundation for nearly every method of statistical inference used in the remainder of this course.
 
@@ -367,11 +367,11 @@ knitr::include_graphics("Rguroo_dialogs/Sampling_Distributions/dialog_probabilit
 So $\bar{x} = 243.59$ ms. A random sample of 64 participants with a mean reaction time of 243.59 ms or faster would be among the fastest 10% of all such samples, and would be invited back for further testing.
 :::
 
-### Homework for Section 7.1
+### Homework for @sec-sampling-dist-mean
 
-1.  A classmate says, "As the sample size gets larger, the sampling distribution of the sample mean gets closer to normal." Explain what is incorrect about this statement, and rewrite it so that it correctly distinguishes between what the Law of Large Numbers guarantees and what the Central Limit Theorem guarantees.
+1.  **Correcting a Claim About Sample Size** A classmate says, "As the sample size gets larger, the sampling distribution of the sample mean gets closer to normal." Explain what is incorrect about this statement, and rewrite it so that it correctly distinguishes between what the Law of Large Numbers guarantees and what the Central Limit Theorem guarantees.
 
-2.  For each scenario, state whether the sampling distribution of the sample mean is *exactly* normal, *approximately* normal, or *cannot be determined without more information*. Explain your reasoning in each case.
+2.  **Is the Sample Mean Normal?** For each scenario, state whether the sampling distribution of the sample mean is *exactly* normal, *approximately* normal, or *cannot be determined without more information*. Explain your reasoning in each case.
 
     a . A population is known to be normally distributed, and a random sample of $n = 12$ is selected.
 
@@ -381,29 +381,29 @@ So $\bar{x} = 243.59$ ms. A random sample of 64 participants with a mean reactio
 
     d . The shape of a population is unknown, and a random sample of $n = 8$ is selected.
 
-3.  IQ scores for adults are approximately normally distributed with a mean of $\mu = 100$ and a standard deviation of $\sigma = 15$. A researcher plans to test a random sample of $n = 16$ adults. Describe the sampling distribution of the sample mean IQ score.
+3.  **IQ Scores** IQ scores for adults are approximately normally distributed with a mean of $\mu = 100$ and a standard deviation of $\sigma = 15$. A researcher plans to test a random sample of $n = 16$ adults. Describe the sampling distribution of the sample mean IQ score.
 
-4.  Call durations at a customer service center are right skewed, with a mean of $\mu = 8$ minutes and a standard deviation of $\sigma = 3$ minutes. A supervisor plans to review a random sample of $n = 45$ calls. Describe the sampling distribution of the sample mean call duration.
+4.  **Call Durations** Call durations at a customer service center are right skewed, with a mean of $\mu = 8$ minutes and a standard deviation of $\sigma = 3$ minutes. A supervisor plans to review a random sample of $n = 45$ calls. Describe the sampling distribution of the sample mean call duration.
 
-5.  Case processing times in a county court system are approximately normally distributed with a mean of $\mu = 45$ days and a standard deviation of $\sigma = 6$ days. A court administrator selects a random sample of $n = 25$ cases.
+5.  **Court Case Processing Times** Case processing times in a county court system are approximately normally distributed with a mean of $\mu = 45$ days and a standard deviation of $\sigma = 6$ days. A court administrator selects a random sample of $n = 25$ cases.
 
     a . Describe the sampling distribution of the sample mean processing time.
 
     b . What is the probability that the sample mean processing time is between 42 and 48 days?
 
-6.  Using the customer service center from Exercise 4 ($\mu = 8$ minutes, $\sigma = 3$ minutes, right skewed), a random sample of $n = 45$ calls is selected. What is the probability that the sample mean call duration exceeds 9 minutes?
+6.  **Call Durations Revisited** Using the customer service center from Exercise 4 ($\mu = 8$ minutes, $\sigma = 3$ minutes, right skewed), a random sample of $n = 45$ calls is selected. What is the probability that the sample mean call duration exceeds 9 minutes?
 
-7.  Finish times for a local 5K race are right skewed, with a mean of $\mu = 32$ minutes and a standard deviation of $\sigma = 6$ minutes. A race organizer selects a random sample of $n = 36$ runners.
+7.  **5K Finish Times** Finish times for a local 5K race are right skewed, with a mean of $\mu = 32$ minutes and a standard deviation of $\sigma = 6$ minutes. A race organizer selects a random sample of $n = 36$ runners.
 
     a . Describe the sampling distribution of the sample mean finish time.
 
     b . What is the probability that the sample mean finish time is less than 30 minutes?
 
-8.  Total cholesterol levels for adults are approximately normally distributed with a mean of $\mu = 190$ mg/dL and a standard deviation of $\sigma = 20$ mg/dL. A clinic monitors random samples of $n = 10$ patients. Patients whose sample mean cholesterol falls in the lowest 15% of all possible sample means are flagged as a low-risk group. What sample mean cholesterol level marks this cutoff?
+8.  **Cholesterol Levels** Total cholesterol levels for adults are approximately normally distributed with a mean of $\mu = 190$ mg/dL and a standard deviation of $\sigma = 20$ mg/dL. A clinic monitors random samples of $n = 10$ patients. Patients whose sample mean cholesterol falls in the lowest 15% of all possible sample means are flagged as a low-risk group. What sample mean cholesterol level marks this cutoff?
 
-9.  Final exam scores in a large introductory course are right skewed, with a mean of $\mu = 72$ and a standard deviation of $\sigma = 8$. An instructor selects a random sample of $n = 40$ exams to audit. Only the top 5% of all possible sample mean scores would be flagged for a grading review. What sample mean score marks this cutoff?
+9.  **Final Exam Scores** Final exam scores in a large introductory course are right skewed, with a mean of $\mu = 72$ and a standard deviation of $\sigma = 8$. An instructor selects a random sample of $n = 40$ exams to audit. Only the top 5% of all possible sample mean scores would be flagged for a grading review. What sample mean score marks this cutoff?
 
-## Sampling Distribution of the Sample Proportion
+## Sampling Distribution of the Sample Proportion {#sec-sampling-dist-proportion}
 
 Imagine that a university wants to determine the proportion of its students who prefer online courses. Surveying every student would be expensive and time-consuming, so the university randomly selects 100 students and asks whether they prefer online courses. Suppose 62 of the 100 students respond "yes."
 
@@ -603,47 +603,47 @@ So, $P(\hat{p} \ge 0.55)= 0.1977$.
 This means that there is about a 20% chance that the bond measure will pass with minimum support of 55% of the registered voters.
 ::::::
 
-### Homework for Section 7.1
+### Homework for @sec-sampling-dist-proportion
 
-1.  A community college surveys 120 students about whether they plan to transfer to a four-year university. Of the 120 students surveyed, 78 say they plan to transfer. Calculate $\hat{p}$ and interpret in the context of this problem.
+1.  **Transfer Plans** A community college surveys 120 students about whether they plan to transfer to a four-year university. Of the 120 students surveyed, 78 say they plan to transfer. Calculate $\hat{p}$ and interpret in the context of this problem.
 
-2.  For each scenario, state whether the sampling distribution of the sample proportion is *exactly* normal, *approximately* normal, or *cannot be determined without more information*. Explain your reasoning in each case.
+2.  **Is the Sample Proportion Normal?** For each scenario, state whether the sampling distribution of the sample proportion is *exactly* normal, *approximately* normal, or *cannot be determined without more information*. Explain your reasoning in each case.
 
-    a\. A population is known to be normally distributed and the population proportion is $p=0.40$. Random samples of size $n=20$ are selected.
+    a. A population is known to be normally distributed and the population proportion is $p=0.40$. Random samples of size $n=20$ are selected.
 
-    b\. In a town, 35% of residents recycle regularly. A random sample of $n=120$ residents is selected.
+    b. In a town, 35% of residents recycle regularly. A random sample of $n=120$ residents is selected.
 
-    c\. The proportion of households that own a smart thermostat is unknown. A random sample of $n=75$ households is selected.
+    c. The proportion of households that own a smart thermostat is unknown. A random sample of $n=75$ households is selected.
 
-    d\. A state health department reports that 22% of adults smoke. A random sample of $n=250$ adults is selected.
+    d. A state health department reports that 22% of adults smoke. A random sample of $n=250$ adults is selected.
 
-3.  A city transportation department knows that 40% of residents regularly use public transportation. A random sample of $n=200$ residents is selected. Describe the sampling distribution of the sample proportion of people who use public transportation.
+3.  **Public Transportation Use** A city transportation department knows that 40% of residents regularly use public transportation. A random sample of $n=200$ residents is selected. Describe the sampling distribution of the sample proportion of people who use public transportation.
 
-4.  A health organization reports that 65% of adults receive an annual flu vaccine. Random samples of 150 adults are selected. Describe the sampling distribution of the sample proportion of adults who receive an annual flu vaccine.
+4.  **Flu Vaccination** A health organization reports that 65% of adults receive an annual flu vaccine. Random samples of 150 adults are selected. Describe the sampling distribution of the sample proportion of adults who receive an annual flu vaccine.
 
-5.  A university knows that 55% of its students own a tablet computer. Random samples of 180 students are selected.
+5.  **Tablet Ownership** A university knows that 55% of its students own a tablet computer. Random samples of 180 students are selected.
 
-    a\. Describe the sampling distribution of $\hat{p}$​.
+    a. Describe the sampling distribution of $\hat{p}$​.
 
-    b\. Find the probability that more than 60% of the sampled students own a tablet computer.
+    b. Find the probability that more than 60% of the sampled students own a tablet computer.
 
-6.  A manufacturing company estimates that 8% of its products are returned by customers. Random samples of 300 products are selected.
+6.  **Product Returns** A manufacturing company estimates that 8% of its products are returned by customers. Random samples of 300 products are selected.
 
-    a\. Describe the sampling distribution of $\hat{p}$​.
+    a. Describe the sampling distribution of $\hat{p}$​.
 
-    b\. Find the probability that fewer than 6% of the sampled products are returned. Is it unusual for less than 6% of its products to be returned?
+    b. Find the probability that fewer than 6% of the sampled products are returned. Is it unusual for less than 6% of its products to be returned?
 
-7.  A streaming service reports that 72% of subscribers watch content on mobile devices. Random samples of 250 subscribers are selected. Find the probability that the sample proportion is between 0.68 and 0.76.
+7.  **Watching on Mobile Devices** A streaming service reports that 72% of subscribers watch content on mobile devices. Random samples of 250 subscribers are selected. Find the probability that the sample proportion is between 0.68 and 0.76.
 
-8.  A financial aid office reports that 58% of college students have student loan debt. Random samples of $n=300$ college students are selected, and the sample proportion $\hat{p}$​ is recorded.
+8.  **Student Loan Debt** A financial aid office reports that 58% of college students have student loan debt. Random samples of $n=300$ college students are selected, and the sample proportion $\hat{p}$​ is recorded.
 
-    a\. What is the probability that more than 63% of the sampled students have student loan debt?
+    a. What is the probability that more than 63% of the sampled students have student loan debt?
 
-    b\. What is the probability that between 160 and 190 students in the sample have student loan debt?
+    b. What is the probability that between 160 and 190 students in the sample have student loan debt?
 
-    c\. The financial aid office plans to offer additional loan counseling services if a survey finds that at least 60% of sampled students have student loan debt. What is the probability that a random sample will support offering the additional services?
+    c. The financial aid office plans to offer additional loan counseling services if a survey finds that at least 60% of sampled students have student loan debt. What is the probability that a random sample will support offering the additional services?
 
-## Applications of the Central Limit Theorem
+## Applications of the Central Limit Theorem {#sec-clt-applications}
 
 In the previous sections, we used sampling distributions to describe how sample means and sample proportions vary from sample to sample. Once the appropriate sampling distribution has been identified, we can use it to answer probability questions about the likelihood of obtaining particular sample results. For sample means, these probabilities are based on the sampling distribution of $\bar{x}$, while for sample proportions, they are based on the sampling distribution of $\hat{p}$​. In this section, we will practice finding probabilities involving both types of sampling distributions. These exercises will reinforce the process of identifying the correct distribution, calculating probabilities, and interpreting the resulting probabilities in context.
 
@@ -765,48 +765,48 @@ c\. In this last part, we want to find *at least 100*. Notice that this time we 
 So, $P(x \ge 100) = P(\hat{p} \ge \frac{100}{150}) = P(\hat{p} \ge 0.67) = 0.9269.$ This means, out of 150 subscribers, there is a 92.69% chance that at least 100 subscribers watch at least one original series each month.
 ::::::
 
-### Homework for Section 7.3
+### Homework for @sec-clt-applications
 
-1.  A university reports that students spend an average of 12 hours per week studying outside of class, with a population standard deviation of 4 hours.
+1.  **Weekly Study Hours** A university reports that students spend an average of 12 hours per week studying outside of class, with a population standard deviation of 4 hours.
 
-    a\. What is the probability that the sample mean study time is less than 11 hours? Interpret the result.
+    a. What is the probability that the sample mean study time is less than 11 hours? Interpret the result.
 
-    b\. What is the probability that the sample mean study time is between 11 and 13 hours? Interpret the result.
+    b. What is the probability that the sample mean study time is between 11 and 13 hours? Interpret the result.
 
-2.  A hotel chain reports that 82% of guests are satisfied with their stay. A random sample of 200 guests is selected.
+2.  **Hotel Guest Satisfaction** A hotel chain reports that 82% of guests are satisfied with their stay. A random sample of 200 guests is selected.
 
-    a\. What is the probability that more than 85% of the sampled guests are satisfied? Interpret the result.
+    a. What is the probability that more than 85% of the sampled guests are satisfied? Interpret the result.
 
-    b\. What is the probability that between 75% and 85% of the sampled guests are satisfied? Interpret the result.
+    b. What is the probability that between 75% and 85% of the sampled guests are satisfied? Interpret the result.
 
-3.  A survey finds that 28% of households own at least one electric vehicle. Random samples of 250 households are selected.
+3.  **Electric Vehicle Ownership** A survey finds that 28% of households own at least one electric vehicle. Random samples of 250 households are selected.
 
-    a\. What is the probability that less than 25% of the sampled households own an electric vehicle?
+    a. What is the probability that less than 25% of the sampled households own an electric vehicle?
 
-    b\. What is the probability that between 60 and 80 households in the sample own an electric vehicle?
+    b. What is the probability that between 60 and 80 households in the sample own an electric vehicle?
 
-    c\. A town plans to install additional charging stations if a survey finds that at least 30% of households own an electric vehicle. What is the probability that a random sample supports the plan?
+    c. A town plans to install additional charging stations if a survey finds that at least 30% of households own an electric vehicle. What is the probability that a random sample supports the plan?
 
-4.  A shipping company knows that package delivery times have a mean of 3.5 days and a population standard deviation of 1.2 days. Suppose a random sample of 64 deliveries is selected.
+4.  **Package Delivery Times** A shipping company knows that package delivery times have a mean of 3.5 days and a population standard deviation of 1.2 days. Suppose a random sample of 64 deliveries is selected.
 
-    a\. What is the probability that the sample mean delivery time exceeds 3.8 days?
+    a. What is the probability that the sample mean delivery time exceeds 3.8 days?
 
-    b\. What is the probability that the sample mean delivery time is between 3.3 and 3.7 days?
+    b. What is the probability that the sample mean delivery time is between 3.3 and 3.7 days?
 
-    c\. The company investigates its operation whenever the sample mean delivery time exceeds 4 days. What is the probability an investigation is triggered? Would it be unusual to trigger an investigation under these circumstances?
+    c. The company investigates its operation whenever the sample mean delivery time exceeds 4 days. What is the probability an investigation is triggered? Would it be unusual to trigger an investigation under these circumstances?
 
-5.  A state education agency reports that students earn an average score of 78% on a standardized mathematics exam. The population standard deviation is 12 percentage points. Suppose a random sample of 60 students are selected.
+5.  **Mathematics Exam Scores** A state education agency reports that students earn an average score of 78% on a standardized mathematics exam. The population standard deviation is 12 percentage points. Suppose a random sample of 60 students are selected.
 
-    a\. What is the probability that the sample mean exam score is greater than 80%?
+    a. What is the probability that the sample mean exam score is greater than 80%?
 
-    b\. What is the probability that the sample mean exam score is between 75% and 82%?
+    b. What is the probability that the sample mean exam score is between 75% and 82%?
 
-    c\. The agency reviews the exam for possible revisions if the sample mean score is below 74%. What is the probability that a random sample will trigger a review?
+    c. The agency reviews the exam for possible revisions if the sample mean score is below 74%. What is the probability that a random sample will trigger a review?
 
-6.  A university reports that 64% of its students work at least part-time while attending school. A random sample of 220 students is selected.
+6.  **Students Who Work** A university reports that 64% of its students work at least part-time while attending school. A random sample of 220 students is selected.
 
-    a\. What is the probability that more than 70% of the sampled students work at least part-time?
+    a. What is the probability that more than 70% of the sampled students work at least part-time?
 
-    b\. What is the probability that between 130 and 155 students in the sample work at least part-time?
+    b. What is the probability that between 130 and 155 students in the sample work at least part-time?
 
-    c\. The university plans to expand evening course offerings if a survey finds that at least 68% of sampled students work while attending school. What is the probability that a random sample will support expanding evening courses?
+    c. The university plans to expand evening course offerings if a survey finds that at least 68% of sampled students work while attending school. What is the probability that a random sample will support expanding evening courses?

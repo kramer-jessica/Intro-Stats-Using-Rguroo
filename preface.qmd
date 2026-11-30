@@ -60,7 +60,7 @@ Several features are designed to help students connect statistical ideas with da
 
 * **Visual exploration and simulation.** Graphs and simulations help students explore patterns, variability, probability, and sampling behavior, making abstract ideas more concrete.
 
-* **Real data in context.** Examples and homework problems use real datasets, often with multiple variables. Each dataset comes with a codebook explaining what the variables represent and how their values are recorded, so students understand the data before analyzing them.
+* **Real data in context.** Examples and homework problems use real datasets, often with multiple variables. Each dataset comes with a code book explaining what the variables represent and how their values are recorded, so students understand the data before analyzing them.
 
 * **Easy access to datasets.** All datasets used in the examples and homework are available in an Rguroo repository, where students can open them directly for their own analyses.
 
@@ -70,7 +70,7 @@ Several features are designed to help students connect statistical ideas with da
 
 * **Practice throughout.** Homework problems are organized by section, giving students regular opportunities to revisit concepts, work with data, and interpret results in context.
 
-* **Accessibility.** We have worked to make the book accessible to students with a range of needs. Images include alternative text that conveys their content to readers using assistive technology, and because the book is available online, students can use their browser's and device's accessibility features, such as text resizing and screen readers.
+* **Accessibility.** We have worked to make the book usable by every student, including those who read with a screen reader, move through pages with a keyboard, or change how pages look. Every image and graph has a text description, formulas are read aloud as words (for example, $\bar{x}$ is read as "x bar"), solutions and Rguroo steps open and close from the keyboard, and links to other websites are clearly marked. Because the book is online, students can also use their browser's and device's own settings, such as larger text, zoom, or high contrast. @sec-accessibility explains how to move around the book with a keyboard and how to use it with VoiceOver on a Mac or with NVDA, JAWS, or Narrator on Windows. It also explains how to let us know if something does not work for you.
 
 Together, these features give students repeated opportunities to explore data, apply statistical methods, and explain what their results mean.
 
@@ -84,7 +84,7 @@ Before reading a chapter, look over its learning objectives so you know what to 
 
 Statistics is best learned through active practice. Work through the examples with pencil and paper or in Rguroo, and try each problem yourself before opening the solution callout. Then work the homework problems on your own. If you get stuck, return to a similar example or review the relevant concept, and give yourself another chance to work it out.
 
-When you work with a dataset, start by reading its codebook so you know what each variable represents and how it is recorded. Understanding the data is the first step in any good analysis.
+When you work with a dataset, start by reading its code book so you know what each variable represents and how it is recorded. Understanding the data is the first step in any good analysis.
 
 As you use Rguroo, focus on the data and the reasoning behind your choices, not just on which buttons to click. Look at graphs, notice patterns, and ask what the results mean in context. The software handles many of the calculations, giving you more time to develop your statistical thinking.
 

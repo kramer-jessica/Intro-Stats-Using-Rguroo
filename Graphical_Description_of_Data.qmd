@@ -61,7 +61,7 @@ These displays of categorical data help you quickly see which categories are mos
 
 Data was collected for two semesters in a statistics class on students’ transportation, demographics, living expenses, preferences, and academic majors. Create a frequency distribution and relative frequency distribution for [vehicle]{.var} type.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. @tbl-Class shows the variables and the first 6 rows of the data set. A complete description of the variables is provided in the [dataset code book](#code-book-class) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. @tbl-Class shows the variables and the first 6 rows of the data set. A complete description of the variables is provided in the [dataset code book](#code-book-class) that follows.
 :::
 
 ```{r class-data1-table,echo=FALSE}
@@ -72,10 +72,10 @@ Class <- read.csv("FJK_datasets/class_survey.csv")
 knitr::kable(head(Class))
 ```
 
-Every dataset has a code book that describes the data set, the source of the data set, and a listing and description of the variables in the dataset. Click the box below to expand the codebook for the dataset [class_survey1]{.data}.
+Every dataset has a code book that describes the data set, the source of the data set, and a listing and description of the variables in the dataset. Click the box below to expand the code book for the dataset [class_survey1]{.data}.
 
 ::: {#code-book-class .callout-tip .codebook collapse="true"}
-## Code book for Class Survey1 Dataset
+## Code book for Dataset Class Survey1
 
 **Description** The dataset gives survey results from two semesters of statistics classes at Coconino Community College in the years 2018-2019.
 
@@ -160,7 +160,7 @@ Another way to display data is with a graph. There are several different graphs 
 
 Use the [class_survey1]{.data} dataset to create a barplot of [vehicle]{.var} type.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
 :::
 
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -214,7 +214,7 @@ Rguroo can generate a relative frequency barplot from the same [Barplot]{.dialog
 
 Use the [class_survey1]{.data} dataset to create a relative frequency barplot of [vehicle]{.var} type.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -255,7 +255,7 @@ The beauty of datasets with multiple variables is that you can answer many quest
 
 Use the [class_survey1]{.data} to create a bar chart of [vehicle]{.var} type by [gender]{.var}.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -304,7 +304,7 @@ b. create a stacked relative frequency barplot of [winter]{.var} type by [gender
 
 c. compare and contrast the two barplots.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
 :::
 
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -356,7 +356,7 @@ Another type of graph that is also useful for categorical data is a pie chart. A
 
 Use the [class_survey1]{.data} dataset to create a pie chart of [vehicle]{.var} type.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
 :::
 
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -414,10 +414,10 @@ There are many other types of graphs that can be used to display categorical dat
 
 ### Homework for @sec-categorical-data
 
-1.  Data was collected from Dutch farms about the ecological factors of farm management. Create a frequency and relative frequency distribution for grassland usage. Describe any findings you see from your distributions.
+1.  **Dutch Farms** Data was collected from Dutch farms about the ecological factors of farm management. Create a frequency and relative frequency distribution for grassland usage. Describe any findings you see from your distributions.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [farms]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [farms]{.data}.
 :::
 
 ```{r, echo=FALSE}
@@ -430,7 +430,7 @@ knitr::kable(head(farms))
 ```
 
 ::: {#code-book-farms .callout-tip .codebook collapse="true"}
-## Code book for Farms Dataset
+## Code book for Dataset Farms
 
 **Description** The farms dataset has 20 rows and 4 columns. The rows are farms on the Dutch island of Terschelling and the columns are factors describing the management of grassland.
 
@@ -453,10 +453,10 @@ Quoted from: R.H.G. Jongman, C.J.F. ter Braak and O.F.R. van Tongeren (1987) Dat
 References Venables, W. N. and Ripley, B. D. (2002) Modern Applied Statistics with S. Fourth edition. Springer.
 :::
 
-2.  Eyeglassomatic manufactures eyeglasses for different retailers. The activities completed to manufacture the eyglasses were recorded. The first six rows of the dataset are in @tbl-eyeglasses. Make a frequency barplot of this data. State any findings you can see from the graph.
+2.  **Eyeglass Manufacturing Activities** Eyeglassomatic manufactures eyeglasses for different retailers. The activities completed to manufacture the eyglasses were recorded. The first six rows of the dataset are in @tbl-eyeglasses. Make a frequency barplot of this data. State any findings you can see from the graph.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Eyglasses]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Eyglasses]{.data}.
 :::
 
 ```{r eyeglass-tab,echo=FALSE}
@@ -468,7 +468,7 @@ knitr::kable(head(Eyeglasses))
 ```
 
 ::: {#code-book-eyeglasses .callout-tip .codebook collapse="true"}
-## Code book for Eyeglasses Dataset
+## Code book for Dataset Eyeglasses
 
 **Description** Activities that an Eyeglass company performs when making eyeglasses, Grind means ground the lenses and put them in frames, multicoat means put tinting or coatings on lenses and then put them in frames, assemble means received frames and lenses from other sources and put them together, make frames means made the frames and put lenses in from other sources, receive finished means received glasses from other source unknown means do not know where the lenses came from.
 
@@ -483,18 +483,18 @@ Source John Matic provided the data from a company he worked with. The company's
 References John Matic (2013)
 :::
 
-3.  Data was collected for two semesters in a statistics class. Create a relative frequency barplot of the variable ice cream. State any findings you can see from the graphs. The first six rows of the dataset are in @tbl-Class.
+3.  **Favorite Ice Cream** Data was collected for two semesters in a statistics class. Create a relative frequency barplot of the variable ice cream. State any findings you can see from the graphs. The first six rows of the dataset are in @tbl-Class.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}.
 :::
 
 **Code book for Dataset Class Survey is below @tbl-Class**
 
-4.  The number of deaths in the US due to carbon monoxide (CO) poisoning from generators from the years 1999 to 2011 (Hinatov, 2012). The first six rows of the dataset are in @tbl-Area. Create a frequency barplot of the dataset. State any findings you see from the graph.
+4.  **Carbon Monoxide Deaths** The number of deaths in the US due to carbon monoxide (CO) poisoning from generators from the years 1999 to 2011 (Hinatov, 2012). The first six rows of the dataset are in @tbl-Area. Create a frequency barplot of the dataset. State any findings you see from the graph.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [area]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [area]{.data}.
 :::
 
 ```{r area-table,echo=FALSE}
@@ -505,18 +505,18 @@ Area <- read.csv("FJK_datasets/area.csv")
 knitr::kable(head(Area))
 ```
 
-5.  Data was collected for two semesters in a statistics class drive. The dataset is in @tbl-Class. Create a relative frequency barplot and pie chart of the variable major. Create a frequency barplot of major, disaggregated by gender. State any findings you can see from the graphs.
+5.  **Students' Majors** Data was collected for two semesters in a statistics class drive. The dataset is in @tbl-Class. Create a relative frequency barplot and pie chart of the variable major. Create a frequency barplot of major, disaggregated by gender. State any findings you can see from the graphs.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}.
 :::
 
 **Code book for Dataset Calss Survey is below @tbl-Class**
 
-6.  Eyeglassomatic manufactures eyeglasses for different retailers. They test to see how many defective lenses they made during the time period of January 1 to March 31. The first six rows of the dataset are shown in @tbl-Defects. Create a relative frequency barplot of the dataset and then describe what this tells you about what causes the most defects.
+6.  **Eyeglass Lens Defects** Eyeglassomatic manufactures eyeglasses for different retailers. They test to see how many defective lenses they made during the time period of January 1 to March 31. The first six rows of the dataset are shown in @tbl-Defects. Create a relative frequency barplot of the dataset and then describe what this tells you about what causes the most defects.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [defects]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [defects]{.data}.
 :::
 
 ```{r defects-table2a,echo=FALSE}
@@ -528,7 +528,7 @@ knitr::kable(head(Defects))
 ```
 
 ::: {#code-book-defects .callout-tip .codebook collapse="true"}
-## Code book for Defects Dataset
+## Code book for Dataset Defects
 
 **Description** Types of defects that an Eyeglass company sees in the lenses they make into eyeglasses.
 
@@ -564,7 +564,7 @@ Rguroo has three built-in methods to calculate the number of bins. However, we w
 
 Use the [class_survey1]{.data} to create a grouped frequency distribution for the distance a student lives from the Lone Tree Campus of Coconino Community College.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
 :::
 
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -616,7 +616,7 @@ After you have determined the class width, choose a starting value that is the m
 
 Use the [class_survey1]{.data} to create a grouped frequency distribution with 6 classes for the distance a student lives from the Lone Tree Campus of Coconino Community College.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
 :::
 
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -696,7 +696,7 @@ When we look at data, some values may stand out from the others. An **outlier** 
 
 Data was collected for two semesters in a statistics class. Draw a histogram and density plot for the variable the distance a student lives from the Lone Tree Campus of Coconino Community College. Describe the story the graphs tell.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
 :::
 
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -856,7 +856,7 @@ knitr::include_graphics(
 
 Data was collected from the Chronicle of Higher Education for tuition from public four-year colleges, private four-year colleges, and for-profit four-year colleges. The first 6 rows of the dataset is in @tbl-Tuition. Draw a density plot of instate tuition levels for all four year institutions, and describe the shape of the distribution. Then separate the density plot for instate tuition based on type of institution. Describe any findings from the graph.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [tuition_4_year]{.data}. The first six rows of the dataset are in @tbl-Tuition. A complete description of the variables is provided in the [dataset code book](#code-book-tuition) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [tuition_4_year]{.data}. The first six rows of the dataset are in @tbl-Tuition. A complete description of the variables is provided in the [dataset code book](#code-book-tuition) that follows.
 :::
 
 ```{r tuition-table,echo=FALSE}
@@ -869,7 +869,7 @@ knitr::kable(head(Tuition))
 ```
 
 ::: {#code-book-tuition .callout-tip .codebook collapse="true"}
-## Code book for Tuition Dataset
+## Code book for Dataset Tuition
 
 **Description** Cost of four year institutions.
 
@@ -961,18 +961,16 @@ Private nonprofit colleges stand out as the most costly group, with a peak aroun
 
 ### Homework for @sec-numerical-data
 
-1.  Data was collected from record times for Scottish hill races in 1984.
+1.  **Scottish Hill Races** Data was collected from record times for Scottish hill races in 1984.
 
-<!-- -->
+    a. Create a relative frequency distribution for race distance using the Freedman-Diaconis method.
 
-a.  Create a relative frequency distribution for race distance using the Freedman-Diaconis method.
+    b. Create a relative frequency distribution for race distance with 6 classes and a "nice" class width. Your lower class limits should be multiples of the class width.
 
-b.  Create a relative frequency distribution for race distance with 6 classes and a "nice" class width. Your lower class limits should be multiples of the class width.
-
-c.  Write a summary of your observations for both distributions.
+    c. Write a summary of your observations for both distributions.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [hills]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [hills]{.data}.
 :::
 
 ```{r, echo=FALSE}
@@ -985,7 +983,7 @@ knitr::kable(head(hills))
 ```
 
 ::: {#code-book-hills .callout-tip .codebook collapse="true"}
-## Code book for Hills Dataset
+## Code book for Dataset Hills
 
 **Description**: The record times in 1984 for 35 Scottish hill races.
 
@@ -1006,10 +1004,10 @@ Source: A.C. Atkinson (1986) Comment: Aspects of diagnostic regression analysis.
 References: Venables, W. N. and Ripley, B. D. (2002) Modern Applied Statistics with S. Fourth edition. Springer.
 :::
 
-2.  The first six rows of the weekly median incomes of males and females for specific occupations, are given in @tbl-wages (CPS News Releases. (n.d.). Retrieved July 8, 2019, from https://www.bls.gov/cps/). Create a density plot for males and females. Discuss any findings from the graph.
+2.  **Weekly Median Incomes by Occupation** The first six rows of the weekly median incomes of males and females for specific occupations, are given in @tbl-wages (CPS News Releases. (n.d.). Retrieved July 8, 2019, from https://www.bls.gov/cps/). Create a density plot for males and females. Discuss any findings from the graph.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [tuition_4_year]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [tuition_4_year]{.data}.
 :::
 
 ```{r wages-table,echo=FALSE}
@@ -1021,7 +1019,7 @@ knitr::kable(head(Wages))
 ```
 
 ::: {#code-book-wages .callout-tip .codebook collapse="true"}
-## Code book for Wages Dataset
+## Code book for Dataset Wages
 
 **Description** Median weekly earnings of full-time wage and salary workers by detailed occupation and sex. The Current Population Survey (CPS) is a monthly survey of households conducted by the Bureau of Census for the Bureau of Labor Statistics. It provides a comprehensive body of data on the labor force, employment, unemployment, persons not in the labor force, hours of work, earnings, and other demographic and labor force characteristics.
 
@@ -1048,10 +1046,10 @@ Source CPS News Releases. (n.d.). Retrieved July 8, 2019, from https://www.bls.g
 References Current Population Survey (CPS) retrieved July 8, 2019.
 :::
 
-3.  The first 6 rows of the density of people per square kilometer for certain countries is in @tbl-Density (World Bank, 2019). Create density plot of density in 2018 for just Sub-Saharan Africa. Describe what story the graph tells.
+3.  **Population Density in Sub-Saharan Africa** The first 6 rows of the density of people per square kilometer for certain countries is in @tbl-Density (World Bank, 2019). Create density plot of density in 2018 for just Sub-Saharan Africa. Describe what story the graph tells.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [density]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [density]{.data}.
 :::
 
 ```{r density-table,echo=FALSE}
@@ -1063,7 +1061,7 @@ knitr::kable(head(Density))
 ```
 
 ::: {#code-book-density .callout-tip .codebook collapse="true"}
-## Code book for Density Dataset
+## Code book for Dataset Density
 
 **Description** Population density of all countries in the world
 
@@ -1095,10 +1093,10 @@ Africa <- Density |>
 knitr::kable(head(Africa))
 ```
 
-4.  The Affordable Care Act created a market place for individuals to purchase health care plans. The first six rows of the dataset showing the premiums for a 27 year old (in 2014) for the different levels health insurance are given in @tbl-Insurance (\\"Health insurance marketplace,\\" 2013). Create a density plot of bronze_lowest, then silver_lowest, and gold_lowest all on the same axes. <!--Use \|\> or %\>% at the end of each command. Describe the story the graphs tells.-->
+4.  **Health Insurance Premiums** The Affordable Care Act created a market place for individuals to purchase health care plans. The first six rows of the dataset showing the premiums for a 27 year old (in 2014) for the different levels health insurance are given in @tbl-Insurance (\\"Health insurance marketplace,\\" 2013). Create a density plot of bronze_lowest, then silver_lowest, and gold_lowest all on the same axes. <!--Use \|\> or %\>% at the end of each command. Describe the story the graphs tells.-->
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [insurance]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [insurance]{.data}.
 :::
 
 ```{r insurance-table,echo=FALSE}
@@ -1110,7 +1108,7 @@ knitr::kable(head(Insurance))
 ```
 
 ::: {#code-book-insurance .callout-tip .codebook collapse="true"}
-## Code book for Insurance Dataset
+## Code book for Dataset Insurance
 
 **Description** The Affordable Care Act created a market place for individuals to purchase health care plans.The data is from 2014.
 
@@ -1147,10 +1145,10 @@ Source Health Insurance Market Place Retrieved from website: http://aspe.hhs.gov
 References Department of Health and Human Services, ASPE. (2013). Health insurance marketplace
 :::
 
-5.  Students in a statistics class took their first test. @tbl-first-test-1 shows the first six rows of the dataset. Create a density plot for grades. Describe the shape of the distribution.
+5.  **First Test Grades I** Students in a statistics class took their first test. @tbl-first-test-1 shows the first six rows of the dataset. Create a density plot for grades. Describe the shape of the distribution.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [firsttest_1]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [firsttest_1]{.data}.
 :::
 
 ```{r test1-data,echo=FALSE}
@@ -1161,10 +1159,10 @@ Firsttest_1 <- read.csv("FJK_datasets/firsttest_1.csv")
 knitr::kable(head(Firsttest_1))
 ```
 
-6.  Students in a statistics class took their first test. The scores they earned are in @tbl-first-test-2. Create a density plot for grades. Describe the shape of the distribution. Compare to the graph in question 4.
+6.  **First Test Grades II** Students in a statistics class took their first test. The scores they earned are in @tbl-first-test-2. Create a density plot for grades. Describe the shape of the distribution. Compare to the graph in question 4.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [firsttest_2]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [firsttest_2]{.data}.
 :::
 
 ```{r test1-grades-table,echo=FALSE}
@@ -1189,7 +1187,7 @@ Sometimes you have two numerical variables, and you want to see if they are rela
 ## Drawing a Scatterplot of Abrasion Loss and Hardness
 A study was conducted on tire rubber and recorded the abrasion loss, the hardness of the rubber, and tensile strength. Suppose you are interested in visualizing the relationship of the rubber abrasion loss versus the hardness of the rubber. Create a scatterplot of the variables [loss]{.var} and [hard]{.var}. Describe the relationship, if any exists.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Rubber]{.data}. @tbl-rubber displays the first five rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-rubber) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Rubber]{.data}. @tbl-rubber displays the first five rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-rubber) that follows.
 :::
 
 ```{r, echo=FALSE}
@@ -1202,7 +1200,7 @@ knitr::kable(head(Rubber))
 ```
 
 ::: {#code-book-rubber .callout-tip .codebook collapse="true"}
-## Code book for Rubber Dataset
+## Code book for Dataset Rubber
 
 **Description:** This dataset recorded data from accelerated testing of tire rubber.
 
@@ -1277,7 +1275,7 @@ The purpose of a time-series plot is to look for patterns or trends over time. H
 
 Data was collected from a simulation study of motorcycle accidents designed to test crash helmets. The study recorded the acceleration of the rider’s head immediately after impact. Head acceleration measures how quickly the speed of the head changes during the crash and is measured in $g$ units where $1g = 9.8 m/s^2$ meters per second squared. Create a time series plot of the head acceleration versus time.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [mcycle]{.data}. @tbl-mcycle displays the first five rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-mcycle) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [mcycle]{.data}. @tbl-mcycle displays the first five rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-mcycle) that follows.
 :::
 
 ```{r, echo=FALSE}
@@ -1290,7 +1288,7 @@ knitr::kable(head(mcycle))
 ```
 
 ::: {#code-book-mcycle .callout-tip .codebook collapse="true"}
-## Code book for Mcycle Dataset
+## Code book for Dataset Mcycle
 
 **Description:** A dataset giving a series of measurements of head acceleration in a simulated motorcycle accident, used to test crash helmets.
 
@@ -1348,10 +1346,10 @@ knitr::include_graphics(
 
 ### Homework for @sec-other-data
 
-1.  When an anthropologist finds skeletal remains, they need to figure out the height of the person. The first 6 rows of a dataset recording the height of a person (in cm) and the length of one of their metacarpal bone (in cm) were collected and are in @tbl-Metacarpal (Prediction of height, 2013). Create a scatterplot of length and height and state if there is a relationship between the height of a person and the length of their metacarpal.
+1.  **Height and Metacarpal Length** When an anthropologist finds skeletal remains, they need to figure out the height of the person. The first 6 rows of a dataset recording the height of a person (in cm) and the length of one of their metacarpal bone (in cm) were collected and are in @tbl-Metacarpal (Prediction of height, 2013). Create a scatterplot of length and height and state if there is a relationship between the height of a person and the length of their metacarpal.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [height_vs_metacarp]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [height_vs_metacarp]{.data}.
 :::
 
 ```{r metacarpal-table,echo=FALSE}
@@ -1363,7 +1361,7 @@ knitr::kable(head(Metacarpal))
 ```
 
 ::: {#code-book-metacarpal .callout-tip .codebook collapse="true"}
-## Code book for Metacarpal Dataset
+## Code book for Dataset Metacarpal
 
 **Description** When anthropologists analyze human skeletal remains, an important piece of information is living stature. Since skeletons are commonly based on statistical methods that utilize measurements on small bones. The following data was presented in a paper in the American Journal of Physical Anthropology to validate one such method.
 
@@ -1382,10 +1380,10 @@ References Musgrave, J., and Harneja, N. (1978). The estimation of adult stature
 Devore, J., and Peck, R. (1986). Statistics. The Exploration and Analysis of Data. West Publishing, St Paul, Minnesota.
 :::
 
-2.  The first 6 rows of a dataset recording the value of the house and the amount of rental income in a year that the house brings in are in @tbl-House (Capital and rental 2013). Create a scatterplot and state if there is a relationship between the value of the house and the annual rental income.
+2.  **House Value and Rental Income** The first 6 rows of a dataset recording the value of the house and the amount of rental income in a year that the house brings in are in @tbl-House (Capital and rental 2013). Create a scatterplot and state if there is a relationship between the value of the house and the annual rental income.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [house]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [house]{.data}.
 :::
 
 ```{r house-table,echo=FALSE}
@@ -1397,7 +1395,7 @@ knitr::kable(head(House))
 ```
 
 ::: {#code-book-house .callout-tip .codebook collapse="true"}
-## Code book for House Dataset
+## Code book for Dataset House
 
 **Description** The data show the capital value and annual rental value of domestic properties in Auckland in 1991.
 
@@ -1414,10 +1412,10 @@ Source Capital and rental values of Auckland properties. (2013, September 26). R
 References Lee, A. (1994) Data Analysis: An introduction based on R. Auckland: Department of Statistics, University of Auckland. Data courtesy of Sage Consultants Ltd.
 :::
 
-3.  The World Bank collects information on the life expectancy of a person in each country (\\"Life expectancy at,\\" 2013) and the fertility rate per woman in the country (\\"Fertility rate,\\" 2013). The first 6 rows for the data for countries in the year 2011 are in @tbl-Fertility. Create a scatter plot of the data and state if there appears to be a relationship between life expectancy and the number of births per woman in 2011.
+3.  **Life Expectancy and Fertility Rate** The World Bank collects information on the life expectancy of a person in each country (\\"Life expectancy at,\\" 2013) and the fertility rate per woman in the country (\\"Fertility rate,\\" 2013). The first 6 rows for the data for countries in the year 2011 are in @tbl-Fertility. Create a scatter plot of the data and state if there appears to be a relationship between life expectancy and the number of births per woman in 2011.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [fertility]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [fertility]{.data}.
 :::
 
 ```{r fertility-table, echo=FALSE}
@@ -1429,7 +1427,7 @@ knitr::kable(head(Fertility))
 ```
 
 ::: {#code-book-fertility .callout-tip .codebook collapse="true"}
-## Code book for Fertility Dataset
+## Code book for Dataset Fertility
 
 **Description** Data is from the World Bank on the life expectancy of countries and the fertility rates in those countries.
 
@@ -1456,10 +1454,10 @@ Source Life expectancy at birth. (2013, October 14). Retrieved from http://data.
 References Data from World Bank, Life expectancy at birth, total (years)
 :::
 
-4.  The World Bank collected data on the percentage of gross domestic product (GDP) that a country spends on health expenditures (Current health expenditure (% of GDP), 2019), the fertility rate of the country (Fertility rate, total (births per woman), 2019), and the percentage of women receiving prenatal care (Pregnant women receiving prenatal care (%), 2019). The first 6 rows for the dataset containing the countries where this information is available in @tbl-Fert_prenatal. Create a scatter plot of the health expenditure and percentage of women receiving prenatal care in the year 2000, and state if there appears to be a relationship between percentage spent on health expenditure and the percentage of women receiving prenatal care.
+4.  **Health Expenditures and Fertility Rate** The World Bank collected data on the percentage of gross domestic product (GDP) that a country spends on health expenditures (Current health expenditure (% of GDP), 2019), the fertility rate of the country (Fertility rate, total (births per woman), 2019), and the percentage of women receiving prenatal care (Pregnant women receiving prenatal care (%), 2019). The first 6 rows for the dataset containing the countries where this information is available in @tbl-Fert_prenatal. Create a scatter plot of the health expenditure and percentage of women receiving prenatal care in the year 2000, and state if there appears to be a relationship between percentage spent on health expenditure and the percentage of women receiving prenatal care.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [fertility_prenatal]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [fertility_prenatal]{.data}.
 :::
 
 ```{r prenatal-table, echo=FALSE}
@@ -1473,7 +1471,7 @@ knitr::kable(head(Fert_prenatal))
 ```
 
 ::: {#code-book-fertility-prenatal .callout-tip .codebook collapse="true"}
-## Code book for Fertility Prenatal Dataset
+## Code book for Dataset Fertility Prenatal
 
 **Description** Data is from the World Bank on money spent on expenditure of countries and the percentage of women receiving prenatal care in those countries.
 
@@ -1500,10 +1498,10 @@ Source Fertility rate, total (births per woman). (n.d.). Retrieved July 8, 2019,
 References Data from World Bank, fertility rate, expenditure on health, and pregnant woman rate of prenatal care.
 :::
 
-5.  The Australian Institute of Criminology gathered data on the number of deaths (per 100,000 people) due to firearms during the period 1983 to 1997 (\\"Deaths from firearms,\\" 2013). The first 6 rows for the dataset is in @tbl-firearm. Create a time-series plot of the data and state any findings you can from the graph.
+5.  **Firearm Deaths in Australia** The Australian Institute of Criminology gathered data on the number of deaths (per 100,000 people) due to firearms during the period 1983 to 1997 (\\"Deaths from firearms,\\" 2013). The first 6 rows for the dataset is in @tbl-firearm. Create a time-series plot of the data and state any findings you can from the graph.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [rate]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [rate]{.data}.
 :::
 
 ```{r firearm-table, echo=FALSE}
@@ -1515,7 +1513,7 @@ knitr::kable(head(Firearm))
 ```
 
 ::: {#code-book-firearm-rate .callout-tip .codebook collapse="true"}
-## Code book for Firearm Rate Dataset
+## Code book for Dataset Firearm Rate
 
 **Description** The data give the number of deaths caused by firearms in Australia from 1983 to 1997, expressed as a rate per 100,000 of population.
 
@@ -1532,14 +1530,14 @@ Source Deaths from firearms. (2013, September 26). Retrieved from http://www.sta
 References Australian Institute of Criminology, 1999.The data was contributed by Rex Boggs, Glenmore State High School, Rockhampton, Queensland, Australia.
 :::
 
-6.  The economic crisis of 2008 affected many countries, though some more than others. Some people in Australia have claimed that Australia wasn't hurt that badly from the crisis. The first 6 rows for the dataset containing bank assets (in billions of Australia dollars (AUD)) of the Reserve Bank of Australia (RBA) for the time period of September 1 1969, through March 1 2019, are contained in @bl-Australian (Reserve Bank of Australia, 2019). Create a time-series plot of the assets of the RBA and interpret any findings.
+6.  **Australia and the 2008 Economic Crisis** The economic crisis of 2008 affected many countries, though some more than others. Some people in Australia have claimed that Australia wasn't hurt that badly from the crisis. The first 6 rows for the dataset containing bank assets (in billions of Australia dollars (AUD)) of the Reserve Bank of Australia (RBA) for the time period of September 1 1969, through March 1 2019, are contained in @bl-Australian (Reserve Bank of Australia, 2019). Create a time-series plot of the assets of the RBA and interpret any findings.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Australian_financial]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Australian_financial]{.data}.
 :::
 
 ::: {#code-book-australian .callout-tip .codebook collapse="true"}
-## Code book for Australian Dataset
+## Code book for Dataset Australian
 
 **Description** The data is a range of economic and financial data produced by the Reserve Bank of Australia and other organizations.
 
@@ -1592,10 +1590,10 @@ Source Reserve Bank of Australia. (2019, May 13). Statistical Tables. Retrieved 
 References Reserve Bank of Australia and other organizations
 :::
 
-7.  The consumer price index (CPI) is a measure used by the U.S. government to describe the cost of living. The first 6 rows for the dataset containing the cost of living for the U.S. from the years 1913 through 2019, with the year 1982 being used as the year that all others are compared (Consumer Price Index Data from 1913 to 2019, 2019) is given in @tbl-CPI. Create a time-series plot of the Average Annual CPI and interpret.
+7.  **Consumer Price Index** The consumer price index (CPI) is a measure used by the U.S. government to describe the cost of living. The first 6 rows for the dataset containing the cost of living for the U.S. from the years 1913 through 2019, with the year 1982 being used as the year that all others are compared (Consumer Price Index Data from 1913 to 2019, 2019) is given in @tbl-CPI. Create a time-series plot of the Average Annual CPI and interpret.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [CPI_US]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [CPI_US]{.data}.
 :::
 
 ```{r cpi-table, echo=FALSE}
@@ -1607,7 +1605,7 @@ knitr::kable(head(CPI))
 ```
 
 ::: {#code-book-cpi .callout-tip .codebook collapse="true"}
-## Code book for CPI Dataset
+## Code book for Dataset CPI
 
 **Description** This table of Consumer Price Index (CPI) data is based upon a 1982 base of 100.
 
@@ -1630,10 +1628,10 @@ Source Consumer Price Index Data from 1913 to 2019. (2019, June 12). Retrieved J
 References US Inflation Calculator website, 2019.
 :::
 
-8.  The first 6 rows for the mean and median incomes income in current dollars is given in @tbl-US_income. Create a time-series plot and interpret.
+8.  **U.S. Mean and Median Income** The first 6 rows for the mean and median incomes income in current dollars is given in @tbl-US_income. Create a time-series plot and interpret.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [US_income]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [US_income]{.data}.
 :::
 
 ```{r income-table, echo=FALSE}
@@ -1645,7 +1643,7 @@ knitr::kable(head(US_income))
 ```
 
 ::: {#code-book-us-income .callout-tip .codebook collapse="true"}
-## Code book for US Income Dataset
+## Code book for Dataset US Income
 
 **Description** This table is of US mean and median incomes in both current dollars and in 2017 dollars.
 

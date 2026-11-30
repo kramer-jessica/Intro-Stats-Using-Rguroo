@@ -156,7 +156,7 @@ The probabilities do not add up to exactly $1$, so this is not a valid discrete 
 
 The 2010 U.S. Census found the chance of a household being a certain size. The data is in @tbl-Household (\\"Households by age,\\" 2013). Note, the category 7 is really 7 or more people in the household. Use the probability distribution to answer the following questions.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [table_5_1_1]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [table_5_1_1]{.data}.
 
 ```{r , echo=FALSE}
 #| tbl-alt: "Table showing household size"
@@ -192,7 +192,7 @@ We can also display probability distributions in graphical form, called a **prob
 
 Use the 2010 U.S. census for number of people in a household to create a probability histogram.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [table_5_1_1]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [table_5_1_1]{.data}.
 
 :::
 
@@ -266,7 +266,7 @@ Since the formula for standard deviation is a little more complicated, we will o
 
 Use the 2010 U.S. census for number of people in a household to find the expected value and standard deviation. Interpret the expected value.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [table_5_1_1]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [table_5_1_1]{.data}.
 :::
 
 :::{.callout-tip .solution-callout collapse="true" icon=false}
@@ -536,48 +536,59 @@ This probability is less than 0.05, so it is unusual to have 7 or more people in
 
 ### Homework for @sec-basics-probability-dist
 
-1.  Eyeglassomatic manufactures eyeglasses for different retailers. The number of days it takes to fix defects in an eyeglass and the probability that it will take that number of days are in @tbl-Days.
+1.  **Days to Fix Eyeglass Defects** Eyeglassomatic manufactures eyeglasses for different retailers. The number of days it takes to fix defects in an eyeglass and the probability that it will take that number of days are in @tbl-Days.
 
-::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [table_5_1_3]{.data}.
-:::
+    ::: {tabindex="0" style="width:85%; margin:auto;"}
+    ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [table_5_1_3]{.data}.
+    :::
 
-```{r, echo=FALSE }
-#| tbl-alt: "Table showing Number of Days to Fix Eyeglasses"
-#| label: tbl-Days
-#| tbl-cap: "Number of Days to fix Eyeglasses"
-Days<- read.csv("FJK_datasets/table_5_1_3.csv") 
-knitr::kable(Days)
-```
+    ```{r, echo=FALSE }
+    #| tbl-alt: "Table showing Number of Days to Fix Eyeglasses"
+    #| label: tbl-Days
+    #| tbl-cap: "Number of Days to fix Eyeglasses"
+    Days<- read.csv("FJK_datasets/table_5_1_3.csv") 
+    knitr::kable(Days)
+    ```
 
-a.  State the random variable.
-b.  Draw a histogram of the number of days to fix defects
-c.  Find the mean number of days to fix defects.
-d.  Find the standard deviation for the number of days to fix defects.
-e.  Find probability that a lens will take at least 16 days to make a fix the defect.
-f.  Is it unusual for a lens to take 16 days to fix a defect?
-g.  If it does take 16 days for eyeglasses to be repaired, what would you think?
+    a. State the random variable.
+
+    b. Draw a histogram of the number of days to fix defects
+
+    c. Find the mean number of days to fix defects.
+
+    d. Find the standard deviation for the number of days to fix defects.
+
+    e. Find probability that a lens will take at least 16 days to make a fix the defect.
+
+    f. Is it unusual for a lens to take 16 days to fix a defect?
+
+    g. If it does take 16 days for eyeglasses to be repaired, what would you think?
 
 
 
-2.  Suppose you have an experiment where you flip a coin three times. You then count the number of heads.
+2.  **Heads in Three Coin Flips** Suppose you have an experiment where you flip a coin three times. You then count the number of heads.
+
+    a. State the random variable.
+
+    b. Write the probability distribution for the number of heads.
+
+    c. Draw a histogram for the number of heads.
+
+    d. Find the mean number of heads.
+
+    e. Find the variance for the number of heads.
+
+    f. Find the standard deviation for the number of heads.
+
+    g. Find the probability of having two or more number of heads.
+
+    h. Is it unusual for to flip two heads?
 
 <!-- -->
 
-a.  State the random variable.
-b.  Write the probability distribution for the number of heads.
-c.  Draw a histogram for the number of heads.
-d.  Find the mean number of heads.
-e.  Find the variance for the number of heads.
-f.  Find the standard deviation for the number of heads.
-g.  Find the probability of having two or more number of heads.
-h.  Is it unusual for to flip two heads?
+3.  **Ohio Pick 4 Lottery** The Ohio lottery has a game called Pick 4 where a player pays \\\$1 and picks a four-digit number. If the four numbers come up in the order you picked, then you win \\\$2,500. What is your expected value? Interpret the results.
 
-<!-- -->
-
-3.  The Ohio lottery has a game called Pick 4 where a player pays \\\$1 and picks a four-digit number. If the four numbers come up in the order you picked, then you win \\\$2,500. What is your expected value? Interpret the results.
-
-4.  An LG Dishwasher, which costs \\\$800, has a 20% chance of needing to be replaced in the first 2 years of purchase. A two-year extended warranty costs \\\$112.10 on a dishwasher. What is the expected value of the extended warranty assuming it is replaced in the first 2 years? Interpret the results.
+4.  **Dishwasher Extended Warranty** An LG Dishwasher, which costs \\\$800, has a 20% chance of needing to be replaced in the first 2 years of purchase. A two-year extended warranty costs \\\$112.10 on a dishwasher. What is the expected value of the extended warranty assuming it is replaced in the first 2 years? Interpret the results.
 
 ## Binomial Probability Distribution {#sec-binomial-probability-distribution}
 
@@ -968,94 +979,142 @@ This means that on average, we expect about 0.03 defective batteries in a sample
 
 ### Homework for @sec-binomial-probability-distribution
 
-1.  Approximately 10% of all people are left-handed (\\"11 little-known facts,\\" 2013). Consider a grouping of fifteen people.
+1.  **Left-Handed People** Approximately 10% of all people are left-handed (\\"11 little-known facts,\\" 2013). Consider a grouping of fifteen people.
 
-a.  Verify that this is a binomial experiment.
-b.  State the random variable, the number of trials, and the probability of success. 
-c.  Find the probability that none are left-handed.
-d.  Find the probability that seven are left-handed.
-e.  Find the probability that at least two are left-handed.
-f.  Find the probability that at most three are left-handed.
-g.  Find the probability that at least seven are left-handed.
-h.  Seven of the last 15 U.S. Presidents were left-handed. Is this unusual? What does that tell you?
+    a. Verify that this is a binomial experiment.
 
-2.  According to an article in the American Heart Association's publication \*Circulation\*, 24% of patients who had been hospitalized for an acute myocardial infarction did not fill their cardiac medication by the seventh day of being discharged (Ho, Bryson & Rumsfeld, 2009). Suppose there are twelve people who have been hospitalized for an acute myocardial infarction.
+    b. State the random variable, the number of trials, and the probability of success.
 
-a.  Verify that this is a binomial experiment.
-b.  State the random variable, the number of trials, and the probability of success. 
-c.  Find the probability that all filled their cardiac medication.
-d.  Find the probability that seven did not fill their cardiac medication.
-e.  Find the probability that none filled their cardiac medication.
-f.  Find the probability that at most two did not fill their cardiac medication.
-g.  Find the probability that at least three did not fill their cardiac medication.
-h.  Find the probability that at least ten did not fill their cardiac medication.
-i.  Suppose of the next twelve patients discharged, ten did not fill their cardiac medication, would this be unusual? What does this tell you?
+    c. Find the probability that none are left-handed.
 
-3.  Eyeglassomatic manufactures eyeglasses for different retailers. In March 2010, they tested to see how many defective lenses they made, and there were 16.9% defective lenses due to scratches. Suppose Eyeglassomatic examined twenty eyeglasses.
+    d. Find the probability that seven are left-handed.
 
-a.  Verify that this is a binomial experiment.
-b.  State the random variable, the number of trials, and the probability of success. 
-c.  Find the probability that none are scratched.
-d.  Find the probability that all are scratched.
-e.  Find the probability that at least three are scratched.
-f.  Find the probability that at most five are scratched.
-g.  Find the probability that at least ten are scratched.
-h.  Is it unusual for ten lenses to be scratched? If it turns out that ten lenses out of twenty are scratched, what might that tell you about the manufacturing process?
+    e. Find the probability that at least two are left-handed.
 
-4.  The proportion of brown M&M's in a milk chocolate packet is approximately 14% (Madison, 2013). Suppose a package of M&M's typically contains 52 M&M's.
+    f. Find the probability that at most three are left-handed.
 
-a.  Verify that this is a binomial experiment.
-b.  State the random variable, the number of trials, and the probability of success. 
-c.  Find the probability that six M&M's are brown.
-d.  Find the probability that twenty-five M&M's are brown.
-e.  Find the probability that all of the M&M's are brown.
-f.  Would it be unusual for a package to have only brown M&M's? If this were to happen, what would you think is the reason?
+    g. Find the probability that at least seven are left-handed.
 
-5.  Suppose a random variable, $x$, arises from a binomial experiment. Suppose $n = 6$, and $p = 0.13$.
+    h. Seven of the last 15 U.S. Presidents were left-handed. Is this unusual? What does that tell you?
 
-a.  Create a probability distribution.
-b.  Find the mean.
-c.  Find the standard deviation.
+2.  **Unfilled Cardiac Prescriptions** According to an article in the American Heart Association's publication \*Circulation\*, 24% of patients who had been hospitalized for an acute myocardial infarction did not fill their cardiac medication by the seventh day of being discharged (Ho, Bryson & Rumsfeld, 2009). Suppose there are twelve people who have been hospitalized for an acute myocardial infarction.
 
-6.  Suppose a random variable, $x$, arises from a binomial experiment. Suppose $n = 10$, and $p = 0.81$.
+    a. Verify that this is a binomial experiment.
 
-a.  Create a probability distribution.
-b.  Find the mean.
-c.  Find the standard deviation.
+    b. State the random variable, the number of trials, and the probability of success.
 
-7.  Suppose a random variable, $x$, arises from a binomial experiment. Suppose $n = 7$, and $p = 0.50$.
+    c. Find the probability that all filled their cardiac medication.
 
-a.  Create a probability distribution.
-b.  Find the mean.
-c.  Find the standard deviation.
+    d. Find the probability that seven did not fill their cardiac medication.
 
-8.  Approximately 10% of all people are left-handed. Consider a grouping of fifteen people.
+    e. Find the probability that none filled their cardiac medication.
 
-a.  Verify that this is a binomial experiment.
-b.  State the random variable.
-c.  Create a probability distribution.
-d.  Find the mean and interpret the value.
-e.  Find the standard deviation and interpret the value.
+    f. Find the probability that at most two did not fill their cardiac medication.
 
-9.  According to an article in the American Heart Association's publication \*Circulation\*, 24% of patients who had been hospitalized for an acute myocardial infarction did not fill their cardiac medication by the seventh day of being discharged (Ho, Bryson & Rumsfeld, 2009). Suppose there are twelve people who have been hospitalized for an acute myocardial infarction.
+    g. Find the probability that at least three did not fill their cardiac medication.
 
-a.  Verify that this is a binomial experiment.
-b.  State the random variable.
-c.  Create a probability distribution.
-d.  Find the mean and interpret the value.
-e.  Find the standard deviation and interpret the value.
+    h. Find the probability that at least ten did not fill their cardiac medication.
 
-10.  Eyeglassomatic manufactures eyeglasses for different retailers. In March 2010, they tested to see how many defective lenses they made, and there were 16.9% defective lenses due to scratches. Suppose Eyeglassomatic examined twenty eyeglasses.
+    i. Suppose of the next twelve patients discharged, ten did not fill their cardiac medication, would this be unusual? What does this tell you?
 
-a.  Verify that this is a binomial experiment.
-b.  State the random variable.
-c.  Create a probability distribution.
-d.  Find the mean and interpret the value.
-e.  Find the standard deviation and interpret the value.
+3.  **Scratched Lenses** Eyeglassomatic manufactures eyeglasses for different retailers. In March 2010, they tested to see how many defective lenses they made, and there were 16.9% defective lenses due to scratches. Suppose Eyeglassomatic examined twenty eyeglasses.
 
-11.  The proportion of brown M&M's in a milk chocolate packet is approximately 14% (Madison, 2013). Suppose a package of M&M's typically contains 52 M&M's.
+    a. Verify that this is a binomial experiment.
 
-a.  Verify that this is a binomial experiment.
-b.  State the random variable.
-c.  Find the mean and interpret the value.
-d.  Find the standard deviation and interpret the value.
+    b. State the random variable, the number of trials, and the probability of success.
+
+    c. Find the probability that none are scratched.
+
+    d. Find the probability that all are scratched.
+
+    e. Find the probability that at least three are scratched.
+
+    f. Find the probability that at most five are scratched.
+
+    g. Find the probability that at least ten are scratched.
+
+    h. Is it unusual for ten lenses to be scratched? If it turns out that ten lenses out of twenty are scratched, what might that tell you about the manufacturing process?
+
+4.  **Brown M&M's** The proportion of brown M&M's in a milk chocolate packet is approximately 14% (Madison, 2013). Suppose a package of M&M's typically contains 52 M&M's.
+
+    a. Verify that this is a binomial experiment.
+
+    b. State the random variable, the number of trials, and the probability of success.
+
+    c. Find the probability that six M&M's are brown.
+
+    d. Find the probability that twenty-five M&M's are brown.
+
+    e. Find the probability that all of the M&M's are brown.
+
+    f. Would it be unusual for a package to have only brown M&M's? If this were to happen, what would you think is the reason?
+
+5.  **Binomial Probabilities I** Suppose a random variable, $x$, arises from a binomial experiment. Suppose $n = 6$, and $p = 0.13$.
+
+    a. Create a probability distribution.
+
+    b. Find the mean.
+
+    c. Find the standard deviation.
+
+6.  **Binomial Probabilities II** Suppose a random variable, $x$, arises from a binomial experiment. Suppose $n = 10$, and $p = 0.81$.
+
+    a. Create a probability distribution.
+
+    b. Find the mean.
+
+    c. Find the standard deviation.
+
+7.  **Binomial Probabilities III** Suppose a random variable, $x$, arises from a binomial experiment. Suppose $n = 7$, and $p = 0.50$.
+
+    a. Create a probability distribution.
+
+    b. Find the mean.
+
+    c. Find the standard deviation.
+
+8.  **Left-Handed People: Mean and Standard Deviation** Approximately 10% of all people are left-handed. Consider a grouping of fifteen people.
+
+    a. Verify that this is a binomial experiment.
+
+    b. State the random variable.
+
+    c. Create a probability distribution.
+
+    d. Find the mean and interpret the value.
+
+    e. Find the standard deviation and interpret the value.
+
+9.  **Unfilled Cardiac Prescriptions: Mean and Standard Deviation** According to an article in the American Heart Association's publication \*Circulation\*, 24% of patients who had been hospitalized for an acute myocardial infarction did not fill their cardiac medication by the seventh day of being discharged (Ho, Bryson & Rumsfeld, 2009). Suppose there are twelve people who have been hospitalized for an acute myocardial infarction.
+
+    a. Verify that this is a binomial experiment.
+
+    b. State the random variable.
+
+    c. Create a probability distribution.
+
+    d. Find the mean and interpret the value.
+
+    e. Find the standard deviation and interpret the value.
+
+10. **Scratched Lenses: Mean and Standard Deviation** Eyeglassomatic manufactures eyeglasses for different retailers. In March 2010, they tested to see how many defective lenses they made, and there were 16.9% defective lenses due to scratches. Suppose Eyeglassomatic examined twenty eyeglasses.
+
+    a. Verify that this is a binomial experiment.
+
+    b. State the random variable.
+
+    c. Create a probability distribution.
+
+    d. Find the mean and interpret the value.
+
+    e. Find the standard deviation and interpret the value.
+
+11. **Brown M&M's: Mean and Standard Deviation** The proportion of brown M&M's in a milk chocolate packet is approximately 14% (Madison, 2013). Suppose a package of M&M's typically contains 52 M&M's.
+
+    a. Verify that this is a binomial experiment.
+
+    b. State the random variable.
+
+    c. Find the mean and interpret the value.
+
+    d. Find the standard deviation and interpret the value.

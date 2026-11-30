@@ -551,7 +551,7 @@ knitr::kable(head(Class))
 ```
 
 ::: {#code-book-class .callout-tip .codebook collapse="true"}
-## Code book for Class Survey1 Dataset
+## Code book for Dataset Class Survey1
 
 **Description** The dataset gives survey results from two semesters of statistics classes at Coconino Community College in the years 2018-2019.
 
@@ -629,7 +629,7 @@ knitr::kable(head(SleepStudy))
 ```
 
 ::: {#code-book-sleep .callout-tip .codebook collapse="true"}
-## Code book for SleepStudy Dataset
+## Code book for Dataset SleepStudy
 
 **Description** The dataset gives survey results from a sleep study conducted.
 
@@ -888,7 +888,7 @@ knitr::include_graphics("Rguroo_outputs/Chapter_0/filter-tab.png")
 
 Use the [SleepStudy]{.data} dataset to sort [GPA]{.var} in descending order. Then filter to show only females.
 
-**Let's Sort and Filter:** Open the [SleepStudy]{.data} dataset. To sort [GPA]{.var} in descending order, click on [GPA]{.var} twice. Now that we have sorted the variable, we want to filter to show only females.  Remember that the [SleepStudy Code Book] (#code-book-sleep) defined 0 as male and 1 as female. To only show females (1), click the filter menu on the left of the dataset workspace. Then click [Gender]{.var}. This will open the options of what is visible. Click 0 to unselect males. The dataset should now be sorted by [GPA]{.var} and only include females.
+**Let's Sort and Filter:** Open the [SleepStudy]{.data} dataset. To sort [GPA]{.var} in descending order, click on [GPA]{.var} twice. Now that we have sorted the variable, we want to filter to show only females.  Remember that the [Code book for Dataset SleepStudy] (#code-book-sleep) defined 0 as male and 1 as female. To only show females (1), click the filter menu on the left of the dataset workspace. Then click [Gender]{.var}. This will open the options of what is visible. Click 0 to unselect males. The dataset should now be sorted by [GPA]{.var} and only include females.
 
 ```{r, echo=FALSE}
 #| label: fig-sort-filter
@@ -909,7 +909,7 @@ Import the [Tuition_4_year]{.data} dataset. Open the Dataset Summaries box and m
 
 ![Try It](Rguroo_Icons/try_it.png){width=45px} **Try It: Reclassify a Variable**
 
-Use the [SleepStudy]{.data} to reclassify the variable [AllNighter]{.var} to a categorical variable. Review the [SleepStudy Code Book] (#code-book-sleep) to determine the definitions of 0 and 1.
+Use the [SleepStudy]{.data} to reclassify the variable [AllNighter]{.var} to a categorical variable. Review the [Code book for Dataset SleepStudy] (#code-book-sleep) to determine the definitions of 0 and 1.
 
 ![Try It](Rguroo_Icons/try_it.png){width=45px} **Try It: Sort and Filter Data**
 
@@ -1349,11 +1349,11 @@ Within Rguroo steps, different parts of the Rguroo window are formatted differen
 | [Function]{.fun} | A function or menu item you select | [Summary Statistic]{.fun}, [Boxplot]{.fun} |
 | [Dialog]{.dialog} | The name of a dialog box | [Basic Summary Statistic]{.dialog} |
 | [Option]{.des} | A field, checkbox, or option inside a dialog box | [Mean]{.des}, [Sample Size]{.des} |
-| [Type this]{.typein} | Text you type exactly as shown | [kozak]{.typein} |
+| [Type this]{.typein} | Text you type exactly as shown | [10.8]{.typein} |
 | [Button]{.button} | A button you click | [Import]{.button}, [Save As]{.button} |
 | [dataset]{.data} | The name of a dataset | [cats]{.data} |
 | [variable]{.var} | The name of a variable in a dataset | [Bwt]{.var} |
-| [Repository]{.repo} | The name of a dataset repository | [Kozak]{.repo} |
+| [Repository]{.repo} | The name of a dataset repository | [Intro to Statistics using Rguroo]{.repo} |
 
 : Text formatting used for Rguroo instructions {#tbl-rguroo-formatting tbl-alt="Table explaining the text formatting used for Rguroo instructions in this book. Bold text is a toolbox, and styled text is used for dropdowns, functions, dialog box names, dialog options, text to type, buttons, dataset names, variable names, and repository names, each with an example."}
 
@@ -1538,7 +1538,7 @@ knitr::include_graphics("Rguroo_outputs/Chapter_0/dashboard_groups.png")
 
 ### 0.9.3 Creating Repositories {#sec-create-repository}
 
-A **dataset repository** is a collection of datasets that users can import into their own Rguroo accounts with a few clicks. The Kozak repository used throughout this text is one example. Creating your own repository lets you give students exactly the datasets they need for a lab, project, or exam.
+A **dataset repository** is a collection of datasets that users can import into their own Rguroo accounts with a few clicks. The [Intro to Stats with Rguroo]{.repository} repository used throughout this text is one example. Creating your own repository lets you give students exactly the datasets they need for a lab, project, or exam.
 
 **Creating a repository**
 

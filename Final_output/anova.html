@@ -613,7 +613,7 @@ H_a: &amp; \text{at least one population mean is different}
 <p>Note that the alternative hypothesis does <strong>not</strong> say that all the population means are different from one another. <span class="math inline">\(H_a\)</span> is true if even one population mean differs from the others.</p>
 <section id="exploring-the-data" class="level3" data-number="13.1.1">
 <h3 data-number="13.1.1" class="anchored" data-anchor-id="exploring-the-data"><span class="header-section-number">13.1.1</span> Exploring the Data</h3>
-<p>To introduce the concepts of one-way ANOVA, we will use the <span class="data">PlantGrowth</span> dataset, which compares dried plant weights under a control condition and two treatment conditions. The dataset contains 30 observations, with 10 observations in each group. This dataset is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">PlantGrowth</span>.</p>
+<p>To introduce the concepts of one-way ANOVA, we will use the <span class="data">PlantGrowth</span> dataset, which compares dried plant weights under a control condition and two treatment conditions. The dataset contains 30 observations, with 10 observations in each group. This dataset is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">PlantGrowth</span>.</p>
 <p>One-way ANOVA examines a quantitative response variable across groups defined by one categorical explanatory variable. In this dataset, the two variables are:</p>
 <ul>
 <li><span class="var">group</span>: The categorical explanatory variable, indicating the experimental condition under which each plant was grown. The groups are labeled as “ctrl” for the control group, “trt1” for treatment 1, and “trt2” for treatment 2.</li>
@@ -749,7 +749,7 @@ Table&nbsp;13.1: Dried plant weights under a control and two treatment condition
 </figure>
 </div>
 </div>
-<p>The following is a codebook for the <span class="data">PlantGrowth</span> dataset, which provides a description of the variables and their values.</p>
+<p>The following is a code book for the <span class="data">PlantGrowth</span> dataset, which provides a description of the variables and their values.</p>
 <div id="code-book-plant-growth" class="codebook callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -876,8 +876,8 @@ H_a: \text{At least one population mean is different.}\end{cases}
 <li><p>Based on the p-value, state your conclusion in context.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">PlantGrowth</span>.</p>
-<p><strong><a href="#code-book-plant-growth">Codebook for Dataset PlantGrowth</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">PlantGrowth</span>.</p>
+<p><strong><a href="#code-book-plant-growth">Code book for Dataset PlantGrowth</a>.</strong></p>
 </div>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
@@ -905,7 +905,7 @@ H_a: \text{At least one population mean is different.}\end{cases}
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, make sure to import the <span class="data">PlantGrowth</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository.</p>
+<p>Before you begin, make sure to import the <span class="data">PlantGrowth</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository.</p>
 <ol type="1">
 <li>Open the <strong>Analytics</strong> toolbox in Rguroo.<br>
 </li>
@@ -990,7 +990,7 @@ Table&nbsp;13.3: ANOVA table for dried plant weights by experimental group.
 </div>
 <p>The following example uses Rguroo to compare the mean body mass of Adélie penguins across three islands, from exploring the data to conducting a one-way ANOVA test and interpreting the results.</p>
 <div id="exm-anova-adelie" class="callout-example theorem example">
-<p><span class="theorem-title"><strong>Example 13.2 (Adélie Penguin Body Mass: One-Way ANOVA)</strong></span> Consider the <span class="data">palmerpenguins_Adelie</span> dataset, available in the <span class="repo">Intro to Stats with Rguroo</span> repository. This dataset contains measurements of Adélie penguins observed on Biscoe, Dream, and Torgersen islands near Palmer Station, Antarctica. The variables <span class="var">body_mass_g</span> and <span class="var">island</span> give each penguin’s body mass in grams and the island where it was observed.</p>
+<p><span class="theorem-title"><strong>Example 13.2 (Adélie Penguin Body Mass: One-Way ANOVA)</strong></span> Consider the <span class="data">palmerpenguins_Adelie</span> dataset, available in the <span class="repo">Intro to Statistics using Rguroo</span> repository. This dataset contains measurements of Adélie penguins observed on Biscoe, Dream, and Torgersen islands near Palmer Station, Antarctica. The variables <span class="var">body_mass_g</span> and <span class="var">island</span> give each penguin’s body mass in grams and the island where it was observed.</p>
 <p>We want to investigate whether the population mean body mass of Adélie penguins differs among the three islands.</p>
 <ol type="a">
 <li><p>Use Rguroo to obtain the sample size, mean, and standard deviation of body mass for each island.</p></li>
@@ -1000,7 +1000,7 @@ Table&nbsp;13.3: ANOVA table for dried plant weights by experimental group.
 <li><p>Based on the p-value, state your conclusion in the context of the problem.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">palmerpenguins_Adelie</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">palmerpenguins_Adelie</span>.</p>
 <p><strong><a href="./mean inference.html#code-book-palmerpenguins-adelie">Code book for Dataset palmerpenguins_Adelie</a>.</strong></p>
 </div>
 </div>
@@ -1016,7 +1016,7 @@ Table&nbsp;13.3: ANOVA table for dried plant weights by experimental group.
 </div>
 <div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, import the <span class="data">palmerpenguins_Adelie</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository.</p>
+<p>Before you begin, import the <span class="data">palmerpenguins_Adelie</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository.</p>
 <p>a. In the Rguroo <span class="fun">Numerical Summary</span> function, select <span class="var">body_mass_g</span> as the numerical variable and <span class="var">island</span> from the <span class="dpd">Factor</span> dropdown. Then click the <span class="tab">Univariate</span> button and select <span class="des">Mean</span> and <span class="des">Sample Std. Dev.</span> to obtain summaries separately for each value of <span class="var">island</span>.</p>
 <p><a href="#tbl-adelie-summary" class="quarto-xref">Table&nbsp;<span>13.4</span></a> shows the resulting summaries.</p>
 <div class="cell">
@@ -1161,7 +1161,7 @@ F = \frac{6{,}827.3}{213{,}032} \approx 0.032.
 </div>
 <p>The following example uses the <span class="data">ChickWeight21</span> dataset to compare the mean weights of chicks fed fours different diets, from exploring the data to conducting a one-way ANOVA test and interpreting the results.</p>
 <div id="exm-anova-chickweight21" class="callout-example theorem example">
-<p><span class="theorem-title"><strong>Example 13.3 (Chick Diets: One-Way ANOVA)</strong></span> Consider the <span class="data">ChickWeight21</span> dataset, available in the <span class="repo">Intro to Stats with Rguroo</span> repository. This dataset contains body weights of chicks at 21 days of age from an experiment comparing four protein diets. The variables <span class="var">weight</span> and <span class="var">Diet</span> give each chick’s body weight in grams and the diet it received. Each chick contributes one observation.</p>
+<p><span class="theorem-title"><strong>Example 13.3 (Chick Diets: One-Way ANOVA)</strong></span> Consider the <span class="data">ChickWeight21</span> dataset, available in the <span class="repo">Intro to Statistics using Rguroo</span> repository. This dataset contains body weights of chicks at 21 days of age from an experiment comparing four protein diets. The variables <span class="var">weight</span> and <span class="var">Diet</span> give each chick’s body weight in grams and the diet it received. Each chick contributes one observation.</p>
 <p>We want to investigate whether the population mean body weight at 21 days differs among the four diets.</p>
 <ol type="a">
 <li><p>Use Rguroo to obtain the sample size, mean, and standard deviation of body weight for each diet.</p></li>
@@ -1171,7 +1171,7 @@ F = \frac{6{,}827.3}{213{,}032} \approx 0.032.
 <li><p>Based on the p-value, state your conclusion in the context of the problem.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">ChickWeight21</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">ChickWeight21</span>.</p>
 <p><strong><a href="#code-book-chickweight21">Code book for Dataset ChickWeight21</a>.</strong></p>
 </div>
 </div>
@@ -1217,7 +1217,7 @@ Code book for Dataset ChickWeight21
 </div>
 <div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, import the <span class="data">ChickWeight21</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository.</p>
+<p>Before you begin, import the <span class="data">ChickWeight21</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository.</p>
 <p>a. In the Rguroo <span class="fun">Numerical Summary</span> function, select <span class="var">weight</span> as the numerical variable and <span class="var">Diet</span> from the <span class="dpd">Factor</span> dropdown. Then click the <span class="tab">Univariate</span> button and select <span class="des">Mean</span> and <span class="des">Sample Std. Dev.</span> to obtain summaries separately for each value of <span class="var">Diet</span>.</p>
 <p><a href="#tbl-chickweight21-summary" class="quarto-xref">Table&nbsp;<span>13.6</span></a> shows the resulting summaries.</p>
 <div class="cell">
@@ -1365,7 +1365,7 @@ F = \frac{19{,}054.7}{4{,}093.64} \approx 4.65.
 </div>
 <p>The following example uses the <span class="data">Cholesterol</span> dataset to compare mean cholesterol reduction under three dosing schedules of the same drug, from exploring the data to conducting a one-way ANOVA test and interpreting the results.</p>
 <div id="exm-anova-cholesterol" class="callout-example theorem example">
-<p><span class="theorem-title"><strong>Example 13.4 (Cholesterol Reduction: One-Way ANOVA)</strong></span> Consider the <span class="data">Cholesterol</span> dataset, available in the <span class="repo">Intro to Stats with Rguroo</span> repository. This dataset contains cholesterol reductions from a clinical study comparing three dosing schedules of the same drug:</p>
+<p><span class="theorem-title"><strong>Example 13.4 (Cholesterol Reduction: One-Way ANOVA)</strong></span> Consider the <span class="data">Cholesterol</span> dataset, available in the <span class="repo">Intro to Statistics using Rguroo</span> repository. This dataset contains cholesterol reductions from a clinical study comparing three dosing schedules of the same drug:</p>
 <ul>
 <li><span class="var">1time</span>: 20 mg once daily</li>
 <li><span class="var">2times</span>: 10 mg twice daily</li>
@@ -1381,7 +1381,7 @@ F = \frac{19{,}054.7}{4{,}093.64} \approx 4.65.
 <li><p>Based on the p-value, state your conclusion in the context of the problem.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Cholesterol</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Cholesterol</span>.</p>
 <p><strong><a href="#code-book-cholesterol">Code book for Dataset Cholesterol</a>.</strong></p>
 </div>
 </div>
@@ -1426,7 +1426,7 @@ Code book for Dataset Cholesterol
 </div>
 <div id="callout-21" class="callout-21-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, import the <span class="data">Cholesterol</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository.</p>
+<p>Before you begin, import the <span class="data">Cholesterol</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository.</p>
 <p>a. In the Rguroo <span class="fun">Numerical Summary</span> function, select <span class="var">response</span> as the numerical variable and <span class="var">trt</span> from the <span class="dpd">Factor</span> dropdown. Then click the <span class="tab">Univariate</span> button and select <span class="des">Mean</span> and <span class="des">Sample Std. Dev.</span> to obtain summaries separately for each value of <span class="var">trt</span>.</p>
 <p><a href="#tbl-cholesterol-summary" class="quarto-xref">Table&nbsp;<span>13.8</span></a> shows the resulting summaries.</p>
 <div class="cell">
@@ -1577,7 +1577,7 @@ F=\frac{108.73449}{9.65328}\approx 11.26.
 </section>
 <section id="homework-for-sec-one-way-anova" class="level3" data-number="13.1.5">
 <h3 data-number="13.1.5" class="anchored" data-anchor-id="homework-for-sec-one-way-anova"><span class="header-section-number">13.1.5</span> Homework for <a href="#sec-one-way-anova" class="quarto-xref"><span>Section 13.1</span></a></h3>
-<p>For each exercise below, import the specified dataset into Rguroo from the <span class="repo">Intro to Stats with Rguroo</span> dataset repository and complete parts (a)–(e). Each exercise identifies the response variable, the grouping variable, and the significance level to use. Some exercises include an additional question.</p>
+<p>For each exercise below, import the specified dataset into Rguroo from the <span class="repo">Intro to Statistics using Rguroo</span> dataset repository and complete parts (a)–(e). Each exercise identifies the response variable, the grouping variable, and the significance level to use. Some exercises include an additional question.</p>
 <ol type="a">
 <li><p>Use the Rguroo <span class="fun">Numerical Summaries</span> function to obtain the sample size, mean, and standard deviation of the response variable for each group.</p></li>
 <li><p>Use the Rguroo <span class="fun">Boxplot</span> function to create side-by-side boxplots of the response variable by group. Describe and compare the centers and variation of the distributions.</p></li>
@@ -1661,8 +1661,8 @@ Table&nbsp;13.10: First two cuckoo egg lengths (mm) for each host bird species.
 </div>
 </div>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Eggs</span>.</p>
-<p><strong><a href="#code-book-eggs">Codebook for Dataset Eggs</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Eggs</span>.</p>
+<p><strong><a href="#code-book-eggs">Code book for Dataset Eggs</a>.</strong></p>
 </div>
 <div id="code-book-eggs" class="codebook callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
@@ -1755,8 +1755,8 @@ Table&nbsp;13.11: First two weekly fabric waste run-up measurements (%) for each
 </div>
 </div>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Levi</span>.</p>
-<p><strong><a href="#code-book-levi">Codebook for Dataset Levi</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Levi</span>.</p>
+<p><strong><a href="#code-book-levi">Code book for Dataset Levi</a>.</strong></p>
 </div>
 <div id="code-book-levi" class="codebook callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
@@ -1831,8 +1831,8 @@ Table&nbsp;13.12: First two advertisements in each education category: number of
 </div>
 </div>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Advertising</span>.</p>
-<p><strong><a href="#code-book-advertising">Codebook for Dataset Advertising</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Advertising</span>.</p>
+<p><strong><a href="#code-book-advertising">Code book for Dataset Advertising</a>.</strong></p>
 </div>
 <div id="code-book-advertising" class="codebook callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
@@ -1907,8 +1907,8 @@ Table&nbsp;13.13: First two foods in each category: percent difference between m
 </div>
 </div>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Food</span>.</p>
-<p><strong><a href="#code-book-food">Codebook for Dataset Food</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Food</span>.</p>
+<p><strong><a href="#code-book-food">Code book for Dataset Food</a>.</strong></p>
 </div>
 <div id="code-book-food" class="codebook callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
@@ -1994,8 +1994,8 @@ Table&nbsp;13.14: First two hot dogs of each type: calories and sodium (mg) per 
 </div>
 </div>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">HotDogs</span>.</p>
-<p><strong><a href="#code-book-hotdogs">Codebook for Dataset HotDogs</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">HotDogs</span>.</p>
+<p><strong><a href="#code-book-hotdogs">Code book for Dataset HotDogs</a>.</strong></p>
 </div>
 <div id="code-book-hotdogs" class="codebook callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
@@ -2044,7 +2044,7 @@ Code book for Dataset HotDogs
 <li><p>Display the graph of Tukey’s confidence intervals. Explain how the graph supports your conclusions and interpret the confidence interval for any statistically significant difference.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">PlantGrowth</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">PlantGrowth</span>.</p>
 <p><strong><a href="#code-book-plant-growth">Code book for Dataset PlantGrowth</a>.</strong></p>
 </div>
 </div>
@@ -2073,7 +2073,7 @@ Code book for Dataset HotDogs
 </div>
 <div id="callout-28" class="callout-28-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, import the <span class="data">PlantGrowth</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-plant-growth" class="quarto-xref">Example&nbsp;<span>13.1</span></a> as <span class="typein">ANOVA_PlantGrowth</span>, open it, keep its settings, and proceed to Step 7.</p>
+<p>Before you begin, import the <span class="data">PlantGrowth</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-plant-growth" class="quarto-xref">Example&nbsp;<span>13.1</span></a> as <span class="typein">ANOVA_PlantGrowth</span>, open it, keep its settings, and proceed to Step 7.</p>
 <ol type="1">
 <li>Open the <strong>Analytics</strong> toolbox in Rguroo.</li>
 <li>From the <span class="dpd">Analysis</span> dropdown, select <span class="fun">ANOVA</span>. This opens the <span class="dialog">ANOVA</span> dialog.</li>
@@ -2178,7 +2178,7 @@ Figure&nbsp;13.6: Tukey’s 95% simultaneous confidence intervals for difference
 <li><p>Display the graph of Tukey’s confidence intervals. Explain how the graph supports your conclusions and interpret the confidence interval for any statistically significant difference.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">ChickWeight21</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">ChickWeight21</span>.</p>
 <p><strong><a href="#code-book-chickweight21">Code book for Dataset ChickWeight21</a>.</strong></p>
 </div>
 </div>
@@ -2207,7 +2207,7 @@ Figure&nbsp;13.6: Tukey’s 95% simultaneous confidence intervals for difference
 </div>
 <div id="callout-31" class="callout-31-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, import the <span class="data">ChickWeight21</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-chickweight21" class="quarto-xref">Example&nbsp;<span>13.3</span></a> as <span class="typein">ANOVA_ChickWeight21</span>, open it, keep its settings, and proceed to Step 7.</p>
+<p>Before you begin, import the <span class="data">ChickWeight21</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-chickweight21" class="quarto-xref">Example&nbsp;<span>13.3</span></a> as <span class="typein">ANOVA_ChickWeight21</span>, open it, keep its settings, and proceed to Step 7.</p>
 <ol type="1">
 <li>Open the <strong>Analytics</strong> toolbox in Rguroo.</li>
 <li>From the <span class="dpd">Analysis</span> dropdown, select <span class="fun">ANOVA</span>. This opens the <span class="dialog">ANOVA</span> dialog.</li>
@@ -2308,7 +2308,7 @@ Figure&nbsp;13.7: Tukey’s 99% simultaneous confidence intervals for difference
 <li><p>Display the graph of Tukey’s confidence intervals. Explain how the graph supports your conclusions and interpret the confidence interval for any statistically significant difference.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Cholesterol</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Cholesterol</span>.</p>
 <p><strong><a href="#code-book-cholesterol">Code book for Dataset Cholesterol</a>.</strong></p>
 </div>
 </div>
@@ -2337,7 +2337,7 @@ Figure&nbsp;13.7: Tukey’s 99% simultaneous confidence intervals for difference
 </div>
 <div id="callout-34" class="callout-34-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, import the <span class="data">Cholesterol</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-cholesterol" class="quarto-xref">Example&nbsp;<span>13.4</span></a> as <span class="typein">ANOVA_Cholesterol</span>, open it, keep its settings, and proceed to Step 7.</p>
+<p>Before you begin, import the <span class="data">Cholesterol</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-cholesterol" class="quarto-xref">Example&nbsp;<span>13.4</span></a> as <span class="typein">ANOVA_Cholesterol</span>, open it, keep its settings, and proceed to Step 7.</p>
 <ol type="1">
 <li>Open the <strong>Analytics</strong> toolbox in Rguroo.</li>
 <li>From the <span class="dpd">Analysis</span> dropdown, select <span class="fun">ANOVA</span>. This opens the <span class="dialog">ANOVA</span> dialog.</li>
@@ -2449,36 +2449,36 @@ Figure&nbsp;13.8: Tukey’s 95% simultaneous confidence intervals for difference
 <p>In the homework for <a href="#sec-one-way-anova" class="quarto-xref"><span>Section 13.1</span></a>, you found the number of pairwise comparisons needed to compare all six host species. If you proceed with Tukey’s HSD test, report how many of these comparisons are significant at the 5% level. Because the graph of six-group comparisons contains many intervals, use the multiple comparison table to check your count.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Eggs</span>.</p>
-<p><strong><a href="#code-book-eggs">Codebook for Dataset Eggs</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Eggs</span>.</p>
+<p><strong><a href="#code-book-eggs">Code book for Dataset Eggs</a>.</strong></p>
 </div>
 <ol start="2" type="1">
 <li><strong>Fabric Waste at Levi Strauss &amp; Co.</strong> Levi Strauss &amp; Co.&nbsp;monitors fabric waste at its suppliers. Each week, its quality control department records run-up: the percentage difference between the fabric waste predicted by the computer layout and the actual waste during production. Negative values indicate that the supplier arranged the pattern more efficiently than the computer. Continue your analysis of the <span class="data">Levi</span> dataset using <span class="var">run_up</span> as the response variable and <span class="var">plant</span> as the grouping variable. Investigate which pairs of suppliers differ in population mean run-up. Use a 1% significance level. Express differences between mean run-up percentages in percentage points.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Levi</span>.</p>
-<p><strong><a href="#code-book-levi">Codebook for Dataset Levi</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Levi</span>.</p>
+<p><strong><a href="#code-book-levi">Code book for Dataset Levi</a>.</strong></p>
 </div>
 <ol start="3" type="1">
 <li><strong>Readability of Magazine Advertisements</strong> Magazines were grouped into three categories based on the education level of their intended readers: high, medium, or low. Advertisements were sampled from magazines in each category, and the number of words with three or more syllables in each advertisement was recorded. Continue your analysis of the <span class="data">Advertising</span> dataset using <span class="var">number</span> as the response variable and <span class="var">education</span> as the grouping variable. Investigate which pairs of education categories differ in the population mean number of words with three or more syllables per advertisement. Use a 5% significance level. Express differences between these population means in words per advertisement.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Advertising</span>.</p>
-<p><strong><a href="#code-book-advertising">Codebook for Dataset Advertising</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Advertising</span>.</p>
+<p><strong><a href="#code-book-advertising">Code book for Dataset Advertising</a>.</strong></p>
 </div>
 <ol start="4" type="1">
 <li><strong>Accuracy of Calorie Labels</strong> A study examined the accuracy of calorie labeling for foods marketed as reduced calorie. Researchers calculated the percent difference between measured and labeled calorie counts. Positive values indicate that a food contained more calories than its label stated. Foods were classified as nationally advertised, regionally distributed, or locally prepared. Continue your analysis of the <span class="data">Food</span> dataset using <span class="var">percent_diff</span> as the response variable and <span class="var">category</span> as the grouping variable. Investigate which pairs of food categories differ in the population mean percent difference between measured and labeled calorie counts. Use a 5% significance level. Express differences between these population means in percentage points.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Food</span>.</p>
-<p><strong><a href="#code-book-food">Codebook for Dataset Food</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Food</span>.</p>
+<p><strong><a href="#code-book-food">Code book for Dataset Food</a>.</strong></p>
 </div>
 <ol start="5" type="1">
 <li><strong>Sodium Content of Hot Dogs</strong> The <span class="data">HotDogs</span> dataset contains the calorie and sodium content of hot dogs classified as Beef, Meat, or Poultry. Continue your analysis using <span class="var">sodium</span>, measured in milligrams per hot dog, as the response variable and <span class="var">type</span> as the grouping variable. Investigate which pairs of hot dog types differ in population mean sodium content. Use a 5% significance level.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">HotDogs</span>.</p>
-<p><strong><a href="#code-book-hotdogs">Codebook for Dataset HotDogs</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">HotDogs</span>.</p>
+<p><strong><a href="#code-book-hotdogs">Code book for Dataset HotDogs</a>.</strong></p>
 </div>
 </section>
 </section>
@@ -2494,7 +2494,7 @@ Figure&nbsp;13.8: Tukey’s 95% simultaneous confidence intervals for difference
 <h3 data-number="13.3.1" class="anchored" data-anchor-id="checking-independence"><span class="header-section-number">13.3.1</span> Checking independence</h3>
 <p>We assess independence primarily by examining the study design and how the data were collected. Independence is most plausible when individuals are randomly assigned to groups in an experiment or randomly sampled from each population in an observational study.</p>
 <p>Repeated measurements on the same individual are generally related and should not be treated as independent observations. In the original chick growth study, each chick was weighed repeatedly. In <span class="data">ChickWeight21</span>, we use only one weight per chick, avoiding the dependence caused by treating repeated weights from the same chick as separate observations. We should still consider whether other aspects of the study design could make the observations related.</p>
-<p>Observations that share a setting may also be related. For example, students in the same classroom or members of the same household may be more similar to one another than to individuals in other settings. Similarly, in the <span class="data">Advertising</span> dataset from the homework (see the data <a href="#code-book-advertising">codebook</a>), several advertisements come from the same magazine, so advertisements from the same magazine may be more similar to one another than advertisements from different magazines.</p>
+<p>Observations that share a setting may also be related. For example, students in the same classroom or members of the same household may be more similar to one another than to individuals in other settings. Similarly, in the <span class="data">Advertising</span> dataset from the homework (see the data <a href="#code-book-advertising">code book</a>), several advertisements come from the same magazine, so advertisements from the same magazine may be more similar to one another than advertisements from different magazines.</p>
 </section>
 <section id="understanding-residuals" class="level3" data-number="13.3.2">
 <h3 data-number="13.3.2" class="anchored" data-anchor-id="understanding-residuals"><span class="header-section-number">13.3.2</span> Understanding residuals</h3>
@@ -2540,7 +2540,7 @@ H_a: \text{not all population variances are equal.}
 <li><p>Considering all the available information, discuss whether the ANOVA assumptions appear reasonable. Identify any limitations.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">PlantGrowth</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">PlantGrowth</span>.</p>
 <p><strong><a href="#code-book-plant-growth">Code book for Dataset PlantGrowth</a>.</strong></p>
 </div>
 </div>
@@ -2571,7 +2571,7 @@ H_a: \text{not all population variances are equal.}
 </div>
 <div id="callout-37" class="callout-37-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, import the <span class="data">PlantGrowth</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository. If you have already opened the ANOVA analysis from <a href="#exm-anova-plant-growth" class="quarto-xref">Example&nbsp;<span>13.1</span></a>, retain its settings and proceed to Step 7.</p>
+<p>Before you begin, import the <span class="data">PlantGrowth</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository. If you have already opened the ANOVA analysis from <a href="#exm-anova-plant-growth" class="quarto-xref">Example&nbsp;<span>13.1</span></a>, retain its settings and proceed to Step 7.</p>
 <ol type="1">
 <li>Open the <strong>Analytics</strong> toolbox in Rguroo.</li>
 <li>From the <span class="dpd">Analysis</span> dropdown, select <span class="fun">ANOVA</span>. This opens the <span class="dialog">ANOVA</span> dialog.</li>
@@ -2715,7 +2715,7 @@ Table&nbsp;13.18: Levene’s test of equality of population variances for dried 
 <li><p>Considering all the available information, discuss whether the ANOVA assumptions appear reasonable. Identify any limitations.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">ChickWeight21</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">ChickWeight21</span>.</p>
 <p><strong><a href="#code-book-chickweight21">Code book for Dataset ChickWeight21</a>.</strong></p>
 </div>
 </div>
@@ -2746,7 +2746,7 @@ Table&nbsp;13.18: Levene’s test of equality of population variances for dried 
 </div>
 <div id="callout-40" class="callout-40-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, import the <span class="data">ChickWeight21</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-chickweight21" class="quarto-xref">Example&nbsp;<span>13.3</span></a> as <span class="typein">ANOVA_ChickWeight21</span>, open it, keep its settings, and proceed to Step 7.</p>
+<p>Before you begin, import the <span class="data">ChickWeight21</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-chickweight21" class="quarto-xref">Example&nbsp;<span>13.3</span></a> as <span class="typein">ANOVA_ChickWeight21</span>, open it, keep its settings, and proceed to Step 7.</p>
 <ol type="1">
 <li>Open the <strong>Analytics</strong> toolbox in Rguroo.</li>
 <li>From the <span class="dpd">Analysis</span> dropdown, select <span class="fun">ANOVA</span>. This opens the <span class="dialog">ANOVA</span> dialog.</li>
@@ -2890,7 +2890,7 @@ Table&nbsp;13.19: Levene’s test of equality of population variances for chick 
 <li><p>Considering all the available information, discuss whether the ANOVA assumptions appear reasonable. Identify any limitations.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">palmerpenguins_Adelie</span>.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">palmerpenguins_Adelie</span>.</p>
 <p><strong><a href="./mean inference.html#code-book-palmerpenguins-adelie">Code book for Dataset palmerpenguins_Adelie</a>.</strong></p>
 </div>
 </div>
@@ -2921,7 +2921,7 @@ Table&nbsp;13.19: Levene’s test of equality of population variances for chick 
 </div>
 <div id="callout-43" class="callout-43-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>Before you begin, import the <span class="data">palmerpenguins_Adelie</span> dataset from the <span class="repo">Intro to Stats with Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-adelie" class="quarto-xref">Example&nbsp;<span>13.2</span></a> as <span class="typein">ANOVA_adelie</span>, open it, keep its settings, and proceed to Step 7.</p>
+<p>Before you begin, import the <span class="data">palmerpenguins_Adelie</span> dataset from the <span class="repo">Intro to Statistics using Rguroo</span> repository. If you saved the ANOVA analysis from <a href="#exm-anova-adelie" class="quarto-xref">Example&nbsp;<span>13.2</span></a> as <span class="typein">ANOVA_adelie</span>, open it, keep its settings, and proceed to Step 7.</p>
 <ol type="1">
 <li>Open the <strong>Analytics</strong> toolbox in Rguroo.</li>
 <li>From the <span class="dpd">Analysis</span> dropdown, select <span class="fun">ANOVA</span>. This opens the <span class="dialog">ANOVA</span> dialog.</li>
@@ -3089,45 +3089,45 @@ Table&nbsp;13.20: Levene’s test of equality of population variances for Adéli
 <li><strong>Cuckoo Egg Lengths</strong> Cuckoo birds lay their eggs in the nests of other bird species, which then incubate and hatch the eggs. The <span class="data">Eggs</span> dataset contains the lengths of cuckoo eggs found in the nests of six host bird species: Meadow Pipit, Tree Pipit, Hedge Sparrow, Robin, Pied Wagtail, and Wren. Continue your analysis using <span class="var">length</span>, measured in millimeters, as the response variable and <span class="var">bird</span> as the grouping variable. Assess normality and equality of population variances for the comparison of mean cuckoo egg lengths among host species. Use a 5% significance level for Levene’s test.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Eggs</span>.</p>
-<p><strong><a href="#code-book-eggs">Codebook for Dataset Eggs</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Eggs</span>.</p>
+<p><strong><a href="#code-book-eggs">Code book for Dataset Eggs</a>.</strong></p>
 </div>
 <ol start="2" type="1">
 <li><strong>Fabric Waste at Levi Strauss &amp; Co.</strong> Levi Strauss &amp; Co.&nbsp;monitors fabric waste at its suppliers. Each week, its quality control department records run-up: the percentage difference between the fabric waste predicted by the computer layout and the actual waste during production. Negative values indicate that the supplier arranged the pattern more efficiently than the computer. Continue your analysis of the <span class="data">Levi</span> dataset using <span class="var">run_up</span> as the response variable and <span class="var">plant</span> as the grouping variable. Assess normality and equality of population variances for the comparison of mean run-up among suppliers. Use a 1% significance level for Levene’s test.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Levi</span>.</p>
-<p><strong><a href="#code-book-levi">Codebook for Dataset Levi</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Levi</span>.</p>
+<p><strong><a href="#code-book-levi">Code book for Dataset Levi</a>.</strong></p>
 </div>
 <ol start="3" type="1">
 <li><p><strong>Readability of Magazine Advertisements</strong> Magazines were grouped into three categories based on the education level of their intended readers: high, medium, or low. Advertisements were sampled from magazines in each category, and the number of words with three or more syllables in each advertisement was recorded. Continue your analysis of the <span class="data">Advertising</span> dataset using <span class="var">number</span> as the response variable and <span class="var">education</span> as the grouping variable. Assess normality and equality of population variances for the comparison of mean numbers of words with three or more syllables per advertisement among the education categories. Use a 5% significance level for Levene’s test.</p>
-<p>Unlike the other exercises, do not assume independence here. Before completing parts (a)–(e), use the description of how the data were collected, including the codebook, to discuss whether the observations can reasonably be treated as independent. Identify a possible source of dependence, and explain why the diagnostic plots and Levene’s test cannot resolve this concern. In part (e), take this concern into account when assessing your confidence in the earlier ANOVA and Tukey results.</p></li>
+<p>Unlike the other exercises, do not assume independence here. Before completing parts (a)–(e), use the description of how the data were collected, including the code book, to discuss whether the observations can reasonably be treated as independent. Identify a possible source of dependence, and explain why the diagnostic plots and Levene’s test cannot resolve this concern. In part (e), take this concern into account when assessing your confidence in the earlier ANOVA and Tukey results.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Advertising</span>.</p>
-<p><strong><a href="#code-book-advertising">Codebook for Dataset Advertising</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Advertising</span>.</p>
+<p><strong><a href="#code-book-advertising">Code book for Dataset Advertising</a>.</strong></p>
 </div>
 <ol start="4" type="1">
 <li><strong>Accuracy of Calorie Labels</strong> A study examined the accuracy of calorie labeling for foods marketed as reduced calorie. Researchers calculated the percent difference between measured and labeled calorie counts. Positive values indicate that a food contained more calories than its label stated. Foods were classified as nationally advertised, regionally distributed, or locally prepared. Continue your analysis of the <span class="data">Food</span> dataset using <span class="var">percent_diff</span> as the response variable and <span class="var">category</span> as the grouping variable. Assess normality and equality of population variances for the comparison of mean percent differences among the three food categories. Use a 5% significance level for Levene’s test.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Food</span>.</p>
-<p><strong><a href="#code-book-food">Codebook for Dataset Food</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Food</span>.</p>
+<p><strong><a href="#code-book-food">Code book for Dataset Food</a>.</strong></p>
 </div>
 <ol start="5" type="1">
 <li><strong>Sodium Content of Hot Dogs</strong> The <span class="data">HotDogs</span> dataset contains the calorie and sodium content of hot dogs classified as Beef, Meat, or Poultry. Continue your analysis using <span class="var">sodium</span>, measured in milligrams per hot dog, as the response variable and <span class="var">type</span> as the grouping variable. Assess normality and equality of population variances for the comparison of mean sodium content among the three types of hot dogs. Use a 5% significance level for Levene’s test.</li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">HotDogs</span>.</p>
-<p><strong><a href="#code-book-hotdogs">Codebook for Dataset HotDogs</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">HotDogs</span>.</p>
+<p><strong><a href="#code-book-hotdogs">Code book for Dataset HotDogs</a>.</strong></p>
 </div>
 <ol start="6" type="1">
 <li><p><strong>Cholesterol Reduction Under Different Dosing Schedules</strong> The <span class="data">Cholesterol</span> dataset contains cholesterol reductions for 30 patients receiving one of three dosing schedules of the same drug: 20 mg once daily (<span class="cat">1time</span>), 10 mg twice daily (<span class="cat">2times</span>), or 5 mg four times daily (<span class="cat">4times</span>). Each schedule provides the same total daily dose, and each group contains 10 patients. Use <span class="var">response</span> as the response variable and <span class="var">trt</span> as the grouping variable. Complete parts (a)–(e) to assess normality and equality of population variances. Use a 5% significance level for Levene’s test.</p>
 <p>Use the summaries and results from <a href="#exm-anova-cholesterol" class="quarto-xref">Example&nbsp;<span>13.4</span></a> and <a href="#exm-tukey-cholesterol" class="quarto-xref">Example&nbsp;<span>13.7</span></a> when answering parts (c) and (e). Discuss whether your diagnostic findings support the use of ANOVA and Tukey’s HSD comparisons in those examples.</p></li>
 </ol>
 <div tabindex="0" style="width:85%; margin:auto;">
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">Cholesterol</span>.</p>
-<p><strong><a href="#code-book-cholesterol">Codebook for Dataset Cholesterol</a>.</strong></p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this exercise is available in the Rguroo dataset repository <span class="repo">Intro to Statistics using Rguroo</span>, with the dataset name <span class="data">Cholesterol</span>.</p>
+<p><strong><a href="#code-book-cholesterol">Code book for Dataset Cholesterol</a>.</strong></p>
 </div>
 
 

@@ -46,7 +46,7 @@ The ideas in this chapter appear across every discipline. A criminologist asks: 
 
 This chapter begins with the fundamental vocabulary and rules of probability, then develops two major approaches to calculating probabilities, and introduces how technology — specifically **Rguroo** — can be used to simulate random processes and explore probability hands-on.
 
-## Fundamentals of Probability
+## Fundamentals of Probability {#sec-fundamentals-probability}
 
 ### Random Processes and Experiments
 
@@ -353,9 +353,9 @@ knitr::include_graphics("Rguroo_outputs/Probability/sim_6000_barplot.png")
 This is the **Law of Large Numbers** in action. With a small number of trials, random variation produces noticeable differences between the outcomes. With a large number of trials, those differences smooth out and the relative frequencies converge toward the theoretical probability of $1/6 \approx 0.167$.
 :::::
 
-### Homework for Section 4.1
+### Homework for @sec-fundamentals-probability
 
-1.  An instructor reports the following model for letter grades in her course. Determine whether this represents a probability model. Explain why or why not.
+1.  **Letter Grade Model** An instructor reports the following model for letter grades in her course. Determine whether this represents a probability model. Explain why or why not.
 
 | Grade       | A    | B    | C    | D    | F    |
 |-------------|------|------|------|------|------|
@@ -363,23 +363,28 @@ This is the **Law of Large Numbers** in action. With a small number of trials, r
 
 : Estimated probabilities for letter grades
 
-2.  A researcher in criminal justice records the type of crime in a randomly selected case from a county court database. The categories are: Violent, Property, Drug, and Other.
+2.  **Types of Crime** A researcher in criminal justice records the type of crime in a randomly selected case from a county court database. The categories are: Violent, Property, Drug, and Other.
 
-    a.  List the sample space.\
-    b.  Based on county data, $P(\text{Violent}) = 0.19$, $P(\text{Property}) = 0.41$, $P(\text{Drug}) = 0.27$. Find $P(\text{Other})$.\
-    c.  Verify that this is a valid probability model.
+    a. List the sample space.\
 
-3.  Two fair coins are flipped. List the sample space using ordered pairs (e.g., HH, HT, ...). Then find:
+    b. Based on county data, $P(\text{Violent}) = 0.19$, $P(\text{Property}) = 0.41$, $P(\text{Drug}) = 0.27$. Find $P(\text{Other})$.\
 
-    a.  $P(\text{exactly one head})$\
-    b.  $P(\text{at least one tail})$\
-    c.  $P(\text{no heads})$\
-    d.  $P(\text{two heads or two tails})$
+    c. Verify that this is a valid probability model.
 
-4.  The numbers of M&Ms of each color found in 48 packets are in the dataset [M_and_Ms]{.data}. The first six rows of these data are given in @tbl-MaM (M&M's Color Distribution Analysis, 2019). Find the probability of selecting each color based on this dataset.
+3.  **Flipping Two Coins** Two fair coins are flipped. List the sample space using ordered pairs (e.g., HH, HT, ...). Then find:
+
+    a. $P(\text{exactly one head})$\
+
+    b. $P(\text{at least one tail})$\
+
+    c. $P(\text{no heads})$\
+
+    d. $P(\text{two heads or two tails})$
+
+4.  **M&M Colors** The numbers of M&Ms of each color found in 48 packets are in the dataset [M_and_Ms]{.data}. The first six rows of these data are given in @tbl-MaM (M&M's Color Distribution Analysis, 2019). Find the probability of selecting each color based on this dataset.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [M_and_Ms]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [M_and_Ms]{.data}.
 :::
 
 ```{r, echo=FALSE}
@@ -391,7 +396,7 @@ knitr::kable(head(MaM))
 ```
 
 ::: {#code-book-MaM .callout-tip .codebook collapse="true"}
-## Code book for M_and_Ms Dataset
+## Code book for Dataset M_and_Ms
 
 **Description** An analysis of the colors in a case of M&M's to see if they match the published percentages
 
@@ -412,28 +417,28 @@ This dataset contains the following columns:
 References Josh Madison, 2019
 :::
 
-2.  Eyeglassomatic manufactures eyeglasses for different retailers. They test to see how many defective lenses they made the time period of January 1 to March 31. The defect and the number of defects is in @tbl-Defects. Find the probability of each defect type based on this data.
+5.  **Eyeglass Lens Defects** Eyeglassomatic manufactures eyeglasses for different retailers. They test to see how many defective lenses they made the time period of January 1 to March 31. The defect and the number of defects is in @tbl-Defects. Find the probability of each defect type based on this data.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [defects]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [defects]{.data}.
 :::
 
-**Code book for Defects Dataset** below @tbl-Defects.
+**Code book for Dataset Defects** below @tbl-Defects.
 
-5.  In Australia in 1995, of the 2907 indigenous people in prison 17 of them died. In that same year, of the 14501 non-indigenous people in prison 42 of them died (Aboriginal deaths in, 2013).
+6.  **Deaths in Australian Prisons** In Australia in 1995, of the 2907 indigenous people in prison 17 of them died. In that same year, of the 14501 non-indigenous people in prison 42 of them died (Aboriginal deaths in, 2013).
+
+    a. Find the probability that an Indigenous person dies in prison.
+
+    b. Find the probability that a non-Indigenous person dies in prison.
+
+    c. Compare these probabilities and discuss what they may suggest.
 
 <!-- -->
 
-a.  Find the probability that an Indigenous person dies in prison.
-b.  Find the probability that a non-Indigenous person dies in prison.
-c.  Compare these probabilities and discuss what they may suggest.
-
-<!-- -->
-
-6.  A project conducted by the Australian Federal Office of Road Safety asked people many questions about their cars. One question was the reason that a person chooses a given car, and the first six rows of that data is in @tbl-Car_pref (Car Preferences, 2019). Find the probability a person chooses a car for each of the given reasons.
+7.  **Car Preferences** A project conducted by the Australian Federal Office of Road Safety asked people many questions about their cars. One question was the reason that a person chooses a given car, and the first six rows of that data is in @tbl-Car_pref (Car Preferences, 2019). Find the probability a person chooses a car for each of the given reasons.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [carprefs]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [carprefs]{.data}.
 :::
 
 ```{r, echo=FALSE}
@@ -445,7 +450,7 @@ knitr::kable(head(Car_pref))
 ```
 
 ::: {#code-book-carprefs .callout-tip .codebook collapse="true"}
-## Code book for carprefs Dataset
+## Code book for Dataset carprefs
 
 **Description** These data were collected as part of a project for the Federal Office for Road Safety conducted by the Research Institute of Gender and Health at the University of Newcastle. There is evidence that women drivers who are involved in motor vehicle accidents are more likely than men to be injured. A possible reason is that women often drive smaller cars that provide less protection in a collision. One of the aims of the project was to examine preferences for cars among men and women and investigate the extent to which safety was a factor in determining preferences. The survey was conducted by research assistants who asked people in car parks to participate and administered a structured questionnaire. They were instructed to obtain data from men and women with small, medium and large cars, with 50 people per group for a total of 300 respondents. (The sample size was based on power requirements for another part of the survey that involved anthropometric measurements.) The research assistants approached people in car parks of the University of Newcastle and nearby shopping centers during December 1997 and January 1998.
 
@@ -506,9 +511,9 @@ References
 The data was contributed to OzDASL by Professor Annette Dobson, University of Queensland. Information on the data set was originally provided by Jenny Powers.
 :::
 
-7.  Using Rguroo’s Simulation tool (From the [Distribution]{.dpd} dropdown, select [Bernoulli Trial]{.fun}), simulate flipping a fair coin with p = 0.5. Run simulations with n = 20, 100, 500, and 5,000. For each run, record the relative frequency of heads. Create a table of your results and write 2 to 3 sentences describing how the relative frequency changes as n increases.
+8.  **Simulating Coin Flips** Using Rguroo’s Simulation tool (From the [Distribution]{.dpd} dropdown, select [Bernoulli Trial]{.fun}), simulate flipping a fair coin with p = 0.5. Run simulations with n = 20, 100, 500, and 5,000. For each run, record the relative frequency of heads. Create a table of your results and write 2 to 3 sentences describing how the relative frequency changes as n increases.
 
-## Probability Rules
+## Probability Rules {#sec-probability-rules}
 
 So far, we have defined probability experiments, sample spaces, and events, and calculated probabilities using both the classical and empirical approaches. In all these cases, we asked about the probability of a single event.
 
@@ -933,7 +938,7 @@ d. $P(\text{smokes} \cup \text{high exercise})$
 e. Are "smokes" and "high exercise" mutually exclusive? Explain.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [pulse]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [pulse]{.data}.
 :::
 ::::
 
@@ -1058,129 +1063,143 @@ e\. There is a $63\%$ chance a randomly selected student either does not drive, 
 
 :::
 
-### Homework for Section 4.2
+### Homework for @sec-probability-rules
 
-1.  A survey found that $58\%$ of college students stream music daily. If a student is randomly selected, what is the probability they do NOT stream music daily? Identify the rule you used.
+1.  **Streaming Music** A survey found that $58\%$ of college students stream music daily. If a student is randomly selected, what is the probability they do NOT stream music daily? Identify the rule you used.
 
-2.  Two fair six-sided dice are rolled and the sum of the two faces is recorded. Let $A =$ the sum is 7, $B =$ the sum is 11.
+2.  **Rolling Two Dice** Two fair six-sided dice are rolled and the sum of the two faces is recorded. Let $A =$ the sum is 7, $B =$ the sum is 11.
 
-<!-- -->
+    a. List the outcomes in $A$ and in $B$.
 
-(a) List the outcomes in $A$ and in $B$.
-(b) Are $A$ and $B$ mutually exclusive? Explain.
-(c) Find $P(A \text{ or } B)$.
+    b. Are $A$ and $B$ mutually exclusive? Explain.
 
-<!-- -->
-
-3.  A social work professor surveyed 300 students about employment status and stress level. The results are summarized in the two-way table below.
-
-```{r, echo=FALSE}
-#| tbl-alt: "Two-way table showing counts for employment status (Employed versus Not Employed) and stress level (High Stress versus Low/Medium Stress) for 300 students, with row and column totals."
-#| label: tbl-employment-stress
-#| tbl-cap: "Employment Status and Stress Level for 300 Students"
-
-employment_stress <- matrix(
-  c(126,  84, 210,
-     54,  36,  90,
-    180, 120, 300),
-  nrow = 3, byrow = TRUE
-)
-
-colnames(employment_stress) <- c("High Stress", "Low/Med Stress", "Total")
-rownames(employment_stress) <- c("Employed", "Not Employed", "Total")
-
-knitr::kable(employment_stress)
-```
-
-Let $E =$ employed, $H =$ high stress.
-
-(a) Find $P(E)$, $P(H)$, and $P(E \text{ and } H)$.
-(b) Find $P(E \text{ or } H)$ and interpret in context.
-(c) Find $P(E^c)$. What does this represent?
-(d) Are $E$ and $H$ mutually exclusive? Explain using the data.
+    c. Find $P(A \text{ or } B)$.
 
 <!-- -->
 
-4.  A student picks one card at random from a standard 52-card deck. Let $A =$ the card is red, $B =$ the card is a face card (Jack, Queen, or King).
+3.  **Employment and Stress** A social work professor surveyed 300 students about employment status and stress level. The results are summarized in the two-way table below.
+
+    ```{r, echo=FALSE}
+    #| tbl-alt: "Two-way table showing counts for employment status (Employed versus Not Employed) and stress level (High Stress versus Low/Medium Stress) for 300 students, with row and column totals."
+    #| label: tbl-employment-stress
+    #| tbl-cap: "Employment Status and Stress Level for 300 Students"
+
+    employment_stress <- matrix(
+      c(126,  84, 210,
+         54,  36,  90,
+        180, 120, 300),
+      nrow = 3, byrow = TRUE
+    )
+
+    colnames(employment_stress) <- c("High Stress", "Low/Med Stress", "Total")
+    rownames(employment_stress) <- c("Employed", "Not Employed", "Total")
+
+    knitr::kable(employment_stress)
+    ```
+
+    Let $E =$ employed, $H =$ high stress.
+
+    a. Find $P(E)$, $P(H)$, and $P(E \text{ and } H)$.
+
+    b. Find $P(E \text{ or } H)$ and interpret in context.
+
+    c. Find $P(E^c)$. What does this represent?
+
+    d. Are $E$ and $H$ mutually exclusive? Explain using the data.
 
 <!-- -->
 
-(a) Are $A$ and $B$ mutually exclusive? Explain.
-(b) Find $P(A)$, $P(B)$, and $P(A \text{ and } B)$.
-(c) Find $P(A \text{ or } B)$ using the General Addition Rule.
+4.  **Drawing a Card** A student picks one card at random from a standard 52-card deck. Let $A =$ the card is red, $B =$ the card is a face card (Jack, Queen, or King).
+
+    a. Are $A$ and $B$ mutually exclusive? Explain.
+
+    b. Find $P(A)$, $P(B)$, and $P(A \text{ and } B)$.
+
+    c. Find $P(A \text{ or } B)$ using the General Addition Rule.
 
 <!-- -->
 
-5.  A project conducted by the Australian Federal Office of Road Safety asked people many questions about their cars. One question was the reason that a person chooses a given car, and that data is in @tbl-Car_pref (Car Preferences, 2019).
+5.  **Car Preferences** A project conducted by the Australian Federal Office of Road Safety asked people many questions about their cars. One question was the reason that a person chooses a given car, and that data is in @tbl-Car_pref (Car Preferences, 2019).
 
-::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [car_pref]{.data}.
+    ::: {tabindex="0" style="width:85%; margin:auto;"}
+    ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [car_pref]{.data}.
 
-**Code book for Dataset Car_pref** is below @tbl-Car_pref.
-:::
+    **Code book for Dataset Car_pref** is below @tbl-Car_pref.
+    :::
 
-(a) Create a contingency table for the sex of a person and the size car the person prefers
-(b) What is the probability that a person questioned was female?
-(c) What is the probability that a person questioned prefers a medium car?
-(d) What is the probability that a person questioned was a female and prefers a medium car?
-(e) What is the probability that a person questioned was a female or prefers a medium car?
-(f) Are the events person questioned is a female and person questioned prefers a medium car mutually exclusive? Why or why not?
+    a. Create a contingency table for the sex of a person and the size car the person prefers
 
-<!-- -->
+    b. What is the probability that a person questioned was female?
 
-6.  Researchers watched groups of dolphins off the coast of Ireland in 1998 to determine what activities the dolphins partake in at certain times of the day (Activities of Dolphin Groups, 2019). The data in @tbl-Dolphin represent the activity the groups of dolphins were partaking in at certain times of days.
+    c. What is the probability that a person questioned prefers a medium car?
 
-::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [dolphin]{.data}.
-:::
+    d. What is the probability that a person questioned was a female and prefers a medium car?
 
-```{r, eval = TRUE, echo = FALSE}
-#| tbl-alt: "Table showing dolphin activities"
-#| label: tbl-Dolphin
-#| tbl-cap: "Dolphin Activity"
-Dolphin<- read.csv( "FJK_datasets/dolphins.csv") 
-knitr::kable(head(Dolphin))
-```
+    e. What is the probability that a person questioned was a female or prefers a medium car?
 
-::: {#code-book-dolphin .callout-tip .codebook collapse="true"}
-## Code book for Dolphin Dataset
-
-**Description** Groups of dolphins were observed off the coast of Iceland near Keflavik in 1998. The data here give the time of the day and the main activity of the group, whether travelling quickly, feeding or socializing. The dolphin groups varied in size - usually feeding or socializing groups were larger than travelling groups.
-
-Usage Dolphin
-
-Format
-
-This dataset contains the following columns:
-
-[Activity]{.var}: Main activity of group: travelling (Travel), feeding (Feed) or socializing (Social)
-
-[Period]{.var}: Time of the day: Morning, Noon, Afternoon or Evening
-
-[Source](http://www.statsci.org/data/general/dolpacti.html) Activities of Dolphin Groups. (n.d.). Retrieved July 12, 2019
-
-References Marianne Rasmussen, Department of Biology, University of Southern Denmark, Odense, Denmark.
-:::
-
-(a) Create a contingency table for the activity of the group of dolphins and time of day
-(b) What is the probability that a dolphin group is partaking in travel?
-(c) What is the probability that a dolphin group is around in the morning?
-(d) What is the probability that a dolphin group is around in the afternoon and is partaking in feeding?
-(e) What is the probability that a dolphin group is around in the afternoon or is partaking in feeding?
-(f) Are the events dolphin group around in the afternoon and dolphin group feeding mutually exclusive events? Why or why not?
+    f. Are the events person questioned is a female and person questioned prefers a medium car mutually exclusive? Why or why not?
 
 <!-- -->
 
-7.  A group of 250 community college students was asked about their primary home language and use of the tutoring center. Results: 110 speak a language other than English ($L$), 95 use the tutoring center ($T$), and 45 do both.
+6.  **Dolphin Activities** Researchers watched groups of dolphins off the coast of Ireland in 1998 to determine what activities the dolphins partake in at certain times of the day (Activities of Dolphin Groups, 2019). The data in @tbl-Dolphin represent the activity the groups of dolphins were partaking in at certain times of days.
+
+    ::: {tabindex="0" style="width:85%; margin:auto;"}
+    ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [dolphin]{.data}.
+    :::
+
+    ```{r, eval = TRUE, echo = FALSE}
+    #| tbl-alt: "Table showing dolphin activities"
+    #| label: tbl-Dolphin
+    #| tbl-cap: "Dolphin Activity"
+    Dolphin<- read.csv( "FJK_datasets/dolphins.csv") 
+    knitr::kable(head(Dolphin))
+    ```
+
+    ::: {#code-book-dolphin .callout-tip .codebook collapse="true"}
+    ## Code book for Dataset Dolphin
+
+    **Description** Groups of dolphins were observed off the coast of Iceland near Keflavik in 1998. The data here give the time of the day and the main activity of the group, whether travelling quickly, feeding or socializing. The dolphin groups varied in size - usually feeding or socializing groups were larger than travelling groups.
+
+    Usage Dolphin
+
+    Format
+
+    This dataset contains the following columns:
+
+    [Activity]{.var}: Main activity of group: travelling (Travel), feeding (Feed) or socializing (Social)
+
+    [Period]{.var}: Time of the day: Morning, Noon, Afternoon or Evening
+
+    [Source](http://www.statsci.org/data/general/dolpacti.html) Activities of Dolphin Groups. (n.d.). Retrieved July 12, 2019
+
+    References Marianne Rasmussen, Department of Biology, University of Southern Denmark, Odense, Denmark.
+    :::
+
+    a. Create a contingency table for the activity of the group of dolphins and time of day
+
+    b. What is the probability that a dolphin group is partaking in travel?
+
+    c. What is the probability that a dolphin group is around in the morning?
+
+    d. What is the probability that a dolphin group is around in the afternoon and is partaking in feeding?
+
+    e. What is the probability that a dolphin group is around in the afternoon or is partaking in feeding?
+
+    f. Are the events dolphin group around in the afternoon and dolphin group feeding mutually exclusive events? Why or why not?
 
 <!-- -->
 
-(a) Set up a two-way probability table for $L$ and $T$.
-(b) Find $P(L \text{ or } T)$.
-(c) Find $P(L^c \text{ and } T^c)$. What does this event represent in context?
-(d) Are $L$ and $T$ mutually exclusive? Justify.
+7.  **Home Language and Tutoring** A group of 250 community college students was asked about their primary home language and use of the tutoring center. Results: 110 speak a language other than English ($L$), 95 use the tutoring center ($T$), and 45 do both.
 
-## Conditional Probability and Independence
+    a. Set up a two-way probability table for $L$ and $T$.
+
+    b. Find $P(L \text{ or } T)$.
+
+    c. Find $P(L^c \text{ and } T^c)$. What does this event represent in context?
+
+    d. Are $L$ and $T$ mutually exclusive? Justify.
+
+## Conditional Probability and Independence {#sec-conditional-probability}
 
 In the previous section, we combined events using union, intersection, and complement. Those tools answered questions like "What is the probability that A or B occurs?" But many real-world questions have a different structure: knowing that one thing has already happened changes the probability of something else.
 
@@ -1535,69 +1554,75 @@ $$P(\text{at least one positive}) = 1 - 0.779 = 0.221$$
 There is about a 22.1% chance that at least one of the three patients tests positive.
 :::
 
-### Homework for Section 4.3
+### Homework for @sec-conditional-probability
 
-1.  A professor surveyed 200 students about attendance and final grade. The results:
+1.  **Attendance and Final Grades** A professor surveyed 200 students about attendance and final grade. The results:
 
-|                          | **Passed** | **Did Not Pass** | **Total** |
-|:-------------------------|:----------:|:----------------:|:---------:|
-| **Regular Attendance**   |    126     |        14        |    140    |
-| **Irregular Attendance** |     36     |        24        |    60     |
-| **Total**                |    162     |        38        |  **200**  |
+    |                          | **Passed** | **Did Not Pass** | **Total** |
+    |:-------------------------|:----------:|:----------------:|:---------:|
+    | **Regular Attendance**   |    126     |        14        |    140    |
+    | **Irregular Attendance** |     36     |        24        |    60     |
+    | **Total**                |    162     |        38        |  **200**  |
 
-Let $A$ = regular attendance, $P$ = passed. Find:
+    Let $A$ = regular attendance, $P$ = passed. Find:
 
-(a) $P(P \mid A)$ and $P(P \mid A^c)$. Interpret both in context.
-(b) $P(A \mid P)$. Interpret in context.
-(c) Are $A$ and $P$ independent? Justify your answer using the definition.
+    a. $P(P \mid A)$ and $P(P \mid A^c)$. Interpret both in context.
 
-<!-- -->
+    b. $P(A \mid P)$. Interpret in context.
 
-2.  A bag contains 4 green and 6 yellow marbles. Two marbles are drawn without replacement.
+    c. Are $A$ and $P$ independent? Justify your answer using the definition.
 
 <!-- -->
 
-(a) Draw a tree diagram for this situation.
-(b) Find the probability both marbles are the same color.
-(c) Find the probability at least one marble is green.
+2.  **Drawing Marbles** A bag contains 4 green and 6 yellow marbles. Two marbles are drawn without replacement.
+
+    a. Draw a tree diagram for this situation.
+
+    b. Find the probability both marbles are the same color.
+
+    c. Find the probability at least one marble is green.
 
 <!-- -->
 
-3.  Records at a health clinic show that 30% of patients have high blood pressure. Of those with high blood pressure, 70% also report high stress. Of those without high blood pressure, 40% report high stress.
+3.  **Blood Pressure and Stress** Records at a health clinic show that 30% of patients have high blood pressure. Of those with high blood pressure, 70% also report high stress. Of those without high blood pressure, 40% report high stress.
+
+    a. Draw a tree diagram for this situation.
+
+    b. Find the probability that a randomly selected patient has both high blood pressure and high stress.
+
+    c. Find the probability that a patient reports high stress.
+
+    d. Given that a patient reports high stress, what is the probability they have high blood pressure?
 
 <!-- -->
 
-(a) Draw a tree diagram for this situation.
-(b) Find the probability that a randomly selected patient has both high blood pressure and high stress.
-(c) Find the probability that a patient reports high stress.
-(d) Given that a patient reports high stress, what is the probability they have high blood pressure?
+4.  **Smoking and Running** The dataset Pulse in @tbl-Pulse contains various variables about a person including their pulse rates before the subject exercised and after the subject ran in place for one minute. Using the Rguroo use the **Tabulation** tool to create a contingency table for [smokes]{.var} (yes/no) and [ran]{.var} (ran/sat). Then:
+
+    ::: {tabindex="0" style="width:85%; margin:auto;"}
+    ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [pulse]{.data}.
+
+    **Code book for Dataset pulse** is below @tbl-Pulse.
+    :::
+
+    a. Find $P(\text{smokes} \mid \text{ran})$ and $P(\text{smokes} \mid \text{sat})$.
+
+    b. Are smoking status and running behavior independent in this sample? Justify.
+
+    c. Write a sentence interpreting the results in context.
 
 <!-- -->
 
-4.  The dataset Pulse in @tbl-Pulse contains various variables about a person including their pulse rates before the subject exercised and after the subject ran in place for one minute. Using the Rguroo use the **Tabulation** tool to create a contingency table for [smokes]{.var} (yes/no) and [ran]{.var} (ran/sat). Then:
+5.  **Social Work Caseload** A social work intern reviews case files. In a caseload of 500 files: 300 involve housing instability, 200 involve substance use, and 120 involve both.
 
-::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [pulse]{.data}.
+    a. Are housing instability and substance use independent? Show your work.
 
-**Code book for Dataset pulse** is below @tbl-Pulse.
-:::
+    b. Given that a case involves housing instability, what is the probability it also involves substance use?
 
-(a) Find $P(\text{smokes} \mid \text{ran})$ and $P(\text{smokes} \mid \text{sat})$.
-(b) Are smoking status and running behavior independent in this sample? Justify.
-(c) Write a sentence interpreting the results in context.
+    c. A case is selected at random. What is the probability it involves at least one of the two issues?
 
-<!-- -->
+    d. Draw a Venn diagram showing the counts for each region.
 
-5.  A social work intern reviews case files. In a caseload of 500 files: 300 involve housing instability, 200 involve substance use, and 120 involve both.
-
-<!-- -->
-
-(a) Are housing instability and substance use independent? Show your work.
-(b) Given that a case involves housing instability, what is the probability it also involves substance use?
-(c) A case is selected at random. What is the probability it involves at least one of the two issues?
-(d) Draw a Venn diagram showing the counts for each region.
-
-## Counting Techniques
+## Counting Techniques {#sec-counting-techniques}
 
 Imagine trying to find the probability of winning a specific 5-card poker hand by listing every possible hand. There are 2,598,960 possible 5-card hands from a standard deck. Writing out all possible hands is simply not feasible.
 
@@ -1998,79 +2023,80 @@ Your chance is about 2 in a million, which illustrates why lottery play is a ver
 ![Desmos Scientific Calculator showing 1 divided by nCr(38,5) in Rguroo](Rguroo_dialogs/Probability/prob_lottery_desmos.png){width="500px" fig-alt="Desmos scientific calculator showing 1 divided by nCr(38,5) = 1.99226205 × 10^-6."}
 :::
 
-### Homework for Section 4.4
+### Homework for @sec-counting-techniques
 
-1.  You are going to a benefit dinner, and need to decide before the dinner what you want for salad, main dish, and dessert. You have 2 different salads to choose from, 3 main dishes, and 5 desserts. How many different meals are available?
+1.  **Benefit Dinner Menu** You are going to a benefit dinner, and need to decide before the dinner what you want for salad, main dish, and dessert. You have 2 different salads to choose from, 3 main dishes, and 5 desserts. How many different meals are available?
 
-2.  A cell phone company creates PINs that are 4 digits long (digits 0–9). How many different PINs are possible if:
+2.  **Cell Phone PINs** A cell phone company creates PINs that are 4 digits long (digits 0–9). How many different PINs are possible if:
 
-<!-- -->
+    a. Digits can be repeated.
 
-(a) Digits can be repeated.
-(b) Digits cannot be repeated.
-
-<!-- -->
-
-3.  You are opening a T-shirt store. You can have long sleeves or short sleeves, three different colors, five different designs, and four different sizes. How many different shirts can you make?
-
-4.  A California license plate has the format: one digit, followed by three letters, followed by three digits. Assuming all digits (0–9) and letters (A–Z) are allowed:
+    b. Digits cannot be repeated.
 
 <!-- -->
 
-(a) How many different license plates are possible?
-(b) How does your answer change if no repetition of letters or digits is allowed?
+3.  **T-Shirt Designs** You are opening a T-shirt store. You can have long sleeves or short sleeves, three different colors, five different designs, and four different sizes. How many different shirts can you make?
+
+4.  **California License Plates** A California license plate has the format: one digit, followed by three letters, followed by three digits. Assuming all digits (0–9) and letters (A–Z) are allowed:
+
+    a. How many different license plates are possible?
+
+    b. How does your answer change if no repetition of letters or digits is allowed?
 
 <!-- -->
 
-5.  Evaluate each expression.
+5.  **Evaluating Expressions** Evaluate each expression.
+
+    a. $6!$
+
+    b. $\dfrac{9!}{6!}$
+
+    c. $_{8}P_3$
+
+    d. $_{10}C_4$
+
+    e. $\dfrac{7!}{3! \cdot 2! \cdot 2!}$
 
 <!-- -->
 
-(a) $6!$
-(b) $\dfrac{9!}{6!}$
-(c) $_{8}P_3$
-(d) $_{10}C_4$
-(e) $\dfrac{7!}{3! \cdot 2! \cdot 2!}$
+6.  **Electing Officers** You have a group of 12 people. You need to pick a president, treasurer, and secretary from the 12. How many different ways can these three offices be filled? Explain why this is a permutation and not a combination.
+
+7. **Drawing Balls from an Urn** An urn contains 5 red balls, 7 yellow balls, and 8 white balls.
+
+    a. How many ways can you pick exactly 2 red balls?
+
+    b. How many ways can you pick exactly 2 yellow balls?
+
+    c. How many ways can you choose any 2 balls from the urn?
+
+    d. Use (a) and (c) to find the probability that 2 randomly selected balls are both red.
 
 <!-- -->
 
-9.  You have a group of 12 people. You need to pick a president, treasurer, and secretary from the 12. How many different ways can these three offices be filled? Explain why this is a permutation and not a combination.
+8. **Arranging Letters** Find the number of distinct arrangements of the letters in each word.
 
-10. An urn contains 5 red balls, 7 yellow balls, and 8 white balls.
+    a. MATH
 
-<!-- -->
-
-(a) How many ways can you pick exactly 2 red balls?
-(b) How many ways can you pick exactly 2 yellow balls?
-(c) How many ways can you choose any 2 balls from the urn?
-(d) Use (a) and (c) to find the probability that 2 randomly selected balls are both red.
+    b. MISSISSIPPI
 
 <!-- -->
 
-11. Find the number of distinct arrangements of the letters in each word.
+9. **Five-Card Hands** A 5-card hand is dealt from a standard 52-card deck.
+
+    a. How many possible 5-card hands are there?
+
+    b. How many 5-card hands contain exactly 3 aces? *(Hint: choose 3 aces from 4, then choose 2 non-aces from 48.)*
+
+    c. What is the probability of being dealt exactly 3 aces?
 
 <!-- -->
 
-(a) MATH
-(b) MISSISSIPPI
+10. **Student Council Committee** A student council has 8 members: 5 women and 3 men. A committee of 4 will be chosen at random.
 
-<!-- -->
+    a. How many 4-person committees are possible?
 
-12. A 5-card hand is dealt from a standard 52-card deck.
+    b. How many committees contain exactly 2 women and 2 men?
 
-<!-- -->
+    c. What is the probability that a randomly chosen committee has exactly 2 women and 2 men?
 
-(a) How many possible 5-card hands are there?
-(b) How many 5-card hands contain exactly 3 aces? *(Hint: choose 3 aces from 4, then choose 2 non-aces from 48.)*
-(c) What is the probability of being dealt exactly 3 aces?
-
-<!-- -->
-
-13. A student council has 8 members: 5 women and 3 men. A committee of 4 will be chosen at random.
-
-<!-- -->
-
-(a) How many 4-person committees are possible?
-(b) How many committees contain exactly 2 women and 2 men?
-(c) What is the probability that a randomly chosen committee has exactly 2 women and 2 men?
-(d) What is the probability that a randomly chosen committee contains at least one man? *(Hint: use the complement.)*
+    d. What is the probability that a randomly chosen committee contains at least one man? *(Hint: use the complement.)*

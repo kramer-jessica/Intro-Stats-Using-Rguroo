@@ -2,7 +2,6 @@
 title: "Inference for Population Proportions"
 
 number-sections: true
-number-offset: 12
 ---
 
 ::: {.callout-note}
@@ -364,15 +363,15 @@ For each of the following scenarios, describe or compute the items listed below 
 
 a. The response variable and its possible categories
 b. The success category of the response variable
-a. The population of interest
-b. The parameter of interest $p$
-c. The sample
-d. The statistic $X$ and its observed value $x_{\text{obs}}$
-e. The observed sample proportion $\hat{p}_{\text{obs}}$ that is an estimate of $p$
-f. State the null and alternative hypotheses in words.
-g. Write the null and alternative hypotheses using mathematical notation.
-h. Describe what happens if a Type I error occurs in the context of the problem.
-i. Describe what happens if a Type II error occurs in the context of the problem.
+c. The population of interest
+d. The parameter of interest $p$
+e. The sample
+f. The statistic $X$ and its observed value $x_{\text{obs}}$
+g. The observed sample proportion $\hat{p}_{\text{obs}}$ that is an estimate of $p$
+h. State the null and alternative hypotheses in words.
+i. Write the null and alternative hypotheses using mathematical notation.
+j. Describe what happens if a Type I error occurs in the context of the problem.
+k. Describe what happens if a Type II error occurs in the context of the problem.
 
 ---
 
@@ -426,7 +425,7 @@ degree, defined as a master's degree, professional degree, or doctoral degree (U
 <div tabindex="0" style="width:85%; margin:auto;">
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for
-this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo},
+this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo},
 with the dataset name [GSS2024]{.data}.
 
 **[Code book for Dataset GSS2024](#code-book-gss2024).**
@@ -921,7 +920,7 @@ c. Write a probability statement that describes the p-value.
 
 d. Use Rguroo's [Proportion Inference]{.fun} function to obtain the p-value, and state your conclusion in the context of the problem using significance level of $\alpha=0.05.$
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}. @tbl-GSS2024 displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-gss2024) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [GSS2024]{.data}. @tbl-GSS2024 displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-gss2024) that follows.
 
 :::
 
@@ -1380,7 +1379,7 @@ Use $\alpha = 0.01.$
 <div tabindex="0" style="width:85%; margin:auto;">
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for
-this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo},
+this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo},
 with the dataset name [GSS2024]{.data}.
 
 **[Code book for Dataset GSS2024](#code-book-gss2024).**
@@ -1763,7 +1762,7 @@ $$
 
 Use Rguroo’s One-Population Proportion inference function to obtain the p-value, and make a decision at $\alpha = 0.10$ significance level.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}. Table @tbl-GSS2024 displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-gss2024) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [GSS2024]{.data}. Table @tbl-GSS2024 displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-gss2024) that follows.
 
 :::
 
@@ -1853,7 +1852,7 @@ Because the sample size is small — under $H_0$ we would expect only $34 \times
 
 Use Rguroo's One-Population Proportion inference function, with the binomial method, to obtain the p-value, and make a decision at $\alpha = 0.05$ significance level.
 
-The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [palmer_penguins_Chinstrap]{.data}. Table @tbl-PalmerPenguinsChinstrap displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-palmer-penguins-chinstrap) that follows.
+The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [palmer_penguins_Chinstrap]{.data}. Table @tbl-PalmerPenguinsChinstrap displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-palmer-penguins-chinstrap) that follows.
 
 :::
 
@@ -3634,7 +3633,7 @@ c. What is the margin of error for this interval?
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset
 for this example is available in the Rguroo dataset repository
-[Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
+[Intro to Statistics using Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
 **[Code book for Dataset GSS2024](#code-book-gss2024).**
 
@@ -3942,7 +3941,7 @@ interval in the context of the problem.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset
 for this example is available in the Rguroo dataset repository
-[Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
+[Intro to Statistics using Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
 **[Code book for Dataset GSS2024](#code-book-gss2024).**
 
@@ -3994,7 +3993,7 @@ problem.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [palmer_penguins_Chinstrap]{.data}. Table @tbl-PalmerPenguinsChinstrap displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-palmer-penguins-chinstrap) that follows.
+The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [palmer_penguins_Chinstrap]{.data}. Table @tbl-PalmerPenguinsChinstrap displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-palmer-penguins-chinstrap) that follows.
 </div>
 
 :::
@@ -4045,9 +4044,11 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Large Sample z]{.des} option to obtain a 95% confidence
     interval for $p.$ Interpret the interval in the context of the problem.
+
     c. At the time of this poll, 55% of Colorado residents supported the
     legalization of marijuana. Use your confidence interval to test
     $H_0: p = 0.55$ versus $H_a: p \neq 0.55$ at the $\alpha = 0.05$
@@ -4063,6 +4064,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Binomial]{.des} option to obtain a 95% exact binomial
     confidence interval for $p.$ Interpret the interval in the context
@@ -4078,6 +4080,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Large Sample z]{.des} option to obtain a 90% confidence
     interval for $p.$ Interpret the interval in the context of the problem.
@@ -4091,6 +4094,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Binomial]{.des} option to obtain a 90% exact binomial
     confidence interval for $p.$ Interpret the interval in the context
@@ -4106,6 +4110,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Large Sample z]{.des} option to obtain a 95% confidence
     interval for $p.$ Interpret the interval in the context of the problem.
@@ -4118,6 +4123,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Binomial]{.des} option to obtain a 95% exact binomial
     confidence interval for $p.$ Interpret the interval in the context
@@ -4132,6 +4138,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Binomial]{.des} option to obtain a 95% exact binomial
     confidence interval for $p.$ Interpret the interval in the context
@@ -4146,10 +4153,12 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Binomial]{.des} option to obtain a 95% exact binomial
     confidence interval for $p.$ Interpret the interval in the context
     of the problem.
+
     c. Use your confidence interval to test $H_0: p = 0.36$ versus
     $H_a: p \neq 0.36$ at the $\alpha = 0.05$ significance level. Is there
     evidence that the proportion of students who get most of their news
@@ -4163,6 +4172,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Binomial]{.des} option to obtain a 99% exact binomial
     confidence interval for $p.$ Interpret the interval in the context
@@ -4177,9 +4187,11 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Large Sample z]{.des} option to obtain a 95% confidence
     interval for $p.$ Interpret the interval in the context of the problem.
+
     c. According to the Federal Trade Commission, 23% of all consumer
     complaints in 2007 were for identity theft. Use your confidence
     interval to test $H_0: p = 0.23$ versus $H_a: p \neq 0.23$ at the
@@ -4195,6 +4207,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Binomial]{.des} option to obtain a 95% exact binomial
     confidence interval for $p.$ Interpret the interval in the context
@@ -4210,9 +4223,11 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Large Sample z]{.des} option to obtain a 95% confidence
     interval for $p.$ Interpret the interval in the context of the problem.
+
     c. In 2001, a Gallup poll found that 81% of American adults believed
     there was a conspiracy behind the assassination. Use your confidence
     interval to test $H_0: p = 0.81$ versus $H_a: p \neq 0.81$ at the
@@ -4228,6 +4243,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Binomial]{.des} option to obtain a 95% exact binomial
     confidence interval for $p.$ Interpret the interval in the context
@@ -4242,6 +4258,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Large Sample z]{.des} option to obtain a 90% confidence
     interval for $p.$ Interpret the interval in the context of the problem.
@@ -4256,9 +4273,11 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
     a. Check whether the large sample condition is satisfied using the
     10-10 rule. Based on your answer, determine whether the large sample
     normal approximation confidence interval is appropriate.
+
     b. Use Rguroo's [One-Population Proportion]{.fun} inference function
     with the [Large Sample z]{.des} option to obtain a 99% confidence
     interval for $p.$ Interpret the interval in the context of the problem.
+
     c. According to the U.S. Census Bureau, approximately 15% of U.S.
     adults aged 25 and older hold a graduate degree. Use your confidence
     interval to test $H_0: p = 0.15$ versus $H_a: p \neq 0.15$ at the
@@ -4270,90 +4289,11 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset
 for this exercise is available in the Rguroo dataset repository
-[Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
+[Intro to Statistics using Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
 **[Code book for Dataset GSS2024](#code-book-gss2024).**
 
 </div>
-
-<!--
-
-Check whether the large sample condition is satisfied using the 10-10 rule. 
-
-  - If the large sample condition is satisfied, use Rguroo's [One-Population Proportion]{.fun} inference function with the [Large Sample z]{.des} option to obtain a confidence interval with the specified significance level for $p.$ Interpret the interval in the context of the problem. 
-  
-  - On the other hand, if the large sample condition is not satisfied, use Rguroo's [One-Population Proportion]{.fun} inference function with the [Binomial]{.des} option to obtain a 95% exact binomial confidence interval for $p.$ Interpret the interval in the context of the problem.
-
----
-
-1. **Arizona Marijuana Legalization**
-In Problem 1 (Arizona Marijuana Legalization) of @sec-stage-hw, $p$
-is the true proportion of Arizona registered voters who support
-marijuana legalization. The sample consisted of $n = 779$ voters, of
-whom $x_{\text{obs}} = 390$ favored legalization.
-
-2. **Australian Unemployment Outlook**
-In Problem 2 (Australian Unemployment Outlook) of @sec-stage-hw, $p$
-is the true proportion of Australians in November 1997 who believed
-unemployment would increase. The sample consisted of $n = 631$
-Australians, of whom $x_{\text{obs}} = 284$ believed unemployment
-would increase.
-
-3. **Arkansas Identity Theft Complaints**
-In Problem 3 (Arkansas Identity Theft Complaints) of @sec-stage-hw,
-$p$ is the true proportion of consumer complaints in Arkansas that
-were for identity theft. The sample consisted of $n = 3{,}482$
-complaints, of which $x_{\text{obs}} = 1{,}601$ were for identity
-theft.
-
-4. **Daily YouTube Use Among Teens: Small Sample**
-Recall @exm-youtube-ppss. Suppose that instead of a sample of $n = 20$
-students, only $n = 15$ students were available, and $x_{\text{obs}} = 13$
-of them reported using YouTube daily.
-
-5. **Social Media as a Primary News Source: Small Sample**
-Recall @exm-social-media-news-ppss. Suppose that instead of a sample
-of $n = 15$ students, only $n = 12$ students were available, and
-$x_{\text{obs}} = 7$ of them reported using social media as their
-primary news source.
-
-6. **Alaska Identity Theft Complaints**
-In Problem 4 (Alaska Identity Theft Complaints) of @sec-stage-hw,
-$p$ is the true proportion of consumer complaints in Alaska that
-were for identity theft. The sample consisted of $n = 1{,}432$
-complaints, of which $x_{\text{obs}} = 321$ were for identity theft.
-
-7. **Kennedy Assassination Conspiracy Belief**
-In Problem 5 (Kennedy Assassination Conspiracy Belief) of
-@sec-stage-hw, $p$ is the true proportion of American adults in
-2013 who believed there was a conspiracy behind President Kennedy's
-assassination. The sample consisted of $n = 1{,}039$ adults, of whom
-$x_{\text{obs}} = 634$ believed in a conspiracy.
-
-8. **Autism Spectrum Disorder in Arizona**
-In Problem 6 (Autism Spectrum Disorder in Arizona) of @sec-stage-hw,
-$p$ is the true proportion of children in Arizona diagnosed with
-ASD. The sample consisted of $n = 32{,}601$ children, of whom
-$x_{\text{obs}} = 507$ were diagnosed with ASD.
-
-9. **Graduate Degree Attainment: GSS2024**
-In Problem 7 (Graduate Degree Attainment: GSS2024) of @sec-stage-hw,
-$p$ is the true proportion of U.S. adults who hold a graduate
-degree. The sample consisted of $n = 388$ adults, of whom
-$x_{\text{obs}} = 33$ reported a graduate degree as their highest
-level of education.
-
-<div tabindex="0" style="width:85%; margin:auto;">
-
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset
-for this exercise is available in the Rguroo dataset repository
-[Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
-
-**[Code book for Dataset GSS2024](#code-book-gss2024).**
-
-</div>
-
--->
 
 ## Hypothesis Testing for Two Proportions {#sec-hyp-test-two-prop}
 
@@ -5495,23 +5435,23 @@ g. Write your conclusion in the context of the problem, stating what the results
 
 ---
 
-1. A researcher wants to determine whether male college students have a higher smoking rate than female college students. In a survey of 120 male students, 18 reported being regular smokers. Among 150 female students, 12 reported being regular smokers. Is there enough evidence to show that the proportion of male smokers is higher than the proportion of female smokers among college students? Test at the $\alpha=0.05$ level.
+1. **Smoking Rates by Gender** A researcher wants to determine whether male college students have a higher smoking rate than female college students. In a survey of 120 male students, 18 reported being regular smokers. Among 150 female students, 12 reported being regular smokers. Is there enough evidence to show that the proportion of male smokers is higher than the proportion of female smokers among college students? Test at the $\alpha=0.05$ level.
 
-2. A school district is evaluating whether a new reading program is more effective for students with previous tutoring than for those without. Of 85 students with previous tutoring, 68 passed the reading assessment. Of 92 students without previous tutoring, 59 passed the assessment. Is there enough evidence to show that the proportion of students passing the assessment is higher for those with previous tutoring than for those without? Test at the $\alpha=0.05$ level.
+2. **Reading Program and Tutoring** A school district is evaluating whether a new reading program is more effective for students with previous tutoring than for those without. Of 85 students with previous tutoring, 68 passed the reading assessment. Of 92 students without previous tutoring, 59 passed the assessment. Is there enough evidence to show that the proportion of students passing the assessment is higher for those with previous tutoring than for those without? Test at the $\alpha=0.05$ level.
 
-3. A small clinic wants to compare the effectiveness of two different treatments for a skin condition. In a trial, 8 out of 25 patients receiving Treatment A showed improvement, while 12 out of 28 patients receiving Treatment B showed improvement. Is there enough evidence to show that the proportion of patients improving differs between the two treatments? Test at the $\alpha=0.05$ level.
+3. **Skin Condition Treatments** A small clinic wants to compare the effectiveness of two different treatments for a skin condition. In a trial, 8 out of 25 patients receiving Treatment A showed improvement, while 12 out of 28 patients receiving Treatment B showed improvement. Is there enough evidence to show that the proportion of patients improving differs between the two treatments? Test at the $\alpha=0.05$ level.
 
-4. A coffee shop owner wants to know if customer satisfaction is higher during the morning shift than the evening shift. Of 45 morning customers surveyed, 38 reported being satisfied with their service. Of 52 evening customers surveyed, 35 reported being satisfied. Is there enough evidence to show that the proportion of satisfied customers is higher in the morning than in the evening? Test at the $\alpha=0.05$ level.
+4. **Morning and Evening Customer Satisfaction** A coffee shop owner wants to know if customer satisfaction is higher during the morning shift than the evening shift. Of 45 morning customers surveyed, 38 reported being satisfied with their service. Of 52 evening customers surveyed, 35 reported being satisfied. Is there enough evidence to show that the proportion of satisfied customers is higher in the morning than in the evening? Test at the $\alpha=0.05$ level.
 
-5. Many high school students take the AP tests in different subject areas. In 2007, of the 211,693 students who took the calculus AB exam, 102,598 of them were female and 109,095 of them were male ("AP exam scores," 2013). Is there enough evidence to show that the proportion of female students taking the calculus AB exam is different from the proportion of male students taking the calculus AB exam? Test at the $\alpha=0.05$ level.
+5. **AP Calculus Exams by Gender** Many high school students take the AP tests in different subject areas. In 2007, of the 211,693 students who took the calculus AB exam, 102,598 of them were female and 109,095 of them were male ("AP exam scores," 2013). Is there enough evidence to show that the proportion of female students taking the calculus AB exam is different from the proportion of male students taking the calculus AB exam? Test at the $\alpha=0.05$ level.
 
-6. Are there more children diagnosed with Autism Spectrum Disorder (ASD) in states that have larger urban areas than in states that are mostly rural? In the state of Pennsylvania, a fairly urban state, there are 245 eight-year-olds diagnosed with ASD out of 18,440 eight-year-olds evaluated. In the state of Utah, a fairly rural state, there are 45 eight-year-olds diagnosed with ASD out of 2,123 eight-year-olds evaluated ("Autism and developmental," 2008). Is there enough evidence to show that the proportion of children diagnosed with ASD in Pennsylvania is higher than the proportion in Utah? Test at the $\alpha=0.01$ level.
+6. **Autism in Urban and Rural States** Are there more children diagnosed with Autism Spectrum Disorder (ASD) in states that have larger urban areas than in states that are mostly rural? In the state of Pennsylvania, a fairly urban state, there are 245 eight-year-olds diagnosed with ASD out of 18,440 eight-year-olds evaluated. In the state of Utah, a fairly rural state, there are 45 eight-year-olds diagnosed with ASD out of 2,123 eight-year-olds evaluated ("Autism and developmental," 2008). Is there enough evidence to show that the proportion of children diagnosed with ASD in Pennsylvania is higher than the proportion in Utah? Test at the $\alpha=0.01$ level.
 
-7. A child dying from an accidental poisoning is a terrible incident. Is it more likely that a male child will get into poison than a female child? To find this out, data was collected that showed that out of 1,830 children between the ages of one and four who died from poisoning, 1,031 were males and 799 were females (Flanagan, Rooney & Griffiths, 2005). Do the data show that the proportion of male children dying of poisoning is higher than the proportion of female children? Test at the $\alpha=0.01$ level.
+7. **Accidental Poisoning by Gender** A child dying from an accidental poisoning is a terrible incident. Is it more likely that a male child will get into poison than a female child? To find this out, data was collected that showed that out of 1,830 children between the ages of one and four who died from poisoning, 1,031 were males and 799 were females (Flanagan, Rooney & Griffiths, 2005). Do the data show that the proportion of male children dying of poisoning is higher than the proportion of female children? Test at the $\alpha=0.01$ level.
 
-8. Many high school students take the AP tests in different subject areas. In 2007, of the 144,796 students who took the biology exam, 84,199 of them were female. In that same year, of the 211,693 students who took the calculus AB exam, 102,598 of them were female ("AP exam scores," 2013). Is there enough evidence to show that the proportion of female students taking the biology exam is different from the proportion of female students taking the calculus AB exam? Test at the $\alpha=0.05$ level.
+8. **AP Biology and Calculus Exams** Many high school students take the AP tests in different subject areas. In 2007, of the 144,796 students who took the biology exam, 84,199 of them were female. In that same year, of the 211,693 students who took the calculus AB exam, 102,598 of them were female ("AP exam scores," 2013). Is there enough evidence to show that the proportion of female students taking the biology exam is different from the proportion of female students taking the calculus AB exam? Test at the $\alpha=0.05$ level.
 
-9. The General Social Survey (GSS) collects data through different survey modes, including in-person interviews and telephone interviews. Researchers want to investigate whether the survey mode affects responses to sensitive questions. Using the GSS2024 dataset, test whether the proportion of respondents who support the legalization of marijuana differs between those surveyed in person and those surveyed by phone. The variable [Mode]{.var} indicates the survey mode (In Person or Phone), and the variable [Grass]{.var} indicates support for marijuana legalization (Yes or No). Test at the 5% level. **Note:** The `Mode` variable in the GSS2024 dataset includes three categories: In Person, Phone, and Web. When you select only the In Person and Phone groups in Rguroo for your analysis, Rguroo will automatically exclude respondents who completed the survey via the Web.
+9. **GSS Survey Mode** The General Social Survey (GSS) collects data through different survey modes, including in-person interviews and telephone interviews. Researchers want to investigate whether the survey mode affects responses to sensitive questions. Using the GSS2024 dataset, test whether the proportion of respondents who support the legalization of marijuana differs between those surveyed in person and those surveyed by phone. The variable [Mode]{.var} indicates the survey mode (In Person or Phone), and the variable [Grass]{.var} indicates support for marijuana legalization (Yes or No). Test at the 5% level. **Note:** The `Mode` variable in the GSS2024 dataset includes three categories: In Person, Phone, and Web. When you select only the In Person and Phone groups in Rguroo for your analysis, Rguroo will automatically exclude respondents who completed the survey via the Web.
 
 ## Confidence Interval for the Difference Between Two Population Proportions {#sec-confidence-interval-two-prop}
 
@@ -5785,7 +5725,7 @@ c. Compare this confidence interval to the hypothesis test result in @exm-gss-te
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
 **[Code book for Dataset GSS2024](#code-book-gss2024).**
 
@@ -5910,7 +5850,7 @@ Recall Problem 9 from @sec-hyp-test-two-prop. Using the GSS2024 dataset, constru
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
 **[Code book for Dataset GSS2024](#code-book-gss2024).**
 

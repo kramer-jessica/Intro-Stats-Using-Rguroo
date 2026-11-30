@@ -2,7 +2,6 @@
 title: "Foundations of Statistical Inference"
 
 number-sections: true
-number-offset: 11
 ---
 
 ::: {.callout-note}
@@ -554,7 +553,7 @@ The largest probability of a Type I error that we are willing to tolerate is cal
 
 With the significance level fixed, every test must answer the same practical question: given the data, do we reject $H_0$ or not? There are two standard ways to answer it, the **p-value approach** and the **critical region approach**, and they always lead to the same conclusion. We present the p-value approach first, because it is the most widely reported in practice and the most directly interpretable, and then the critical region approach.
 
-### Homework for @sec-foundations-hypotheses and @sec-foundations-errors {#sec-foundations-hyp-error-hw}
+### Homework for Sections [-@sec-foundations-hypotheses] and [-@sec-foundations-decision] {#sec-foundations-hyp-error-hw}
 
 For each of the following scenarios, do the following:
 
@@ -818,25 +817,25 @@ First, a confidence interval can stand in for a two-sided test. To test whether 
 
 Second, the interval is generally more informative than the test alone. A test tells us only whether a single value is or is not consistent with the data. The interval reports the entire collection of consistent values, and so conveys both the likely magnitude and the direction of the effect — not merely whether an effect is present.
 
-### Homework for @sec-foundations-pvalue, @sec-foundations-critical-region, and @sec-foundations-confidence-intervals {#sec-foundations-decision-hw}
+### Homework for Sections [-@sec-foundations-pvalue], [-@sec-foundations-critical-region], and [-@sec-foundations-confidence-intervals] {#sec-foundations-decision-hw}
 
 No computations are required for these problems; they ask you to reason with the concepts of this chapter.
 
-1. In your own words, explain what a p-value measures. Why is a *small* p-value considered evidence *against* the null hypothesis?
+1. **What a p-Value Measures** In your own words, explain what a p-value measures. Why is a *small* p-value considered evidence *against* the null hypothesis?
 
-2. A test of $H_0: p = 0.50$ versus $H_a: p \neq 0.50$ produces a p-value of $0.21$. Using $\alpha = 0.05$, state the decision and explain what it does and does not tell us about $H_0$.
+2. **Interpreting a Large p-Value** A test of $H_0: p = 0.50$ versus $H_a: p \neq 0.50$ produces a p-value of $0.21$. Using $\alpha = 0.05$, state the decision and explain what it does and does not tell us about $H_0$.
 
-3. Two researchers test the same hypotheses on the same data at the same significance level. One uses the p-value approach and the other uses the critical region approach. Explain why they must reach the same decision.
+3. **Two Approaches, One Decision** Two researchers test the same hypotheses on the same data at the same significance level. One uses the p-value approach and the other uses the critical region approach. Explain why they must reach the same decision.
 
-4. For the SAT example ($H_a: \mu > 508$), describe in which tail the critical region lies and explain why. Do the same for the sleep example ($H_a: \mu < 7$) and the commute-time example ($H_a: \mu \neq 26.8$).
+4. **Where the Critical Region Lies** For the SAT example ($H_a: \mu > 508$), describe in which tail the critical region lies and explain why. Do the same for the sleep example ($H_a: \mu < 7$) and the commute-time example ($H_a: \mu \neq 26.8$).
 
-5. Explain the difference between a Type I error and a Type II error in terms of the decision rule "reject $H_0$ when the p-value is at most $\alpha$." If you lowered $\alpha$ from $0.05$ to $0.01$, which error becomes more likely and which becomes less likely?
+5. **Type I and Type II Errors** Explain the difference between a Type I error and a Type II error in terms of the decision rule "reject $H_0$ when the p-value is at most $\alpha$." If you lowered $\alpha$ from $0.05$ to $0.01$, which error becomes more likely and which becomes less likely?
 
-6. A 95% confidence interval for a population mean $\mu$ is reported as $(508, 576)$. Without doing any computation, state whether a two-sided test of $H_0: \mu = 508$ at $\alpha = 0.05$ would reject or fail to reject. Explain your reasoning. What about $H_0: \mu = 600$?
+6. **Intervals and Tests** A 95% confidence interval for a population mean $\mu$ is reported as $(508, 576)$. Without doing any computation, state whether a two-sided test of $H_0: \mu = 508$ at $\alpha = 0.05$ would reject or fail to reject. Explain your reasoning. What about $H_0: \mu = 600$?
 
-7. Explain the statement: "The confidence level describes the long-run behavior of the method, not the certainty of any single interval." Why is it incorrect to say that a particular 95% confidence interval "has a 95% chance of containing $\mu$"?
+7. **Meaning of the Confidence Level** Explain the statement: "The confidence level describes the long-run behavior of the method, not the certainty of any single interval." Why is it incorrect to say that a particular 95% confidence interval "has a 95% chance of containing $\mu$"?
 
-8. Describe, in words and without formulas, how you could build a confidence interval for a parameter if all you had was the ability to carry out a two-sided hypothesis test at level $\alpha$ for any candidate value.
+8. **Building an Interval from Tests** Describe, in words and without formulas, how you could build a confidence interval for a parameter if all you had was the ability to carry out a two-sided hypothesis test at level $\alpha$ for any candidate value.
 
 ::: {.callout-note}
 ## Looking Ahead

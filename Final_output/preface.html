@@ -145,6 +145,35 @@ function labelMath() {
 }
 </script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -533,12 +562,12 @@ document.addEventListener("DOMContentLoaded", function () {
 <li><p><strong>Learning objectives.</strong> Each chapter opens with learning objectives that tell students what they should be able to do by the end of the chapter and help them focus their reading and study.</p></li>
 <li><p><strong>Concepts before computation.</strong> Explanations build intuition for a statistical idea before introducing formulas or procedures, with an emphasis on what a method does, when it is useful, and how to interpret its results.</p></li>
 <li><p><strong>Visual exploration and simulation.</strong> Graphs and simulations help students explore patterns, variability, probability, and sampling behavior, making abstract ideas more concrete.</p></li>
-<li><p><strong>Real data in context.</strong> Examples and homework problems use real datasets, often with multiple variables. Each dataset comes with a codebook explaining what the variables represent and how their values are recorded, so students understand the data before analyzing them.</p></li>
+<li><p><strong>Real data in context.</strong> Examples and homework problems use real datasets, often with multiple variables. Each dataset comes with a code book explaining what the variables represent and how their values are recorded, so students understand the data before analyzing them.</p></li>
 <li><p><strong>Easy access to datasets.</strong> All datasets used in the examples and homework are available in an Rguroo repository, where students can open them directly for their own analyses.</p></li>
 <li><p><strong>Guided Rguroo instructions.</strong> Examples include step-by-step directions for carrying out each analysis in Rguroo, so students can follow along and then apply the same methods to other data.</p></li>
 <li><p><strong>Worked examples with click-to-reveal solutions.</strong> In the online version, each example’s solution is hidden in a callout box that students can open with a click. This encourages students to pause and work through the problem on their own before checking the solution.</p></li>
 <li><p><strong>Practice throughout.</strong> Homework problems are organized by section, giving students regular opportunities to revisit concepts, work with data, and interpret results in context.</p></li>
-<li><p><strong>Accessibility.</strong> We have worked to make the book accessible to students with a range of needs. Images include alternative text that conveys their content to readers using assistive technology, and because the book is available online, students can use their browser’s and device’s accessibility features, such as text resizing and screen readers.</p></li>
+<li><p><strong>Accessibility.</strong> We have worked to make the book usable by every student, including those who read with a screen reader, move through pages with a keyboard, or change how pages look. Every image and graph has a text description, formulas are read aloud as words (for example, <span class="math inline">\(\bar{x}\)</span> is read as “x bar”), solutions and Rguroo steps open and close from the keyboard, and links to other websites are clearly marked. Because the book is online, students can also use their browser’s and device’s own settings, such as larger text, zoom, or high contrast. <a href="accessibility.html" class="quarto-xref"><span>Appendix A — Accessibility Guide</span></a> explains how to move around the book with a keyboard and how to use it with VoiceOver on a Mac or with NVDA, JAWS, or Narrator on Windows. It also explains how to let us know if something does not work for you.</p></li>
 </ul>
 <p>Together, these features give students repeated opportunities to explore data, apply statistical methods, and explain what their results mean.</p>
 </section>
@@ -548,7 +577,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <p>You do not need to master every formula at once. As you meet each new idea, ask yourself what it means, what question it can help answer, and how its results should be interpreted. Formulas and procedures will make much more sense once you understand the ideas behind them.</p>
 <p>Before reading a chapter, look over its learning objectives so you know what to focus on. When you finish, return to them and check whether you can do what each one describes. If not, revisit the related sections.</p>
 <p>Statistics is best learned through active practice. Work through the examples with pencil and paper or in Rguroo, and try each problem yourself before opening the solution callout. Then work the homework problems on your own. If you get stuck, return to a similar example or review the relevant concept, and give yourself another chance to work it out.</p>
-<p>When you work with a dataset, start by reading its codebook so you know what each variable represents and how it is recorded. Understanding the data is the first step in any good analysis.</p>
+<p>When you work with a dataset, start by reading its code book so you know what each variable represents and how it is recorded. Understanding the data is the first step in any good analysis.</p>
 <p>As you use Rguroo, focus on the data and the reasoning behind your choices, not just on which buttons to click. Look at graphs, notice patterns, and ask what the results mean in context. The software handles many of the calculations, giving you more time to develop your statistical thinking.</p>
 <p>You will make mistakes as you learn new ideas; that is a normal part of the process. Take your time, stay curious, and keep asking questions, of yourself, your classmates, and your instructor. With practice, you will become more comfortable using data to make sense of the questions that matter to you.</p>
 </section>

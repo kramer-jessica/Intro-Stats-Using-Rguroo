@@ -37,7 +37,7 @@ By the end of Chapter 6, you should be able to:
 
 This chapter builds on the probability foundations established in earlier chapters by introducing **continuous probability distributions** — mathematical models used when a variable can take any value within a range rather than a list of separate counts. Continuous models are essential for describing measured quantities such as height, time, blood pressure, and test scores, and they lay the groundwork for every confidence interval and hypothesis test covered later in the course.
 
-## Continuous Random Variables and Probability Density Functions
+## Continuous Random Variables and Probability Density Functions {#sec-continuous-rv}
 
 ### From Discrete to Continuous
 
@@ -162,28 +162,33 @@ d\. Continuous — weight is a measurement.
 
 :::
 
-### Homework for Section 6.1
+### Homework for @sec-continuous-rv
 
-1. What is the difference between a discrete and a continuous random variable?
+1. **Discrete and Continuous Variables** What is the difference between a discrete and a continuous random variable?
 
-2. What is a probability density function?
+2. **Probability Density Functions** What is a probability density function?
 
-3. Classify each variable below as discrete or continuous, and briefly explain your reasoning.
+3. **Classifying Variables** Classify each variable below as discrete or continuous, and briefly explain your reasoning.
 
     a. The number of text messages sent by a student in one day
+
     b. The exact amount of time (in seconds) a student spends on a phone call
+
     c. The number of siblings a randomly selected student has
+
     d. The exact volume of coffee (in ounces) in a to-go cup
+
     e. The number of parking tickets issued on a college campus in a week
 
 
-4. A statistics instructor tells the class that the amount of time students spend completing a quiz is a continuous random variable.
+4. **Time to Complete a Quiz** A statistics instructor tells the class that the amount of time students spend completing a quiz is a continuous random variable.
 
     a. What is the probability that a student takes exactly 14.0 minutes to complete the quiz?
+
     b. Rewrite the question in part (a) using an interval so that it is a meaningful probability question about quiz completion time.
 
 
-## The Uniform Distribution
+## The Uniform Distribution {#sec-uniform-distribution}
 
 The **uniform distribution** is the simplest continuous distribution and the best starting point for understanding how density curves work. In a uniform distribution, every value in an interval is equally likely in the sense that the density is constant across the entire interval. This makes the graph a **horizontal rectangle**, which means probability is simply area — length times width.
 
@@ -428,29 +433,36 @@ There is a 50% chance the battery lasts between 9 and 12 hours.
 
 :::
 
-### Homework for Section 6.2
+### Homework for @sec-uniform-distribution
 
-1.  The amount of time a student spends waiting in line at the college bookstore is uniformly distributed between 0 and 12 minutes.
+1.  **Waiting at the Bookstore** The amount of time a student spends waiting in line at the college bookstore is uniformly distributed between 0 and 12 minutes.
 
-    a.  State the random variable.
-    b.  Find the probability a student waits fewer than 4 minutes.
-    c.  Find the probability a student waits between 3 and 9 minutes.
-    d.  Find the mean waiting time.
-    e.  Is it unusual to wait more than 11 minutes? Explain.
+    a. State the random variable.
 
-2.  A vending machine dispenses between 11.5 oz and 12.5 oz of soda per cup, with a uniform distribution.
+    b. Find the probability a student waits fewer than 4 minutes.
 
-    a.  Find the probability a cup contains more than 12 oz.
-    b.  Find the probability a cup contains between 11.8 and 12.2 oz.
-    c.  Find the mean and standard deviation of the amount dispensed.
+    c. Find the probability a student waits between 3 and 9 minutes.
 
-3.  The amount of time between calls to a customer service center is uniformly distributed from 1 to 6 minutes.
+    d. Find the mean waiting time.
 
-    a.  What is the probability that the next call arrives within 2 minutes?
-    b.  What is the probability that the next call takes more than 4 minutes to arrive?
+    e. Is it unusual to wait more than 11 minutes? Explain.
+
+2.  **Soda Dispenser** A vending machine dispenses between 11.5 oz and 12.5 oz of soda per cup, with a uniform distribution.
+
+    a. Find the probability a cup contains more than 12 oz.
+
+    b. Find the probability a cup contains between 11.8 and 12.2 oz.
+
+    c. Find the mean and standard deviation of the amount dispensed.
+
+3.  **Time Between Customer Service Calls** The amount of time between calls to a customer service center is uniformly distributed from 1 to 6 minutes.
+
+    a. What is the probability that the next call arrives within 2 minutes?
+
+    b. What is the probability that the next call takes more than 4 minutes to arrive?
    
 
-## The Normal Distribution and the Standard Normal Distribution
+## The Normal Distribution and the Standard Normal Distribution {#sec-normal-distribution}
 
 ### Why the Normal Distribution Matters
 
@@ -1042,82 +1054,116 @@ knitr::include_graphics(c("Rguroo_dialogs/Continuous_Probability/sat_scores_dial
  $x \approx 786$. A score of about 786 is in the top 1% of all mathematics SAT scores.
 :::
 
-### Homework for Section 6.3
+### Homework for @sec-normal-distribution
 
-1. A college offers two placement exams: a Math Placement Exam with a mean score of 68 and a standard deviation of 9, and an English Placement Exam with a mean score of 74 and a standard deviation of 6. Both exams are approximately normally distributed.
+1. **Placement Exam Scores** A college offers two placement exams: a Math Placement Exam with a mean score of 68 and a standard deviation of 9, and an English Placement Exam with a mean score of 74 and a standard deviation of 6. Both exams are approximately normally distributed.
 
     a. A student scores 82 on the Math Placement Exam. Find the z-score for this score.
+
     b. The same student scores 83 on the English Placement Exam. Find the z-score for this score.
+
     c. Relative to other test-takers, on which exam did the student perform better? Explain using the z-scores from parts (a) and (b).
 
-2. The heights of adult women are approximately normally distributed with a mean of 64 inches and a standard deviation of 2.8 inches. The heights of adult men are approximately normally distributed with a mean of 69 inches and a standard deviation of 3.0 inches.
+2. **Heights of Women and Men** The heights of adult women are approximately normally distributed with a mean of 64 inches and a standard deviation of 2.8 inches. The heights of adult men are approximately normally distributed with a mean of 69 inches and a standard deviation of 3.0 inches.
 
     a. Find the $z$-score for a woman who is 70 inches tall.
+
     b. Find the $z$-score for a man who is 75 inches tall.
+
     c. Which person is relatively taller compared to their own sex — the 70-inch woman or the 75-inch man? Justify your answer using $z$-scores.
+
     d. Would either height be considered unusual? Explain using the value of the $z$-score.
 
-3. A car's fuel efficiency is measured in miles per gallon (mpg). For a particular model of sedan, fuel efficiency is normally distributed with a mean of 32 mpg and a standard deviation of 4 mpg. For a particular model of SUV, fuel efficiency is normally distributed with a mean of 24 mpg and a standard deviation of 3 mpg.
+3. **Fuel Efficiency** A car's fuel efficiency is measured in miles per gallon (mpg). For a particular model of sedan, fuel efficiency is normally distributed with a mean of 32 mpg and a standard deviation of 4 mpg. For a particular model of SUV, fuel efficiency is normally distributed with a mean of 24 mpg and a standard deviation of 3 mpg.
 
     a. Convert a sedan fuel efficiency of 28 mpg to a $z$-score.
+
     b. Convert an SUV fuel efficiency of 21 mpg to a $z$-score.
+
     c. Which vehicle has a fuel efficiency that is more unusual (farther from its own mean), the sedan at 28 mpg or the SUV at 21 mpg? Explain your reasoning.
+
     d. If a sedan has a $z$-score of $−2.5$, find its fuel efficiency in mpg.
     b. Convert an SUV fuel efficiency of 21 mpg to a $z$-score.
     c. Which vehicle has a fuel efficiency that is more unusual (farther from its own mean), the sedan at 28 mpg or the SUV at 21 mpg? Explain your reasoning.
     d. If a sedan has a $z$-score of $−2.5$, find its fuel efficiency in mpg.
 
-4.  The amount of time a student spends waiting in line at the college bookstore is normally distributed with a mean of 6 minutes and a standard deviation of 2 minutes.
+4.  **Waiting at the Bookstore** The amount of time a student spends waiting in line at the college bookstore is normally distributed with a mean of 6 minutes and a standard deviation of 2 minutes.
 
-    a.  State the random variable and its distribution 
-    b.  Find the probability a student waits more than 8 minutes.
-    c.  Find the probability a student waits less than 3 minutes.
-    d.  Find the probability a student waits between 4 and 7 minutes.
-    e.  Find the 95th percentile of waiting times. Interpret this value in the context of the problem.
+    a. State the random variable and its distribution
 
-5.  The amount of time between calls to a customer service center is normally distributed with a mean of 3 minutes and a standard deviation of 1 minute.
+    b. Find the probability a student waits more than 8 minutes.
 
-    a.  State the random variable and its distribution
-    b.  Find the probability that the next call arrives within 2 minutes.
-    c.  Find the probability that the next call takes more than 4 minutes to arrive.
-    d.  Find the time that only 10% of calls take longer than.
+    c. Find the probability a student waits less than 3 minutes.
 
-6.  The amount of time a student spends studying for a statistics exam is normally distributed with a mean of 12 hours and a standard deviation of 3 hours.
+    d. Find the probability a student waits between 4 and 7 minutes.
 
-    a.  State the random variable and its distribution
-    b.  Find the probability a student studies more than 15 hours.
-    c.  Find the probability a student studies less than 8 hours.
-    d.  Find the probability a student studies between 10 and 14 hours.
-    e.  Find the number of hours that only 5% of students study more than.
+    e. Find the 95th percentile of waiting times. Interpret this value in the context of the problem.
 
-7. The mean starting salary for nurses nationally is approximately $\$67,000$ with a standard deviation of about $\$10,000$. Assume starting salary is normally distributed.
+5.  **Time Between Customer Service Calls** The amount of time between calls to a customer service center is normally distributed with a mean of 3 minutes and a standard deviation of 1 minute.
+
+    a. State the random variable and its distribution
+
+    b. Find the probability that the next call arrives within 2 minutes.
+
+    c. Find the probability that the next call takes more than 4 minutes to arrive.
+
+    d. Find the time that only 10% of calls take longer than.
+
+6.  **Study Time for an Exam** The amount of time a student spends studying for a statistics exam is normally distributed with a mean of 12 hours and a standard deviation of 3 hours.
+
+    a. State the random variable and its distribution
+
+    b. Find the probability a student studies more than 15 hours.
+
+    c. Find the probability a student studies less than 8 hours.
+
+    d. Find the probability a student studies between 10 and 14 hours.
+
+    e. Find the number of hours that only 5% of students study more than.
+
+7. **Nurses' Starting Salaries** The mean starting salary for nurses nationally is approximately $\$67,000$ with a standard deviation of about $\$10,000$. Assume starting salary is normally distributed.
     
-    a.  State the random variable and its distribution
-    b.  Find the probability a randomly selected new nurse earns more than $\$80,000$.
-    c.  Find the probability a new nurse earns less than $\$55,000$.
-    d.  What salary marks the bottom 5% of starting salaries?
+    a. State the random variable and its distribution
 
-8. Resting heart rates for healthy adults are approximately normally distributed with a mean of 72 beats per minute (bpm) and a standard deviation of 8 bpm.
+    b. Find the probability a randomly selected new nurse earns more than $\$80,000$.
+
+    c. Find the probability a new nurse earns less than $\$55,000$.
+
+    d. What salary marks the bottom 5% of starting salaries?
+
+8. **Resting Heart Rates** Resting heart rates for healthy adults are approximately normally distributed with a mean of 72 beats per minute (bpm) and a standard deviation of 8 bpm.
 
     a. State the random variable and its distribution.
+
     b. Use the Empirical Rule to estimate the probability that a randomly selected adult has a resting heart rate between 64 and 80 bpm.
+
     c. Use the Empirical Rule to estimate the probability that a randomly selected adult has a resting heart rate above 88 bpm.
+
     d. Use the Empirical Rule to estimate the probability that a randomly selected adult has a resting heart rate between 56 and 80 bpm. (Hint: Sketch the normal curve and add the pieces on each side of the mean.)
+
     e. Use Rguroo to find the actual probabilities for parts (b), (c), and (d).
+
     f. Compare your estimates to the Rguroo values. How close were the estimates? Why are they not exactly equal?
+
     g. Could you use the Empirical Rule to estimate the probability that an adult has a resting heart rate above 76 bpm? Explain why or why not, then find this probability using Rguroo.
 
-9. The commute time to campus for students at a community college is approximately normally distributed with a mean of 25 minutes and a standard deviation of 5 minutes.
+9. **Commute Time to Campus** The commute time to campus for students at a community college is approximately normally distributed with a mean of 25 minutes and a standard deviation of 5 minutes.
 
     a. State the random variable and its distribution.
+
     b. Use the Empirical Rule to estimate the probability that a student's commute takes more than 30 minutes.
+
     c. Use the Empirical Rule to estimate the probability that a student's commute takes between 25 and 35 minutes.
+
     d. Use the Empirical Rule to estimate the probability that a student's commute takes between 10 and 40 minutes.
+
     e. Use Rguroo to find the actual probabilities for parts (b), (c), and (d).
+
     f. For each part, find the difference between your Empirical Rule estimate and the Rguroo value. Which estimate was closest to the actual probability?
+
     g. A student says her commute takes 42 minutes. Would this commute time be considered unusual? Explain using the Empirical Rule.
 
-## Assessing Normality
+## Assessing Normality {#sec-assessing-normality}
 
 Many statistical inference procedures such as confidence intervals, hypothesis tests, and others covered in later chapters assume that the data come from a population that is approximately normally distributed. Before applying these methods, it is good practice to check whether a normal model is reasonable.
 
@@ -1229,7 +1275,7 @@ d. Do the data come from a population that is normally distributed?
 
 :::
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [Blowhole_eruptions]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Blowhole_eruptions]{.data}.
 
 ```{r eruption6-data, eval = TRUE, echo = FALSE}
 #| tbl-alt: "Time (in Seconds) Between Kiama Blowhole Eruptions"
@@ -1240,7 +1286,7 @@ knitr::kable(head(Eruption))
 ```
 
 ::: {#code-book-class .callout-tip .codebook collapse="true"}
-## Code book for Class Blowhole_eruptions Dataset
+## Code book for Dataset Blowhole_eruptions
 **Description** The ocean swell produces spectacular eruptions of water through a hole in the cliff at Kiama, about 120km south of Sydney, known as the Blowhole. The times at which 65 successive eruptions occurred from 1340 hours on 12 July 1998 were observed using a digital watch.
 
 Format 
@@ -1371,12 +1417,12 @@ d\. Considering the density plot is bell shaped and the normal probability plot 
 
 :::
 
-### Homework for Section 6.4
+### Homework for @sec-assessing-normality
 
-1. The size of fish is very important to commercial fishing. A study conducted in 2012 collected the lengths of Atlantic cod caught in nets in Karlskrona (Ovegard, Berndt & Lunneryd, 2012). Data based on information from the study is in @tbl-Cod. Determine if the data is from a population that is normally distributed.
+1. **Atlantic Cod Lengths** The size of fish is very important to commercial fishing. A study conducted in 2012 collected the lengths of Atlantic cod caught in nets in Karlskrona (Ovegard, Berndt & Lunneryd, 2012). Data based on information from the study is in @tbl-Cod. Determine if the data is from a population that is normally distributed.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [Cod]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Cod]{.data}.
 :::
 
 ```{r cod6-data, echo = FALSE}
@@ -1387,10 +1433,10 @@ Cod<-read.csv( "FJK_datasets/cod.csv")
 knitr::kable(head(Cod))
 ```
 
-2.  The WHO MONICA Project collected blood pressure data for people in China (Kuulasmaa, Hense & Tolonen, 1998). Data based on information from the study is in @tbl-BP. Determine if the data is from a population that is normally distributed.
+2.  **Blood Pressure in China** The WHO MONICA Project collected blood pressure data for people in China (Kuulasmaa, Hense & Tolonen, 1998). Data based on information from the study is in @tbl-BP. Determine if the data is from a population that is normally distributed.
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [BP]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [BP]{.data}.
 :::
 
 ```{r BP6-data, echo = FALSE}
@@ -1401,10 +1447,10 @@ BP<-read.csv( "FJK_datasets/bp.csv")
 knitr::kable(head(BP))
 ```
 
-3.  Annual rainfalls for Sydney, Australia are given in @tbl-Annual ("Annual maximums of," 2013). Can you assume rainfall is normally distributed?
+3.  **Sydney Rainfall** Annual rainfalls for Sydney, Australia are given in @tbl-Annual ("Annual maximums of," 2013). Can you assume rainfall is normally distributed?
 
 ::: {tabindex="0" style="width:85%; margin:auto;"}
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [Annual]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Annual]{.data}.
 :::
 
 ```{r annual6-data, echo = FALSE}

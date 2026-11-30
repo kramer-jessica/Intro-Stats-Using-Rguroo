@@ -2,7 +2,6 @@
 title: "Inference for Population Means"
 
 number-sections: true
-number-offset: 11
 ---
 
 ::: {.callout-note}
@@ -208,7 +207,7 @@ c. Write the null and alternative hypotheses.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [PalmerPenguins_Adelie]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [PalmerPenguins_Adelie]{.data}.
 
 **[Code book for Dataset PalmerPenguins_Adelie](#code-book-palmerpenguins-adelie).**
 
@@ -365,7 +364,7 @@ c. Write the null and alternative hypotheses.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
 
 **[Code book for Dataset sway_elderly](#code-book-sway-elderly).**
 </div>
@@ -667,7 +666,7 @@ where $\mu$ denotes the mean CO2 emission, in metric tons per capita, across cou
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
 **Code book for Dataset Emission is given [below](#code-book-emission).**
 
@@ -719,7 +718,7 @@ where $\mu$ denotes the mean standardized mercury concentration, in mg/kg, acros
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
 **Code book for Dataset Mercury is given [below](#code-book-mercury).**
 
@@ -797,12 +796,13 @@ H_a: \mu \neq 10
 $$
 where $\mu$ denotes the mean amount of sugar, in grams, in children's cereal. Import the [Sugar_children]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [sugar]{.var} to obtain the sample size $n$ and sample standard deviation $s.$
 
-a. Suppose that, based on extensive manufacturer quality-control records, the population standard deviation of sugar content in children's cereal is known to be $\sigma = 2.5$ g. The first six rows of the dataset are shown in @tbl-sugar-children. What is the null distribution of $\bar{X}$?
-b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. What is the null distribution of $\bar{X}$?
+    a. Suppose that, based on extensive manufacturer quality-control records, the population standard deviation of sugar content in children's cereal is known to be $\sigma = 2.5$ g. The first six rows of the dataset are shown in @tbl-sugar-children. What is the null distribution of $\bar{X}$?
+
+    b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. What is the null distribution of $\bar{X}$?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
 
 **Code book for Dataset Sugar_children is given [below](#code-book-sugar).**
 
@@ -889,7 +889,7 @@ where $\mu$ denotes the mean pulse rate after running for one minute, in beats p
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
 
 **Code book for Dataset Pulse_females is given [below](#code-book-pulse-females).**
 
@@ -979,7 +979,7 @@ where $\mu$ denotes the mean economic dynamism of middle-income countries. Impor
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
 **Code book for Dataset Middle_economies is given [below](#code-book-middle-economies).**
 
@@ -1074,12 +1074,13 @@ H_a: \mu \neq 80.1
 $$
 where $\mu$ denotes the mean percentage of women receiving prenatal care across countries in 2009. Import the [Fert_prenatal]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [p2009]{.var} to obtain the sample size $n$ and sample standard deviation $s.$
 
-a. Suppose that, based on decades of World Health Organization records, the population standard deviation of this percentage across countries is known to be $\sigma = 15$ percentage points. The first six rows of the dataset are shown in @tbl-fert-prenatal. What is the null distribution of $\bar{X}$?
-b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. What is the null distribution of $\bar{X}$?
+    a. Suppose that, based on decades of World Health Organization records, the population standard deviation of this percentage across countries is known to be $\sigma = 15$ percentage points. The first six rows of the dataset are shown in @tbl-fert-prenatal. What is the null distribution of $\bar{X}$?
+
+    b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. What is the null distribution of $\bar{X}$?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
 
 **Code book for Dataset Fert_prenatal is given [below](#code-book-fert-prenatal).**
 
@@ -1144,7 +1145,7 @@ where $\mu$ denotes the mean forward/backward sway, in millimeters, among elderl
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
 
 **Code book for Dataset sway_elderly is given [below](#code-book-sway-elderly).**
 
@@ -1539,7 +1540,7 @@ d. Give your decision.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [PalmerPenguins_Adelie]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [PalmerPenguins_Adelie]{.data}.
 
 **[Code book for Dataset PalmerPenguins_Adelie](#code-book-palmerpenguins-adelie).**
 
@@ -1626,14 +1627,17 @@ H_a: \mu \neq 4.87
 $$
 where $\mu$ denotes the mean CO2 emission, in metric tons per capita, across countries in 2010. Import the [Emission]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [y2010]{.var}. The first six rows of the dataset are shown in @tbl-emission. Perform a test of hypothesis at the $\alpha = 0.05$ significance level by answering the following questions:
 
-a. What is the null distribution of $\bar{X}$?
-b. State a probability statement that defines the p-value for this test, and describe it in words.
-c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0.$
-d. Give your overall conclusion.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. State a probability statement that defines the p-value for this test, and describe it in words.
+
+    c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0.$
+
+    d. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
 **[Code book for Dataset Emission](#code-book-emission).**
 
@@ -1648,14 +1652,17 @@ H_a: \mu \neq 1.0
 $$
 where $\mu$ denotes the mean standardized mercury concentration, in mg/kg, across Florida lakes. Import the [Mercury]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [mercury]{.var}. The first six rows of the dataset are shown in @tbl-mercury. Perform a test of hypothesis at the $\alpha = 0.05$ significance level by answering the following questions:
 
-a. What is the null distribution of $\bar{X}$?
-b. State a probability statement that defines the p-value for this test, and describe it in words.
-c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0.$
-d. Give your overall conclusion.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. State a probability statement that defines the p-value for this test, and describe it in words.
+
+    c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0.$
+
+    d. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
 **[Code book for Dataset Mercury](#code-book-mercury).**
 
@@ -1670,12 +1677,13 @@ H_a: \mu \neq 10
 $$
 where $\mu$ denotes the mean amount of sugar, in grams, in children's cereal. Import the [Sugar_children]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [sugar]{.var}. The first six rows of the dataset are shown in @tbl-sugar-children. Using a significance level of $\alpha = 0.05$ throughout:
 
-a. Suppose that, based on extensive manufacturer quality-control records, the population standard deviation of sugar content in children's cereal is known to be $\sigma = 2.5$ g. State the null distribution of $\bar{X},$ obtain the p-value using Rguroo, and give your conclusion.
-b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. State the null distribution of $\bar{X},$ obtain the p-value using Rguroo, and give your conclusion.
+    a. Suppose that, based on extensive manufacturer quality-control records, the population standard deviation of sugar content in children's cereal is known to be $\sigma = 2.5$ g. State the null distribution of $\bar{X},$ obtain the p-value using Rguroo, and give your conclusion.
+
+    b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. State the null distribution of $\bar{X},$ obtain the p-value using Rguroo, and give your conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
 
 **[Code book for Dataset Sugar_children](#code-book-sugar).**
 
@@ -1690,14 +1698,17 @@ H_a: \mu > 97
 $$
 where $\mu$ denotes the mean pulse rate after running for one minute, in beats per minute, among females who drink alcohol. The first six rows of the [Pulse_females]{.data} dataset are shown in @tbl-pulse-females. Suppose that, based on a large body of exercise-physiology research, the population standard deviation of post-exercise pulse rate among young women is known to be $\sigma = 9$ beats per minute. For this problem, suppose a random sample of $n = 20$ women who drink alcohol yielded a sample mean of $\bar{x}_{\text{obs}} = 100.5$ beats per minute (rather than importing the dataset, so that the numbers below are fixed in advance).
 
-a. What is the null distribution of $\bar{X}$?
-b. State a probability statement that defines the p-value for this test, and describe it in words.
-c. Compute the p-value.
-d. State your decision at a significance level of $\alpha = 0.05,$ and separately at $\alpha = 0.01.$ Explain why the two significance levels lead to different decisions, and what this illustrates about the role of $\alpha$ in a hypothesis test.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. State a probability statement that defines the p-value for this test, and describe it in words.
+
+    c. Compute the p-value.
+
+    d. State your decision at a significance level of $\alpha = 0.05,$ and separately at $\alpha = 0.01.$ Explain why the two significance levels lead to different decisions, and what this illustrates about the role of $\alpha$ in a hypothesis test.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
 
 **[Code book for Dataset Pulse_females](#code-book-pulse-females).**
 </div>
@@ -1712,14 +1723,17 @@ H_a: \mu < 60.29
 $$
 where $\mu$ denotes the mean economic dynamism of middle-income countries. Because the population standard deviation $\sigma$ is unknown, import the [Middle_economies]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [ED]{.var}. The first six rows of the dataset are shown in @tbl-middle-economies. Perform a test of hypothesis at the $\alpha = 0.10$ significance level by answering the following questions:
 
-a. What is the null distribution of $\bar{X}$?
-b. State a probability statement that defines the p-value for this test, and describe it in words.
-c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0.$
-d. Give your overall conclusion.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. State a probability statement that defines the p-value for this test, and describe it in words.
+
+    c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0.$
+
+    d. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
 **[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
@@ -1734,12 +1748,13 @@ H_a: \mu \neq 80.1
 $$
 where $\mu$ denotes the mean percentage of women receiving prenatal care across countries in 2009. Import the [Fert_prenatal]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [p2009]{.var}. The first six rows of the dataset are shown in @tbl-fert-prenatal. Using a significance level of $\alpha = 0.05$ throughout:
 
-a. Suppose that, based on decades of World Health Organization records, the population standard deviation of this percentage across countries is known to be $\sigma = 15$ percentage points. State the null distribution of $\bar{X},$ obtain the p-value using Rguroo, and give your conclusion.
-b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. State the null distribution of $\bar{X},$ obtain the p-value using Rguroo, and give your conclusion.
+    a. Suppose that, based on decades of World Health Organization records, the population standard deviation of this percentage across countries is known to be $\sigma = 15$ percentage points. State the null distribution of $\bar{X},$ obtain the p-value using Rguroo, and give your conclusion.
+
+    b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. State the null distribution of $\bar{X},$ obtain the p-value using Rguroo, and give your conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
 
 **[Code book for Dataset Fert_prenatal](#code-book-fert-prenatal).**
 </div>
@@ -1753,14 +1768,17 @@ H_a: \mu > 18.125
 $$
 where $\mu$ denotes the mean forward/backward sway, in millimeters, among elderly subjects. Suppose that, based on extensive prior balance research using this force-platform protocol, the population standard deviation of forward/backward sway among elderly individuals is known to be $\sigma = 6$ mm. Import the [sway_elderly]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [FBSway]{.var}. The first six rows of the dataset are shown in @tbl-sway-elderly. Perform a test of hypothesis at the $\alpha = 0.01$ significance level by answering the following questions:
 
-a. What is the null distribution of $\bar{X}$?
-b. State a probability statement that defines the p-value for this test, and describe it in words.
-c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0.$
-d. Give your overall conclusion.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. State a probability statement that defines the p-value for this test, and describe it in words.
+
+    c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0.$
+
+    d. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
 
 **[Code book for Dataset sway_elderly](#code-book-sway-elderly).**
 </div>
@@ -2084,7 +2102,7 @@ c. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [PalmerPenguins_Adelie]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [PalmerPenguins_Adelie]{.data}.
 
 **[Code book for Dataset PalmerPenguins_Adelie](#code-book-palmerpenguins-adelie).**
 
@@ -2159,13 +2177,15 @@ H_a: \mu \neq 4.87
 $$
 where $\mu$ denotes the mean CO2 emission, in metric tons per capita, across countries in 2010. Because the population standard deviation $\sigma$ is unknown, import the [Emission]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [y2010]{.var}. The first six rows of the dataset are shown in @tbl-emission. Perform a test of hypothesis at the $\alpha = 0.05$ significance level by answering the following questions:
 
-a. What is the null distribution of $\bar{X}$?
-b. Use Rguroo function to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
-c. Give your overall conclusion.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. Use Rguroo function to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
+
+    c. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
 **[Code book for Dataset Emission](#code-book-emission).**
 
@@ -2180,13 +2200,15 @@ H_a: \mu \neq 1.0
 $$
 where $\mu$ denotes the mean standardized mercury concentration, in mg/kg, across Florida lakes. Import the [Mercury]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [mercury]{.var}. The first six rows of the dataset are shown in @tbl-mercury. Perform a test of hypothesis at the $\alpha = 0.05$ significance level by answering the following questions:
 
-a. What is the null distribution of $\bar{X}$?
-b. Use Rguroo function to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
-c. Give your overall conclusion.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. Use Rguroo function to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
+
+    c. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
 **[Code book for Dataset Mercury](#code-book-mercury).**
 
@@ -2201,12 +2223,13 @@ H_a: \mu \neq 10
 $$
 where $\mu$ denotes the mean amount of sugar, in grams, in children's cereal. Import the [Sugar_children]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [sugar]{.var}. The first six rows of the dataset are shown in @tbl-sugar-children. Using a significance level of $\alpha = 0.05$ throughout:
 
-a. Suppose that, based on extensive manufacturer quality-control records, the population standard deviation of sugar content in children's cereal is known to be $\sigma = 2.5$ g. State the null distribution of $\bar{X},$ obtain the critical region using Rguroo, and give your conclusion.
-b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. State the null distribution of $\bar{X},$ obtain the critical region using Rguroo, and give your conclusion.
+    a. Suppose that, based on extensive manufacturer quality-control records, the population standard deviation of sugar content in children's cereal is known to be $\sigma = 2.5$ g. State the null distribution of $\bar{X},$ obtain the critical region using Rguroo, and give your conclusion.
+
+    b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. State the null distribution of $\bar{X},$ obtain the critical region using Rguroo, and give your conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
 
 **[Code book for Dataset Sugar_children](#code-book-sugar).**
 
@@ -2221,9 +2244,11 @@ H_a: \mu > 97
 $$
 where $\mu$ denotes the mean pulse rate after running for one minute, in beats per minute, among females who drink alcohol. The first six rows of the [Pulse_females]{.data} dataset are shown in @tbl-pulse-females. Suppose that, based on a large body of exercise-physiology research, the population standard deviation of post-exercise pulse rate among young women is known to be $\sigma = 9$ beats per minute. For this problem, suppose a random sample of $n = 20$ women who drink alcohol yielded a sample mean of $\bar{x}_{\text{obs}} = 100.5$ beats per minute (rather than importing the dataset, so that the numbers below are fixed in advance).
 
-a. What is the null distribution of $\bar{X}$?
-b. Find the critical value and critical region at a significance level of $\alpha = 0.05,$ and separately at $\alpha = 0.01.$
-c. Using the observed sample mean, state your decision at each of the two significance levels. Explain why they differ, and what this illustrates about the role of $\alpha$ in a hypothesis test.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. Find the critical value and critical region at a significance level of $\alpha = 0.05,$ and separately at $\alpha = 0.01.$
+
+    c. Using the observed sample mean, state your decision at each of the two significance levels. Explain why they differ, and what this illustrates about the role of $\alpha$ in a hypothesis test.
 
 5. **Economic Dynamism** Economic dynamism is an index of productive growth, measured on a scale from 0 (worst) to 100 (best). Countries that are considered high-income have a mean economic dynamism of 60.29. A researcher wants to determine whether the mean economic dynamism of middle-income countries is *less than* the high-income mean. The hypotheses are
 $$
@@ -2234,13 +2259,15 @@ H_a: \mu < 60.29
 $$
 where $\mu$ denotes the mean economic dynamism of middle-income countries. Import the [Middle_economies]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [ED]{.var}. The first six rows of the dataset are shown in @tbl-middle-economies. Perform a test of hypothesis at the $\alpha = 0.10$ significance level by answering the following questions:
 
-a. What is the null distribution of $\bar{X}$?
-b. Use Rguroo to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
-c. Give your overall conclusion.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. Use Rguroo to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
+
+    c. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
 **[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
@@ -2255,12 +2282,13 @@ H_a: \mu \neq 80.1
 $$
 where $\mu$ denotes the mean percentage of women receiving prenatal care across countries in 2009. Import the [Fert_prenatal]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [p2009]{.var}. The first six rows of the dataset are shown in @tbl-fert-prenatal. Using a significance level of $\alpha = 0.05$ throughout:
 
-a. Suppose that, based on decades of World Health Organization records, the population standard deviation of this percentage across countries is known to be $\sigma = 15$ percentage points. State the null distribution of $\bar{X},$ obtain the critical region using Rguroo, and give your conclusion.
-b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. State the null distribution of $\bar{X},$ obtain the critical region using Rguroo, and give your conclusion.
+    a. Suppose that, based on decades of World Health Organization records, the population standard deviation of this percentage across countries is known to be $\sigma = 15$ percentage points. State the null distribution of $\bar{X},$ obtain the critical region using Rguroo, and give your conclusion.
+
+    b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sample standard deviation $s$ obtained from Rguroo. State the null distribution of $\bar{X},$ obtain the critical region using Rguroo, and give your conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
 
 **[Code book for Dataset Fert_prenatal](#code-book-fert-prenatal).**
 </div>
@@ -2274,13 +2302,15 @@ H_a: \mu > 18.125
 $$
 where $\mu$ denotes the mean forward/backward sway, in millimeters, among elderly subjects. Suppose that, based on extensive prior balance research using this force-platform protocol, the population standard deviation of forward/backward sway among elderly individuals is known to be $\sigma = 6$ mm. Import the [sway_elderly]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [FBSway]{.var}. The first six rows of the dataset are shown in @tbl-sway-elderly. Perform a test of hypothesis at the $\alpha = 0.01$ significance level by answering the following questions:
 
-a. What is the null distribution of $\bar{X}$?
-b. Use Rguroo to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
-c. Give your overall conclusion.
+    a. What is the null distribution of $\bar{X}$?
+
+    b. Use Rguroo to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
+
+    c. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
 
 **[Code book for Dataset sway_elderly](#code-book-sway-elderly).**
 </div>
@@ -2730,14 +2760,17 @@ c\. **Interpretation:** We are 95% confident that the true mean flipper length o
 
 1. **CO2 Emissions** The Kyoto Protocol, signed in 1997, required participating countries to begin reducing their carbon emissions; it became enforceable in February 2005. In 2004, the mean CO2 emission, computed by averaging each country's per-capita emission rate across countries, was 4.87 metric tons per capita. The dataset [Emission]{.data} contains a random sample of per-capita CO2 emissions in 2010, in metric tons per capita, for a sample of countries. We wish to estimate the mean CO2 emission per capita across countries in 2010. Assume that the population of CO2 emissions is normally distributed. Because the population standard deviation $\sigma$ is unknown, it is estimated from the sample, and the Student $t$ distribution is used. Import the [Emission]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [y2010]{.var}. The first six rows of the dataset are shown in @tbl-emission.
 
-a. What is the sampling distribution of $\bar{X}$?
-b. Use Rguroo to construct a 99% confidence interval for the mean CO2 emission $\mu$ in 2010. Report the margin of error and the interval.
-c. Interpret the interval in the context of the problem.
-d. Using the confidence interval, determine whether the mean CO2 emission in 2010 differs from the 2004 mean of 4.87 metric tons per capita. Is your conclusion consistent with a two-sided test of $H_0: \mu = 4.87$ at the $\alpha = 0.01$ significance level?
+    a. What is the sampling distribution of $\bar{X}$?
+
+    b. Use Rguroo to construct a 99% confidence interval for the mean CO2 emission $\mu$ in 2010. Report the margin of error and the interval.
+
+    c. Interpret the interval in the context of the problem.
+
+    d. Using the confidence interval, determine whether the mean CO2 emission in 2010 differs from the 2004 mean of 4.87 metric tons per capita. Is your conclusion consistent with a two-sided test of $H_0: \mu = 4.87$ at the $\alpha = 0.01$ significance level?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
 **[Code book for Dataset Emission](#code-book-emission).**
 
@@ -2745,14 +2778,17 @@ d. Using the confidence interval, determine whether the mean CO2 emission in 201
 
 2. **Mercury Concentration** The U.S. Food and Drug Administration (FDA) sets 1.0 mg/kg as the allowable amount of mercury in fish that is consumed. The dataset [Mercury]{.data} contains a standardized, age-adjusted measure of mercury concentration, in mg/kg, in largemouth bass for a sample of 53 Florida lakes (one value per lake). We wish to estimate the mean mercury concentration across Florida lakes. Assume that the population of mercury concentrations is normally distributed. Because the population standard deviation $\sigma$ is unknown, it is estimated from the sample, and the Student $t$ distribution is used. Import the [Mercury]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [mercury]{.var}. The first six rows of the dataset are shown in @tbl-mercury.
 
-a. What is the sampling distribution of $\bar{X}$?
-b. Use Rguroo to construct a 90% confidence interval for the mean mercury concentration $\mu$ across Florida lakes. Report the margin of error and the interval.
-c. Interpret the interval in the context of the problem.
-d. Using the confidence interval, determine whether the mean mercury concentration across Florida lakes differs from the allowable amount of 1.0 mg/kg. Is your conclusion consistent with a two-sided test of $H_0: \mu = 1.0$ at the $\alpha = 0.10$ significance level?
+    a. What is the sampling distribution of $\bar{X}$?
+
+    b. Use Rguroo to construct a 90% confidence interval for the mean mercury concentration $\mu$ across Florida lakes. Report the margin of error and the interval.
+
+    c. Interpret the interval in the context of the problem.
+
+    d. Using the confidence interval, determine whether the mean mercury concentration across Florida lakes differs from the allowable amount of 1.0 mg/kg. Is your conclusion consistent with a two-sided test of $H_0: \mu = 1.0$ at the $\alpha = 0.10$ significance level?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
 **[Code book for Dataset Mercury](#code-book-mercury).**
 
@@ -2760,14 +2796,17 @@ d. Using the confidence interval, determine whether the mean mercury concentrati
 
 3. **Cereal Sugar** The amount of sugar in a Krispy Kreme glazed donut is 10 g. The dataset [Sugar_children]{.data} contains the amount of sugar, in grams, in a sample of cereals geared toward children. We wish to estimate the mean amount of sugar in children's cereal. Assume that the population of sugar amounts is normally distributed. Import the [Sugar_children]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [sugar]{.var}. This dataset was obtained by filtering the full [Sugar]{.data} dataset for cereals geared toward children. The first six rows of the dataset are shown in @tbl-sugar-children.
 
-a. What is the sampling distribution of $\bar{X}$: (i) assuming, based on manufacturer quality-control records, that $\sigma = 2.5$ g is known; (ii) assuming $\sigma$ is unknown and estimated from the sample by $s$?
-b. Use Rguroo to construct a 95% confidence interval for the mean amount of sugar $\mu$ in children's cereal: (i) using the [z-statistic]{.des} method with $\sigma = 2.5$; (ii) using the [t-statistic]{.des} method with $\sigma$ unknown. Report the margin of error and the interval in each case.
-c. Interpret each interval in the context of the problem.
-d. Using each confidence interval, determine whether the mean amount of sugar in children's cereal differs from the 10 g found in a glazed donut. Is your conclusion consistent with a two-sided test of $H_0: \mu = 10$ at the $\alpha = 0.05$ significance level in each case? Compare the two intervals — which is narrower, and why?
+    a. What is the sampling distribution of $\bar{X}$: (i) assuming, based on manufacturer quality-control records, that $\sigma = 2.5$ g is known; (ii) assuming $\sigma$ is unknown and estimated from the sample by $s$?
+
+    b. Use Rguroo to construct a 95% confidence interval for the mean amount of sugar $\mu$ in children's cereal: (i) using the [z-statistic]{.des} method with $\sigma = 2.5$; (ii) using the [t-statistic]{.des} method with $\sigma$ unknown. Report the margin of error and the interval in each case.
+
+    c. Interpret each interval in the context of the problem.
+
+    d. Using each confidence interval, determine whether the mean amount of sugar in children's cereal differs from the 10 g found in a glazed donut. Is your conclusion consistent with a two-sided test of $H_0: \mu = 10$ at the $\alpha = 0.05$ significance level in each case? Compare the two intervals — which is narrower, and why?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
 
 **[Code book for Dataset Sugar_children](#code-book-sugar).**
 
@@ -2775,28 +2814,34 @@ d. Using each confidence interval, determine whether the mean amount of sugar in
 
 4. **Pulse Rate** The dataset [Pulse_females]{.data} contains several variables for each subject, including pulse rates measured before exercise and after the subject ran in place for one minute. This dataset included data only for females. The mean pulse rate after running for one minute among females who do not drink alcohol is 97 beats per minute. We wish to estimate the mean pulse rate after running among females who *do* drink alcohol. Assume that the population of pulse rates is normally distributed and that, based on prior exercise-physiology research, the population standard deviation is known to be $\sigma = 9$ beats per minute. Import the [Pulse_females]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [pulse_after]{.var} to obtain the sample size $n$ and sample mean $\bar{x}_{\text{obs}}.$ The first six rows of the dataset are shown in @tbl-pulse-females.
 
-a. What is the sampling distribution of $\bar{X}$?
-b. Use Rguroo to construct a 95% confidence interval for the mean pulse rate after running $\mu$ among females who drink alcohol. Report the margin of error and the interval.
-c. Interpret the interval in the context of the problem.
-d. Using the confidence interval, determine whether the mean pulse rate after running among females who drink alcohol differs from 97 beats per minute. Note that the test in the previous section was one-sided ($H_a: \mu > 97$), while the confidence interval corresponds to a two-sided test; comment on whether the two conclusions agree and why they may differ.
+    a. What is the sampling distribution of $\bar{X}$?
+
+    b. Use Rguroo to construct a 95% confidence interval for the mean pulse rate after running $\mu$ among females who drink alcohol. Report the margin of error and the interval.
+
+    c. Interpret the interval in the context of the problem.
+
+    d. Using the confidence interval, determine whether the mean pulse rate after running among females who drink alcohol differs from 97 beats per minute. Note that the test in the previous section was one-sided ($H_a: \mu > 97$), while the confidence interval corresponds to a two-sided test; comment on whether the two conclusions agree and why they may differ.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
 
 **[Code book for Dataset Pulse_females](#code-book-pulse-females).**
 </div>
 
 5. **Economic Dynamism** Economic dynamism is an index of productive growth, measured on a scale from 0 (worst) to 100 (best). The dataset [Economics]{.data} contains economic data for many countries. Countries that are considered high-income have a mean economic dynamism of 60.29. We wish to estimate the mean economic dynamism of middle-income countries. Assume that the population of economic dynamism values is normally distributed. Because the population standard deviation $\sigma$ is unknown, it is estimated from the sample, and the Student $t$ distribution is used. Import the [Middle_economies]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [ED]{.var}. The first six rows of the dataset are shown in @tbl-middle-economies.
 
-a. What is the sampling distribution of $\bar{X}$?
-b. Use Rguroo to construct a 95% confidence interval for the mean economic dynamism $\mu$ of middle-income countries. Report the margin of error and the interval.
-c. Interpret the interval in the context of the problem.
-d. Using the confidence interval, determine whether the mean economic dynamism of middle-income countries differs from the high-income mean of 60.29. Note that the test in the previous section was one-sided ($H_a: \mu < 60.29$), while the confidence interval corresponds to a two-sided test; comment on whether the two conclusions agree and why they may differ.
+    a. What is the sampling distribution of $\bar{X}$?
+
+    b. Use Rguroo to construct a 95% confidence interval for the mean economic dynamism $\mu$ of middle-income countries. Report the margin of error and the interval.
+
+    c. Interpret the interval in the context of the problem.
+
+    d. Using the confidence interval, determine whether the mean economic dynamism of middle-income countries differs from the high-income mean of 60.29. Note that the test in the previous section was one-sided ($H_a: \mu < 60.29$), while the confidence interval corresponds to a two-sided test; comment on whether the two conclusions agree and why they may differ.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
 **[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
@@ -2804,29 +2849,35 @@ d. Using the confidence interval, determine whether the mean economic dynamism o
 
 6. **Prenatal Care** In 1999, the mean percentage of women receiving prenatal care, computed by averaging each country's percentage across countries, was 80.1%. The dataset [Fert_prenatal]{.data} contains the percentage of women receiving prenatal care in a sample of countries over several years. We wish to estimate the mean percentage of women receiving prenatal care across countries in 2009. Assume that the population of percentages is normally distributed. Import the [Fert_prenatal]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [p2009]{.var}. The first six rows of the dataset are shown in @tbl-fert-prenatal.
 
-a. What is the sampling distribution of $\bar{X}$: (i) assuming, based on WHO records, that $\sigma = 15$ percentage points is known; (ii) assuming $\sigma$ is unknown and estimated from the sample by $s$?
-b. Use Rguroo to construct a 95% confidence interval for the mean percentage $\mu$ of women receiving prenatal care in 2009: (i) using the [z-statistic]{.des} method with $\sigma = 15$; (ii) using the [t-statistic]{.des} method with $\sigma$ unknown. Report the margin of error and the interval in each case.
-c. Interpret each interval in the context of the problem.
-d. Using each confidence interval, determine whether the mean percentage of women receiving prenatal care in 2009 differs from the 1999 mean of 80.1%. Is your conclusion consistent with a two-sided test of $H_0: \mu = 80.1$ at the $\alpha = 0.05$ significance level in each case? Compare the two intervals — which is narrower, and why?
+    a. What is the sampling distribution of $\bar{X}$: (i) assuming, based on WHO records, that $\sigma = 15$ percentage points is known; (ii) assuming $\sigma$ is unknown and estimated from the sample by $s$?
+
+    b. Use Rguroo to construct a 95% confidence interval for the mean percentage $\mu$ of women receiving prenatal care in 2009: (i) using the [z-statistic]{.des} method with $\sigma = 15$; (ii) using the [t-statistic]{.des} method with $\sigma$ unknown. Report the margin of error and the interval in each case.
+
+    c. Interpret each interval in the context of the problem.
+
+    d. Using each confidence interval, determine whether the mean percentage of women receiving prenatal care in 2009 differs from the 1999 mean of 80.1%. Is your conclusion consistent with a two-sided test of $H_0: \mu = 80.1$ at the $\alpha = 0.05$ significance level in each case? Compare the two intervals — which is narrower, and why?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
 
 **[Code book for Dataset Fert_prenatal](#code-book-fert-prenatal).**
 </div>
 
 
-7. **Maintaining Balance** Maintaining balance may become harder with age. In a study of steadiness, elderly subjects stood on a force platform and reacted to an unpredictable noise; the platform measured how much each subject swayed, in millimeters, in the forward/backward direction. The dataset [sway_elderly]{.data} contains the forward/backward sway measurements for the elderly subjects. The mean forward sway of younger people is 18.125 mm. We wish to estimate the mean forward/backward sway among elderly subjects. Assume that the population of sway measurements is normally distributed and that, based on prior balance research, the population standard deviation is known to be $\sigma = 6$ mm. Import the [sway_elderly]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [FBSway]{.var} to obtain the sample size $n$ and sample mean $\bar{x}_{\text{obs}}.$ This dataset was obtained by filtering the full [Sway]{.data} dataset for elderly subjects. The first six rows of the dataset are shown in @tbl-sway-elderly. See the [codebook for this dataset](#code-book-sway-elderly).
+7. **Maintaining Balance** Maintaining balance may become harder with age. In a study of steadiness, elderly subjects stood on a force platform and reacted to an unpredictable noise; the platform measured how much each subject swayed, in millimeters, in the forward/backward direction. The dataset [sway_elderly]{.data} contains the forward/backward sway measurements for the elderly subjects. The mean forward sway of younger people is 18.125 mm. We wish to estimate the mean forward/backward sway among elderly subjects. Assume that the population of sway measurements is normally distributed and that, based on prior balance research, the population standard deviation is known to be $\sigma = 6$ mm. Import the [sway_elderly]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [FBSway]{.var} to obtain the sample size $n$ and sample mean $\bar{x}_{\text{obs}}.$ This dataset was obtained by filtering the full [Sway]{.data} dataset for elderly subjects. The first six rows of the dataset are shown in @tbl-sway-elderly. See the [code book for this dataset](#code-book-sway-elderly).
 
-a. What is the sampling distribution of $\bar{X}$?
-b. Use Rguroo to construct a 95% confidence interval for the mean forward/backward sway $\mu$ among elderly subjects. Report the margin of error and the interval.
-c. Interpret the interval in the context of the problem.
-d. Using the confidence interval, determine whether the mean sway among elderly subjects differs from 18.125 mm. Note that the test in the previous section was one-sided ($H_a: \mu > 18.125$), while the confidence interval corresponds to a two-sided test; comment on whether the two conclusions agree and why they may differ.
+    a. What is the sampling distribution of $\bar{X}$?
+
+    b. Use Rguroo to construct a 95% confidence interval for the mean forward/backward sway $\mu$ among elderly subjects. Report the margin of error and the interval.
+
+    c. Interpret the interval in the context of the problem.
+
+    d. Using the confidence interval, determine whether the mean sway among elderly subjects differs from 18.125 mm. Note that the test in the previous section was one-sided ($H_a: \mu > 18.125$), while the confidence interval corresponds to a two-sided test; comment on whether the two conclusions agree and why they may differ.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
 
 **[Code book for Dataset sway_elderly](#code-book-sway-elderly).**
 </div>
@@ -2895,13 +2946,15 @@ Together, the normal probability plot and the Shapiro–Wilk test provide comple
 
 1. **CO2 Emissions** The Kyoto Protocol, signed in 1997, required participating countries to begin reducing their carbon emissions; it became enforceable in February 2005. The dataset [Emission]{.data} contains a random sample of per-capita CO2 emissions in 2010, in metric tons per capita, for a sample of countries. Before applying a $t$-based procedure to these data, we wish to check whether the normality assumption is reasonable. Import the [Emission]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [y2010]{.var}. The first six rows of the dataset are shown in @tbl-emission.
 
-a. Use Rguroo to produce a normal probability plot for the 2010 CO2 emissions. Do the points fall close to the straight reference line and within the dashed bands, or do they show systematic departures?
-b. Use Rguroo to conduct a Shapiro–Wilk test of normality. Report the W-statistic and the p-value, and state whether the test provides evidence against normality at the $\alpha = 0.05$ significance level.
-c. Based on the plot and the test together, is the normality assumption reasonable for the CO2 emission data?
+    a. Use Rguroo to produce a normal probability plot for the 2010 CO2 emissions. Do the points fall close to the straight reference line and within the dashed bands, or do they show systematic departures?
+
+    b. Use Rguroo to conduct a Shapiro–Wilk test of normality. Report the W-statistic and the p-value, and state whether the test provides evidence against normality at the $\alpha = 0.05$ significance level.
+
+    c. Based on the plot and the test together, is the normality assumption reasonable for the CO2 emission data?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
 **[Code book for Dataset Emission](#code-book-emission).**
 
@@ -2909,13 +2962,15 @@ c. Based on the plot and the test together, is the normality assumption reasonab
 
 2. **Mercury Concentration** The U.S. Food and Drug Administration (FDA) sets 1.0 mg/kg as the allowable amount of mercury in fish that is consumed. The dataset [Mercury]{.data} contains a standardized, age-adjusted measure of mercury concentration, in mg/kg, in largemouth bass for a sample of 53 Florida lakes (one value per lake). Before applying a $t$-based procedure to these data, we wish to check whether the normality assumption is reasonable. Import the [Mercury]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [mercury]{.var}. The first six rows of the dataset are shown in @tbl-mercury.
 
-a. Use Rguroo to produce a normal probability plot for the mercury concentrations. Do the points fall close to the straight reference line and within the dashed bands, or do they show systematic departures?
-b. Use Rguroo to conduct a Shapiro–Wilk test of normality. Report the W-statistic and the p-value, and state whether the test provides evidence against normality at the $\alpha = 0.05$ significance level.
-c. Based on the plot and the test together, is the normality assumption reasonable for the mercury data?
+    a. Use Rguroo to produce a normal probability plot for the mercury concentrations. Do the points fall close to the straight reference line and within the dashed bands, or do they show systematic departures?
+
+    b. Use Rguroo to conduct a Shapiro–Wilk test of normality. Report the W-statistic and the p-value, and state whether the test provides evidence against normality at the $\alpha = 0.05$ significance level.
+
+    c. Based on the plot and the test together, is the normality assumption reasonable for the mercury data?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
 **[Code book for Dataset Mercury](#code-book-mercury).**
 
@@ -2923,13 +2978,15 @@ c. Based on the plot and the test together, is the normality assumption reasonab
 
 3. **Economic Dynamism** The dataset [Middle_economies]{.data} contains the economic dynamism index for middle-income countries. Before applying a $t$-based procedure to these data, we wish to check whether the normality assumption is reasonable. Import the [Middle_economies]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [ED]{.var}. The first six rows of the dataset are shown in @tbl-middle-economies.
 
-a. Use Rguroo to produce a normal probability plot for the economic dynamism values. Do the points fall close to the straight reference line and within the dashed bands, or do they show systematic departures?
-b. Use Rguroo to conduct a Shapiro–Wilk test of normality. Report the W-statistic and the p-value, and state whether the test provides evidence against normality at the $\alpha = 0.05$ significance level.
-c. Based on the plot and the test together, is the normality assumption reasonable for the economic dynamism data?
+    a. Use Rguroo to produce a normal probability plot for the economic dynamism values. Do the points fall close to the straight reference line and within the dashed bands, or do they show systematic departures?
+
+    b. Use Rguroo to conduct a Shapiro–Wilk test of normality. Report the W-statistic and the p-value, and state whether the test provides evidence against normality at the $\alpha = 0.05$ significance level.
+
+    c. Based on the plot and the test together, is the normality assumption reasonable for the economic dynamism data?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
 **[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
@@ -2970,14 +3027,17 @@ In both cases, use the standard normal critical value $z^*$ (the [z-statistic]{.
 
 1. **CO2 Emissions** The Kyoto Protocol, signed in 1997, required participating countries to begin reducing their carbon emissions; it became enforceable in February 2005. The dataset [Emission]{.data} contains a random sample of per-capita CO2 emissions in 2010, in metric tons per capita, for a sample of countries. Suppose we are unwilling to assume that the population of CO2 emissions is normally distributed; because the sample is large, the Central Limit Theorem lets us proceed anyway. Import the [Emission]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [y2010]{.var}. The first six rows of the dataset are shown in @tbl-emission.
 
-a. What is the approximate sampling distribution of $\bar{X}$ for the large-sample method?
-b. Use Rguroo with the [z-statistic]{.des} method to construct a 99% confidence interval for the mean CO2 emission $\mu$ in 2010. Report the margin of error and the interval.
-c. Interpret the interval in the context of the problem.
-d. Compare this large-sample interval to the $t$-based interval you constructed for these data in the homework for @sec-confidence-interval-one-mean. How close are the two intervals, and why?
+    a. What is the approximate sampling distribution of $\bar{X}$ for the large-sample method?
+
+    b. Use Rguroo with the [z-statistic]{.des} method to construct a 99% confidence interval for the mean CO2 emission $\mu$ in 2010. Report the margin of error and the interval.
+
+    c. Interpret the interval in the context of the problem.
+
+    d. Compare this large-sample interval to the $t$-based interval you constructed for these data in the homework for @sec-confidence-interval-one-mean. How close are the two intervals, and why?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
 **[Code book for Dataset Emission](#code-book-emission).**
 
@@ -2985,14 +3045,17 @@ d. Compare this large-sample interval to the $t$-based interval you constructed 
 
 2. **Mercury Concentration** The U.S. Food and Drug Administration (FDA) sets 1.0 mg/kg as the allowable amount of mercury in fish that is consumed. The dataset [Mercury]{.data} contains a standardized, age-adjusted measure of mercury concentration, in mg/kg, in largemouth bass for a sample of 53 Florida lakes (one value per lake). Suppose we are unwilling to assume that the population of mercury concentrations is normally distributed; because $n = 53$ is large, the Central Limit Theorem lets us proceed anyway. Import the [Mercury]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [mercury]{.var}. The first six rows of the dataset are shown in @tbl-mercury.
 
-a. State the null and alternative hypotheses for testing whether the mean mercury concentration differs from the allowable amount of 1.0 mg/kg.
-b. What is the approximate sampling distribution of $\bar{X}$ under the null hypothesis for the large-sample method?
-c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at the $\alpha = 0.05$ significance level.
-d. Compare your result to the $t$-based test you carried out for these data in the homework for @sec-null-distribution-mean and @sec-pvalue-mean. Do the two methods lead to the same conclusion? Explain why this is expected for a sample of this size.
+    a. State the null and alternative hypotheses for testing whether the mean mercury concentration differs from the allowable amount of 1.0 mg/kg.
+
+    b. What is the approximate sampling distribution of $\bar{X}$ under the null hypothesis for the large-sample method?
+
+    c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at the $\alpha = 0.05$ significance level.
+
+    d. Compare your result to the $t$-based test you carried out for these data in the homework for @sec-null-distribution-mean and @sec-pvalue-mean. Do the two methods lead to the same conclusion? Explain why this is expected for a sample of this size.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
 **[Code book for Dataset Mercury](#code-book-mercury).**
 
@@ -3000,14 +3063,17 @@ d. Compare your result to the $t$-based test you carried out for these data in t
 
 3. **Pulse Rate** The dataset [Pulse_females]{.data} contains pulse rates measured before exercise and after the subject ran in place for one minute. The mean pulse rate after running among females who do not drink alcohol is 97 beats per minute. Assume, as before, that based on prior exercise-physiology research the population standard deviation is known to be $\sigma = 9$ beats per minute, but suppose now that we are unwilling to assume the population of pulse rates is normally distributed. The sample of females who drink alcohol is large enough for the Central Limit Theorem to let us proceed anyway. Import the [Pulse_females]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [pulse_after]{.var} to obtain the sample size $n$ and sample mean $\bar{x}_{\text{obs}}.$ The first six rows of the dataset are shown in @tbl-pulse-females.
 
-a. State the null and alternative hypotheses for testing whether the mean pulse rate after running among females who drink alcohol is higher than 97 beats per minute.
-b. What is the sampling distribution of $\bar{X}$ under the null hypothesis? (Note that with $\sigma$ known, this large-sample method uses the same $z$-based distribution as @sec-ci-known-sigma — only the normality assumption has been dropped.)
-c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at the $\alpha=0.05$ significance level.
-d. Compare your result to the test you carried out for these data in the homework for @sec-null-distribution-mean and @sec-pvalue-mean. Do the two methods lead to the same conclusion?
+    a. State the null and alternative hypotheses for testing whether the mean pulse rate after running among females who drink alcohol is higher than 97 beats per minute.
+
+    b. What is the sampling distribution of $\bar{X}$ under the null hypothesis? (Note that with $\sigma$ known, this large-sample method uses the same $z$-based distribution as @sec-ci-known-sigma — only the normality assumption has been dropped.)
+
+    c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at the $\alpha=0.05$ significance level.
+
+    d. Compare your result to the test you carried out for these data in the homework for @sec-null-distribution-mean and @sec-pvalue-mean. Do the two methods lead to the same conclusion?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
 
 **[Code book for Dataset Pulse_females](#code-book-pulse-females).**
 
@@ -3015,14 +3081,17 @@ d. Compare your result to the test you carried out for these data in the homewor
 
 4. **Economic Dynamism** The dataset [Middle_economies]{.data} contains the economic dynamism index for middle-income countries. Countries that are considered high-income have a mean economic dynamism of 60.29. Suppose we are unwilling to assume that the population of economic dynamism values is normally distributed; because the sample is large, the Central Limit Theorem lets us proceed anyway. Import the [Middle_economies]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [ED]{.var}. The first six rows of the dataset are shown in @tbl-middle-economies.
 
-a. State the null and alternative hypotheses for testing whether the mean economic dynamism of middle-income countries is less than the high-income mean of 60.29.
-b. What is the approximate sampling distribution of $\bar{X}$ under the null hypothesis for the large-sample method?
-c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at the $\alpha = 0.10$ significance level.
-d. Compare your result to the $t$-based test you carried out for these data in the homework for @sec-null-distribution-mean and @sec-pvalue-mean. Do the two methods lead to the same conclusion?
+    a. State the null and alternative hypotheses for testing whether the mean economic dynamism of middle-income countries is less than the high-income mean of 60.29.
+
+    b. What is the approximate sampling distribution of $\bar{X}$ under the null hypothesis for the large-sample method?
+
+    c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at the $\alpha = 0.10$ significance level.
+
+    d. Compare your result to the $t$-based test you carried out for these data in the homework for @sec-null-distribution-mean and @sec-pvalue-mean. Do the two methods lead to the same conclusion?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
 **[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
@@ -3211,7 +3280,7 @@ e. Interpret the results in the context of the exercise program and blood pressu
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [BP_Paired_wide]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [BP_Paired_wide]{.data}.
 
 **[Code book for Dataset BP_Paired_wide](#code-book-bp-pairs-wide).**
 
@@ -3526,16 +3595,21 @@ As in the one-mean case, the normality condition is less important when the numb
 
 1. **Cholesterol Test** The cholesterol level of patients who had heart attacks was measured multiple times after the heart attack. Researchers want to determine whether the mean cholesterol level changes as time since the heart attack increases. Each patient's cholesterol was measured on day 2 and again on day 4, so the two measurements form a matched pair. Define the difference for each patient as $D = \text{day4} - \text{day2}.$ We wish to investigate whether the mean cholesterol level *changes* from day 2 to day 4. Import the [Cholesterol]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [day2]{.var} and [day4]{.var}. The first rows of the dataset are shown in @tbl-Cholesterol. Conduct a paired test at the $\alpha=0.01$ significance level by answering the following questions:
 
-a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
-b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
-c. State the sampling distribution of the test statistic under the null hypothesis.
-d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
-e. Report the p-value and state whether you reject $H_0.$
-f. Interpret the results in the context of cholesterol levels and time since heart attack.
+    a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
+
+    b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
+
+    c. State the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of cholesterol levels and time since heart attack.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Cholesterol]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Cholesterol]{.data}.
 
 **[Code book for Dataset Cholesterol](#code-book-cholesterol).**
 
@@ -3569,13 +3643,15 @@ knitr::kable(head(Cholesterol))
 
 2. **Cholesterol Interval** Using the same cholesterol data described in Problem 1, we now estimate the mean change in cholesterol level from day 2 to day 4 with a confidence interval. The difference for each patient is $D = \text{day4} - \text{day2}.$ Import the [Cholesterol]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [day2]{.var} and [day4]{.var}. The first rows of the dataset are shown in @tbl-Cholesterol.
 
-a. Use Rguroo to construct a 99% confidence interval for the mean difference $\mu_D$ in cholesterol level from day 2 to day 4. Report the margin of error and the interval.
-b. Interpret the confidence interval in the context of cholesterol levels and time since heart attack.
-c. Use the confidence interval to determine whether the mean cholesterol level changes from day 2 to day 4. Is your conclusion consistent with the test in Problem 1?
+    a. Use Rguroo to construct a 99% confidence interval for the mean difference $\mu_D$ in cholesterol level from day 2 to day 4. Report the margin of error and the interval.
+
+    b. Interpret the confidence interval in the context of cholesterol levels and time since heart attack.
+
+    c. Use the confidence interval to determine whether the mean cholesterol level changes from day 2 to day 4. Is your conclusion consistent with the test in Problem 1?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Cholesterol]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Cholesterol]{.data}.
 
 **[Code book for Dataset Cholesterol](#code-book-cholesterol).**
 
@@ -3584,16 +3660,21 @@ c. Use the confidence interval to determine whether the mean cholesterol level c
 
 3. **Seafood Price Test** All Fresh Seafood is a wholesale fish company based on the U.S. east coast, and Catalina Offshore Products is a wholesale fish company based on the U.S. west coast. For each type of fish, the price was recorded from both companies, so the two prices form a matched pair linked by fish type. Define the difference for each fish as $D = \text{east} - \text{west}.$ We wish to investigate whether the mean wholesale price *differs* between the east coast and west coast suppliers. Import the [Price]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [east]{.var} and [west]{.var}. The first rows of the dataset are shown in @tbl-Price-seafood. Conduct a paired test at the $\alpha=0.05$ significance level by answering the following questions:
 
-a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
-b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
-c. State the sampling distribution of the test statistic under the null hypothesis.
-d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
-e. Report the p-value and state whether you reject $H_0.$
-f. Interpret the results in the context of east coast and west coast wholesale fish prices.
+    a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
+
+    b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
+
+    c. State the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of east coast and west coast wholesale fish prices.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Price]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Price]{.data}.
 
 **[Code book for Dataset Price](#code-book-price).**
 
@@ -3631,13 +3712,15 @@ knitr::kable(head(Price))
 
 4. **Seafood Price Interval** Using the same seafood price data described in Problem 3, we now estimate the mean difference in wholesale price between the east coast and west coast suppliers with a confidence interval. The difference for each fish is $D = \text{east} - \text{west}.$ Import the [Price]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [east]{.var} and [west]{.var}. The first rows of the dataset are shown in @tbl-Price-seafood.
 
-a. Use Rguroo to construct a 95% confidence interval for the mean difference $\mu_D$ in wholesale price. Report the margin of error and the interval.
-b. Interpret the confidence interval in the context of east coast and west coast wholesale fish prices.
-c. Use the confidence interval to determine whether the mean wholesale price differs between the two suppliers. Is your conclusion consistent with the test in Problem 3?
+    a. Use Rguroo to construct a 95% confidence interval for the mean difference $\mu_D$ in wholesale price. Report the margin of error and the interval.
+
+    b. Interpret the confidence interval in the context of east coast and west coast wholesale fish prices.
+
+    c. Use the confidence interval to determine whether the mean wholesale price differs between the two suppliers. Is your conclusion consistent with the test in Problem 3?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Price]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Price]{.data}.
 
 **[Code book for Dataset Price](#code-book-price).**
 
@@ -3645,16 +3728,21 @@ c. Use the confidence interval to determine whether the mean wholesale price dif
 
 5. **Traffic Count Test** The British Department of Transport studied whether people change their behavior on Friday the 13th. For each location, the number of vehicles was recorded on Friday the 6th and on the following Friday the 13th, so the two counts form a matched pair linked by location. Define the difference for each location as $D = \text{x13th} - \text{x6th}.$ We wish to investigate whether the mean number of vehicles *differs* between the 6th and the 13th. Import the [Traffic]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [x6th]{.var} and [x13th]{.var}. The first rows of the dataset are shown in @tbl-Traffic. Conduct a paired test at the $\alpha=0.05$ significance level by answering the following questions:
 
-a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
-b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
-c. State the sampling distribution of the test statistic under the null hypothesis.
-d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
-e. Report the p-value and state whether you reject $H_0.$
-f. Interpret the results in the context of traffic on Friday the 6th versus Friday the 13th.
+    a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
+
+    b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
+
+    c. State the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of traffic on Friday the 6th versus Friday the 13th.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Traffic]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Traffic]{.data}.
 
 **[Code book for Dataset Traffic](#code-book-traffic).**
 
@@ -3696,13 +3784,15 @@ knitr::kable(head(Traffic))
 
 6. **Traffic Count Interval** Using the same Friday the 13th traffic data described in Problem 5, we now estimate the mean difference in vehicle count between the 6th and the 13th with a confidence interval. The difference for each location is $D = \text{x13th} - \text{x6th}.$ Import the [Traffic]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [x6th]{.var} and [x13th]{.var}. The first rows of the dataset are shown in @tbl-Traffic.
 
-a. Use Rguroo to construct a 95% confidence interval for the mean difference $\mu_D$ in vehicle count. Report the margin of error and the interval.
-b. Interpret the confidence interval in the context of traffic on Friday the 6th versus Friday the 13th.
-c. Use the confidence interval to determine whether the mean number of vehicles differs between the two days. Is your conclusion consistent with the test in Problem 5?
+    a. Use Rguroo to construct a 95% confidence interval for the mean difference $\mu_D$ in vehicle count. Report the margin of error and the interval.
+
+    b. Interpret the confidence interval in the context of traffic on Friday the 6th versus Friday the 13th.
+
+    c. Use the confidence interval to determine whether the mean number of vehicles differs between the two days. Is your conclusion consistent with the test in Problem 5?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Traffic]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Traffic]{.data}.
 
 **[Code book for Dataset Traffic](#code-book-traffic).**
 
@@ -3710,16 +3800,21 @@ c. Use the confidence interval to determine whether the mean number of vehicles 
 
 7. **Reiki Pain Test** To determine whether Reiki is an effective method for treating pain, a pilot study was carried out in which a certified Reiki therapist treated volunteers. Pain was measured on a visual analogue scale (VAS) immediately before and after the treatment, so the two scores form a matched pair for each volunteer. Define the difference for each volunteer as $D = \text{vas\_after} - \text{vas\_before}.$ We wish to investigate whether Reiki *reduces* mean pain, that is, whether the mean difference is negative. Import the [Reiki]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [vas_before]{.var} and [vas_after]{.var}. The first rows of the dataset are shown in @tbl-Reiki. Conduct a paired test at the $\alpha=0.05$ significance level by answering the following questions:
 
-a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
-b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
-c. State the sampling distribution of the test statistic under the null hypothesis.
-d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
-e. Report the p-value and state whether you reject $H_0.$
-f. Interpret the results in the context of Reiki treatment and pain.
+    a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
+
+    b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
+
+    c. State the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of Reiki treatment and pain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Reiki]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Reiki]{.data}.
 
 **[Code book for Dataset Reiki](#code-book-reiki).**
 
@@ -3756,13 +3851,15 @@ knitr::kable(head(Reiki))
 
 8. **Reiki Pain Interval** Using the same Reiki data described in Problem 7, we now estimate the mean difference in VAS pain score from before to after treatment with a confidence interval. The difference for each volunteer is $D = \text{vas\_after} - \text{vas\_before}.$ Import the [Reiki]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [vas_before]{.var} and [vas_after]{.var}. The first rows of the dataset are shown in @tbl-Reiki.
 
-a. Use Rguroo to construct a 90% confidence interval for the mean difference $\mu_D$ in VAS pain score. Report the margin of error and the interval.
-b. Interpret the confidence interval in the context of Reiki treatment and pain.
-c. Use the confidence interval to determine whether Reiki changes mean pain. Note that the test in Problem 7 was one-sided ($H_a: \mu_D < 0$), while the confidence interval corresponds to a two-sided test; comment on whether the two conclusions agree and why they may differ.
+    a. Use Rguroo to construct a 90% confidence interval for the mean difference $\mu_D$ in VAS pain score. Report the margin of error and the interval.
+
+    b. Interpret the confidence interval in the context of Reiki treatment and pain.
+
+    c. Use the confidence interval to determine whether Reiki changes mean pain. Note that the test in Problem 7 was one-sided ($H_a: \mu_D < 0$), while the confidence interval corresponds to a two-sided test; comment on whether the two conclusions agree and why they may differ.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Reiki]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Reiki]{.data}.
 
 **[Code book for Dataset Reiki](#code-book-reiki).**
 
@@ -3770,16 +3867,21 @@ c. Use the confidence interval to determine whether Reiki changes mean pain. Not
 
 9. **Labor Participation Test** The female labor force participation rate (FLFPR) is the percentage of the female population aged 15 and older that is in the labor force. For each country, this rate was recorded in 1990 and again in 2018, so the two rates form a matched pair linked by country. Define the difference for each country as $D = \text{y2018} - \text{y1990}.$ We wish to investigate whether the mean female labor force participation rate *differs* between 1990 and 2018. Import the [Labor]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [y1990]{.var} and [y2018]{.var}. The first rows of the dataset are shown in @tbl-Labor. Conduct a paired test at the $\alpha=0.05$ significance level by answering the following questions:
 
-a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
-b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
-c. State the sampling distribution of the test statistic under the null hypothesis.
-d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
-e. Report the p-value and state whether you reject $H_0.$
-f. Interpret the results in the context of female labor force participation in 1990 versus 2018.
+    a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
+
+    b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
+
+    c. State the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of female labor force participation in 1990 versus 2018.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Labor]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Labor]{.data}.
 
 **[Code book for Dataset Labor](#code-book-labor).**
 
@@ -3821,30 +3923,37 @@ knitr::kable(head(Labor))
 
 10. **Labor Participation Interval** Using the same female labor force data described in Problem 9, we now estimate the mean difference in participation rate between 1990 and 2018 with a confidence interval. The difference for each country is $D = \text{y2018} - \text{y1990}.$ Import the [Labor]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [y1990]{.var} and [y2018]{.var}. The first rows of the dataset are shown in @tbl-Labor.
 
- a. Use Rguroo to construct a 95% confidence interval for the mean difference $\mu_D$ in female labor force participation rate. Report the margin of error and the interval.
- b. Interpret the confidence interval in the context of female labor force participation in 1990 versus 2018.
- c. Use the confidence interval to determine whether the mean participation rate differs between 1990 and 2018. Is your conclusion consistent with the test in Problem 9?
+    a. Use Rguroo to construct a 95% confidence interval for the mean difference $\mu_D$ in female labor force participation rate. Report the margin of error and the interval.
+
+    b. Interpret the confidence interval in the context of female labor force participation in 1990 versus 2018.
+
+    c. Use the confidence interval to determine whether the mean participation rate differs between 1990 and 2018. Is your conclusion consistent with the test in Problem 9?
 
  <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Labor]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Labor]{.data}.
 
 **[Code book for Dataset Labor](#code-book-labor).**
 
 </div>
 
-11. **Pulse Rate Test** The dataset [Pulse_females]{.data} contains pulse rates measured before and after exercise, along with information on each subject's sex, drinking, and smoking. For each subject the two pulse rates form a matched pair. We restrict attention to males who drink alcohol but do not smoke. Define the difference for each such subject as $D = \text{pulse\_after} - \text{pulse\_before}.$ We wish to investigate whether the mean pulse rate *differs* before and after exercise for these subjects. Import the [Pulse_males]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [pulse_before]{.var} and [pulse_after]{.var}. This dataset was obtained by filtering the full [Pulse_females]{.data} dataset for males who drink alcohol but do not smoke. The first rows of the dataset are shown in @tbl-Pulse_males, and the [codebook is here](#code-book-pulse-males). Conduct a paired test at the $\alpha=0.05$ significance level by answering the following questions:
+11. **Pulse Rate Test** The dataset [Pulse_females]{.data} contains pulse rates measured before and after exercise, along with information on each subject's sex, drinking, and smoking. For each subject the two pulse rates form a matched pair. We restrict attention to males who drink alcohol but do not smoke. Define the difference for each such subject as $D = \text{pulse\_after} - \text{pulse\_before}.$ We wish to investigate whether the mean pulse rate *differs* before and after exercise for these subjects. Import the [Pulse_males]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [pulse_before]{.var} and [pulse_after]{.var}. This dataset was obtained by filtering the full [Pulse_females]{.data} dataset for males who drink alcohol but do not smoke. The first rows of the dataset are shown in @tbl-Pulse_males, and the [code book for this dataset](#code-book-pulse-males) describes the variables. Conduct a paired test at the $\alpha=0.05$ significance level by answering the following questions:
 
- a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
- b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
- c. State the sampling distribution of the test statistic under the null hypothesis.
- d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
- e. Report the p-value and state whether you reject $H_0.$
- f. Interpret the results in the context of pulse rate before and after exercise.
+    a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
+
+    b. Use Rguroo to obtain the observed mean difference $\bar{d}_{\text{obs}}$ and the standard error of the mean difference.
+
+    c. State the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed mean difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of pulse rate before and after exercise.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_males]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Pulse_males]{.data}.
 
 **[Code book for Dataset Pulse_males](#code-book-pulse-males).**
 
@@ -3885,13 +3994,15 @@ knitr::kable(head(Pulse_males))
 
 12. **Pulse Rate Interval** Using the same data described in Problem 11 (males who drink alcohol but do not smoke), we now estimate the mean difference in pulse rate from before to after exercise with a confidence interval. The difference for each subject is $D = \text{pulse\_after} - \text{pulse\_before}.$ Import the [Pulse_males]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variables [pulse_before]{.var} and [pulse_after]{.var}. The first rows of the dataset are shown in @tbl-Pulse_males.
 
- a. Use Rguroo to construct a 95% confidence interval for the mean difference $\mu_D$ in pulse rate. Report the margin of error and the interval.
- b. Interpret the confidence interval in the context of pulse rate before and after exercise.
- c. Use the confidence interval to determine whether the mean pulse rate differs before and after exercise. Is your conclusion consistent with the test in Problem 11?
+    a. Use Rguroo to construct a 95% confidence interval for the mean difference $\mu_D$ in pulse rate. Report the margin of error and the interval.
+
+    b. Interpret the confidence interval in the context of pulse rate before and after exercise.
+
+    c. Use the confidence interval to determine whether the mean pulse rate differs before and after exercise. Is your conclusion consistent with the test in Problem 11?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_males]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Pulse_males]{.data}.
 
 **[Code book for Dataset Pulse_males](#code-book-pulse-males).**
 
@@ -4111,7 +4222,7 @@ f. Interpret the results in the context of the relationship between age and supp
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
 **[Code book for Dataset GSS2024](proportion inference.qmd#code-book-gss2024).**
 
@@ -4294,16 +4405,21 @@ Two questions determine which method to use.
 
 1. **Household Income Test** The nhanes dataset contains many variables measured on a sample of U.S. residents. One variable, [hhincomemid]{.var}, records household income derived from the midpoint of income categories. We treat males and females as two independent groups and wish to investigate whether the mean household income *differs* between them. Let $\mu_1$ be the mean income for males and $\mu_2$ the mean income for females. Import the [nhanes]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [hhincomemid]{.var} with the BY factor [gender]{.var}. Set Population 1 to the level [male]{.typein} and Population 2 to the level [female]{.typein}. The first rows of the dataset are shown in @tbl-nhanes. Using the unequal-variance method, conduct a test at the $\alpha = 0.01$ significance level by answering the following questions:
 
-a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
-b. Use Rguroo to obtain the mean income for each group and the observed difference in sample means.
-c. From the output, obtain the standard error and degrees of freedom, and state the sampling distribution of the test statistic under the null hypothesis.
-d. Use Rguroo to obtain the critical region, and determine whether the observed difference falls in the rejection region.
-e. Report the p-value and state whether you reject $H_0.$
-f. Interpret the results in the context of male and female household incomes.
+    a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
+
+    b. Use Rguroo to obtain the mean income for each group and the observed difference in sample means.
+
+    c. From the output, obtain the standard error and degrees of freedom, and state the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of male and female household incomes.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
 
 **[Code book for Dataset nhanes](#code-book-nhanes).**
 
@@ -4340,14 +4456,17 @@ knitr::kable(head(nhanes[, c("gender", "hhincomemid")]))
 
 2. **Household Income Interval** Using the same nhanes data described in Problem 1, we now estimate the difference in mean household income between males and females with a confidence interval. Let $\mu_1$ be the mean income for males and $\mu_2$ the mean income for females. Import the [nhanes]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [hhincomemid]{.var} with the BY factor [gender]{.var}, with Population 1 the level [male]{.typein} and Population 2 the level [female]{.typein}. The first rows of the dataset are shown in @tbl-nhanes.
 
-a. Use Rguroo with the unequal-variance method to construct a 99% confidence interval for $\mu_1 - \mu_2.$
-b. Report the observed difference in sample means, the margin of error, and the interval.
-c. Interpret the confidence interval in the context of male and female household incomes.
-d. Use the confidence interval to determine whether the mean incomes differ. Does 0 fall inside the interval, and what does that imply?
+    a. Use Rguroo with the unequal-variance method to construct a 99% confidence interval for $\mu_1 - \mu_2.$
+
+    b. Report the observed difference in sample means, the margin of error, and the interval.
+
+    c. Interpret the confidence interval in the context of male and female household incomes.
+
+    d. Use the confidence interval to determine whether the mean incomes differ. Does 0 fall inside the interval, and what does that imply?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
 
 **[Code book for Dataset nhanes](#code-book-nhanes).**
 
@@ -4355,16 +4474,21 @@ d. Use the confidence interval to determine whether the mean incomes differ. Doe
 
 3. **Brain Volume Test** A study measured the total brain volume (TBV) of patients with schizophrenia and patients without schizophrenia. We treat the two diagnoses as independent groups. Prior research has found that schizophrenia is associated with reduced total brain volume, so we wish to investigate whether the mean TBV for patients with schizophrenia is *less than* the mean TBV for patients without schizophrenia. Let $\mu_1$ be the mean TBV for patients with schizophrenia and $\mu_2$ the mean TBV for patients without schizophrenia. Import the [Brain]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [volume]{.var} with the BY factor [type]{.var}. Set Population 1 to the level [s]{.typein} (schizophrenia) and Population 2 to the level [n]{.typein} (no schizophrenia). The first rows of the dataset are shown in @tbl-Brain. Using the unequal-variance method, conduct a test at the $\alpha = 0.10$ significance level by answering the following questions:
 
-a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
-b. Use Rguroo to obtain the mean TBV for each group and the observed difference in sample means.
-c. From the output, obtain the standard error and degrees of freedom, and state the sampling distribution of the test statistic under the null hypothesis.
-d. Use Rguroo to obtain the critical region, and determine whether the observed difference falls in the rejection region.
-e. Report the p-value and state whether you reject $H_0.$
-f. Interpret the results in the context of brain volume and schizophrenia.
+    a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
+
+    b. Use Rguroo to obtain the mean TBV for each group and the observed difference in sample means.
+
+    c. From the output, obtain the standard error and degrees of freedom, and state the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of brain volume and schizophrenia.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Brain]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Brain]{.data}.
 
 **[Code book for Dataset Brain](#code-book-brain).**
 
@@ -4398,14 +4522,17 @@ knitr::kable(head(Brain))
 
 4. **Brain Volume Interval** Using the same brain volume data described in Problem 3, we now estimate the difference in mean TBV between patients with and without schizophrenia with a confidence interval. Let $\mu_1$ be the mean TBV for patients with schizophrenia and $\mu_2$ the mean TBV for patients without schizophrenia. Import the [Brain]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [volume]{.var} with the BY factor [type]{.var}, with Population 1 the level [s]{.typein} and Population 2 the level [n]{.typein}. The first rows of the dataset are shown in @tbl-Brain.
 
-a. Use Rguroo with the unequal-variance method to construct an 80% confidence interval for $\mu_1 - \mu_2.$
-b. Report the observed difference in sample means, the margin of error, and the interval.
-c. Interpret the confidence interval in the context of brain volume and schizophrenia.
-d. Note that the test in Problem 3 was one-sided ($H_a: \mu_1 - \mu_2 < 0$), while the confidence interval corresponds to a two-sided test. Use the confidence interval to determine whether the mean TBV differs between the two groups, and comment on whether this conclusion agrees with the test in Problem 3 and why they may differ.
+    a. Use Rguroo with the unequal-variance method to construct an 80% confidence interval for $\mu_1 - \mu_2.$
+
+    b. Report the observed difference in sample means, the margin of error, and the interval.
+
+    c. Interpret the confidence interval in the context of brain volume and schizophrenia.
+
+    d. Note that the test in Problem 3 was one-sided ($H_a: \mu_1 - \mu_2 < 0$), while the confidence interval corresponds to a two-sided test. Use the confidence interval to determine whether the mean TBV differs between the two groups, and comment on whether this conclusion agrees with the test in Problem 3 and why they may differ.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Brain]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Brain]{.data}.
 
 **[Code book for Dataset Brain](#code-book-brain).**
 
@@ -4414,16 +4541,21 @@ d. Note that the test in Problem 3 was one-sided ($H_a: \mu_1 - \mu_2 < 0$), whi
 
 5. **River Length Test** The lengths, in kilometers, of rivers on the South Island of New Zealand were recorded, along with the body of water each river flows into. We treat rivers flowing to the Pacific Ocean and rivers flowing to the Tasman Sea as two independent groups, and wish to investigate whether the mean river length *differs* between them. Let $\mu_1$ be the mean length of Pacific-bound rivers and $\mu_2$ the mean length of Tasman-bound rivers. Import the [Length]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [length]{.var} with the BY factor [outflow]{.var}. Set Population 1 to the level [Pacific]{.typein} and Population 2 to the level [Tasman]{.typein}. The first rows of the dataset are shown in @tbl-Length. Using the unequal-variance method, conduct a test at the $\alpha = 0.05$ significance level by answering the following questions:
 
-a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
-b. Use Rguroo to obtain the mean length for each group and the observed difference in sample means.
-c. From the output, obtain the standard error and degrees of freedom, and state the sampling distribution of the test statistic under the null hypothesis.
-d. Use Rguroo to obtain the critical region, and determine whether the observed difference falls in the rejection region.
-e. Report the p-value and state whether you reject $H_0.$
-f. Interpret the results in the context of river lengths and outflow.
+    a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
+
+    b. Use Rguroo to obtain the mean length for each group and the observed difference in sample means.
+
+    c. From the output, obtain the standard error and degrees of freedom, and state the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of river lengths and outflow.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Length]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Length]{.data}.
 
 **[Code book for Dataset Length](#code-book-length).**
 
@@ -4459,14 +4591,17 @@ knitr::kable(head(Length))
 
 6. **River Length Interval** Using the same New Zealand rivers data described in Problem 5, we now estimate the difference in mean river length between Pacific-bound and Tasman-bound rivers with a confidence interval. Let $\mu_1$ be the mean length of Pacific-bound rivers and $\mu_2$ the mean length of Tasman-bound rivers. Import the [Length]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [length]{.var} with the BY factor [outflow]{.var}, with Population 1 the level [Pacific]{.typein} and Population 2 the level [Tasman]{.typein}. The first rows of the dataset are shown in @tbl-Length.
 
-a. Use Rguroo with the unequal-variance method to construct a 95% confidence interval for $\mu_1 - \mu_2.$
-b. Report the observed difference in sample means, the margin of error, and the interval.
-c. Interpret the confidence interval in the context of river lengths and outflow.
-d. Use the confidence interval to determine whether the mean lengths differ. Does 0 fall inside the interval, and what does that imply?
+    a. Use Rguroo with the unequal-variance method to construct a 95% confidence interval for $\mu_1 - \mu_2.$
+
+    b. Report the observed difference in sample means, the margin of error, and the interval.
+
+    c. Interpret the confidence interval in the context of river lengths and outflow.
+
+    d. Use the confidence interval to determine whether the mean lengths differ. Does 0 fall inside the interval, and what does that imply?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Length]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Length]{.data}.
 
 **[Code book for Dataset Length](#code-book-length).**
 
@@ -4474,16 +4609,21 @@ d. Use the confidence interval to determine whether the mean lengths differ. Doe
 
 7. **Infant Crying Test** A vitamin K shot is given to infants soon after birth. Nurses at Northbay Healthcare studied whether the way infants are handled could reduce the pain they feel, measuring how long each infant cried, in seconds, after the shot. Infants given the shot using conventional methods and infants given the shot using a new method (held by the mother before and during the shot) form two independent groups. Since the two groups consist of similar newborns given the same shot and differ only in how they are held, it is reasonable to assume the variability in crying time is similar between the two groups, so we use the equal-variance method. The new method is intended to reduce infants' distress, so we wish to investigate whether the mean crying time under the new method is *less than* the mean crying time under the conventional method. Let $\mu_1$ be the mean crying time under the conventional method and $\mu_2$ the mean crying time under the new method. Import the [Crying]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [crying]{.var} with the BY factor [method]{.var}. Set Population 1 to the level [convent]{.typein} and Population 2 to the level [new]{.typein}. The first rows of the dataset are shown in @tbl-Crying. Using the equal-variance method, conduct a test at the $\alpha = 0.05$ significance level by answering the following questions:
 
-a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
-b. Use Rguroo to obtain the mean crying time for each group and the observed difference in sample means.
-c. From the output, obtain the standard error and degrees of freedom, and state the sampling distribution of the test statistic under the null hypothesis.
-d. Use Rguroo to obtain the critical region, and determine whether the observed difference falls in the rejection region.
-e. Report the p-value and state whether you reject $H_0.$
-f. Interpret the results in the context of infant crying time and handling method.
+    a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
+
+    b. Use Rguroo to obtain the mean crying time for each group and the observed difference in sample means.
+
+    c. From the output, obtain the standard error and degrees of freedom, and state the sampling distribution of the test statistic under the null hypothesis.
+
+    d. Use Rguroo to obtain the critical region, and determine whether the observed difference falls in the rejection region.
+
+    e. Report the p-value and state whether you reject $H_0.$
+
+    f. Interpret the results in the context of infant crying time and handling method.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Crying]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Crying]{.data}.
 
 **[Code book for Dataset Crying](#code-book-crying).**
 
@@ -4517,22 +4657,25 @@ knitr::kable(head(Crying))
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Crying]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Crying]{.data}.
 
 **[Code book for Dataset Crying](#code-book-crying).**
 
 </div>
 
-8. **Infant Crying Interval** Using the same infant crying data described in Problem 7, we now estimate the difference in mean crying time between the conventional and new methods with a confidence interval. Let $\mu_1$ be the mean crying time under the conventional method and $\mu_2$ the mean crying time under the new method. Import the [Crying]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [crying]{.var} with the BY factor [method]{.var}, with Population 1 the level [convent]{.typein} and Population 2 the level [new]{.typein}. The first rows of the dataset are shown in @tbl-Crying, and the [codebook is here](#code-book-crying).
+8. **Infant Crying Interval** Using the same infant crying data described in Problem 7, we now estimate the difference in mean crying time between the conventional and new methods with a confidence interval. Let $\mu_1$ be the mean crying time under the conventional method and $\mu_2$ the mean crying time under the new method. Import the [Crying]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [crying]{.var} with the BY factor [method]{.var}, with Population 1 the level [convent]{.typein} and Population 2 the level [new]{.typein}. The first rows of the dataset are shown in @tbl-Crying, and the [code book for this dataset](#code-book-crying) describes the variables.
 
-a. Use Rguroo with the equal-variance method to construct a 90% confidence interval for $\mu_1 - \mu_2.$
-b. Report the observed difference in sample means, the margin of error, and the interval.
-c. Interpret the confidence interval in the context of infant crying time and handling method.
-d. Note that the test in Problem 7 was one-sided ($H_a: \mu_1 - \mu_2 > 0$), while the confidence interval corresponds to a two-sided test. Use the confidence interval to determine whether the mean crying times differ, and comment on whether this conclusion agrees with the test in Problem 7 and why they may differ.
+    a. Use Rguroo with the equal-variance method to construct a 90% confidence interval for $\mu_1 - \mu_2.$
+
+    b. Report the observed difference in sample means, the margin of error, and the interval.
+
+    c. Interpret the confidence interval in the context of infant crying time and handling method.
+
+    d. Note that the test in Problem 7 was one-sided ($H_a: \mu_1 - \mu_2 > 0$), while the confidence interval corresponds to a two-sided test. Use the confidence interval to determine whether the mean crying times differ, and comment on whether this conclusion agrees with the test in Problem 7 and why they may differ.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Crying]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Crying]{.data}.
 
 **[Code book for Dataset Crying](#code-book-crying).**
 
@@ -4591,7 +4734,7 @@ To compute the interval from a specific sample, replace $\bar{X}_1 - \bar{X}_2$ 
 
 The [nhanes]{.data} dataset contains household income information for a sample of U.S. residents. We wish to investigate whether mean household income differs between males and females. Let $\mu_1$ be the mean household income for males and $\mu_2$ the mean household income for females. We treat the two groups as independent. Because both groups are large, we can use the large-sample method without assuming that household incomes are normally distributed.
 
-Import [nhanes]{.data} dataset from the book's Rguroo dataset repository. Use [hhincomemid]{.var} as the numerical variable and [gender]{.var} as the BY factor, with [male]{.typein} as Population 1 and [female]{.typein} as Population 2. The first rows are shown in @tbl-nhanes, and the [codebook is here](#code-book-nhanes).
+Import [nhanes]{.data} dataset from the book's Rguroo dataset repository. Use [hhincomemid]{.var} as the numerical variable and [gender]{.var} as the BY factor, with [male]{.typein} as Population 1 and [female]{.typein} as Population 2. The first rows are shown in @tbl-nhanes, and the [code book for this dataset](#code-book-nhanes) describes the variables.
 
 a. State the null and alternative hypotheses in terms of $\mu_1-\mu_2$.
 
@@ -4664,14 +4807,17 @@ d\. The two-sided p-value is approximately $0.129$. Since $0.129>0.01$, we fail 
 
 1. **NHANES Income Test** We return to the nhanes household income comparison of Problem 1 in the homework for @sec-mean-independent. Because both the male and female groups are large, the Central Limit Theorem allows the large-sample (normal) method without assuming the populations are normal. Let $\mu_1$ be the mean income for males and $\mu_2$ the mean income for females. Import the [nhanes]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [hhincomemid]{.var} with the BY factor [gender]{.var}, with Population 1 the level [male]{.typein} and Population 2 the level [female]{.typein}. The first rows of the dataset are shown in @tbl-nhanes. Use the unequal-variance, [z-statistic]{.des} method.
 
-a. State the null and alternative hypotheses for testing whether the mean incomes differ, in terms of $\mu_1 - \mu_2.$
-b. What is the approximate sampling distribution of $\bar{X}_1 - \bar{X}_2$ under the null hypothesis for the large-sample method?
-c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in context, and state whether you reject $H_0$ at the $\alpha = 0.01$ significance level.
-d. Compare your result to the $t$-based test you carried out for these data in the homework for @sec-mean-independent. Do the two methods lead to the same conclusion? Explain why this is expected for samples of this size.
+    a. State the null and alternative hypotheses for testing whether the mean incomes differ, in terms of $\mu_1 - \mu_2.$
+
+    b. What is the approximate sampling distribution of $\bar{X}_1 - \bar{X}_2$ under the null hypothesis for the large-sample method?
+
+    c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in context, and state whether you reject $H_0$ at the $\alpha = 0.01$ significance level.
+
+    d. Compare your result to the $t$-based test you carried out for these data in the homework for @sec-mean-independent. Do the two methods lead to the same conclusion? Explain why this is expected for samples of this size.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
 
 **[Code book for Dataset nhanes](#code-book-nhanes).**
 
@@ -4679,14 +4825,17 @@ d. Compare your result to the $t$-based test you carried out for these data in t
 
 2. **NHANES Income Interval** We return to the nhanes household income comparison once more, now to estimate the difference in mean income with the large-sample method. Let $\mu_1$ be the mean income for males and $\mu_2$ the mean income for females. Import the [nhanes]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [hhincomemid]{.var} with the BY factor [gender]{.var}, with Population 1 the level [male]{.typein} and Population 2 the level [female]{.typein}. The first rows of the dataset are shown in @tbl-nhanes. Use the unequal-variance, [z-statistic]{.des} method.
 
-a. What is the approximate sampling distribution of $\bar{X}_1 - \bar{X}_2$ for the large-sample method?
-b. Use Rguroo with the [z-statistic]{.des} method to construct a 99% confidence interval for $\mu_1 - \mu_2.$ Report the observed difference, the margin of error, and the interval.
-c. Interpret the confidence interval in context.
-d. Compare this large-sample interval to the $t$-based interval you constructed for these data in the homework for @sec-mean-independent. How close are the two intervals, and why?
+    a. What is the approximate sampling distribution of $\bar{X}_1 - \bar{X}_2$ for the large-sample method?
+
+    b. Use Rguroo with the [z-statistic]{.des} method to construct a 99% confidence interval for $\mu_1 - \mu_2.$ Report the observed difference, the margin of error, and the interval.
+
+    c. Interpret the confidence interval in context.
+
+    d. Compare this large-sample interval to the $t$-based interval you constructed for these data in the homework for @sec-mean-independent. How close are the two intervals, and why?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
 
 **[Code book for Dataset nhanes](#code-book-nhanes).**
 
@@ -4694,14 +4843,17 @@ d. Compare this large-sample interval to the $t$-based interval you constructed 
 
 3. **Age Difference Interval** A subset of the 2024 General Social Survey, the [GSS2024]{.data} dataset, records each respondent's age and whether they support legalizing marijuana. We treat respondents who support legalization and those who do not as two independent groups, both of which are large. We wish to investigate whether the mean age *differs* between the two groups. Let $\mu_1$ be the mean age of respondents who do not support legalization and $\mu_2$ the mean age of those who do. Import the [GSS2024]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [age]{.var} with the BY factor [Grass]{.var}, with Population 1 the level [No]{.typein} and Population 2 the level [Yes]{.typein}. Use the unequal-variance, [z-statistic]{.des} method.
 
-a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
-b. What is the approximate sampling distribution of $\bar{X}_1 - \bar{X}_2$ under the null hypothesis for the large-sample method?
-c. Use Rguroo with the [z-statistic]{.des} method to construct a 95% confidence interval for $\mu_1 - \mu_2,$ and report the interval.
-d. The worked example @exm-two-mean-unknown-sigma-ci constructed a $t$-based 95% confidence interval for this same comparison and obtained approximately $(1.15,\ 9.34)$ years. Compare your large-sample interval to that result. How close are the two, and why?
+    a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
+
+    b. What is the approximate sampling distribution of $\bar{X}_1 - \bar{X}_2$ under the null hypothesis for the large-sample method?
+
+    c. Use Rguroo with the [z-statistic]{.des} method to construct a 95% confidence interval for $\mu_1 - \mu_2,$ and report the interval.
+
+    d. The worked example @exm-two-mean-unknown-sigma-ci constructed a $t$-based 95% confidence interval for this same comparison and obtained approximately $(1.15,\ 9.34)$ years. Compare your large-sample interval to that result. How close are the two, and why?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
 **[Code book for Dataset GSS2024](proportion inference.qmd#code-book-gss2024).**
 
@@ -4709,14 +4861,17 @@ d. The worked example @exm-two-mean-unknown-sigma-ci constructed a $t$-based 95%
 
 4. **Brain Volume Test** We return to the brain volume comparison of Problem 3 in the homework for @sec-mean-independent, now applying the large-sample method. Recall that prior research associates schizophrenia with *reduced* total brain volume, so that comparison was framed as a one-sided test. (Confirm that both the schizophrenia and non-schizophrenia groups have at least 30 patients before using this method.) Let $\mu_1$ be the mean TBV for patients with schizophrenia and $\mu_2$ the mean TBV for patients without. Import the [Brain]{.data} dataset into Rguroo from the book's Rguroo dataset repository, and use the variable [volume]{.var} with the BY factor [type]{.var}, with Population 1 the level [s]{.typein} and Population 2 the level [n]{.typein}. The first rows of the dataset are shown in @tbl-Brain. Use the unequal-variance, [z-statistic]{.des} method.
 
-a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
-b. What is the approximate sampling distribution of $\bar{X}_1 - \bar{X}_2$ under the null hypothesis for the large-sample method?
-c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in context, and state whether you reject $H_0$ at the $\alpha = 0.10$ significance level.
-d. Compare your result to the $t$-based test you carried out for these data in the homework for @sec-mean-independent. Do the two methods lead to the same conclusion?
+    a. State the null and alternative hypotheses in terms of $\mu_1 - \mu_2.$
+
+    b. What is the approximate sampling distribution of $\bar{X}_1 - \bar{X}_2$ under the null hypothesis for the large-sample method?
+
+    c. Use Rguroo with the [z-statistic]{.des} method to obtain the p-value. Interpret it in context, and state whether you reject $H_0$ at the $\alpha = 0.10$ significance level.
+
+    d. Compare your result to the $t$-based test you carried out for these data in the homework for @sec-mean-independent. Do the two methods lead to the same conclusion?
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Brain]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Brain]{.data}.
 
 **[Code book for Dataset Brain](#code-book-brain).**
 

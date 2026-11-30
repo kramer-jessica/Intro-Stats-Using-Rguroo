@@ -2,7 +2,6 @@
 title: "Regression"
 
 number-sections: true
-number-offset: 11
 ---
 
 ```{r chapter-10-setup, include= FALSE, echo=FALSE, warning=FALSE}
@@ -64,7 +63,7 @@ a. Using the data in [beer_data]{.data}, construct a scatterplot with alcohol co
 
 b. Based on your plot, describe the relationship between alcohol content and calories. Do the points appear to follow a linear pattern? Explain.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [beer_data]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [beer_data]{.data}.
 Table @tbl-Beer displays the first six rows of the dataset. A complete description of the variables is provided in the  [dataset code book](#code-book-beer) that follows.
 
 :::
@@ -534,9 +533,9 @@ The $y$-intercept for the imported beers is 32.5, which is larger than the $y$-i
 
 ### Homework for @sec-Regression
 
-**For each problem, state the variables. The datasets in this section are also used in the homework for sections 10.2 and 10.3.**
+**For each problem, state the variables. The datasets in this section are also used in the homework for Sections [-@sec-correlation] and [-@sec-inference-regression].**
 
-1.  When an anthropologist finds skeletal remains, one task is to estimate the person’s height. Data on height (in cm) and the length of metacarpal bone 1 (in mm) were collected and are shown in @tbl-Metacarpal (“Prediction of Height,” 2013).
+1.  **Height and Metacarpal Length** When an anthropologist finds skeletal remains, one task is to estimate the person’s height. Data on height (in cm) and the length of metacarpal bone 1 (in mm) were collected and are shown in @tbl-Metacarpal (“Prediction of Height,” 2013).
 
     a. Create a scatterplot with metacarpal length as the predictor and height as the response. Then draw the least squares regression line on the same graph so that you can see how well the line fits the data. Does the pattern look approximately linear.
     
@@ -548,13 +547,13 @@ The $y$-intercept for the imported beers is 32.5, which is larger than the $y$-i
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [height_vs_metacarp]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [height_vs_metacarp]{.data}.
 
 **Code book for Dataset Metacarpal is below @tbl-Metacarpal.**
 
 </div>
 
-2. @tbl-House contains a portion of the dataset [house]{.data} that contains data on house value and the annual rental income each house generates (“Capital and Rental,” 2013).
+2. **House Value and Rental Income** @tbl-House contains a portion of the dataset [house]{.data} that contains data on house value and the annual rental income each house generates (“Capital and Rental,” 2013).
 
     a. Create a scatterplot of rental income versus house value, using house value as the predictor variable and annual rental income as the response variable. Label both variables clearly and determine whether the points appear to follow a linear pattern.
 
@@ -572,13 +571,13 @@ The $y$-intercept for the imported beers is 32.5, which is larger than the $y$-i
 
 <div tabindex="0" style="width:100%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [house]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [house]{.data}.
 
 **Code book for Dataset House is below @tbl-House.**
 
 </div>
 
-3. @tbl-Fertility contains a portion of the dataset [Life_exp_fert_rate]{.data} which contains data from 2011 on fertility rate (births per woman) and life expectancy (in years) for various countries (“Life Expectancy At,” 2013; “Fertility Rate,” 2013).
+3. **Fertility Rate and Life Expectancy** @tbl-Fertility contains a portion of the dataset [Life_exp_fert_rate]{.data} which contains data from 2011 on fertility rate (births per woman) and life expectancy (in years) for various countries (“Life Expectancy At,” 2013; “Fertility Rate,” 2013).
 
     a. Create a scatterplot of life expectancy versus fertility rate, using fertility rate as the predictor variable and life expectancy as the response variable. Label both variables clearly, and determine whether the points appear to follow a linear pattern.
 
@@ -590,13 +589,13 @@ The $y$-intercept for the imported beers is 32.5, which is larger than the $y$-i
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Life_exp_fert_rate]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Life_exp_fert_rate]{.data}.
 
 **Code book for Dataset Fertility is below @tbl-Fertility.**
 
 </div>
 
-4. The World Bank collected data on the percentage of gross domestic product (GDP) that a country spends on health expenditures (Current health expenditure (% of GDP), 2019), the fertility rate of the country (Fertility rate, total (births per woman), 2019), and the percentage of women receiving prenatal care (Pregnant women receiving prenatal care (%), 2019). The dataset for the countries where this information is available is [fertility_prenatal]{.data}, part of which is shown in @tbl-Fert_prenatal.
+4. **Health Expenditures and Fertility Rate** The World Bank collected data on the percentage of gross domestic product (GDP) that a country spends on health expenditures (Current health expenditure (% of GDP), 2019), the fertility rate of the country (Fertility rate, total (births per woman), 2019), and the percentage of women receiving prenatal care (Pregnant women receiving prenatal care (%), 2019). The dataset for the countries where this information is available is [fertility_prenatal]{.data}, part of which is shown in @tbl-Fert_prenatal.
 
     a. Create a scatterplot of the percentage of women receiving prenatal care versus the percentage of GDP spent on health expenditures, using health expenditure percentage as the predictor variable and prenatal care percentage as the response variable. Label both variables clearly, and determine whether the points appear to follow a linear pattern.
 
@@ -610,14 +609,14 @@ The $y$-intercept for the imported beers is 32.5, which is larger than the $y$-i
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [fertility_prenatal]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [fertility_prenatal]{.data}.
 
 
 **Code book for Dataset Fert_prenatal is below @tbl-Fert_prenatal.**
 
 </div>
 
-5. The height and weight of baseball players are given in [baseball]{.data} dataset, part of which is shown in @tbl-Baseball ("MLB heightsweights," 2013).
+5. **Baseball Players' Height and Weight** The height and weight of baseball players are given in [baseball]{.data} dataset, part of which is shown in @tbl-Baseball ("MLB heightsweights," 2013).
 
     a. Create a scatterplot of weight versus height, using height (in inches) as the predictor variable and weight (in pounds) as the response variable. Label both variables clearly, and determine whether the points appear to follow a linear pattern.
 
@@ -631,7 +630,7 @@ The $y$-intercept for the imported beers is 32.5, which is larger than the $y$-i
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [baseball]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [baseball]{.data}.
 
 </div>
 
@@ -665,7 +664,7 @@ References SOCR Dataset of MLB Heights Weights from UCLA.
 
 :::
 
-6. Data on body weights and brain weights are given in the dataset [body]{.data}, part of which is shown in @tbl-Body ("Brain2bodyweight," 2013).
+6. **Body and Brain Weights** Data on body weights and brain weights are given in the dataset [body]{.data}, part of which is shown in @tbl-Body ("Brain2bodyweight," 2013).
 
     a. Create a scatterplot of brain weight versus body weight, using body weight (in kg) as the predictor variable and brain weight (in g) as the response variable. Label both variables clearly, and determine whether the points appear to follow a linear pattern.
 
@@ -679,7 +678,7 @@ References SOCR Dataset of MLB Heights Weights from UCLA.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [body]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [body]{.data}.
 
 </div>
 
@@ -716,7 +715,7 @@ References SOCR Data of species body weights and brain weights from UCLA.
 
 :::
 
-7. A sample of hot dogs was taken and the amount of sodium (in mg) and calories were measured and recorded in the dataset [hotdog]{.data} ("Data hotdogs," 2013). The first six rows of the dataset are shown in @tbl-Hotdog.
+7. **Hot Dog Sodium and Calories** A sample of hot dogs was taken and the amount of sodium (in mg) and calories were measured and recorded in the dataset [hotdog]{.data} ("Data hotdogs," 2013). The first six rows of the dataset are shown in @tbl-Hotdog.
 
     a. Create a scatterplot of sodium versus calories, using calories as the predictor variable and sodium as the response variable. Label both variables clearly, and determine whether the points appear to follow a linear pattern.
 
@@ -734,7 +733,7 @@ References SOCR Data of species body weights and brain weights from UCLA.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [hotdog]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [hotdog]{.data}.
 
 
 </div>
@@ -768,7 +767,7 @@ The dataset is widely used in introductory statistics textbooks and examples and
 :::
 
 
-8. Per capita income in 1960 dollars for European countries and the percent of the labor force that works in agriculture in 1960 are given in the dataset [agriculture]{.data} ("OECD economic development," 2013). The first six rows of this dataset are shown in @tbl-Agriculture.
+8. **Income and Agricultural Labor** Per capita income in 1960 dollars for European countries and the percent of the labor force that works in agriculture in 1960 are given in the dataset [agriculture]{.data} ("OECD economic development," 2013). The first six rows of this dataset are shown in @tbl-Agriculture.
 
     a. Create a scatterplot of per capita income versus percent of labor force in agriculture, using percent of labor force in agriculture as the predictor variable and per capita income (in 1960 dollars) as the response variable. Label both variables clearly, and determine whether the points appear to follow a linear pattern.
 
@@ -782,7 +781,7 @@ The dataset is widely used in introductory statistics textbooks and examples and
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [agriculture]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [agriculture]{.data}.
 
 </div>
 
@@ -820,7 +819,7 @@ Reference: Data And Story Library
 
 :::
 
-9. Cigarette smoking and cancer have been linked. The number of deaths per one hundred thousand from bladder cancer and the number of cigarettes sold per capita in 1960 are given in the dataset [cancer_1]{.data} ("Smoking and cancer," 2013). The first six rows of the data are shown in @tbl-Cancerbladder.
+9. **Cigarettes and Bladder Cancer** Cigarette smoking and cancer have been linked. The number of deaths per one hundred thousand from bladder cancer and the number of cigarettes sold per capita in 1960 are given in the dataset [cancer_1]{.data} ("Smoking and cancer," 2013). The first six rows of the data are shown in @tbl-Cancerbladder.
 
     a. Create a scatterplot of deaths from bladder cancer versus number of cigarettes sold per capita, using number of cigarettes sold per capita as the predictor variable and number of deaths per one hundred thousand from bladder cancer as the response variable. Label both variables clearly, and determine whether the points appear to follow a linear pattern.
 
@@ -834,7 +833,7 @@ Reference: Data And Story Library
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [cancer_1]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cancer_1]{.data}.
 
 </div>
 
@@ -871,7 +870,7 @@ Reference: Data And Story Library
 
 :::
 
-10. The weight of a car can influence the mileage that the car can obtain. A random sample of cars' weights and mileage was collected and reported in the dataset [cars]{.data}, with the first six rows shown in @tbl-Cars ("us auto mileage," 2019).
+10. **Car Weight and Mileage** The weight of a car can influence the mileage that the car can obtain. A random sample of cars' weights and mileage was collected and reported in the dataset [cars]{.data}, with the first six rows shown in @tbl-Cars ("us auto mileage," 2019).
 
     a. Create a scatterplot of mileage versus car weight, using car weight (in pounds) as the predictor variable and mileage (in miles per gallon) as the response variable. Label both variables clearly, and determine whether the points appear to follow a linear pattern.
 
@@ -889,7 +888,7 @@ Reference: Data And Story Library
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [cars]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cars]{.data}.
 
 </div>
 
@@ -1069,9 +1068,9 @@ These examples reinforce an important principle: correlation indicates an associ
 
 ### Homework for @sec-correlation
 
-**For each problem, state the random variables.The datasets in this section are in section 10.1 and will be used in section 10.3.**
+**For each problem, state the random variables. The datasets in this section are in the homework for @sec-Regression and will be used in the homework for @sec-inference-regression.**
 
-1. When an anthropologist finds skeletal remains, they often estimate the height of the person using measurements of certain bones. The height of a person (in cm) and the length of their first metacarpal bone (in mm) were collected. The data are in the [height_vs_metacarp]{.data} dataset, and the first six rows are shown in @tbl-Metacarpal ("Prediction of height," 2013).
+1. **Height and Metacarpal Length** When an anthropologist finds skeletal remains, they often estimate the height of the person using measurements of certain bones. The height of a person (in cm) and the length of their first metacarpal bone (in mm) were collected. The data are in the [height_vs_metacarp]{.data} dataset, and the first six rows are shown in @tbl-Metacarpal ("Prediction of height," 2013).
 
     a. Compute the correlation coefficient $r$ and the coefficient of determination $R^2$ using Rguroo.
 
@@ -1079,57 +1078,57 @@ These examples reinforce an important principle: correlation indicates an associ
 
     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [height_vs_metacarp]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [height_vs_metacarp]{.data}.
 
 
 **Code book for Dataset Metacarpal is below** @tbl-Metacarpal.
 
 </div>
 
-2. @tbl-House contains the first six observations of house price and the annual rental income the house generates ("Capital and rental," 2013). Use the [house]{.data} dataset to analyze the relationship between house price and annual rental income.
+2. **House Value and Rental Income** @tbl-House contains the first six observations of house price and the annual rental income the house generates ("Capital and rental," 2013). Use the [house]{.data} dataset to analyze the relationship between house price and annual rental income.
 
     a. Compute the correlation coefficient $r$ and the coefficient of determination $R^2$ using Rguroo.
 
     b. Based on the value of $r$, state whether the relationship between house price and annual rental income is positive or negative.
 
-     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
+    c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [house]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [house]{.data}.
 
 
 **Code book for Dataset House is below @tbl-House.**
 
 </div>
 
-3. The World Bank collects information on life expectancy at birth ("Life expectancy at," 2013) and the fertility rate per woman ("Fertility rate," 2013) for countries around the world. The first six rows of the [Life_exp_fert_rate]{.data} dataset for the year 2011 are shown in @tbl-Fertility. Use this dataset to analyze the relationship between life expectancy and fertility rate.
+3. **Fertility Rate and Life Expectancy** The World Bank collects information on life expectancy at birth ("Life expectancy at," 2013) and the fertility rate per woman ("Fertility rate," 2013) for countries around the world. The first six rows of the [Life_exp_fert_rate]{.data} dataset for the year 2011 are shown in @tbl-Fertility. Use this dataset to analyze the relationship between life expectancy and fertility rate.
 
     a. Compute the correlation coefficient $r$ and the coefficient of determination $R^2$ using Rguroo.
 
     b. Based on the value of $r$, state whether the relationship between life expectancy and fertility rate is positive or negative.
 
-     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
+    c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Life_exp_fert_rate]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Life_exp_fert_rate]{.data}.
 
 **Code book for Dataset Fertility is below @tbl-Fertility.**
 
 </div>
 
 
-4. The World Bank collected data on the percentage of gross domestic product (GDP) that a country spends on health expenditures (Current health expenditure (% of GDP), 2019), the fertility rate (Fertility rate, total (births per woman), 2019), and the percentage of women receiving prenatal care (Pregnant women receiving prenatal care (%), 2019). The data for the countries where this information is available are in the [fertility_prenatal]{.data} dataset, and the first six rows are shown in @tbl-Fert_prenatal. 
+4. **Health Expenditures and Fertility Rate** The World Bank collected data on the percentage of gross domestic product (GDP) that a country spends on health expenditures (Current health expenditure (% of GDP), 2019), the fertility rate (Fertility rate, total (births per woman), 2019), and the percentage of women receiving prenatal care (Pregnant women receiving prenatal care (%), 2019). The data for the countries where this information is available are in the [fertility_prenatal]{.data} dataset, and the first six rows are shown in @tbl-Fert_prenatal. 
 
    Use this dataset to analyze the relationship between the percentage spent on health expenditures and the percentage of women receiving prenatal care.
 
@@ -1139,18 +1138,18 @@ These examples reinforce an important principle: correlation indicates an associ
 
     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [fertility_prenatal]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [fertility_prenatal]{.data}.
 
 
 **Code book for Dataset Fert_prenatal is below @tbl-Fert_prenatal.**
 
 </div>
 
-5. The height and weight of baseball players are recorded in the [baseball]{.data} dataset, and the first six rows are shown in @tbl-Baseball ("MLB heightsweights," 2013). Use this dataset to analyze the relationship between height and weight.
+5. **Baseball Players' Height and Weight** The height and weight of baseball players are recorded in the [baseball]{.data} dataset, and the first six rows are shown in @tbl-Baseball ("MLB heightsweights," 2013). Use this dataset to analyze the relationship between height and weight.
 
     a. Compute the correlation coefficient $r$ and the coefficient of determination $R^2$ using Rguroo.
 
@@ -1158,17 +1157,17 @@ These examples reinforce an important principle: correlation indicates an associ
 
     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [baseball]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [baseball]{.data}.
 
 **Code book for Dataset Baseball is below @tbl-Baseball.**
 
 </div>
 
-6. Different species have different body weights and brain weights. The [body]{.data} dataset contains measurements of these two variables, and the first six rows are shown in @tbl-Body ("Brain2bodyweight," 2013). Use this dataset to analyze the relationship between body weight and brain weight.
+6. **Body and Brain Weights** Different species have different body weights and brain weights. The [body]{.data} dataset contains measurements of these two variables, and the first six rows are shown in @tbl-Body ("Brain2bodyweight," 2013). Use this dataset to analyze the relationship between body weight and brain weight.
 
     a. Compute the correlation coefficient $r$ and the coefficient of determination $R^2$ using Rguroo.
 
@@ -1176,17 +1175,17 @@ These examples reinforce an important principle: correlation indicates an associ
 
     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [body]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [body]{.data}.
 
 **Code book for Dataset Body is below @tbl-Body.**
 
 </div>
 
-7. A sample of hot dogs was taken, and the amount of sodium (in mg) and the number of calories were measured ("Data hotdogs," 2013). The data are in the [hotdog]{.data} dataset, and the first six rows are shown in @tbl-Hotdog. Use this dataset to analyze the relationship between sodium content and calories.
+7. **Hot Dog Sodium and Calories** A sample of hot dogs was taken, and the amount of sodium (in mg) and the number of calories were measured ("Data hotdogs," 2013). The data are in the [hotdog]{.data} dataset, and the first six rows are shown in @tbl-Hotdog. Use this dataset to analyze the relationship between sodium content and calories.
 
     a. Compute the correlation coefficient $r$ and the coefficient of determination $R^2$ using Rguroo.
 
@@ -1194,19 +1193,19 @@ These examples reinforce an important principle: correlation indicates an associ
 
     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
     e. Can additional sodium cause higher calories? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [hotdog]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [hotdog]{.data}.
 
 **Code book for Dataset Hotdog is below @tbl-Hotdog.**
 
 </div>
 
-8. Per capita income (in 1960 dollars) for European countries and the percentage of the labor force working in agriculture in 1960 are recorded in the [agriculture]{.data} dataset. The first six rows are shown in @tbl-Agriculture ("OECD economic development," 2013). Use this dataset to analyze the relationship between per capita income and the percentage of the labor force in agriculture.
+8. **Income and Agricultural Labor** Per capita income (in 1960 dollars) for European countries and the percentage of the labor force working in agriculture in 1960 are recorded in the [agriculture]{.data} dataset. The first six rows are shown in @tbl-Agriculture ("OECD economic development," 2013). Use this dataset to analyze the relationship between per capita income and the percentage of the labor force in agriculture.
 
     a. Compute the correlation coefficient $r$ and the coefficient of determination $R^2$ using Rguroo.
 
@@ -1214,20 +1213,20 @@ These examples reinforce an important principle: correlation indicates an associ
 
     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
     e. Does this relationship imply that changes in per capita income cause changes in the percentage of the labor force working in agriculture? Explain your reasoning.
 
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [agriculture]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [agriculture]{.data}.
 
 **Code book for Dataset Agriculture is @tbl-Agriculture.**
 
 </div>
 
-9. Cigarette smoking and cancer have been linked. The number of deaths per one hundred thousand people from bladder cancer and the number of cigarettes sold per capita in 1960 are recorded in the [cancer_1]{.data} dataset. The first six rows are shown in @tbl-Cancerbladder ("Smoking and cancer," 2013). Use this dataset to analyze the relationship between cigarette sales per capita and bladder cancer death rates.
+9. **Cigarettes and Bladder Cancer** Cigarette smoking and cancer have been linked. The number of deaths per one hundred thousand people from bladder cancer and the number of cigarettes sold per capita in 1960 are recorded in the [cancer_1]{.data} dataset. The first six rows are shown in @tbl-Cancerbladder ("Smoking and cancer," 2013). Use this dataset to analyze the relationship between cigarette sales per capita and bladder cancer death rates.
 
     a. Compute the correlation coefficient $r$ and the coefficient of determination $R^2$ using Rguroo.
 
@@ -1235,20 +1234,20 @@ These examples reinforce an important principle: correlation indicates an associ
 
     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
     e. Does this relationship imply that cigarette consumption causes bladder cancer? Explain your reasoning.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [cancer_1]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cancer_1]{.data}.
 
 </div>
 
-The codebook for the dataset [cancer](#code-book-cancer) is given below @tbl-Cancerbladder.
+The code book for the dataset [cancer](#code-book-cancer) is given below @tbl-Cancerbladder.
 
 
-10. The weight of a car may influence the mileage the car obtains. A random sample of car weights and mileage values was collected and is recorded in the [cars]{.data} dataset. The first six rows are shown in @tbl-Cars ("us auto mileage," 2019). Use this dataset to analyze the relationship between car weight and mileage.
+10. **Car Weight and Mileage** The weight of a car may influence the mileage the car obtains. A random sample of car weights and mileage values was collected and is recorded in the [cars]{.data} dataset. The first six rows are shown in @tbl-Cars ("us auto mileage," 2019). Use this dataset to analyze the relationship between car weight and mileage.
 
     a. Compute the correlation coefficient $r$ and the coefficient of determination $R^2$ using Rguroo.
 
@@ -1256,29 +1255,29 @@ The codebook for the dataset [cancer](#code-book-cancer) is given below @tbl-Can
 
     c. Based on the value of $r$, would you describe the linear relationship as strong, moderate, or weak? Explain briefly.
 
-    d. Interpret the value of $R^2$ in context. 
+    d. Interpret the value of $R^2$ in context.
 
     e. Does this relationship imply that car weight causes changes in mileage? Explain your reasoning.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [cars]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cars]{.data}.
 
 **Code book for Dataset Cars is below @tbl-Cars.**
 
 </div>
 
-11.	A researcher measures the effect of fertilizer on plant growth by randomly assigning identical plants to receive either no fertilizer or a specific amount of fertilizer. After six weeks, the plants that received fertilizer are, on average, taller than those that did not. Does this study provide evidence that fertilizer causes increased plant growth? Explain your answer.
+11.	**Fertilizer and Plant Growth** A researcher measures the effect of fertilizer on plant growth by randomly assigning identical plants to receive either no fertilizer or a specific amount of fertilizer. After six weeks, the plants that received fertilizer are, on average, taller than those that did not. Does this study provide evidence that fertilizer causes increased plant growth? Explain your answer.
 
-12. In a laboratory experiment, participants are randomly assigned to consume either a caffeinated beverage or a caffeine-free beverage that looks and tastes the same. After 30 minutes, reaction times are measured. Participants who consumed caffeine had faster reaction times on average. Does this study provide evidence that caffeine causes faster reaction times? Explain your answer.
+12. **Caffeine and Reaction Time** In a laboratory experiment, participants are randomly assigned to consume either a caffeinated beverage or a caffeine-free beverage that looks and tastes the same. After 30 minutes, reaction times are measured. Participants who consumed caffeine had faster reaction times on average. Does this study provide evidence that caffeine causes faster reaction times? Explain your answer.
 
-13. There is a correlation between police expenditure and crime rate. Does this mean that spending more money on police causes the crime rate to decrease? Explain your answer. If you believe another variable may be influencing both, identify a possible confounding variable.
+13. **Police Spending and Crime** There is a correlation between police expenditure and crime rate. Does this mean that spending more money on police causes the crime rate to decrease? Explain your answer. If you believe another variable may be influencing both, identify a possible confounding variable.
 
-14.	There is a correlation between tobacco sales and alcohol sales. Does this mean that using tobacco causes a person to also drink alcohol? Explain your answer. If a third variable could help explain the relationship, describe a possible confounding variable.
+14.	**Tobacco and Alcohol Sales** There is a correlation between tobacco sales and alcohol sales. Does this mean that using tobacco causes a person to also drink alcohol? Explain your answer. If a third variable could help explain the relationship, describe a possible confounding variable.
 
-15.	There is a correlation between the average temperature in a location and the mortality rate from breast cancer. Does this mean that higher temperatures cause more women to die of breast cancer? Explain your answer. Identify a possible confounding variable, if one exists.
+15.	**Temperature and Breast Cancer** There is a correlation between the average temperature in a location and the mortality rate from breast cancer. Does this mean that higher temperatures cause more women to die of breast cancer? Explain your answer. Identify a possible confounding variable, if one exists.
 
-16.	There is a correlation between the length of time a tableware company polishes a dish and the price of the dish. Does this mean that the time a plate is polished determines the price of the dish? Explain your answer. If appropriate, suggest a possible confounding variable that could explain the relationship.
+16.	**Polishing Time and Price** There is a correlation between the length of time a tableware company polishes a dish and the price of the dish. Does this mean that the time a plate is polished determines the price of the dish? Explain your answer. If appropriate, suggest a possible confounding variable that could explain the relationship.
 
 ## Inference for Regression and Correlation {#sec-inference-regression}
 
@@ -1481,172 +1480,172 @@ Finally, when examining a residual-versus-fit plot or a normal probability plot,
 
 ### Homework for @sec-inference-regression
 
-**For each problem, state the random variables. The dataset in this section are in the homework for section 10.1 and were also used in section 10.2.**
+**For each problem, state the random variables. The datasets in this section are in the homework for @sec-Regression and were also used in the homework for @sec-correlation.**
 
-1.  When an anthropologist finds skeletal remains, they need to estimate the height of the person. The height of a person (in cm) and the length of their metacarpal bone 1 (in mm) were collected. The data are in the [height_vs_metacarp]{.data} dataset, and the first six rows of the data are shown in @tbl-Metacarpal ("Prediction of height," 2013).
+1.  **Height and Metacarpal Length** When an anthropologist finds skeletal remains, they need to estimate the height of the person. The height of a person (in cm) and the length of their metacarpal bone 1 (in mm) were collected. The data are in the [height_vs_metacarp]{.data} dataset, and the first six rows of the data are shown in @tbl-Metacarpal ("Prediction of height," 2013).
 
-    a.  Compute and interpret a 99% prediction interval for the height of a person with a metacarpal length of 44 mm.
+    a. Compute and interpret a 99% prediction interval for the height of a person with a metacarpal length of 44 mm.
 
-    b.  Conduct a hypothesis test to determine whether there is a linear relationship between the length of metacarpal bone 1 and the height of a person. Write the null and alternative hypotheses in the context of this problem, test at the 1% significance level, and state your conclusion in context.
+    b. Conduct a hypothesis test to determine whether there is a linear relationship between the length of metacarpal bone 1 and the height of a person. Write the null and alternative hypotheses in the context of this problem, test at the 1% significance level, and state your conclusion in context.
 
-    c.  Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
+    c. Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
 
-    d.  Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
+    d. Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [height_vs_metacarp]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [height_vs_metacarp]{.data}.
 
 **Code book for Dataset Metacarpal is below @tbl-Metacarpal.**
 </div>
 
-2.  @tbl-House contains the first six values of house price and the amount of rental income per year that the house generates. The full dataset is available in [house_vs_rent]{.data}.
+2.  **House Value and Rental Income** @tbl-House contains the first six values of house price and the amount of rental income per year that the house generates. The full dataset is available in [house_vs_rent]{.data}.
 
-    a.  Compute and interpret a 95% prediction interval for the annual rental income on a house worth $230,000.
+    a. Compute and interpret a 95% prediction interval for the annual rental income on a house worth $230,000.
 
-    b.  Conduct a hypothesis test to determine whether there is a linear relationship between house value and annual rental income. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
+    b. Conduct a hypothesis test to determine whether there is a linear relationship between house value and annual rental income. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
 
-    c.  Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
+    c. Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
 
-    d.  Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
+    d. Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [house]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [house]{.data}.
 
 **Code book for Dataset House is below @tbl-House.**
 
 </div>
 
-3.  The World Bank collects information on life expectancy for each country and the fertility rate per woman in each country ("Fertility rate," 2013). The first six rows of the [Life_exp_fert_rate]{.data} dataset for the year 2011 are shown in @tbl-Fertility.
+3.  **Fertility Rate and Life Expectancy** The World Bank collects information on life expectancy for each country and the fertility rate per woman in each country ("Fertility rate," 2013). The first six rows of the [Life_exp_fert_rate]{.data} dataset for the year 2011 are shown in @tbl-Fertility.
 
-    a.  Compute and interpret a 99% prediction interval for the life expectancy of a country with a fertility rate of 2.7.
+    a. Compute and interpret a 99% prediction interval for the life expectancy of a country with a fertility rate of 2.7.
 
-    b.  Conduct a hypothesis test to determine whether there is a linear relationship between fertility rate and life expectancy. Write the null and alternative hypotheses in the context of this problem, test at the 1% significance level, and state your conclusion in context.
+    b. Conduct a hypothesis test to determine whether there is a linear relationship between fertility rate and life expectancy. Write the null and alternative hypotheses in the context of this problem, test at the 1% significance level, and state your conclusion in context.
 
-    c.  Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
+    c. Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
 
-    d.  Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
+    d. Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Life_exp_fert_rate]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [Life_exp_fert_rate]{.data}.
 
 **Code book for Dataset Fertility is below @tbl-Fertility.**
 
 </div>
 
-4.  The World Bank collected data on the percentage of gross domestic product (GDP) that a country spends on health expenditures (Current health expenditure (% of GDP), 2019), the fertility rate of the country (Fertility rate, total (births per woman), 2019), and the percentage of women receiving prenatal care (Pregnant women receiving prenatal care (%), 2019). The data for the countries where this information is available are in the [fertility_prenatal]{.data} dataset, and the first six rows are shown in @tbl-Fert_prenatal.
+4.  **Health Expenditures and Fertility Rate** The World Bank collected data on the percentage of gross domestic product (GDP) that a country spends on health expenditures (Current health expenditure (% of GDP), 2019), the fertility rate of the country (Fertility rate, total (births per woman), 2019), and the percentage of women receiving prenatal care (Pregnant women receiving prenatal care (%), 2019). The data for the countries where this information is available are in the [fertility_prenatal]{.data} dataset, and the first six rows are shown in @tbl-Fert_prenatal.
 
-    a.  Compute and interpret a 95% prediction interval for the percentage of women receiving prenatal care for a country that spends 5.0% of GDP on health expenditures.
+    a. Compute and interpret a 95% prediction interval for the percentage of women receiving prenatal care for a country that spends 5.0% of GDP on health expenditures.
 
-    b.  Conduct a hypothesis test to determine whether there is a linear relationship between the percentage of GDP spent on health expenditures and the percentage of women receiving prenatal care. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
+    b. Conduct a hypothesis test to determine whether there is a linear relationship between the percentage of GDP spent on health expenditures and the percentage of women receiving prenatal care. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
 
-    c.  Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
+    c. Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
 
-    d.  Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
+    d. Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [fertility_prenatal]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [fertility_prenatal]{.data}.
 
 
 **Code book for Dataset Fert_prenatal is below @tbl-Fert_prenatal.**
 
 </div>
 
-5.  The height and weight of baseball players are in the [baseball]{.data} dataset, and the first six rows of the data are shown in @tbl-Baseball.
+5.  **Baseball Players' Height and Weight** The height and weight of baseball players are in the [baseball]{.data} dataset, and the first six rows of the data are shown in @tbl-Baseball.
 
-    a.  Compute and interpret a 95% prediction interval for the weight of a baseball player who is 75 inches tall.
+    a. Compute and interpret a 95% prediction interval for the weight of a baseball player who is 75 inches tall.
 
-    b.  Conduct a hypothesis test to determine whether there is a linear relationship between height and weight of baseball players. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
+    b. Conduct a hypothesis test to determine whether there is a linear relationship between height and weight of baseball players. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
 
-    c.  Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
+    c. Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
 
-    d.  Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
+    d. Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [baseball]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [baseball]{.data}.
 
 **Code book for Dataset Baseball is below @tbl-Baseball.**
 
 </div>
 
-6.  Different species have different body weights and brain weights. The [body]{.data} dataset contains data on these two variables, and the first six rows are shown in @tbl-Body.
+6.  **Body and Brain Weights** Different species have different body weights and brain weights. The [body]{.data} dataset contains data on these two variables, and the first six rows are shown in @tbl-Body.
 
-    a.  Compute and interpret a 99% prediction interval for the brain weight of a species that has a body weight of 62 kg.
+    a. Compute and interpret a 99% prediction interval for the brain weight of a species that has a body weight of 62 kg.
 
-    b.  Conduct a hypothesis test to determine whether there is a linear relationship between body weight and brain weight. Write the null and alternative hypotheses in the context of this problem, test at the 1% significance level, and state your conclusion in context.
+    b. Conduct a hypothesis test to determine whether there is a linear relationship between body weight and brain weight. Write the null and alternative hypotheses in the context of this problem, test at the 1% significance level, and state your conclusion in context.
 
-    c.  Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
+    c. Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
 
-    d.  Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
+    d. Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [body]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [body]{.data}.
 
 **Code book for Dataset Body is below @tbl-Body.**
 
 </div>
 
-7.  A sample of hot dogs was taken, and the amount of sodium (in mg) and calories were measured ("Data hotdogs," 2013). The data are in the [hotdog]{.data} dataset, and the first six rows are shown in @tbl-Hotdog.
+7.  **Hot Dog Sodium and Calories** A sample of hot dogs was taken, and the amount of sodium (in mg) and calories were measured ("Data hotdogs," 2013). The data are in the [hotdog]{.data} dataset, and the first six rows are shown in @tbl-Hotdog.
 
-    a.  Compute and interpret a 95% prediction interval for the amount of sodium in a beef hot dog that contains 170 calories.
+    a. Compute and interpret a 95% prediction interval for the amount of sodium in a beef hot dog that contains 170 calories.
 
-    b.  Conduct a hypothesis test to determine whether there is a linear relationship between the amount of calories and the amount of sodium in hot dogs. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
+    b. Conduct a hypothesis test to determine whether there is a linear relationship between the amount of calories and the amount of sodium in hot dogs. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
 
-    c.  Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
+    c. Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
 
-    d.  Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
+    d. Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [hotdog]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [hotdog]{.data}.
 
 **Code book for Dataset Hotdog is below @tbl-Hotdog.**
 
 </div>
 
-8.  Per capita income (in 1960 dollars) for European countries and the percent of the labor force working in agriculture in 1960 are in the [agriculture]{.data} dataset. The first six rows are shown in @tbl-Agriculture ("OECD economic development," 2013).
+8.  **Income and Agricultural Labor** Per capita income (in 1960 dollars) for European countries and the percent of the labor force working in agriculture in 1960 are in the [agriculture]{.data} dataset. The first six rows are shown in @tbl-Agriculture ("OECD economic development," 2013).
 
-    a.  Compute and interpret a 90% prediction interval for the per capita income of a country that has 21% of its labor force working in agriculture.
+    a. Compute and interpret a 90% prediction interval for the per capita income of a country that has 21% of its labor force working in agriculture.
 
-    b.  Conduct a hypothesis test to determine whether there is a linear relationship between the percent of the labor force working in agriculture and per capita income. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
+    b. Conduct a hypothesis test to determine whether there is a linear relationship between the percent of the labor force working in agriculture and per capita income. Write the null and alternative hypotheses in the context of this problem, test at the 5% significance level, and state your conclusion in context.
 
-    c.  Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
+    c. Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
 
-    d.  Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
+    d. Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [agriculture]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [agriculture]{.data}.
 
 **Code book for Dataset Agriculture is below @tbl-Agriculture.**
 
 </div>
 
-9.  Cigarette smoking and cancer have been linked. The number of deaths per one hundred thousand from bladder cancer and the number of cigarettes sold per capita in 1960 are given in the [cancer_1]{.data} dataset, with the first six rows shown in @tbl-Cancerbladder ("Smoking and cancer," 2013).
+9.  **Cigarettes and Bladder Cancer** Cigarette smoking and cancer have been linked. The number of deaths per one hundred thousand from bladder cancer and the number of cigarettes sold per capita in 1960 are given in the [cancer_1]{.data} dataset, with the first six rows shown in @tbl-Cancerbladder ("Smoking and cancer," 2013).
 
-    a.  Compute and interpret a 99% prediction interval for the number of deaths from bladder cancer when cigarette sales were 20 per capita.
+    a. Compute and interpret a 99% prediction interval for the number of deaths from bladder cancer when cigarette sales were 20 per capita.
 
-    b.  Conduct a hypothesis test to determine whether there is a linear relationship between the number of cigarettes sold per capita and the number of deaths from bladder cancer. Write the null and alternative hypotheses in the context of this problem, test at the 1% significance level, and state your conclusion in context.
+    b. Conduct a hypothesis test to determine whether there is a linear relationship between the number of cigarettes sold per capita and the number of deaths from bladder cancer. Write the null and alternative hypotheses in the context of this problem, test at the 1% significance level, and state your conclusion in context.
 
-    c.  Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
+    c. Examine the residual-versus-fit plot from your fitted linear regression model. Does the plot suggest that the assumption of constant variance is satisfied? Explain.
 
-    d.  Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
+    d. Examine the normal probability plot for the residuals. Does the plot suggest that the assumption of normality of the errors is satisfied? Explain.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [cancer_1]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cancer_1]{.data}.
 
 
-See the [codebook for the cancer dataset](#code-book-cancer)
+See the [code book for the cancer dataset](#code-book-cancer)
 
 </div>
 
-10. The weight of a car can influence the mileage that the car can obtain. A random sample of car weights and mileage values is given in the [cars]{.data} dataset. The first six rows of the data are shown in @tbl-Cars ("us auto mileage," 2019).
+10. **Car Weight and Mileage** The weight of a car can influence the mileage that the car can obtain. A random sample of car weights and mileage values is given in the [cars]{.data} dataset. The first six rows of the data are shown in @tbl-Cars ("us auto mileage," 2019).
 
     a. Compute and interpret a 95% prediction interval for the mileage of a car that weighs 3800 pounds.
 
@@ -1658,7 +1657,7 @@ See the [codebook for the cancer dataset](#code-book-cancer)
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [cars]{.data}.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Statistics using Rguroo]{.repo}, with the dataset name [cars]{.data}.
 
 **Code book for Dataset Cars is below @tbl-Cars.**
 
