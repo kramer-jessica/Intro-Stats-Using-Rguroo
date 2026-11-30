@@ -57,3 +57,5 @@ book:
     - chi_square_inference.qmd
     - anova.qmd
     - References.qmd
+  appendices:
+    - accessibility.qmd
