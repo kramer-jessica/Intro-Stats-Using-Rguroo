@@ -202,7 +202,7 @@ Click to expand the box below see how to create a probability histogram for [tab
 
 :::: {#Creating-Probability-Histogram-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a Probability Histogram in Rguroo"}
 
-**Before you begin:** Make sure you have already imported the [table_5_1_1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-5).
+**Before you begin:** Make sure you have already imported the [table_5_1_1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-5).
 
 1. Open the **Plots** toolbox in Rguroo.  
 2. Open the [Create Plot]{.dpd} dropdown, and select [Histogram]{.fun}. This opens the Histogram dialog.  
@@ -275,7 +275,7 @@ Click to expand the box below to see how to find the mean and standard deviation
 
 :::: {#Finding-Expected-Value-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding Expected Value and Standard Deviation in Rguroo"}
 
-**Before you begin:** Make sure you have already imported the [table_5_1_1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-5).
+**Before you begin:** Make sure you have already imported the [table_5_1_1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-5).
 
 1. Open the **Analysis** toolbox in Rguroo.  
 2. Select [Numerical Summaries]{.fun}. This opens the Numerical Summaries dialog.  
@@ -366,7 +366,7 @@ Click to expand the box below see how to create a new dataset.
 
 ::::
 
-Use Rguroo and the steps from the last example [here](#exm-expected-value1) to find the expected value.  
+Use Rguroo and [the steps from the last example](#exm-expected-value1) to find the expected value.  
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialogs: expected value of the Arizona Lottery"}
 

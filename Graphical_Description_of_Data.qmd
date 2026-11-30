@@ -114,7 +114,7 @@ Kozak, 2019
 Click to expand the box below see how to create a frequency and relative frequency distribution for [vehicle]{.var} type.
 
 :::: {#Creating-Frequency-Distribution-of-Vehicle-Type-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating Frequency and Relative Frequency Distributions of Vehicle Type in Rguroo"}
-**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-2).
+**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-2).
 
 1.  Open the **Analytics** toolbox in Rguroo.\
 2.  Open the [Analysis]{.dpd} dropdown, and select [Tabulation]{.fun} and [Categorical]{.fun}. This opens the Data Tabulation dialog.\
@@ -169,7 +169,7 @@ Use the [class_survey1]{.data} dataset to create a barplot of [vehicle]{.var} ty
 Click to expand the box below see how to create the barplot for [vehicle]{.var} type.
 
 :::: {#Creating-Bar-Graph-of-Vehicle-Type-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating Barplot of Vehicle Type in Rguroo"}
-**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-2).
+**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-2).
 
 1.  Open the **Plots** toolbox in Rguroo.\
 2.  Open the [Create Plot]{.dpd} dropdown, and select [Barplot]{.fun}. This opens the [Barplot]{.dialog} dialog.\
@@ -220,7 +220,7 @@ Use the [class_survey1]{.data} dataset to create a relative frequency barplot of
 ::: {.callout-tip .solution-callout collapse="true" icon="false"}
 ## 🔎 Solution
 
-To create a relative frequency barplot, follow the directions for creating a barplot [here](#Creating-Bar-Graph-of-Vehicle-Type-in-Rguroo). Then, select the [Proportion]{.des} checkbox to obtain a relative frequency barplot. Don't forget to change your y-axis label to proportion as well.
+To create a relative frequency barplot, follow the [directions for creating a barplot](#Creating-Bar-Graph-of-Vehicle-Type-in-Rguroo). Then, select the [Proportion]{.des} checkbox to obtain a relative frequency barplot. Don't forget to change your y-axis label to proportion as well.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Dialog box for creating a relative frequency distribution"
@@ -261,7 +261,7 @@ Use the [class_survey1]{.data} to create a bar chart of [vehicle]{.var} type by 
 ::: {.callout-tip .solution-callout collapse="true" icon="false"}
 ## 🔎 Solution
 
-To create a barplot of [vehicle]{.var} by [gender]{.var}, follow the directions for creating a barplot [here](#Creating-Bar-Graph-of-Vehicle-Type-in-Rguroo). Then, in the barplot dialog box, select the [gender]{.var} variable from the [Factor 1]{.dpd} dropdown and the [vehicle]{.var} variable from the [Factor 2]{.dpd} dropdown. Don't forget to title your graph appropriately. A picture of the dialog box is shown below.
+To create a barplot of [vehicle]{.var} by [gender]{.var}, follow the [directions for creating a barplot](#Creating-Bar-Graph-of-Vehicle-Type-in-Rguroo). Then, in the barplot dialog box, select the [gender]{.var} variable from the [Factor 1]{.dpd} dropdown and the [vehicle]{.var} variable from the [Factor 2]{.dpd} dropdown. Don't forget to title your graph appropriately. A picture of the dialog box is shown below.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Dialog box for barplot of vehicle type by gender"
@@ -310,7 +310,7 @@ Use the [class_survey1]{.data} dataset to
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
 ## 🔎 Solution
 
-(a) To create a barplot of [winter]{.var} by [gender]{.var}, follow the directions for creating a barplot [here](#exm-drawing-a-bar-chart-by-gender). In the barplot dialog box, select the [winter]{.var} variable from the [Factor 1]{.dpd} dropdown and the [gender]{.var} variable from the [Factor 2]{.dpd} dropdown. Click below to see the Rguroo dialog. The Rguroo barplot output follows.
+(a) To create a barplot of [winter]{.var} by [gender]{.var}, follow the [directions for creating a barplot](#exm-drawing-a-bar-chart-by-gender). In the barplot dialog box, select the [winter]{.var} variable from the [Factor 1]{.dpd} dropdown and the [gender]{.var} variable from the [Factor 2]{.dpd} dropdown. Click below to see the Rguroo dialog. The Rguroo barplot output follows.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: side-by-side barplot of winter opinion by gender"}
 ![Barplot dialog showing settings for frequency barplot of winter by gender.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_winter_gender_freq.png){width="500px" fig-alt="Rguroo Barplot dialog with the class_survey1 dataset, Factor 1 winter and Factor 2 gender, Side by side and Counts selected (highlighted), title 'Barplot of Opinion About Winter', x-axis 'Gender', and y-axis 'Number of Students'."}
@@ -365,7 +365,7 @@ Use the [class_survey1]{.data} dataset to create a pie chart of [vehicle]{.var} 
 Click to expand the box below to see how to create the pie chart for vehicle type.
 
 :::: {#Creating-Pie-Chart-of-Vehicle-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating Pie Chart of Vehicle Type in Rguroo"}
-**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-2).
+**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-2).
 
 1.  Open the **Plots** toolbox in Rguroo.\
 2.  Open the [Create Plot]{.dpd} dropdown, and select [Pie Chart]{.fun}. This opens the Pie Chart dialog.\
@@ -573,7 +573,7 @@ Use the [class_survey1]{.data} to create a grouped frequency distribution for th
 Click to expand the box below see how to create a grouped frequency distribution for [distance_campus]{.var}.
 
 :::: {#Creating-Grouped-Frequency-Distribution-of-Distance-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating Grouped Frequency Distribution in Rguroo"}
-**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-2).
+**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-2).
 
 1.  Open the **Analytics** toolbox in Rguroo.\
 2.  Open the [Analysis]{.dpd} dropdown, and select [Tabulation]{.fun} and [Numerical (Binning)]{.fun}. This opens the Binning dialog.\
@@ -627,7 +627,7 @@ To create a grouped frequency distribution with 6 classes, we need to calculate 
 Click to expand the box below to see how to calculate theminimum and maximum values in Rguroo.
 
 :::: {#Calculating-min-max-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Calculating the Minimum and Maximum Values for Distance to Campus"}
-**Before you begin:** Make sure you have already imported the [class_survy1]{.data} dataset into your **Data** Toolbox, as was shown [here](#Importing-Data-to-Rguroo-Chapter-2).
+**Before you begin:** Make sure you have already imported the [class_survy1]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-2).
 
 1.  Open the **Data** toolbox.\
 2.  Click on the [Functions]{.dpd} dropdown, and select [Summary Statistic]{.fun}. This opens the [Basic Summary Statistic]{.dialog}.\
@@ -705,7 +705,7 @@ Data was collected for two semesters in a statistics class. Draw a histogram and
 Click to expand the box below see how to create a histogram for distance to campus.
 
 :::: {#Creating-Histogram-of-Distance-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating Histogram of Distance to Campus in Rguroo"}
-**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-2).
+**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-2).
 
 1.  Open the **Plots** toolbox in Rguroo.\
 2.  Open the [Create Plot]{.dpd} dropdown, and select [Histogram]{.fun}. This opens the Histogram dialog.\
@@ -736,7 +736,7 @@ knitr::include_graphics(
 
 @fig-class_data_histogram is a histogram with the highest bar on left and lowest bars on right with several gaps. This histogram shows that most students live within approximately 15 miles of campus. It also shows two outliers: one student who lives 20–25 miles from campus and another who lives 40–45 miles from campus.
 
-To create an overlay of the density plot for [distance_campus]{.var}, follow the directions for creating a histogram [here](#Creating-Histogram-of-Distance-in-Rguroo). Once you are in the histogram dialog box, edit the options in the **Type** and **Smoothing** sections by selecting "density" in both. An image of the revised dialog box is shown below. Remember to change your title and y-axis to reflect that this is now a density plot.
+To create an overlay of the density plot for [distance_campus]{.var}, follow the [directions for creating a histogram](#Creating-Histogram-of-Distance-in-Rguroo). Once you are in the histogram dialog box, edit the options in the **Type** and **Smoothing** sections by selecting "density" in both. An image of the revised dialog box is shown below. Remember to change your title and y-axis to reflect that this is now a density plot.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Dialog box for density plot"
@@ -901,9 +901,9 @@ References Chronicle of Higher Education \*, December 31, 2018.
 ::: {.callout-tip .solution-callout collapse="true" icon="false"}
 ## 🔎 Solution
 
-**Before you begin:** Make sure you have already imported the [tuition_4_year]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-2).
+**Before you begin:** Make sure you have already imported the [tuition_4_year]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-2).
 
-To create create a density plot, follow the directions for creating a histogram [here](#Creating-Histogram-of-Distance-in-Rguroo). For this example, you will select the [tuition_4_year]{.data} dataset from the [Dataset]{.dpd} dropdown, and choose the [INSTATE_TUITION]{.var} variable from the [Variable]{.dpd} dropdown. Since this is a density plot, remember to select "density" in both the **Type** and **Smoothing** sections. Also, remember to label your graph appropriately. An image of the dialog box is shown below.
+To create a density plot, follow the [directions for creating a histogram](#Creating-Histogram-of-Distance-in-Rguroo). For this example, you will select the [tuition_4_year]{.data} dataset from the [Dataset]{.dpd} dropdown, and choose the [INSTATE_TUITION]{.var} variable from the [Variable]{.dpd} dropdown. Since this is a density plot, remember to select "density" in both the **Type** and **Smoothing** sections. Also, remember to label your graph appropriately. An image of the dialog box is shown below.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Dialog Box for Density Plot of Instate Tuition"
@@ -1232,7 +1232,7 @@ Note: A Shore unit is a numerical measure of the hardness of materials such as r
 Click to expand the box below see how to create a scatterplot of [loss]{.var} versus [hardness]{.var}.
 
 :::: {.callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating Scatterplot in Rguroo"}
-**Before you begin:** Make sure you have already imported the [Rubber]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-2).
+**Before you begin:** Make sure you have already imported the [Rubber]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-2).
 
 1.  Open the **Plots** toolbox in Rguroo.\
 2.  Open the [Create Plot]{.dpd} dropdown, and select [Scatterplot]{.fun}. This opens the Scatterplot dialog.\
@@ -1314,7 +1314,7 @@ First, we identify which variable will be placed on each axis. Time after impact
 Click to expand the box below see how to create a time series plot (using a scaterplot) of head acceleration versus time.
 
 :::: {.callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating Time Series Plot in Rguroo"}
-**Before you begin:** Make sure you have already imported the [mcycle]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-2).
+**Before you begin:** Make sure you have already imported the [mcycle]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-2).
 
 1.  Open the **Plots** toolbox in Rguroo.\
 2.  Open the [Create Plot]{.dpd} dropdown, and select [Scatterplot]{.fun}. This opens the Scatterplot dialog.\

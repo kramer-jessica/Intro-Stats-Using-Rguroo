@@ -188,7 +188,7 @@ c. Write the null and alternative hypotheses.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [PalmerPenguins_Adelie]{.data}.
 
-**Code book for Dataset PalmerPenguins_Adelie is given [here](#code-book-palmerpenguins-adelie).**
+**[Code book for Dataset PalmerPenguins_Adelie](#code-book-palmerpenguins-adelie).**
 
 </div>
 
@@ -345,7 +345,7 @@ c. Write the null and alternative hypotheses.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
 
-**Code book for Dataset sway_elderly is given [here](#code-book-sway-elderly).**
+**[Code book for Dataset sway_elderly](#code-book-sway-elderly).**
 </div>
 
 
@@ -1506,7 +1506,7 @@ d. Give your decision.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [PalmerPenguins_Adelie]{.data}.
 
-**Code book for Dataset PalmerPenguins_Adelie is given [here](#code-book-palmerpenguins-adelie).**
+**[Code book for Dataset PalmerPenguins_Adelie](#code-book-palmerpenguins-adelie).**
 
 </div>
 
@@ -1600,7 +1600,7 @@ d. Give your overall conclusion.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
-**Code book for Dataset Emission is given [here](#code-book-emission).**
+**[Code book for Dataset Emission](#code-book-emission).**
 
 </div>
 
@@ -1622,7 +1622,7 @@ d. Give your overall conclusion.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
-**Code book for Dataset Mercury is given [here](#code-book-mercury).**
+**[Code book for Dataset Mercury](#code-book-mercury).**
 
 </div>
 
@@ -1642,7 +1642,7 @@ b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sam
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
 
-**Code book for Dataset Sugar_children is given [here](#code-book-sugar).**
+**[Code book for Dataset Sugar_children](#code-book-sugar).**
 
 </div>
 
@@ -1664,7 +1664,7 @@ d. State your decision at a significance level of $\alpha = 0.05,$ and separatel
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
 
-**Code book for Dataset Pulse_females is given [here](#code-book-pulse-females).**
+**[Code book for Dataset Pulse_females](#code-book-pulse-females).**
 </div>
 
 5. **Economic Dynamism**
@@ -1686,7 +1686,7 @@ d. Give your overall conclusion.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
-**Code book for Dataset Middle_economies is given [here](#code-book-middle-economies).**
+**[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
 </div>
 
@@ -1706,7 +1706,7 @@ b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sam
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
 
-**Code book for Dataset Fert_prenatal is given [here](#code-book-fert-prenatal).**
+**[Code book for Dataset Fert_prenatal](#code-book-fert-prenatal).**
 </div>
 
 7. **Maintaining Balance** Maintaining balance may become harder with age. In a study of steadiness, elderly subjects stood on a force platform and reacted to an unpredictable noise while the platform measured how much they swayed, in millimeters, in the forward/backward direction. The mean forward sway of younger people under the same conditions is 18.125 mm. A researcher wants to determine whether the elderly sway *more* than this value, on average. The hypotheses are
@@ -1727,7 +1727,7 @@ d. Give your overall conclusion.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
 
-**Code book for Dataset sway_elderly is given [here](#code-book-sway-elderly).**
+**[Code book for Dataset sway_elderly](#code-book-sway-elderly).**
 </div>
 
 ## The Critical Region Approach {#sec-critical-region-mean}
@@ -2042,7 +2042,7 @@ c. Give your overall conclusion.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [PalmerPenguins_Adelie]{.data}.
 
-**Code book for Dataset PalmerPenguins_Adelie is given [here](#code-book-palmerpenguins-adelie).**
+**[Code book for Dataset PalmerPenguins_Adelie](#code-book-palmerpenguins-adelie).**
 
 </div>
 
@@ -2123,7 +2123,7 @@ c. Give your overall conclusion.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
-**Code book for Dataset Emission is given [here](#code-book-emission).**
+**[Code book for Dataset Emission](#code-book-emission).**
 
 </div>
 
@@ -2144,7 +2144,7 @@ c. Give your overall conclusion.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
-**Code book for Dataset Mercury is given [here](#code-book-mercury).**
+**[Code book for Dataset Mercury](#code-book-mercury).**
 
 </div>
 
@@ -2164,7 +2164,7 @@ b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sam
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
 
-**Code book for Dataset Sugar_children is given [here](#code-book-sugar).**
+**[Code book for Dataset Sugar_children](#code-book-sugar).**
 
 </div>
 
@@ -2198,7 +2198,7 @@ c. Give your overall conclusion.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
-**Code book for Dataset Middle_economies is given [here](#code-book-middle-economies).**
+**[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
 </div>
 
@@ -2218,7 +2218,7 @@ b. Now suppose instead that $\sigma$ is unknown and must be estimated by the sam
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
 
-**Code book for Dataset Fert_prenatal is given [here](#code-book-fert-prenatal).**
+**[Code book for Dataset Fert_prenatal](#code-book-fert-prenatal).**
 </div>
 
 7. **Maintaining Balance** Maintaining balance may become harder with age. In a study of steadiness, elderly subjects stood on a force platform and reacted to an unpredictable noise while the platform measured how much they swayed, in millimeters, in the forward/backward direction. The mean forward sway of younger people under the same conditions is 18.125 mm. A researcher wants to determine whether the elderly sway *more* than this value, on average. The hypotheses are
@@ -2238,7 +2238,7 @@ c. Give your overall conclusion.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
 
-**Code book for Dataset sway_elderly is given [here](#code-book-sway-elderly).**
+**[Code book for Dataset sway_elderly](#code-book-sway-elderly).**
 </div>
 
 
@@ -2687,7 +2687,7 @@ d. Using the confidence interval, determine whether the mean CO2 emission in 201
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
-**Code book for Dataset Emission is given [here](#code-book-emission).**
+**[Code book for Dataset Emission](#code-book-emission).**
 
 </div>
 
@@ -2702,7 +2702,7 @@ d. Using the confidence interval, determine whether the mean mercury concentrati
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
-**Code book for Dataset Mercury is given [here](#code-book-mercury).**
+**[Code book for Dataset Mercury](#code-book-mercury).**
 
 </div>
 
@@ -2717,7 +2717,7 @@ d. Using each confidence interval, determine whether the mean amount of sugar in
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Sugar_children]{.data}.
 
-**Code book for Dataset Sugar_children is given [here](#code-book-sugar).**
+**[Code book for Dataset Sugar_children](#code-book-sugar).**
 
 </div>
 
@@ -2732,7 +2732,7 @@ d. Using the confidence interval, determine whether the mean pulse rate after ru
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
 
-**Code book for Dataset Pulse_females is given [here](#code-book-pulse-females).**
+**[Code book for Dataset Pulse_females](#code-book-pulse-females).**
 </div>
 
 5. **Economic Dynamism** Economic dynamism is an index of productive growth, measured on a scale from 0 (worst) to 100 (best). The dataset [Economics]{.data} contains economic data for many countries. Countries that are considered high-income have a mean economic dynamism of 60.29. We wish to estimate the mean economic dynamism of middle-income countries. Assume that the population of economic dynamism values is normally distributed. Because the population standard deviation $\sigma$ is unknown, it is estimated from the sample, and the Student $t$ distribution is used. Import the [Middle_economies]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [ED]{.var}. The first six rows of the dataset are shown in @tbl-middle-economies.
@@ -2746,7 +2746,7 @@ d. Using the confidence interval, determine whether the mean economic dynamism o
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
-**Code book for Dataset Middle_economies is given [here](#code-book-middle-economies).**
+**[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
 </div>
 
@@ -2761,11 +2761,11 @@ d. Using each confidence interval, determine whether the mean percentage of wome
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Fert_prenatal]{.data}.
 
-**Code book for Dataset Fert_prenatal is given [here](#code-book-fert-prenatal).**
+**[Code book for Dataset Fert_prenatal](#code-book-fert-prenatal).**
 </div>
 
 
-7. **Maintaining Balance** Maintaining balance may become harder with age. In a study of steadiness, elderly subjects stood on a force platform and reacted to an unpredictable noise; the platform measured how much each subject swayed, in millimeters, in the forward/backward direction. The dataset [sway_elderly]{.data} contains the forward/backward sway measurements for the elderly subjects. The mean forward sway of younger people is 18.125 mm. We wish to estimate the mean forward/backward sway among elderly subjects. Assume that the population of sway measurements is normally distributed and that, based on prior balance research, the population standard deviation is known to be $\sigma = 6$ mm. Import the [sway_elderly]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [FBSway]{.var} to obtain the sample size $n$ and sample mean $\bar{x}_{\text{obs}}.$ This dataset was obtained by filtering the full [Sway]{.data} dataset for elderly subjects. The first six rows of the dataset are shown in @tbl-sway-elderly. The codebook for this dataset is [here](#code-book-sway-elderly).
+7. **Maintaining Balance** Maintaining balance may become harder with age. In a study of steadiness, elderly subjects stood on a force platform and reacted to an unpredictable noise; the platform measured how much each subject swayed, in millimeters, in the forward/backward direction. The dataset [sway_elderly]{.data} contains the forward/backward sway measurements for the elderly subjects. The mean forward sway of younger people is 18.125 mm. We wish to estimate the mean forward/backward sway among elderly subjects. Assume that the population of sway measurements is normally distributed and that, based on prior balance research, the population standard deviation is known to be $\sigma = 6$ mm. Import the [sway_elderly]{.data} dataset into Rguroo from the book's Rguroo dataset repository and use the variable [FBSway]{.var} to obtain the sample size $n$ and sample mean $\bar{x}_{\text{obs}}.$ This dataset was obtained by filtering the full [Sway]{.data} dataset for elderly subjects. The first six rows of the dataset are shown in @tbl-sway-elderly. See the [codebook for this dataset](#code-book-sway-elderly).
 
 a. What is the sampling distribution of $\bar{X}$?
 b. Use Rguroo to construct a 95% confidence interval for the mean forward/backward sway $\mu$ among elderly subjects. Report the margin of error and the interval.
@@ -2776,7 +2776,7 @@ d. Using the confidence interval, determine whether the mean sway among elderly 
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [sway_elderly]{.data}.
 
-**Code book for Dataset sway_elderly is given [here](#code-book-sway-elderly).**
+**[Code book for Dataset sway_elderly](#code-book-sway-elderly).**
 </div>
 
 ## Checking the Normality Assumption {#sec-QQ-Plot-mean}
@@ -2851,7 +2851,7 @@ c. Based on the plot and the test together, is the normality assumption reasonab
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
-**Code book for Dataset Emission is given [here](#code-book-emission).**
+**[Code book for Dataset Emission](#code-book-emission).**
 
 </div>
 
@@ -2865,7 +2865,7 @@ c. Based on the plot and the test together, is the normality assumption reasonab
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
-**Code book for Dataset Mercury is given [here](#code-book-mercury).**
+**[Code book for Dataset Mercury](#code-book-mercury).**
 
 </div>
 
@@ -2879,7 +2879,7 @@ c. Based on the plot and the test together, is the normality assumption reasonab
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
-**Code book for Dataset Middle_economies is given [here](#code-book-middle-economies).**
+**[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
 </div>
 
@@ -2927,7 +2927,7 @@ d. Compare this large-sample interval to the $t$-based interval you constructed 
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Emission]{.data}.
 
-**Code book for Dataset Emission is given [here](#code-book-emission).**
+**[Code book for Dataset Emission](#code-book-emission).**
 
 </div>
 
@@ -2942,7 +2942,7 @@ d. Compare your result to the $t$-based test you carried out for these data in t
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Mercury]{.data}.
 
-**Code book for Dataset Mercury is given [here](#code-book-mercury).**
+**[Code book for Dataset Mercury](#code-book-mercury).**
 
 </div>
 
@@ -2957,7 +2957,7 @@ d. Compare your result to the test you carried out for these data in the homewor
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_females]{.data}.
 
-**Code book for Dataset Pulse_females is given [here](#code-book-pulse-females).**
+**[Code book for Dataset Pulse_females](#code-book-pulse-females).**
 
 </div>
 
@@ -2972,7 +2972,7 @@ d. Compare your result to the $t$-based test you carried out for these data in t
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Middle_economies]{.data}.
 
-**Code book for Dataset Middle_economies is given [here](#code-book-middle-economies).**
+**[Code book for Dataset Middle_economies](#code-book-middle-economies).**
 
 </div>
 
@@ -3157,7 +3157,7 @@ e. Interpret the results in the context of the exercise program and blood pressu
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [BP_Paired_wide]{.data}.
 
-**Code book for Dataset BP_Paired_wide is given [here](#code-book-bp-pairs-wide).**
+**[Code book for Dataset BP_Paired_wide](#code-book-bp-pairs-wide).**
 
 </div>
 :::
@@ -3469,7 +3469,7 @@ f. Interpret the results in the context of cholesterol levels and time since hea
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Cholesterol]{.data}.
 
-**Code book for Dataset Cholesterol is given [here](#code-book-cholesterol).**
+**[Code book for Dataset Cholesterol](#code-book-cholesterol).**
 
 </div>
 
@@ -3509,7 +3509,7 @@ c. Use the confidence interval to determine whether the mean cholesterol level c
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Cholesterol]{.data}.
 
-**Code book for Dataset Cholesterol is given [here](#code-book-cholesterol).**
+**[Code book for Dataset Cholesterol](#code-book-cholesterol).**
 
 </div>
 
@@ -3527,7 +3527,7 @@ f. Interpret the results in the context of east coast and west coast wholesale f
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Price]{.data}.
 
-**Code book for Dataset Price is given [here](#code-book-price).**
+**[Code book for Dataset Price](#code-book-price).**
 
 </div>
 
@@ -3571,7 +3571,7 @@ c. Use the confidence interval to determine whether the mean wholesale price dif
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Price]{.data}.
 
-**Code book for Dataset Price is given [here](#code-book-price).**
+**[Code book for Dataset Price](#code-book-price).**
 
 </div>
 
@@ -3588,7 +3588,7 @@ f. Interpret the results in the context of traffic on Friday the 6th versus Frid
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Traffic]{.data}.
 
-**Code book for Dataset Traffic is given [here](#code-book-traffic).**
+**[Code book for Dataset Traffic](#code-book-traffic).**
 
 </div>
 
@@ -3636,7 +3636,7 @@ c. Use the confidence interval to determine whether the mean number of vehicles 
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Traffic]{.data}.
 
-**Code book for Dataset Traffic is given [here](#code-book-traffic).**
+**[Code book for Dataset Traffic](#code-book-traffic).**
 
 </div>
 
@@ -3653,7 +3653,7 @@ f. Interpret the results in the context of Reiki treatment and pain.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Reiki]{.data}.
 
-**Code book for Dataset Reiki is given [here](#code-book-reiki).**
+**[Code book for Dataset Reiki](#code-book-reiki).**
 
 </div>
 
@@ -3696,7 +3696,7 @@ c. Use the confidence interval to determine whether Reiki changes mean pain. Not
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Reiki]{.data}.
 
-**Code book for Dataset Reiki is given [here](#code-book-reiki).**
+**[Code book for Dataset Reiki](#code-book-reiki).**
 
 </div>
 
@@ -3713,7 +3713,7 @@ f. Interpret the results in the context of female labor force participation in 1
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Labor]{.data}.
 
-**Code book for Dataset Labor is given [here](#code-book-labor).**
+**[Code book for Dataset Labor](#code-book-labor).**
 
 </div>
 
@@ -3761,7 +3761,7 @@ knitr::kable(head(Labor))
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Labor]{.data}.
 
-**Code book for Dataset Labor is given [here](#code-book-labor).**
+**[Code book for Dataset Labor](#code-book-labor).**
 
 </div>
 
@@ -3778,7 +3778,7 @@ knitr::kable(head(Labor))
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_males]{.data}.
 
-**Code book for Dataset Pulse_males is given [here](#code-book-pulse-males).**
+**[Code book for Dataset Pulse_males](#code-book-pulse-males).**
 
 </div>
 
@@ -3825,7 +3825,7 @@ knitr::kable(head(Pulse_males))
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Pulse_males]{.data}.
 
-**Code book for Dataset Pulse_males is given [here](#code-book-pulse-males).**
+**[Code book for Dataset Pulse_males](#code-book-pulse-males).**
 
 </div>
 
@@ -4045,7 +4045,7 @@ f\. Interpret the results in the context of the relationship between age and sup
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](proportion inference.qmd#code-book-gss2024).**
 
 </div>
 :::
@@ -4229,7 +4229,7 @@ f. Interpret the results in the context of male and female household incomes.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
 
-**Code book for Dataset nhanes is given [here](#code-book-nhanes).**
+**[Code book for Dataset nhanes](#code-book-nhanes).**
 
 </div>
 
@@ -4273,7 +4273,7 @@ d. Use the confidence interval to determine whether the mean incomes differ. Doe
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
 
-**Code book for Dataset nhanes is given [here](#code-book-nhanes).**
+**[Code book for Dataset nhanes](#code-book-nhanes).**
 
 </div>
 
@@ -4290,7 +4290,7 @@ f. Interpret the results in the context of brain volume and schizophrenia.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Brain]{.data}.
 
-**Code book for Dataset Brain is given [here](#code-book-brain).**
+**[Code book for Dataset Brain](#code-book-brain).**
 
 </div>
 
@@ -4331,7 +4331,7 @@ d. Note that the test in Problem 3 was one-sided ($H_a: \mu_1 - \mu_2 < 0$), whi
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Brain]{.data}.
 
-**Code book for Dataset Brain is given [here](#code-book-brain).**
+**[Code book for Dataset Brain](#code-book-brain).**
 
 </div>
 
@@ -4349,7 +4349,7 @@ f. Interpret the results in the context of river lengths and outflow.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Length]{.data}.
 
-**Code book for Dataset Length is given [here](#code-book-length).**
+**[Code book for Dataset Length](#code-book-length).**
 
 </div>
 
@@ -4392,7 +4392,7 @@ d. Use the confidence interval to determine whether the mean lengths differ. Doe
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Length]{.data}.
 
-**Code book for Dataset Length is given [here](#code-book-length).**
+**[Code book for Dataset Length](#code-book-length).**
 
 </div>
 
@@ -4409,7 +4409,7 @@ f. Interpret the results in the context of infant crying time and handling metho
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Crying]{.data}.
 
-**Code book for Dataset Crying is given [here](#code-book-crying).**
+**[Code book for Dataset Crying](#code-book-crying).**
 
 </div>
 
@@ -4443,7 +4443,7 @@ knitr::kable(head(Crying))
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Crying]{.data}.
 
-**Code book for Dataset Crying is given [here](#code-book-crying).**
+**[Code book for Dataset Crying](#code-book-crying).**
 
 </div>
 
@@ -4458,7 +4458,7 @@ d. Note that the test in Problem 7 was one-sided ($H_a: \mu_1 - \mu_2 > 0$), whi
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Crying]{.data}.
 
-**Code book for Dataset Crying is given [here](#code-book-crying).**
+**[Code book for Dataset Crying](#code-book-crying).**
 
 </div>
 
@@ -4593,7 +4593,7 @@ d. Compare your result to the $t$-based test you carried out for these data in t
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
 
-**Code book for Dataset nhanes is given [here](#code-book-nhanes).**
+**[Code book for Dataset nhanes](#code-book-nhanes).**
 
 </div>
 
@@ -4608,7 +4608,7 @@ d. Compare this large-sample interval to the $t$-based interval you constructed 
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [nhanes]{.data}.
 
-**Code book for Dataset nhanes is given [here](#code-book-nhanes).**
+**[Code book for Dataset nhanes](#code-book-nhanes).**
 
 </div>
 
@@ -4623,7 +4623,7 @@ d. The worked example @exm-two-mean-unknown-sigma-ci constructed a $t$-based 95%
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](proportion inference.qmd#code-book-gss2024).**
 
 </div>
 
@@ -4638,6 +4638,6 @@ d. Compare your result to the $t$-based test you carried out for these data in t
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Brain]{.data}.
 
-**Code book for Dataset Brain is given [here](#code-book-brain).**
+**[Code book for Dataset Brain](#code-book-brain).**
 
 </div>

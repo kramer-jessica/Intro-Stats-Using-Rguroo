@@ -404,7 +404,7 @@ To take a simple random sample using Rguroo, we first need to identify which col
 Click to expand the box below to see how to take a simple random sample of size 5 for [gender]{.var} type.
 
 :::: {#Creating-SRS-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Taking a Simple Random Sample in Rguroo"}
-**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-1).
+**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-1).
 
 1.  Open the **Probability-Simulation** toolbox in Rguroo.\
 2.  Open the [Probability]{.dpd} dropdown, and select [Random Selection]{.fun}. This opens the Random Selection dialog.\
@@ -468,7 +468,7 @@ Just as we did in the last example, we need to know what column the variable [ve
 Click to expand the box below see how to take a proportional stratified sample of size 5 for [vehicle]{.var} using [gender]{.var} as the strata.
 
 :::: {#Creating-stratified-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Taking a Stratified Sample in Rguroo"}
-**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-1).
+**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-1).
 
 1.  Open the **Probability-Simulation** toolbox in Rguroo.\
 2.  Open the [Probability]{.dpd} dropdown, and select [Random Selection]{.fun}. This opens the [Random Selection]{.dialog} dialog.\
@@ -581,7 +581,7 @@ Use the [class_survey1]{.data} dataset to take a systematic sample of size 5 and
 First, we need to determine $k$, $N/n$. For this dataset, there are 27 students in the dataset. We will use this as the population. Next divide, $N/n = 27/5 = 5.4$. Since we can't count by 5.4 people, round down to the nearest whole number which is 5. So, $k = 5$. Now, we need the starting place which is a random number between 1 and 5 (we will use the random number generator in Rguroo).
 
 :::: {#Creating-systematic-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Choosing Random Starting Value in Rguroo"}
-**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as was shown [here](#Importing-Data-to-Rguroo-Chapter-1).
+**Before you begin:** Make sure you have already imported the [class_survey1]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-Data-to-Rguroo-Chapter-1).
 
 1.  Open the **Probability-Simulation** toolbox in Rguroo.\
 2.  Open the [Probability]{.dpd} dropdown, and select [Random Generator]{.fun}. This opens the [Random Number Generator]{.dialog} dialog.\

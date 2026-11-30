@@ -227,7 +227,7 @@ b. Based on the p-value, state your conclusion in context.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [PlantGrowth]{.data}.
 
-**Codebook for Dataset PlantGrowth is given [here](#code-book-plant-growth).**
+**[Codebook for Dataset PlantGrowth](#code-book-plant-growth).**
 
 </div>
 
@@ -332,7 +332,7 @@ e. Based on the p-value, state your conclusion in the context of the problem.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [palmerpenguins_Adelie]{.data}.
 
-**Code book for Dataset palmerpenguins_Adelie is given [here](mean inference.qmd#code-book-palmerpenguins-adelie).**
+**[Code book for Dataset palmerpenguins_Adelie](mean inference.qmd#code-book-palmerpenguins-adelie).**
 
 </div>
 
@@ -467,7 +467,7 @@ e. Based on the p-value, state your conclusion in the context of the problem.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [ChickWeight21]{.data}.
 
-**Code book for Dataset ChickWeight21 is given [here](#code-book-chickweight21).**
+**[Code book for Dataset ChickWeight21](#code-book-chickweight21).**
 
 </div>
 
@@ -643,7 +643,7 @@ e. Based on the p-value, state your conclusion in the context of the problem.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Cholesterol]{.data}.
 
-**Code book for Dataset Cholesterol is given [here](#code-book-cholesterol).**
+**[Code book for Dataset Cholesterol](#code-book-cholesterol).**
 
 </div>
 
@@ -840,7 +840,7 @@ knitr::kable(head_by_group(Eggs, "bird"))
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Eggs]{.data}.
 
-**Codebook for Dataset Eggs is given [here](#code-book-eggs).**
+**[Codebook for Dataset Eggs](#code-book-eggs).**
 
 </div>
 
@@ -881,7 +881,7 @@ knitr::kable(head_by_group(Levi, "plant"))
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Levi]{.data}.
 
-**Codebook for Dataset Levi is given [here](#code-book-levi).**
+**[Codebook for Dataset Levi](#code-book-levi).**
 
 </div>
 
@@ -918,7 +918,7 @@ knitr::kable(head_by_group(Advertising, "education"))
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Advertising]{.data}.
 
-**Codebook for Dataset Advertising is given [here](#code-book-advertising).**
+**[Codebook for Dataset Advertising](#code-book-advertising).**
 
 </div>
 
@@ -955,7 +955,7 @@ knitr::kable(head_by_group(Food, "category"))
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Food]{.data}.
 
-**Codebook for Dataset Food is given [here](#code-book-food).**
+**[Codebook for Dataset Food](#code-book-food).**
 
 </div>
 
@@ -1000,7 +1000,7 @@ knitr::kable(head_by_group(HotDogs, "type"))
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [HotDogs]{.data}.
 
-**Codebook for Dataset HotDogs is given [here](#code-book-hotdogs).**
+**[Codebook for Dataset HotDogs](#code-book-hotdogs).**
 
 </div>
 
@@ -1068,7 +1068,7 @@ b. Display the graph of Tukey’s confidence intervals. Explain how the graph su
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [PlantGrowth]{.data}.
 
-**Code book for Dataset PlantGrowth is given [here](#code-book-plant-growth).**
+**[Code book for Dataset PlantGrowth](#code-book-plant-growth).**
 
 </div>
 
@@ -1174,7 +1174,7 @@ b. Display the graph of Tukey’s confidence intervals. Explain how the graph su
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [ChickWeight21]{.data}.
 
-**Code book for Dataset ChickWeight21 is given [here](#code-book-chickweight21).**
+**[Code book for Dataset ChickWeight21](#code-book-chickweight21).**
 
 </div>
 
@@ -1279,7 +1279,7 @@ b. Display the graph of Tukey’s confidence intervals. Explain how the graph su
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Cholesterol]{.data}.
 
-**Code book for Dataset Cholesterol is given [here](#code-book-cholesterol).**
+**[Code book for Dataset Cholesterol](#code-book-cholesterol).**
 
 </div>
 
@@ -1393,7 +1393,7 @@ b. Display the graph of Tukey’s confidence intervals. Explain how the interval
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Eggs]{.data}.
 
-**Codebook for Dataset Eggs is given [here](#code-book-eggs).**
+**[Codebook for Dataset Eggs](#code-book-eggs).**
 
 </div>
 
@@ -1403,7 +1403,7 @@ b. Display the graph of Tukey’s confidence intervals. Explain how the interval
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Levi]{.data}.
 
-**Codebook for Dataset Levi is given [here](#code-book-levi).**
+**[Codebook for Dataset Levi](#code-book-levi).**
 
 </div>
 
@@ -1413,7 +1413,7 @@ b. Display the graph of Tukey’s confidence intervals. Explain how the interval
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Advertising]{.data}.
 
-**Codebook for Dataset Advertising is given [here](#code-book-advertising).**
+**[Codebook for Dataset Advertising](#code-book-advertising).**
 
 </div>
 
@@ -1423,7 +1423,7 @@ b. Display the graph of Tukey’s confidence intervals. Explain how the interval
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Food]{.data}.
 
-**Codebook for Dataset Food is given [here](#code-book-food).**
+**[Codebook for Dataset Food](#code-book-food).**
 
 </div>
 
@@ -1433,7 +1433,7 @@ b. Display the graph of Tukey’s confidence intervals. Explain how the interval
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [HotDogs]{.data}.
 
-**Codebook for Dataset HotDogs is given [here](#code-book-hotdogs).**
+**[Codebook for Dataset HotDogs](#code-book-hotdogs).**
 
 </div>
 
@@ -1522,7 +1522,7 @@ e. Considering all the available information, discuss whether the ANOVA assumpti
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [PlantGrowth]{.data}.
 
-**Code book for Dataset PlantGrowth is given [here](#code-book-plant-growth).**
+**[Code book for Dataset PlantGrowth](#code-book-plant-growth).**
 
 </div>
 
@@ -1674,7 +1674,7 @@ e. Considering all the available information, discuss whether the ANOVA assumpti
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [ChickWeight21]{.data}.
 
-**Code book for Dataset ChickWeight21 is given [here](#code-book-chickweight21).**
+**[Code book for Dataset ChickWeight21](#code-book-chickweight21).**
 
 </div>
 
@@ -1826,7 +1826,7 @@ e. Considering all the available information, discuss whether the ANOVA assumpti
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [palmerpenguins_Adelie]{.data}.
 
-**Code book for Dataset palmerpenguins_Adelie is given [here](mean inference.qmd#code-book-palmerpenguins-adelie).**
+**[Code book for Dataset palmerpenguins_Adelie](mean inference.qmd#code-book-palmerpenguins-adelie).**
 
 </div>
 
@@ -2000,7 +2000,7 @@ e. Considering the plots, group standard deviations, and Levene’s test togethe
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Eggs]{.data}.
 
-**Codebook for Dataset Eggs is given [here](#code-book-eggs).**
+**[Codebook for Dataset Eggs](#code-book-eggs).**
 
 </div>
 
@@ -2010,7 +2010,7 @@ e. Considering the plots, group standard deviations, and Levene’s test togethe
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Levi]{.data}.
 
-**Codebook for Dataset Levi is given [here](#code-book-levi).**
+**[Codebook for Dataset Levi](#code-book-levi).**
 
 </div>
 
@@ -2022,7 +2022,7 @@ e. Considering the plots, group standard deviations, and Levene’s test togethe
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Advertising]{.data}.
 
-**Codebook for Dataset Advertising is given [here](#code-book-advertising).**
+**[Codebook for Dataset Advertising](#code-book-advertising).**
 
 </div>
 
@@ -2032,7 +2032,7 @@ e. Considering the plots, group standard deviations, and Levene’s test togethe
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Food]{.data}.
 
-**Codebook for Dataset Food is given [here](#code-book-food).**
+**[Codebook for Dataset Food](#code-book-food).**
 
 </div>
 
@@ -2042,7 +2042,7 @@ e. Considering the plots, group standard deviations, and Levene’s test togethe
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [HotDogs]{.data}.
 
-**Codebook for Dataset HotDogs is given [here](#code-book-hotdogs).**
+**[Codebook for Dataset HotDogs](#code-book-hotdogs).**
 
 </div>
 
@@ -2054,6 +2054,6 @@ e. Considering the plots, group standard deviations, and Levene’s test togethe
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [Cholesterol]{.data}.
 
-**Codebook for Dataset Cholesterol is given [here](#code-book-cholesterol).**
+**[Codebook for Dataset Cholesterol](#code-book-cholesterol).**
 
 </div>

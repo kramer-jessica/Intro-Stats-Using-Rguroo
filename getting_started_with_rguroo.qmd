@@ -9,7 +9,7 @@ number-sections: false
 
 Rguroo is a statistical software program designed to help students explore data and perform statistical analyses. Throughout this text, Rguroo will be used to carry out calculations, create graphs, and conduct statistical inferences. Using Rguroo allows us to focus on understanding statistical concepts and interpreting results rather than spending excessive time on complicated calculations. As new statistical methods are introduced, you will learn how to use the corresponding tools in Rguroo to perform the analysis and interpret the output.
 
-![Video icon](Rguroo_Icons/camera_inline.png)[ Click Here](https://www.youtube.com/watch?v=gD-V-Jy8i-4) to watch a video overview of Rguroo.
+![Video icon](Rguroo_Icons/camera_inline.png)[Watch a video overview of Rguroo](https://www.youtube.com/watch?v=gD-V-Jy8i-4).
 
 ## 0.2 Creating a Student Account {#creating-student-account}
 
@@ -48,7 +48,7 @@ Select the type of account needed. Students can choose from the following accoun
 
 Next, select the type of subscription needed. The following options are available.
 
-- *Purchase Premium Support*: Premium Support is optional and can be added by checking this box. All accounts come with standard support. To learn more about Premium Support, [click here](https://rguroo.com/premium-info.html).
+- *Purchase Premium Support*: Premium Support is optional and can be added by checking this box. All accounts come with standard support. Learn more about [Premium Support](https://rguroo.com/premium-info.html).
 - *Have Access Key*: If you have an Access Key, select this option. Note: This is not a group code.
 - If you don’t have an Access Key, select one of the two subscription lengths: 6 Months or 12 Months (check with your instructor on the length you need).
 
@@ -164,7 +164,7 @@ Displays a dataset template in a spreadsheet-style format, with variables in col
 
 Allows you to control which variables are displayed and filter the dataset to focus on selected observations.
 
-[Click Here](http://files.rguroo.com/guides/quick_userguide_dashboard.html) to access the Dashboard User Guide.
+See the [Dashboard User Guide](http://files.rguroo.com/guides/quick_userguide_dashboard.html).
 
 ::: {.callout-note appearance="simple" icon="false"}
 **Common Rguroo Icons**
@@ -205,7 +205,7 @@ knitr::include_graphics("Rguroo_outputs/Chapter_0/dataset_row_column.png")
 5.  Enter the data values in the column, placing one observation in each row.
 6.  In the ![Save As](Rguroo_Icons/save_as.png) box, enter a descriptive name for the dataset and save it. The dataset will now show in your **Data** toolbox.
 
-![Video icon](Rguroo_Icons/camera_inline.png)[Click Here](https://youtu.be/Is819ogn7sU) to watch a video of how to create a dataset.
+![Video icon](Rguroo_Icons/camera_inline.png)[Watch a video of how to create a dataset](https://youtu.be/Is819ogn7sU).
 
 [Walkthrough Example: Creating a Dataset in One Variable]{style="color: blue; font-weight: bold;"}
 
@@ -269,7 +269,7 @@ The Table Editor in Rguroo lets you easily create one-way or two-way frequency t
 7.  To save your table as a table, enter a name for your table in the Save As Table textbox on the top, and click the Save as table button.
 8.  To save your table as a dataset (with variables in columns) enter a name for your dataset in the ![Save As](Rguroo_Icons/save_as.png) Dataset textbox on the top, and click the ![Save As](Rguroo_Icons/save_as.png) button to save your dataset. To see your dataset as a table click the View dataset icon.
 
-![Video icon](Rguroo_Icons/camera_inline.png)[Click Here](https://www.youtube.com/watch?v=t8JmZJyUQRc) to watch a video of how to create a table.
+![Video icon](Rguroo_Icons/camera_inline.png)[Watch a video of how to create a table](https://www.youtube.com/watch?v=t8JmZJyUQRc).
 
 [Walkthrough Example: Creating a One-Way Table]{style="color: blue; font-weight: bold;"}
 
@@ -363,7 +363,7 @@ Sometimes the data you need may already be available from an external source, su
 4.  If your dataset is one variable but is showing as multiple variables in Rguroo, cut and paste the columns into one column. To cut the column, highlight the column and press Control + X (PC) or Command + X (Mac) on your keyboard. Then go to the next available space in Var1, click on that empty space and paste using the keyboard commands as above. Continue this until all of your data is in the Var1 column.
 5.  Save your data so you can use it for analysis later.
 
-![Video icon](Rguroo_Icons/camera_inline.png)[Click Here](https://www.youtube.com/watch?v=hS-TdldDhB4) to watch a video of how to copy and paste a large dataset from MyOpenMath.
+![Video icon](Rguroo_Icons/camera_inline.png)[Watch a video of how to copy and paste a large dataset from MyOpenMath](https://www.youtube.com/watch?v=hS-TdldDhB4).
 
 ### 0.4.4 Importing Datasets {#importing-datasets}
 
@@ -746,7 +746,7 @@ knitr::include_graphics("Rguroo_outputs/Chapter_0/variable-editor-sleep.png")
 5. Click under the Label heading and type in a label name for the number. Repeat for all numbers.
 6. Click Update.
 
-![Video icon](Rguroo_Icons/camera_inline.png)[Click Here](https://www.youtube.com/watch?v=iOdHHDHOaAA) to watch a video of how to reclassify a variable.
+![Video icon](Rguroo_Icons/camera_inline.png)[Watch a video of how to reclassify a variable](https://www.youtube.com/watch?v=iOdHHDHOaAA).
 
 [Walkthrough Example: Reclassifying a Variable]{style="color: blue; font-weight: bold;"}
 
@@ -1338,7 +1338,7 @@ Each worked example in this text is set up the same way:
 3.  Inside the solution, Rguroo steps appear in their own collapsible box marked with the Rguroo logo ![Circle with R in the center, an Rguroo Logo](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}. Click the box to see numbered, step-by-step instructions.
 4.  Many Rguroo boxes include a nested box whose title begins **Rguroo dialog:** (for example, **Rguroo dialog: mean study time**), which shows a screenshot of the completed dialog box so you can compare it with yours.
 
-When a set of Rguroo steps is used again later in a chapter, the text links back to the first full set of instructions (for example, "as shown [here](#)") rather than repeating them. Many Rguroo boxes also begin with a **Before you begin** note reminding you to import the dataset first.
+When a set of Rguroo steps is used again later in a chapter, the text links back to the first full set of instructions (for example, "as shown in Importing Data to Rguroo") rather than repeating them. Many Rguroo boxes also begin with a **Before you begin** note reminding you to import the dataset first.
 
 Within Rguroo steps, different parts of the Rguroo window are formatted differently so you can tell at a glance what you are looking for on the screen.
 

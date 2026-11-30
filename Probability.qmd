@@ -939,7 +939,7 @@ Use Rguroo to create a two-way frequency table (contingency table) for [smokes]{
 Click to expand the box below to see how to create a contingency table in Rguroo.
 
 :::: {.callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a Contingency Table"}
-**Before you begin:** Make sure you have already imported the [pulse]{.data} dataset into your **Data** Toolbox, as was shown [here](#Importing-data-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [pulse]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-data-to-Rguroo).
 
 1.  Open the **Analytics** toolbox.
 2.  From the [Analysis]{.dpd} dropdown menu, choose **Tabulation** $\rightarrow$ **Categorical**. The [Data Tabulation]{.dialog} dialog opens.

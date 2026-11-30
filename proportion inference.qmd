@@ -382,7 +382,7 @@ degree, defined as a master's degree, professional degree, or doctoral degree (U
 this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo},
 with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](#code-book-gss2024).**
 
 </div>
 
@@ -1321,7 +1321,7 @@ Use $\alpha = 0.01.$
 this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo},
 with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](#code-book-gss2024).**
 
 </div>
 
@@ -1712,7 +1712,7 @@ Click to expand the box below to see how to use the [Proportion Inference]{.fun}
 
 ::: {#prop-inference-gss2024 .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} One-Population proportion hypothesis test — Marijuana Legalization Example"}
 
-**Before you begin:** Make sure you have already imported the [GSS2024]{.data} dataset into your Rguroo account, as shown [here](#Importing-GSS2024-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [GSS2024]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-GSS2024-to-Rguroo).
 
 1. Open the **Analytics** toolbox in Rguroo.  
 2. From the [Analysis]{.dpd} dropdown, select [Proportion Inference]{.fun} → [One Population]{.fun}. This opens the [One Population Proportion Inference]{.dialog} dialog.
@@ -3563,7 +3563,7 @@ c. What is the margin of error for this interval?
 for this example is available in the Rguroo dataset repository
 [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](#code-book-gss2024).**
 
 </div>
 
@@ -3588,7 +3588,7 @@ b\.  Click to see Rguroo instructions for obtaining a confidence interval:
 
 ::: {#prop-inference-gss2024-CI-ls .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Large Sample Normal Confidence Interval — Marijuana Legalization Example"}
 
-**Before you begin:** Make sure you have already imported the [GSS2024]{.data} dataset into your Rguroo account, as shown [here](#Importing-GSS2024-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [GSS2024]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-GSS2024-to-Rguroo).
 
 1. Open the **Analytics** toolbox in Rguroo.  
 2. From the [Analysis]{.dpd} dropdown, select [Proportion Inference]{.fun} → [One Population]{.fun}. This opens the [One Population Proportion Inference]{.dialog} dialog.
@@ -3868,7 +3868,7 @@ interval in the context of the problem.
 for this example is available in the Rguroo dataset repository
 [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](#code-book-gss2024).**
 
 </div>
 
@@ -4196,7 +4196,7 @@ the true proportion of Chinstrap penguins that are heavy is between 0.0598 (5.98
 for this exercise is available in the Rguroo dataset repository
 [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](#code-book-gss2024).**
 
 </div>
 
@@ -4273,7 +4273,7 @@ level of education.
 for this exercise is available in the Rguroo dataset repository
 [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](#code-book-gss2024).**
 
 </div>
 
@@ -5202,7 +5202,7 @@ b. Based on the observed difference and the critical region in part (a), state t
 :::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a\. To perform this hypothesis test in Rguroo, follow the same steps given in the [solution](#schema-test-cr) of @exm-schema-test-cr. One difference is that in the [Test of Hypothesis]{.tab} tab, for [Alternative Hypothesis p1 − p2]{.des}, you should select the [!=]{.typein} (not equal to) option because this is a two-tailed test, and set the [Significance Level]{.des} to 0.05. In addition, the values in the Basics dialog of [Two Population Proportion Inference]{.dialog} and in the [Data Summary]{.tab} tab should match those shown in @fig-text-test-pvalue2.
+a\. To perform this hypothesis test in Rguroo, follow the same steps given in the solution of @exm-schema-test-cr. One difference is that in the [Test of Hypothesis]{.tab} tab, for [Alternative Hypothesis p1 − p2]{.des}, you should select the [!=]{.typein} (not equal to) option because this is a two-tailed test, and set the [Significance Level]{.des} to 0.05. In addition, the values in the Basics dialog of [Two Population Proportion Inference]{.dialog} and in the [Data Summary]{.tab} tab should match those shown in @fig-text-test-pvalue2.
 
 ```{r, echo=FALSE}
 #| fig-cap: "Rguroo input setup comparing success rates for text reminders and standard care"
@@ -5285,7 +5285,7 @@ Click to expand the box below to see how to use the [Proportion Inference]{.fun}
 
 ::: {#prop2-inference-gss2024 .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-Population proportion hypothesis test - Marijuana Legalization Example"}
 
-**Before you begin:** Make sure you have already imported the [GSS2024]{.data} dataset into your Rguroo account, as shown [here](#Importing-GSS2024-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [GSS2024]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-GSS2024-to-Rguroo).
 
 1. Open the **Analytics** toolbox in Rguroo.  
 2. From the [Analysis]{.dpd} dropdown, select [Proportion Inference]{.fun} → [Two Populations]{.fun}. This opens the [Two Population Proportion Inference]{.dialog} dialog.
@@ -5696,7 +5696,7 @@ c. Compare this confidence interval to the hypothesis test result in @exm-gss-te
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](#code-book-gss2024).**
 
 </div>
 
@@ -5716,7 +5716,7 @@ b\. Click to expand the box below to see how to use the [Proportion Inference]{.
 
 ::: {#prop-ci-two-prop-gss .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-population confidence interval using raw data - GSS example"}
 
-**Before you begin:** Make sure you have already imported the [GSS2024]{.data} dataset into your Rguroo account, as shown [here](#Importing-GSS2024-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [GSS2024]{.data} dataset into your Rguroo account, as shown in [Importing Data to Rguroo](#Importing-GSS2024-to-Rguroo).
 
 1. Open the **Analytics** toolbox in Rguroo.  
 
@@ -5821,7 +5821,7 @@ Recall Problem 9 from @sec-hyp-test-two-prop. Using the GSS2024 dataset, constru
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this exercise is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}.
 
-**Code book for Dataset GSS2024 is given [here](#code-book-gss2024).**
+**[Code book for Dataset GSS2024](#code-book-gss2024).**
 
 </div>
 

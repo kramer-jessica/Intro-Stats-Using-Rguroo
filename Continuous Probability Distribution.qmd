@@ -1247,7 +1247,7 @@ References The data was collected and contributed by Jim Irish, Faculty of Engin
 ## 🔎 Solution
 
 a. Let $X =$ time (in seconds) between eruptions of the Kiama blowhole.
-b. It was shown in Chapter 2 [Example](#exm-drawing-a-histogram-density-plot) how to create a density plot overlay of a histgram in Rguroo. The histogram of eruption times and dialog box are shown in @fig-eruption-histogram.
+b. It was shown in @exm-drawing-a-histogram-density-plot (Chapter 2) how to create a density plot overlay of a histogram in Rguroo. The histogram of eruption times and dialog box are shown in @fig-eruption-histogram.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo dialog and output for creating a histogram and density plot of Kiama Blowhole eruption times. The dialog shows the dataset Blowhole_eruptions selected, with the variable Interval chosen for the histogram. The output graph displays a histogram of the eruption times with a density curve overlaid."

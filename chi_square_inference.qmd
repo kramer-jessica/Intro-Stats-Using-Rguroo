@@ -1091,7 +1091,7 @@ $\alpha=0.05$
 
 To test the hypothesis using the p-value approach, we will use Rguroo to find the test statistic and p-value. Because this dataset is a summary and not raw data, first create a contingency table and save your dataset to Rguroo. Let's save the dataset as [class year_study location]{.data}.
 
-[Click here](#create-tables) to review how to create a two-way table (from Chapter 0).  An image of the saved table is shown below.
+Review [how to create a two-way table](#create-tables) (from Chapter 0).  An image of the saved table is shown below.
 
 ```{r, echo=FALSE}
 #| label: fig-class-year-location-table
@@ -1342,7 +1342,7 @@ $\alpha=0.05$
 
 This data is presented in a summary table, not raw data. Create a table in Rguroo, letting the row variable be the [major]{.var} and the column variable be the [weekly study time]{.var}. 
 
-[Click here](#create-tables) to review how to create a two-way table (from Chapter 0).  An image of the saved table is shown below.
+Review [how to create a two-way table](#create-tables) (from Chapter 0).  An image of the saved table is shown below.
 
 ```{r, echo=FALSE}
 #| label: fig-major-study-time-table
@@ -1560,7 +1560,7 @@ $\alpha=0.05$
 
 To test the hypothesis using the critical region approach, we will use Rguroo to find the test statistic and critical value. Because this dataset is a summary and not raw data, first create a contingency table and save your dataset to Rguroo. Let's save the dataset as [exercise_class_standing]{.data}.
 
-[Click here](#create-tables) to review how to create a two-way table (from Chapter 0).  An image of the saved table is shown below.
+Review [how to create a two-way table](#create-tables) (from Chapter 0).  An image of the saved table is shown below.
 
 ```{r, echo=FALSE}
 #| label: fig-exercise-standing-table
@@ -2191,7 +2191,7 @@ $\alpha=0.01$
 
 **Critical region approach to find test statistic and critical value**
 
-This dataset is in the dataset repository; however, [status]{.var} and [sex]{.var} are recorded as numbers.  In order to use these variables in a test for homogeneity, we need to reclassify these as categorical variables and add labels. In this example, we want to label the levels defined in the codebook. [Click here](#reclassifying-variables) to review how to reclassify variables. The dialog boxes are shown below.
+This dataset is in the dataset repository; however, [status]{.var} and [sex]{.var} are recorded as numbers.  In order to use these variables in a test for homogeneity, we need to reclassify these as categorical variables and add labels. In this example, we want to label the levels defined in the codebook. Review [how to reclassify variables](#reclassifying-variables). The dialog boxes are shown below.
 
 ```{r, echo=FALSE}
 #| label: fig-dialog-variable-editor-status

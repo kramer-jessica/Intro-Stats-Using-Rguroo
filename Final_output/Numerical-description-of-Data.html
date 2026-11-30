@@ -691,7 +691,7 @@ Code book for cats Dataset
 </div>
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">cats</span> dataset into your <strong>Data</strong> Toolbox, as was shown <a href="#Importing-cats-to-Rguroo">here</a>.</p>
+<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">cats</span> dataset into your <strong>Data</strong> Toolbox, as shown in <a href="#Importing-cats-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
 <li>Open the <strong>Data</strong> toolbox.<br>
 </li>
@@ -777,7 +777,7 @@ Figure&nbsp;3.1: Mean and Median Weight of Cats
 </div>
 <div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">cats</span> dataset into your <strong>Data</strong> Toolbox, as was shown <a href="#Importing-cats-to-Rguroo">here</a>.</p>
+<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">cats</span> dataset into your <strong>Data</strong> Toolbox, as shown in <a href="#Importing-cats-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
 <li>Open the <strong>Data</strong> toolbox.<br>
 </li>
@@ -850,7 +850,7 @@ Figure&nbsp;3.2: Mean and Median Weight of Cats by Sex
 </div>
 <div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>To find the effect of extreme values on the mean and median, we first need to identify the maximum and minimum values. The steps to find the minimum and the maximum in Rguroo are similar to finding the mean and median described <a href="#Calculating-summary-stats-in-Rguroo">here</a>. In the <strong>Statistics</strong> section of the dialog, select the checkbox for <span class="des">Minimum</span> and <span class="des">Maximum</span>.</p>
+<p>To find the effect of extreme values on the mean and median, we first need to identify the maximum and minimum values. The steps to find the minimum and the maximum in Rguroo are similar to finding the mean and median described in <a href="#Calculating-summary-stats-in-Rguroo">Calculating the Mean and Median</a>. In the <strong>Statistics</strong> section of the dialog, select the checkbox for <span class="des">Minimum</span> and <span class="des">Maximum</span>.</p>
 <p><a href="#fig-max-min-cats" class="quarto-xref">Figure&nbsp;<span>3.3</span></a> shows the Basic Summary Statistic Dialog and Output from Rguroo for the minimum and maximum of cats body weight.</p>
 <div class="cell">
 <div id="fig-max-min-cats" class="cell quarto-float quarto-figure quarto-figure-center anchored">
@@ -902,7 +902,7 @@ Figure&nbsp;3.3: Maximum and Minimum Weight of Cats
 </div>
 <div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">cats</span> dataset into your <strong>Data</strong> Toolbox, as was shown <a href="#Importing-cats-to-Rguroo">here</a>.</p>
+<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">cats</span> dataset into your <strong>Data</strong> Toolbox, as shown in <a href="#Importing-cats-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
 <li>Open the <strong>Data</strong> toolbox.<br>
 </li>
@@ -936,7 +936,7 @@ Rguroo dialogs: subsetting the cats dataset
 </div>
 </div>
 </div>
-<p>Then create a dataset that excludes the minimum value using the same steps shown <a href="#Subsetting-Data-in-Rguroo">here</a>, except in the <span class="dialog">Logical Expression</span> dialog, choose the greater than (&gt;) operator in the <span class="dpd">Op.</span> dropdown and enter 2 in the Value column, as shown in <a href="#fig-min-cats" class="quarto-xref">Figure&nbsp;<span>3.4</span></a>. Save this new dataset as <span class="data">cats_nomin</span>.</p>
+<p>Then create a dataset that excludes the minimum value using the same <a href="#Subsetting-Data-in-Rguroo">steps for subsetting a dataset</a>, except in the <span class="dialog">Logical Expression</span> dialog, choose the greater than (&gt;) operator in the <span class="dpd">Op.</span> dropdown and enter 2 in the Value column, as shown in <a href="#fig-min-cats" class="quarto-xref">Figure&nbsp;<span>3.4</span></a>. Save this new dataset as <span class="data">cats_nomin</span>.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-min-cats" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Logical Expression Dialogfor removing the minimum">
@@ -951,7 +951,7 @@ Figure&nbsp;3.4: Logical Expression Dialog for Removing the Minimum Weight of Ca
 </div>
 </div>
 </div>
-<p>Now you can find the mean and median of each new dataset using the steps described <a href="#Calculating-summary-stats-in-Rguroo">here</a> using the new datasets <span class="data">cats_nomax</span> and <span class="data">cats_nomin</span>.</p>
+<p>Now you can find the mean and median of each new dataset using the steps described in <a href="#Calculating-summary-stats-in-Rguroo">Calculating the Mean and Median</a> using the new datasets <span class="data">cats_nomax</span> and <span class="data">cats_nomin</span>.</p>
 <p>The mean without the maximum value is 2.70 kg, and the median is 2.7 kg.</p>
 <p>The mean without the minimum value is 2.75 kg, and the median is 2.7 kg.</p>
 <p>The mean of the <span class="data">cats</span> dataset with all the values is 2.72 kg, while the median is 2.7 kg. Notice that when the maximum value was excluded from the dataset, the mean decreased slightly but the median did not change, and when the minimum value was excluded from the dataset, the mean increased a little but the median did not change. This shows that the mean is affected by extreme values, while the median is not. We say the median is a resistant measure of center because it is not affected by extreme values as much.</p>
@@ -1057,7 +1057,7 @@ Rguroo dialog and dataset: creating the biology_grade dataset
 </div>
 </div>
 </div>
-<p>To calculate the weighted average in Rguroo, you will follow similar steps as described <a href="#Calculating-summary-stats-in-Rguroo">here</a>. In the <span class="dialog">Basic Summary Statistics</span> dialog box select the <span class="data">biology_grade</span> from the <span class="dpd">dataset</span> dropdown, select <span class="var">score</span> in the <span class="dpd">Numerical</span> dropdown, and select <span class="var">weight</span> in the <span class="dpd">frequency</span> dropdown as shown in figure <a href="#fig-weighted-mean" class="quarto-xref">Figure&nbsp;<span>3.6</span></a>.</p>
+<p>To calculate the weighted average in Rguroo, you will follow similar steps as described in <a href="#Calculating-summary-stats-in-Rguroo">Calculating the Mean and Median</a>. In the <span class="dialog">Basic Summary Statistics</span> dialog box select the <span class="data">biology_grade</span> from the <span class="dpd">dataset</span> dropdown, select <span class="var">score</span> in the <span class="dpd">Numerical</span> dropdown, and select <span class="var">weight</span> in the <span class="dpd">frequency</span> dropdown as shown in figure <a href="#fig-weighted-mean" class="quarto-xref">Figure&nbsp;<span>3.6</span></a>.</p>
 <div class="cell">
 <div id="fig-weighted-mean" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1120,7 +1120,7 @@ Figure&nbsp;3.6: Weighted Mean of Biology Grade
 <ol type="a">
 <li>Variable: <span class="math inline">\(x\)</span> = rating, <span class="math inline">\(w\)</span> = weight</li>
 </ol>
-<p>To find the weighted average using Rguroo, start by creating a new dataset as described <a href="#Creating-new-dataset">here</a>. The new dataset, including weights and scores for each faculty, is shown in the figure <a href="#fig-dataset-ratings" class="quarto-xref">Figure&nbsp;<span>3.7</span></a> below.</p>
+<p>To find the weighted average using Rguroo, start by creating a new dataset as described in <a href="#Creating-new-dataset">Creating a New Dataset</a>. The new dataset, including weights and scores for each faculty, is shown in the figure <a href="#fig-dataset-ratings" class="quarto-xref">Figure&nbsp;<span>3.7</span></a> below.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-dataset-ratings" class="quarto-float quarto-figure quarto-figure-center anchored" alt="new dataset for weight of category in a and b">
@@ -1135,7 +1135,7 @@ Figure&nbsp;3.7: Faculty Ratings Dataset
 </div>
 </div>
 </div>
-<p>Calculate the weighted average in Rguroo using the same steps described <a href="#Calculating-summary-stats-in-Rguroo">here</a>. In the <span class="dialog">Basic Summary Statistics</span> dialog box select the <span class="data">faculty_ratings</span> from the <span class="dpd">dataset</span> dropdown, select <span class="var">faculty_a</span> in the <span class="dpd">Numerical</span> dropdown, and select <span class="var">weight</span> in the <span class="dpd">frequency</span> dropdown as shown in figure <a href="#fig-faculty_a-weighted_mean" class="quarto-xref">Figure&nbsp;<span>3.8</span></a>.</p>
+<p>Calculate the weighted average in Rguroo using the same steps described in <a href="#Calculating-summary-stats-in-Rguroo">Calculating the Mean and Median</a>. In the <span class="dialog">Basic Summary Statistics</span> dialog box select the <span class="data">faculty_ratings</span> from the <span class="dpd">dataset</span> dropdown, select <span class="var">faculty_a</span> in the <span class="dpd">Numerical</span> dropdown, and select <span class="var">weight</span> in the <span class="dpd">frequency</span> dropdown as shown in figure <a href="#fig-faculty_a-weighted_mean" class="quarto-xref">Figure&nbsp;<span>3.8</span></a>.</p>
 <div class="cell">
 <div id="fig-faculty_a-weighted_mean" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1477,7 +1477,7 @@ Code book for Pay Dataset
 </div>
 <ol type="a">
 <li><p>Find the mean and median.</p></li>
-<li><p>Find the mean and median with the CEOs salaries removed. Hint: You can filter the dataset to remove the CEOs’ salaries either by using the Rguroo <span class="fun">Subset</span> function following similar instructions as shown <a href="#Subsetting-Data-in-Rguroo">here</a> or more simply using the dataset editor as shown below.</p></li>
+<li><p>Find the mean and median with the CEOs salaries removed. Hint: You can filter the dataset to remove the CEOs’ salaries either by using the Rguroo <span class="fun">Subset</span> function following similar <a href="#Subsetting-Data-in-Rguroo">instructions for subsetting a dataset</a> or more simply using the dataset editor as shown below.</p></li>
 </ol>
 <div id="filter-in-editor" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Filtering the pay Dataset in the Dataset Editor">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
@@ -2632,7 +2632,7 @@ Code book for Reiki Dataset
 </div>
 <div id="callout-33" class="callout-33-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">Reiki_pain</span> dataset into your <strong>Data</strong> Toolbox, as was shown <a href="#Importing-cats-to-Rguroo">here</a>.</p>
+<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">Reiki_pain</span> dataset into your <strong>Data</strong> Toolbox, as shown in <a href="#Importing-cats-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
 <li>Open the <strong>Data</strong> toolbox.<br>
 </li>
@@ -2857,7 +2857,7 @@ Code book for Rainfall Dataset
 </ul>
 <p>Together, these quartiles give us a more complete picture of the data’s distribution than the median alone.</p>
 <p><strong>Finding Quartiles in Rguroo</strong></p>
-<p>To find the quartiles in Rguroo, you use the same steps as finding the mean, standard deviation, and variation in Summary Statistic as described <a href="#Calculating-summary-stats-in-Rguroo">here</a>. In the Statistics section of the dialog, simply select the checkboxes for Quartile 1, Median (Q2), and Quartile 3.</p>
+<p>To find the quartiles in Rguroo, you use the same steps as finding the mean, standard deviation, and variation in Summary Statistic as described in <a href="#Calculating-summary-stats-in-Rguroo">Calculating the Mean and Median</a>. In the Statistics section of the dialog, simply select the checkboxes for Quartile 1, Median (Q2), and Quartile 3.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-cats-quartiles" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Dialog for Basic Summary to find Quartiles for Cats Bodyweight in Rguroo">
@@ -3041,7 +3041,7 @@ Figure&nbsp;3.19: Five-Number Summary for Bodyweight of Cats
 </div>
 <div id="callout-36" class="callout-36-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">cats</span> dataset into your <strong>Data</strong> Toolbox, as was shown <a href="#Importing-cats-to-Rguroo">here</a>.</p>
+<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">cats</span> dataset into your <strong>Data</strong> Toolbox, as shown in <a href="#Importing-cats-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
 <li>Open the <strong>Plots</strong> toolbox.<br>
 </li>
@@ -3169,7 +3169,7 @@ Rguroo dialog: boxplots of cat body weight by sex
 </div>
 <div id="exm-putting-it-together" class="theorem example">
 <p><span class="theorem-title"><strong>Example 3.14 (Putting it all together)</strong></span> The time (in 1/50 seconds) between successive pulses along a nerve fiber (“Time between nerve,” 2013) are given in <a href="#tbl-Nerve" class="quarto-xref">Table&nbsp;<span>3.12</span></a>.</p>
-<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">nerve</span>. <a href="#tbl-Nerve" class="quarto-xref">Table&nbsp;<span>3.12</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-nerve">dataset code book</a> that follows.</p>
+<p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">nerve</span>. <a href="#tbl-Nerve" class="quarto-xref">Table&nbsp;<span>3.12</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the dataset code book that follows.</p>
 <div class="cell" data-tbl-alt="Table showing first 6 rows of Nerve dataset">
 <div id="tbl-Nerve" class="cell quarto-float quarto-figure quarto-figure-center anchored" data-tbl-alt="Table showing first 6 rows of Nerve dataset">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -3244,7 +3244,7 @@ Table&nbsp;3.12: Head of Successive pulses along a nerve fiber
 </div>
 <div id="callout-41" class="callout-41-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">nerve</span> dataset into your <strong>Data</strong> Toolbox, as was shown <a href="#Importing-cats-to-Rguroo">here</a>.</p>
+<p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">nerve</span> dataset into your <strong>Data</strong> Toolbox, as shown in <a href="#Importing-cats-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
 <li>Open the <strong>Plots</strong> toolbox.<br>
 </li>
@@ -3302,7 +3302,7 @@ Figure&nbsp;3.21: Numerical Summary of Time Between Successive Nerve Pulses
 </div>
 <p>The mean is 11 (1/50 seconds), the median is 7.5 (1/50 seconds), and the standard deviation is 10.5 (1/50 seconds). The five-number summary is: minimum = 0.5, Q1 = 3.5, median = 7.5, Q3 = 15, and maximum = 69 (1/50 seconds).</p>
 <p><strong>Part (c):</strong> Because the distribution is skewed right, the median (7.5) is a more appropriate measure of center than the mean (11). The mean is pulled to the right by the long tail of high values, making it larger than the median. Since the median is resistant to extreme values, it better represents the typical time between nerve pulses.</p>
-<p><strong>Part (d):</strong> Create a boxplot using the instructions given <a href="#Creating-a-boxplot-in-Rguroo">here</a>.</p>
+<p><strong>Part (d):</strong> Create a boxplot using the <a href="#Creating-a-boxplot-in-Rguroo">boxplot instructions</a>.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-nerve-boxplot" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Boxplot of Nerve Pulses">

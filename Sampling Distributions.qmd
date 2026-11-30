@@ -671,7 +671,7 @@ c\. Because there can be penalties for underfilling bottles and profit loss from
 
 Before we begin to find the probabilities, we need to identify if this is a *mean* or a *proportion*. To do this, w look at the wording and what we are recording. In this scenario, the company is recording the mean volume (in ounces) in each bottle. Not only does the scenario use the specific wording of *mean volume*, but the data the company is recording is a measurement, not a proportion.
 
-a\. We need to calculate $P(x < 19.5).$ Since we are selecting *one* bottle we are not finding a sample mean. The company states that the bottle volumes are normally distributed, so we use $\mu=20$ and $\sigma=1.2.$ To find the probability, use the Continuous Probability Calculator in Rguroo. To review the process of finding probabalities in Rguroo, click [here](#Finding-Probabilities-in-Rguroo). **Need to link to directions in 7.1**
+a\. We need to calculate $P(x < 19.5).$ Since we are selecting *one* bottle we are not finding a sample mean. The company states that the bottle volumes are normally distributed, so we use $\mu=20$ and $\sigma=1.2.$ To find the probability, use the Continuous Probability Calculator in Rguroo. Review [how to find probabilities in Rguroo](#Finding-Probabilities-in-Rguroo).
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: probability one bottle has less than 19.5 ounces"}
 ![Continuous Probability dialog showing $P(X < 19.5)$ for a single bottle.](Rguroo_dialogs/Sampling_Distributions/dialog_mean_prob7_3_a.png){width="500px" fig-alt="Rguroo Continuous Distributions Probability Calculator with the Normal distribution, mean 20, standard deviation 1.2, Below 19.5. The result is 0.33846."}
@@ -725,7 +725,7 @@ Looking at parts (a) - (c), we use the same sample size, $n$, for each part. Thu
 
 $\mu_{\hat{p}}=0.72$ $\quad$ and $\sigma_{\hat{p}}= \sqrt{\frac{0.72(1-0.72)}{150}} = 0.0367$
 
-To review the process of finding probabalities in Rguroo, click [here](#Finding-Probabilities-in-Rguroo).
+Review [how to find probabilities in Rguroo](#Finding-Probabilities-in-Rguroo).
 
 a\. The wording of *no more than 68%* means we need to find $P(\hat{p} \le  0.68)$.
 

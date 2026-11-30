@@ -98,7 +98,7 @@ The variable is $x$ = weight of a cat
 Click to expand the box below to see how to calculate the mean and median in Rguroo.
 
 :::: {#Calculating-summary-stats-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Calculating the Mean and Median Weight of Cats"}
-**Before you begin:** Make sure you have already imported the [cats]{.data} dataset into your **Data** Toolbox, as was shown [here](#Importing-cats-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [cats]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-cats-to-Rguroo).
 
 1.  Open the **Data** toolbox.\
 2.  Click on the [Functions]{.dpd} dropdown, and select [Summary Statistic]{.fun}. This opens the [Basic Summary Statistic]{.dialog}.\
@@ -143,7 +143,7 @@ Suppose you want to know if male cats weigh more than female cats. Looking at th
 Click to expand the box below to see how to calculate the mean and median, separated by sex, in Rguroo.
 
 :::: {.callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Calculating the Mean and Median Weight of Cats by Sex"}
-**Before you begin:** Make sure you have already imported the [cats]{.data} dataset into your **Data** Toolbox, as was shown [here](#Importing-cats-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [cats]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-cats-to-Rguroo).
 
 1.  Open the **Data** toolbox.\
 2.  Click on the [Functions]{.dpd} dropdown, and select [Summary Statistic]{.fun}. This opens the Basic Summary Statistic dialog.\
@@ -187,7 +187,7 @@ Find the minimum and maximum values of cats weights.
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-To find the effect of extreme values on the mean and median, we first need to identify the maximum and minimum values. The steps to find the minimum and the maximum in Rguroo are similar to finding the mean and median described [here](#Calculating-summary-stats-in-Rguroo). In the **Statistics** section of the dialog, select the checkbox for [Minimum]{.des} and [Maximum]{.des}.
+To find the effect of extreme values on the mean and median, we first need to identify the maximum and minimum values. The steps to find the minimum and the maximum in Rguroo are similar to finding the mean and median described in [Calculating the Mean and Median](#Calculating-summary-stats-in-Rguroo). In the **Statistics** section of the dialog, select the checkbox for [Minimum]{.des} and [Maximum]{.des}.
 
 @fig-max-min-cats shows the Basic Summary Statistic Dialog and Output from Rguroo for the minimum and maximum of cats body weight.
 
@@ -215,7 +215,7 @@ You can create two new datasets in Rguroo by subsetting (filtering). One dataset
 Click to expand the box below to see how to obtain a subset of the [cats]{.data} dataset in Rguroo that includes values less than 3.9 kg.
 
 :::: {#Subsetting-Data-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Subsetting the cats Dataset"}
-**Before you begin:** Make sure you have already imported the [cats]{.data} dataset into your **Data** Toolbox, as was shown [here](#Importing-cats-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [cats]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-cats-to-Rguroo).
 
 1.  Open the **Data** toolbox.\
 2.  Click on the [Functions]{.dpd} dropdown, and select [Subset]{.fun}. This opens the [Data Subset]{.dialog} dialog.\
@@ -231,7 +231,7 @@ Click to expand the box below to see how to obtain a subset of the [cats]{.data}
 :::
 ::::
 
-Then create a dataset that excludes the minimum value using the same steps shown [here](#Subsetting-Data-in-Rguroo), except in the [Logical Expression]{.dialog} dialog, choose the greater than (\>) operator in the [Op.]{.dpd} dropdown and enter 2 in the Value column, as shown in @fig-min-cats. Save this new dataset as [cats_nomin]{.data}.
+Then create a dataset that excludes the minimum value using the same [steps for subsetting a dataset](#Subsetting-Data-in-Rguroo), except in the [Logical Expression]{.dialog} dialog, choose the greater than (\>) operator in the [Op.]{.dpd} dropdown and enter 2 in the Value column, as shown in @fig-min-cats. Save this new dataset as [cats_nomin]{.data}.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Logical Expression Dialogfor removing the minimum"
@@ -244,7 +244,7 @@ knitr::include_graphics(
 )
 ```
 
-Now you can find the mean and median of each new dataset using the steps described [here](#Calculating-summary-stats-in-Rguroo) using the new datasets [cats_nomax]{.data} and [cats_nomin]{.data}.
+Now you can find the mean and median of each new dataset using the steps described in [Calculating the Mean and Median](#Calculating-summary-stats-in-Rguroo) using the new datasets [cats_nomax]{.data} and [cats_nomin]{.data}.
 
 The mean without the maximum value is 2.70 kg, and the median is 2.7 kg.
 
@@ -314,7 +314,7 @@ A weighted average can be found using Rguroo. First, we will create a new datase
 :::
 ::::
 
-To calculate the weighted average in Rguroo, you will follow similar steps as described [here](#Calculating-summary-stats-in-Rguroo). In the [Basic Summary Statistics]{.dialog} dialog box select the [biology_grade]{.data} from the [dataset]{.dpd} dropdown, select [score]{.var} in the [Numerical]{.dpd} dropdown, and select [weight]{.var} in the [frequency]{.dpd} dropdown as shown in figure @fig-weighted-mean.
+To calculate the weighted average in Rguroo, you will follow similar steps as described in [Calculating the Mean and Median](#Calculating-summary-stats-in-Rguroo). In the [Basic Summary Statistics]{.dialog} dialog box select the [biology_grade]{.data} from the [dataset]{.dpd} dropdown, select [score]{.var} in the [Numerical]{.dpd} dropdown, and select [weight]{.var} in the [frequency]{.dpd} dropdown as shown in figure @fig-weighted-mean.
 
 ```{r,echo=FALSE}
 #| fig-alt: "basic summary statistics dialog box and weighted mean output"
@@ -347,7 +347,7 @@ c)  Which faculty member had the higher average evaluation?
 
 a)  Variable: $x$ = rating, $w$ = weight
 
-To find the weighted average using Rguroo, start by creating a new dataset as described [here](#Creating-new-dataset). The new dataset, including weights and scores for each faculty, is shown in the figure @fig-dataset-ratings below.
+To find the weighted average using Rguroo, start by creating a new dataset as described in [Creating a New Dataset](#Creating-new-dataset). The new dataset, including weights and scores for each faculty, is shown in the figure @fig-dataset-ratings below.
 
 ```{r,echo=FALSE}
 #| fig-alt: "new dataset for weight of category in a and b"
@@ -358,7 +358,7 @@ To find the weighted average using Rguroo, start by creating a new dataset as de
 knitr::include_graphics(c("Rguroo_outputs/Numerical_Description/ex_4_1_8_dataset.png"))
 ```
 
-Calculate the weighted average in Rguroo using the same steps described [here](#Calculating-summary-stats-in-Rguroo). In the [Basic Summary Statistics]{.dialog} dialog box select the [faculty_ratings]{.data} from the [dataset]{.dpd} dropdown, select [faculty_a]{.var} in the [Numerical]{.dpd} dropdown, and select [weight]{.var} in the [frequency]{.dpd} dropdown as shown in figure @fig-faculty_a-weighted_mean.
+Calculate the weighted average in Rguroo using the same steps described in [Calculating the Mean and Median](#Calculating-summary-stats-in-Rguroo). In the [Basic Summary Statistics]{.dialog} dialog box select the [faculty_ratings]{.data} from the [dataset]{.dpd} dropdown, select [faculty_a]{.var} in the [Numerical]{.dpd} dropdown, and select [weight]{.var} in the [frequency]{.dpd} dropdown as shown in figure @fig-faculty_a-weighted_mean.
 
 ```{r,echo=FALSE}
 #| fig-alt: "basic summary statistics dialog box and weighted mean output faculty_a"
@@ -499,7 +499,7 @@ References John Matic (2013)
 
 a.  Find the mean and median.
 
-b.  Find the mean and median with the CEOs salaries removed. Hint: You can filter the dataset to remove the CEOs' salaries either by using the Rguroo [Subset]{.fun} function following similar instructions as shown [here](#Subsetting-Data-in-Rguroo) or more simply using the dataset editor as shown below.
+b.  Find the mean and median with the CEOs salaries removed. Hint: You can filter the dataset to remove the CEOs' salaries either by using the Rguroo [Subset]{.fun} function following similar [instructions for subsetting a dataset](#Subsetting-Data-in-Rguroo) or more simply using the dataset editor as shown below.
 
 :::: {#filter-in-editor .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Filtering the pay Dataset in the Dataset Editor"}
 **Before you begin:** Make sure you have already imported the [pay]{.data} dataset into your **Data** Toolbox.
@@ -1071,7 +1071,7 @@ References: Using Reiki to manage pain: a preliminary report. Olson K1, Hanson J
 Since pain was measured on the same individuals both before and after treatment, this is **paired data**. To analyze paired data, we calculate the difference between the before and after measurements for each person. This difference represents the effect of the treatment.
 
 :::: {#Transforming-Data-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a New Variable in the Reiki_pain Dataset"}
-**Before you begin:** Make sure you have already imported the [Reiki_pain]{.data} dataset into your **Data** Toolbox, as was shown [here](#Importing-cats-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [Reiki_pain]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-cats-to-Rguroo).
 
 1.  Open the **Data** toolbox.\
 2.  Click on the [Functions]{.dpd} dropdown, and select [Transform]{.fun}. This opens the [Data Transform]{.dialog} dialog.\
@@ -1178,7 +1178,7 @@ Together, these quartiles give us a more complete picture of the data's distribu
 
 **Finding Quartiles in Rguroo**
 
-To find the quartiles in Rguroo, you use the same steps as finding the mean, standard deviation, and variation in Summary Statistic as described [here](#Calculating-summary-stats-in-Rguroo). In the Statistics section of the dialog, simply select the checkboxes for Quartile 1, Median (Q2), and Quartile 3.
+To find the quartiles in Rguroo, you use the same steps as finding the mean, standard deviation, and variation in Summary Statistic as described in [Calculating the Mean and Median](#Calculating-summary-stats-in-Rguroo). In the Statistics section of the dialog, simply select the checkboxes for Quartile 1, Median (Q2), and Quartile 3.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Dialog for Basic Summary to find Quartiles for Cats Bodyweight in Rguroo"
@@ -1305,7 +1305,7 @@ To find the interquartile range, $IQR$ find $Q3-Q1$, so $IQR=3.025-2.3=0.725 kg$
 Click to expand the box below to see instructions to create a boxplot of the [cats]{.data} dataset in Rguroo.
 
 :::: {#Creating-a-boxplot-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a Boxplot of the Bodyweight of Cats"}
-**Before you begin:** Make sure you have already imported the [cats]{.data} dataset into your **Data** Toolbox, as was shown [here](#Importing-cats-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [cats]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-cats-to-Rguroo).
 
 1.  Open the **Plots** toolbox.\
 2.  Click on the [Create Plot]{.dpd} dropdown menu and choose the [Boxplot]{.fun} function. The Boxplot dialog will open.
@@ -1401,7 +1401,7 @@ Notice that the weights of female cats has a median less than male cats, and in 
 
 The time (in 1/50 seconds) between successive pulses along a nerve fiber ("Time between nerve," 2013) are given in @tbl-Nerve.
 
-![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [nerve]{.data}. @tbl-Nerve displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-nerve) that follows.
+![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [nerve]{.data}. @tbl-Nerve displays the first six rows of the dataset. A complete description of the variables is provided in the dataset code book that follows.
 
 ```{r nerve-data, echo = FALSE}
 #| tbl-alt: "Table showing first 6 rows of Nerve dataset"
@@ -1427,7 +1427,7 @@ d.  Create a boxplot of the [time]{.var} variable. Are there any outliers? How d
 Click to expand the box below to see instructions to create a density plot of the [nerve]{.data} dataset in Rguroo.
 
 :::: {#Creating-a-density-plot-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a Density Plot of the Time Between Successive Nerve Pulses"}
-**Before you begin:** Make sure you have already imported the [nerve]{.data} dataset into your **Data** Toolbox, as was shown [here](#Importing-cats-to-Rguroo).
+**Before you begin:** Make sure you have already imported the [nerve]{.data} dataset into your **Data** Toolbox, as shown in [Importing Data to Rguroo](#Importing-cats-to-Rguroo).
 
 1.  Open the **Plots** toolbox.\
 2.  Click on the [Create Plot]{.dpd} dropdown menu and choose the [Histogram]{.fun} function. The Histogram dialog will open.
@@ -1464,7 +1464,7 @@ The mean is 11 (1/50 seconds), the median is 7.5 (1/50 seconds), and the standar
 
 **Part (c):** Because the distribution is skewed right, the median (7.5) is a more appropriate measure of center than the mean (11). The mean is pulled to the right by the long tail of high values, making it larger than the median. Since the median is resistant to extreme values, it better represents the typical time between nerve pulses.
 
-**Part (d):** Create a boxplot using the instructions given [here](#Creating-a-boxplot-in-Rguroo).
+**Part (d):** Create a boxplot using the [boxplot instructions](#Creating-a-boxplot-in-Rguroo).
 
 ```{r, echo = FALSE }
 #| fig-alt: "Boxplot of Nerve Pulses"
