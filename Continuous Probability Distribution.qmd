@@ -140,25 +140,25 @@ Before using any continuous distribution, confirm that the variable is indeed co
 
 Classify each variable below as discrete or continuous.
 
-a\.  The number of miles driven to school (rounded to the nearest mile)
+a. The number of miles driven to school (rounded to the nearest mile)
 
-b\.  The exact distance driven to school, in miles
+b. The exact distance driven to school, in miles
 
-c\.  The number of pages in a randomly selected library book
+c. The number of pages in a randomly selected library book
 
-d\.  The weight of a randomly selected library book
+d. The weight of a randomly selected library book
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a\.  Discrete — rounded to the nearest mile means we are counting miles.
+a\. Discrete — rounded to the nearest mile means we are counting miles.
 
-b\.  Continuous — the exact distance is a measurement that can take any decimal value.
+b\. Continuous — the exact distance is a measurement that can take any decimal value.
 
-c\.  Discrete — the number of pages is counted.
+c\. Discrete — the number of pages is counted.
 
-d\.  Continuous — weight is a measurement.
+d\. Continuous — weight is a measurement.
 
 :::
 
@@ -271,20 +271,22 @@ The mean is the midpoint of the interval, and the standard deviation measures ho
 
 A city bus arrives at a particular stop every 20 minutes. If you arrive at the stop at a random time, your waiting time $X$ is uniformly distributed on the interval $[0, 20]$ minutes.
 
-a\. Draw the density curve and confirm it is valid.
+a. Draw the density curve and confirm it is valid.
 
-b\. Find and interpret the probability that you wait less than 8 minutes.
+b. Find and interpret the probability that you wait less than 8 minutes.
 
-c\. Find and interpret the probability that you wait between 5 and 15 minutes.
+c. Find and interpret the probability that you wait between 5 and 15 minutes.
 
-d\. Find and interpret the probability that you wait exactly 10 minutes.
+d. Find and interpret the probability that you wait exactly 10 minutes.
 
 
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
-a. The height of the density curve is $f(x) = \frac{1}{20-0} = \frac{1}{20} = 0.05$. The total area is $20 \times 0.05 = 1$. The curve is a horizontal line at height 0.05 from $x = 0$ to $x = 20$.
+
+a\. The height of the density curve is $f(x) = \frac{1}{20-0} = \frac{1}{20} = 0.05$. The total area is $20 \times 0.05 = 1$. The curve is a horizontal line at height 0.05 from $x = 0$ to $x = 20$.
+
 ```{r fig-bus-wait}
 #| fig-alt: "Probability density function for a uniform waiting time between 0 and 20 minutes. The curve is a horizontal line at height 0.05 from x = 0 to x = 20, with a shaded rectangle showing that the total area under the curve equals 1."
 #| warning: FALSE
@@ -336,7 +338,7 @@ ggplot(uniform_df, aes(x = x, y = fx)) +
   theme_classic(base_size = 13)
 ```
 
-b. $P(X < 8) = (8 - 0) \times 0.05 = 0.40$
+b\. $P(X < 8) = (8 - 0) \times 0.05 = 0.40$
 
 :::: {#calculating-uniform-probability-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding Uniform Probabilities in Rguroo"}
 
@@ -358,7 +360,7 @@ b. $P(X < 8) = (8 - 0) \times 0.05 = 0.40$
 
 There is a 40% chance you wait less than 8 minutes for the bus.
 
- c.  $P(5 \leq X \leq 15) = (15 - 5) \times 0.05 = 10 \times 0.05 = 0.50$. 
+c\. $P(5 \leq X \leq 15) = (15 - 5) \times 0.05 = 10 \times 0.05 = 0.50$.
 
  Using the same continuous probability calculator in Rguroo with Uniform Distribution, enter [0]{.typein} for the Min (a) and [20]{.typein} for the Max (b). Since we want the probability between 5 and 15, select [Between]{.dpd} in the dropdown menu. Then enter [5]{.typein} for the Lower tail... and [15]{.typein} for the Upper tail... boxes as shown in the figure below.
 
@@ -371,7 +373,8 @@ Below is the graphical output from Rguroo if you select the graph checkbox.
 
  There is a 50% chance you wait between 5 and 15 minutes for the bus.
 
- d. $P(X = 10) = 0$. For any continuous random variable, the probability of any single exact value is zero.
+d\. $P(X = 10) = 0$. For any continuous random variable, the probability of any single exact value is zero.
+
 :::
 
 :::{#exm-battery-life}
@@ -392,9 +395,9 @@ d. Find the probability that a randomly selected phone lasts between 9 and 12 ho
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a.  Let $X =$ battery life in hours where $a = 8$ and $b = 14$. So, $X \sim U(8,14)$.
+a\. Let $X =$ battery life in hours where $a = 8$ and $b = 14$. So, $X \sim U(8,14)$.
 
-b.  The mean of the battery life of a smartphone is
+b\. The mean of the battery life of a smartphone is
 
 $$
 \mu = \frac{8 + 14}{2} = 11 \text{ hours} 
@@ -406,7 +409,7 @@ $$
 \sigma = \frac{14 - 8}{\sqrt{12}} = \frac{6}{3.464} \approx 1.7 \text{ hours}
 $$
 
-c. $P(X > 11) = (14 - 11) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50$ 
+c\. $P(X > 11) = (14 - 11) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50$
 
 Verifying with Rguroo, using the continuous probability calculator with Uniform Distribution, enter [8]{.typein} for the Min (a) and [14]{.typein} for the Max (b). Since we want the probability of more than 11 hours, select [Above]{.dpd} in the dropdown menu. Then enter [11]{.typein} in the box as shown in the figure below.
 
@@ -414,7 +417,7 @@ Verifying with Rguroo, using the continuous probability calculator with Uniform 
 
 There is a 50% chance the phone lasts more than 11 hours. Note: this makes sense because 11 is the mean and midpoint of a symmetric distribution.
 
-d. $P(9 \leq X \leq 12) = (12 - 9) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50$. 
+d\. $P(9 \leq X \leq 12) = (12 - 9) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50$.
 
 Verifying with Rguroo, using the continuous probability calculator in Rguroo with Uniform Distribution, enter [8]{.typein} for the Min (a) and [14]{.typein} for the Max (b). Since we want the probability of between 9 and 12 hours, select [Between]{.dpd} in the dropdown menu. Then enter [9]{.typein} for the Lower tail... and [12]{.typein} for the Upper tail... boxes as shown in the figure below.
 
@@ -658,25 +661,27 @@ The empirical rule is useful for quick estimates and for identifying **unusual o
 
 Heights of adult women in the United States are approximately normally distributed with a mean of 64 inches and a standard deviation of 2.8 inches.
 
-a\. Between what two heights do approximately 68% of women fall?
+a. Between what two heights do approximately 68% of women fall?
 
-b\. What percentage of women are taller than 69.6 inches?
+b. What percentage of women are taller than 69.6 inches?
 
-c\. A woman is 57.6 inches tall. Is her height unusual?
+c. A woman is 57.6 inches tall. Is her height unusual?
 
 :::
 
 :::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a\.  By the Empirical Rule, 68% of data points fall within 1 standard deviation: 
+a\. By the Empirical Rule, 68% of data points fall within 1 standard deviation:
+
 $$
 64 \pm 2.8 = (64 -2 .8, 64 + 2.8) = (61.2, 66.8) \text{ inches}
 $$ 
 
   About 68% of women are between 61.2 and 66.8 inches tall.
 
-b\. We want to find how many standard deviations 69.6 is away from the mean height of 64 inches. 
+b\. We want to find how many standard deviations 69.6 is away from the mean height of 64 inches.
+
 $$
 \sigma = \dfrac{69.6-64}{2.8} = 2
 $$
@@ -750,7 +755,7 @@ ggplot(df, aes(x, y)) +
   )
 ```
 
-c\. We want to determine the number of standard deviations the value 57.6 is from the mean. 
+c\. We want to determine the number of standard deviations the value 57.6 is from the mean.
 
 $$
 \sigma = \dfrac{57.6-64}{2.8} = -2.29
@@ -813,15 +818,15 @@ Student A's score is about 1.45 standard deviations above the mean SAT Math scor
 
 The length of a human pregnancy is approximately normally distributed with a mean of 272 days and a standard deviation of 9 days.
 
-a\. State the random variable.
+a. State the random variable.
 
-b\. Find the probability that a pregnancy lasts more than 280 days.
+b. Find the probability that a pregnancy lasts more than 280 days.
 
-c\. Find the probability that a pregnancy lasts less than 250 days.
+c. Find the probability that a pregnancy lasts less than 250 days.
 
-d\. Find the probability that a pregnancy lasts between 265 and 280 days.
+d. Find the probability that a pregnancy lasts between 265 and 280 days.
 
-e\.  Find the length that only 10% of pregnancies are shorter than.
+e. Find the length that only 10% of pregnancies are shorter than.
 
 :::
 
@@ -968,22 +973,22 @@ Technology, including Rguroo, can find exact probabilities for any normal distri
 
 The mean mathematics SAT score is 514 with a standard deviation of 117. Assume the mathematics SAT score is approximately normally distributed.
 
-a\. State the random variable and its distribution.
+a. State the random variable and its distribution.
 
-b\. Find the probability that a randomly selected person has a score above 700.
+b. Find the probability that a randomly selected person has a score above 700.
 
-c\. Find the probability that a person has a score below 400.
+c. Find the probability that a person has a score below 400.
 
-d\. Find the score that represents the top 1% of all scores.
+d. Find the score that represents the top 1% of all scores.
 
 :::
 
 :::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. Let $X$ = SAT mathematics score, then $X \sim N(514, 117)$ 
+a\. Let $X$ = SAT mathematics score, then $X \sim N(514, 117)$
 
-b. We want to find $P(X > 700)$. Using Rguroo's continuous probability calculator with Normal Distribution, enter [514]{.typein} for the mean ($\mu$) and [117]{.typein} for the standard deviation ($\sigma$). Since we want the probability above 700, select [Above]{.dpd} in the dropdown menu. Then enter [700]{.typein} in the next box.
+b\. We want to find $P(X > 700)$. Using Rguroo's continuous probability calculator with Normal Distribution, enter [514]{.typein} for the mean ($\mu$) and [117]{.typein} for the standard deviation ($\sigma$). Since we want the probability above 700, select [Above]{.dpd} in the dropdown menu. Then enter [700]{.typein} in the next box.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo dialog and output for calculating the probability of a mathematics SAT score above 700. The dialog shows the mean as 514, standard deviation as 117, and the value of 700 entered for the 'Above' option. The output graph displays a bell-shaped curve with the area to the right of 700 shaded, representing the probability."
@@ -1001,7 +1006,7 @@ knitr::include_graphics(c("Rguroo_dialogs/Continuous_Probability/sat_scores_dial
 
 $P(X > 700) \approx 0.0559$.  About 5.6% of test-takers score above 700. 
 
-c. We want to find $P(X < 400)$. Using Rguroo's continuous probability calculator with Normal Distribution, enter [514]{.typein} for the mean ($\mu$) and [117]{.typein} for the standard deviation ($\sigma$). Since we want the probability below 400, select [Below]{.dpd} in the dropdown menu. Then enter [400]{.typein} in the next box.
+c\. We want to find $P(X < 400)$. Using Rguroo's continuous probability calculator with Normal Distribution, enter [514]{.typein} for the mean ($\mu$) and [117]{.typein} for the standard deviation ($\sigma$). Since we want the probability below 400, select [Below]{.dpd} in the dropdown menu. Then enter [400]{.typein} in the next box.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo dialog and output for calculating the probability of a mathematics SAT score below 400. The dialog shows the mean as 514, standard deviation as 117, and the value of 400 entered for the 'Below' option. The output graph displays a bell-shaped curve with the area to the left of 400 shaded, representing the probability."
@@ -1019,7 +1024,7 @@ knitr::include_graphics(c("Rguroo_dialogs/Continuous_Probability/sat_scores_dial
 
 $P(X < 400) \approx 0.1649$. About 16.5% of test-takers score below 400.
 
-d. We want to find the score $x$ such that $P(X > x) = 0.01$. Since 1-0.01 = 0.99, this means we are looking for the 99th percentile of the distribution. Using Rguroo's continuous probability calculator with Normal Distribution, select Probability $\Rightarrow$ Values, since we will be inputting probability and we want the value. Enter [514]{.typein} for the mean ($\mu$) and [117]{.typein} for the standard deviation ($\sigma$).  We want the value such that the area above some value $x$ is 0.01, select [Upper Tail]{.dpd} in the dropdown menu. Then enter [0.01]{.typein} in the next box.
+d\. We want to find the score $x$ such that $P(X > x) = 0.01$. Since 1-0.01 = 0.99, this means we are looking for the 99th percentile of the distribution. Using Rguroo's continuous probability calculator with Normal Distribution, select Probability $\Rightarrow$ Values, since we will be inputting probability and we want the value. Enter [514]{.typein} for the mean ($\mu$) and [117]{.typein} for the standard deviation ($\sigma$).  We want the value such that the area above some value $x$ is 0.01, select [Upper Tail]{.dpd} in the dropdown menu. Then enter [0.01]{.typein} in the next box.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo dialog and output for calculating the value corresponding to the 99th percentile of the mathematics SAT scores. The dialog shows the mean as 514, standard deviation as 117, and the probability of 0.01 entered for the 'Upper Tail' option. The output graph displays a bell-shaped curve with the area to the right of the value shaded, representing the probability."
@@ -1214,10 +1219,13 @@ You will see applications of normal quantile plots in the later chapters, but fo
 The dataset [Blowhole_eruptions]{.data} contains times (in seconds) between eruptions of a blowhole on the coast of Australia. The data in @tbl-Eruption are times in seconds between eruptions ("Kiama blowhole eruptions," 2013).  A complete description of the variables is provided in the [dataset code book](#code-book-class) that follows.
 
 
-a.  State the random variable
-b.  Draw a density plot overlay of a histogram of the data.
-c.  Draw the normal quantile plot.
-d.  Do the data come from a population that is normally distributed?
+a. State the random variable
+
+b. Draw a density plot overlay of a histogram of the data.
+
+c. Draw the normal quantile plot.
+
+d. Do the data come from a population that is normally distributed?
 
 :::
 
@@ -1249,8 +1257,9 @@ References The data was collected and contributed by Jim Irish, Faculty of Engin
 :::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. Let $X =$ time (in seconds) between eruptions of the Kiama blowhole.
-b. It was shown in @exm-drawing-a-histogram-density-plot (Chapter 2) how to create a density plot overlay of a histogram in Rguroo. The histogram of eruption times and dialog box are shown in @fig-eruption-histogram.
+a\. Let $X =$ time (in seconds) between eruptions of the Kiama blowhole.
+
+b\. It was shown in @exm-drawing-a-histogram-density-plot (Chapter 2) how to create a density plot overlay of a histogram in Rguroo. The histogram of eruption times and dialog box are shown in @fig-eruption-histogram.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo dialog and output for creating a histogram and density plot of Kiama Blowhole eruption times. The dialog shows the dataset Blowhole_eruptions selected, with the variable Interval chosen for the histogram. The output graph displays a histogram of the eruption times with a density curve overlaid."
@@ -1267,7 +1276,7 @@ knitr::include_graphics(c("Rguroo_dialogs/Continuous_Probability/density_erup_di
 
 The shape of the histogram is right-skewed, so the data are not consistent with a normal distribution.
 
-c. Click to expand the box below to review how to create a normal probability plot in Rguroo.
+c\. Click to expand the box below to review how to create a normal probability plot in Rguroo.
 
 ::: {#mean-inference-qqplot .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a Normal Probability Plot in Rguroo"}
 
@@ -1308,7 +1317,7 @@ knitr::include_graphics("Rguroo_outputs/Continuous_Probability/qqplot_erup.svg")
 
 @fig-qqplot-erup shows the normal probability plot of the eruption times. The points deviate from the straight reference line, indicating that the data are not normally distributed.
 
-d. The histogram and normal probability plot show that the eruption times are not consistent with a normal distribution. The data are right-skewed, so a normal model is not appropriate for this dataset.
+d\. The histogram and normal probability plot show that the eruption times are not consistent with a normal distribution. The data are right-skewed, so a normal model is not appropriate for this dataset.
 
 :::
 
@@ -1318,9 +1327,11 @@ d. The histogram and normal probability plot show that the eruption times are no
 
 The dataset [cholesterol]{.data}  was collected on patients four days after having a heart attack. The data is in @tbl-Cholesterol.
 
-  a. Create a density plot overlay of the histogram of the day 4 cholesterol values and describe the shape.
-  b. Create a normal probability plot. Do the points fall close to a line?
-  c. Based on the two plots, does it appear that day 4 cholesterol levels are approximately normally distributed? Explain your reasoning.
+a. Create a density plot overlay of the histogram of the day 4 cholesterol values and describe the shape.
+
+b. Create a normal probability plot. Do the points fall close to a line?
+
+c. Based on the two plots, does it appear that day 4 cholesterol levels are approximately normally distributed? Explain your reasoning.
 
 
 :::
@@ -1328,9 +1339,9 @@ The dataset [cholesterol]{.data}  was collected on patients four days after havi
 :::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. Let $X =$ day 4 cholesterol levels measured in mg/dL
+a\. Let $X =$ day 4 cholesterol levels measured in mg/dL
 
-b. The histogram of day 4 cholesterol levels with the density overlay is shown in @fig-cholesterol-hist.
+b\. The histogram of day 4 cholesterol levels with the density overlay is shown in @fig-cholesterol-hist.
 
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo output for creating a histogram and density plot of Day 4 Cholesterol levels. The output graph displays a histogram of the cholesterol levels with a density curve overlaid."
@@ -1343,7 +1354,7 @@ knitr::include_graphics("Rguroo_outputs/Continuous_Probability/cholesterol_hist.
 
 The density plot of day 4 cholesterol levels looks roughly bell-shaped and symmetric. 
 
-c. The normal probability plot of day 4 cholesterol levels is shown in @fig-cholesterol-qqplot.
+c\. The normal probability plot of day 4 cholesterol levels is shown in @fig-cholesterol-qqplot.
 
 ```{r, echo = FALSE}
 #| fig-alt: "Rguroo output for creating a normal probability of Day 4 Cholesterol levels. The output graph displays qq plot of cholesterol where the points look fairly linear."
@@ -1356,7 +1367,7 @@ knitr::include_graphics("Rguroo_outputs/Continuous_Probability/qqplot_cholestero
 
 The points follow along the straight reference line, indicating that the data may be normally distributed.
 
-d. Considering the density plot is bell shaped and the normal probability plot looks linear. The conclusion is that this sample is from a population that is normally distributed.
+d\. Considering the density plot is bell shaped and the normal probability plot looks linear. The conclusion is that this sample is from a population that is normally distributed.
 
 :::
 

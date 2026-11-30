@@ -701,10 +701,12 @@ Figure&nbsp;6.1: P(a ≤ X ≤ b) as the area under a density curve between a an
 </table>
 <div id="exm-classify-variables" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6.1 (Classifying Variables as Discrete or Continuous)</strong></span> Classify each variable below as discrete or continuous.</p>
-<p>a. The number of miles driven to school (rounded to the nearest mile)</p>
-<p>b. The exact distance driven to school, in miles</p>
-<p>c. The number of pages in a randomly selected library book</p>
-<p>d. The weight of a randomly selected library book</p>
+<ol type="a">
+<li><p>The number of miles driven to school (rounded to the nearest mile)</p></li>
+<li><p>The exact distance driven to school, in miles</p></li>
+<li><p>The number of pages in a randomly selected library book</p></li>
+<li><p>The weight of a randomly selected library book</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
@@ -784,10 +786,12 @@ Figure&nbsp;6.2: Probability Density Function of a Uniform Distribution on [a, b
 <p>The mean is the midpoint of the interval, and the standard deviation measures how spread out the values are across that interval.</p>
 <div id="exm-uniform-dist" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6.2 (Waiting Time for a Bus)</strong></span> A city bus arrives at a particular stop every 20 minutes. If you arrive at the stop at a random time, your waiting time <span class="math inline">\(X\)</span> is uniformly distributed on the interval <span class="math inline">\([0, 20]\)</span> minutes.</p>
-<p>a. Draw the density curve and confirm it is valid.</p>
-<p>b. Find and interpret the probability that you wait less than 8 minutes.</p>
-<p>c. Find and interpret the probability that you wait between 5 and 15 minutes.</p>
-<p>d. Find and interpret the probability that you wait exactly 10 minutes.</p>
+<ol type="a">
+<li><p>Draw the density curve and confirm it is valid.</p></li>
+<li><p>Find and interpret the probability that you wait less than 8 minutes.</p></li>
+<li><p>Find and interpret the probability that you wait between 5 and 15 minutes.</p></li>
+<li><p>Find and interpret the probability that you wait exactly 10 minutes.</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
@@ -801,9 +805,7 @@ Figure&nbsp;6.2: Probability Density Function of a Uniform Distribution on [a, b
 </div>
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<ol type="a">
-<li>The height of the density curve is <span class="math inline">\(f(x) = \frac{1}{20-0} = \frac{1}{20} = 0.05\)</span>. The total area is <span class="math inline">\(20 \times 0.05 = 1\)</span>. The curve is a horizontal line at height 0.05 from <span class="math inline">\(x = 0\)</span> to <span class="math inline">\(x = 20\)</span>.</li>
-</ol>
+<p>a. The height of the density curve is <span class="math inline">\(f(x) = \frac{1}{20-0} = \frac{1}{20} = 0.05\)</span>. The total area is <span class="math inline">\(20 \times 0.05 = 1\)</span>. The curve is a horizontal line at height 0.05 from <span class="math inline">\(x = 0\)</span> to <span class="math inline">\(x = 20\)</span>.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-bus-wait" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Probability density function for a uniform waiting time between 0 and 20 minutes. The curve is a horizontal line at height 0.05 from x = 0 to x = 20, with a shaded rectangle showing that the total area under the curve equals 1.">
@@ -818,9 +820,7 @@ Figure&nbsp;6.3: Density Curve for Uniform Bus Waiting Time, X ~ U(0, 20)
 </div>
 </div>
 </div>
-<ol start="2" type="a">
-<li><span class="math inline">\(P(X &lt; 8) = (8 - 0) \times 0.05 = 0.40\)</span></li>
-</ol>
+<p>b. <span class="math inline">\(P(X &lt; 8) = (8 - 0) \times 0.05 = 0.40\)</span></p>
 <div id="calculating-uniform-probability-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding Uniform Probabilities in Rguroo">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -868,9 +868,7 @@ Rguroo dialog: uniform probability P(X &lt; 8)
 </div>
 </div>
 <p>There is a 40% chance you wait less than 8 minutes for the bus.</p>
-<ol start="3" type="a">
-<li><span class="math inline">\(P(5 \leq X \leq 15) = (15 - 5) \times 0.05 = 10 \times 0.05 = 0.50\)</span>.</li>
-</ol>
+<p>c. <span class="math inline">\(P(5 \leq X \leq 15) = (15 - 5) \times 0.05 = 10 \times 0.05 = 0.50\)</span>.</p>
 <p>Using the same continuous probability calculator in Rguroo with Uniform Distribution, enter <span class="typein">0</span> for the Min (a) and <span class="typein">20</span> for the Max (b). Since we want the probability between 5 and 15, select <span class="dpd">Between</span> in the dropdown menu. Then enter <span class="typein">5</span> for the Lower tail… and <span class="typein">15</span> for the Upper tail… boxes as shown in the figure below.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -886,9 +884,7 @@ Rguroo dialog: uniform probability P(X &lt; 8)
 </figure>
 </div>
 <p>There is a 50% chance you wait between 5 and 15 minutes for the bus.</p>
-<ol start="4" type="a">
-<li><span class="math inline">\(P(X = 10) = 0\)</span>. For any continuous random variable, the probability of any single exact value is zero.</li>
-</ol>
+<p>d. <span class="math inline">\(P(X = 10) = 0\)</span>. For any continuous random variable, the probability of any single exact value is zero.</p>
 </div>
 </div>
 </div>
@@ -913,10 +909,8 @@ Rguroo dialog: uniform probability P(X &lt; 8)
 </div>
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<ol type="a">
-<li><p>Let <span class="math inline">\(X =\)</span> battery life in hours where <span class="math inline">\(a = 8\)</span> and <span class="math inline">\(b = 14\)</span>. So, <span class="math inline">\(X \sim U(8,14)\)</span>.</p></li>
-<li><p>The mean of the battery life of a smartphone is</p></li>
-</ol>
+<p>a. Let <span class="math inline">\(X =\)</span> battery life in hours where <span class="math inline">\(a = 8\)</span> and <span class="math inline">\(b = 14\)</span>. So, <span class="math inline">\(X \sim U(8,14)\)</span>.</p>
+<p>b. The mean of the battery life of a smartphone is</p>
 <p><span class="math display">\[
 \mu = \frac{8 + 14}{2} = 11 \text{ hours}
 \]</span></p>
@@ -924,9 +918,7 @@ Rguroo dialog: uniform probability P(X &lt; 8)
 <p><span class="math display">\[
 \sigma = \frac{14 - 8}{\sqrt{12}} = \frac{6}{3.464} \approx 1.7 \text{ hours}
 \]</span></p>
-<ol start="3" type="a">
-<li><span class="math inline">\(P(X &gt; 11) = (14 - 11) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50\)</span></li>
-</ol>
+<p>c. <span class="math inline">\(P(X &gt; 11) = (14 - 11) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50\)</span></p>
 <p>Verifying with Rguroo, using the continuous probability calculator with Uniform Distribution, enter <span class="typein">8</span> for the Min (a) and <span class="typein">14</span> for the Max (b). Since we want the probability of more than 11 hours, select <span class="dpd">Above</span> in the dropdown menu. Then enter <span class="typein">11</span> in the box as shown in the figure below.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -935,9 +927,7 @@ Rguroo dialog: uniform probability P(X &lt; 8)
 </figure>
 </div>
 <p>There is a 50% chance the phone lasts more than 11 hours. Note: this makes sense because 11 is the mean and midpoint of a symmetric distribution.</p>
-<ol start="4" type="a">
-<li><span class="math inline">\(P(9 \leq X \leq 12) = (12 - 9) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50\)</span>.</li>
-</ol>
+<p>d. <span class="math inline">\(P(9 \leq X \leq 12) = (12 - 9) \times \frac{1}{6} = 3 \times \frac{1}{6} = 0.50\)</span>.</p>
 <p>Verifying with Rguroo, using the continuous probability calculator in Rguroo with Uniform Distribution, enter <span class="typein">8</span> for the Min (a) and <span class="typein">14</span> for the Max (b). Since we want the probability of between 9 and 12 hours, select <span class="dpd">Between</span> in the dropdown menu. Then enter <span class="typein">9</span> for the Lower tail… and <span class="typein">12</span> for the Upper tail… boxes as shown in the figure below.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1067,9 +1057,11 @@ Figure&nbsp;6.5: The Empirical Rule: For any normal distribution, approximately 
 <p>The empirical rule is useful for quick estimates and for identifying <strong>unusual observations</strong>. Values that fall more than 2 standard deviations from the mean are unusual (they occur less than 5% of the time), and values more than 3 standard deviations away are very unusual.</p>
 <div id="exm-empirical-rule" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6.4 (Using the Empirical Rule)</strong></span> Heights of adult women in the United States are approximately normally distributed with a mean of 64 inches and a standard deviation of 2.8 inches.</p>
-<p>a. Between what two heights do approximately 68% of women fall?</p>
-<p>b. What percentage of women are taller than 69.6 inches?</p>
-<p>c. A woman is 57.6 inches tall. Is her height unusual?</p>
+<ol type="a">
+<li><p>Between what two heights do approximately 68% of women fall?</p></li>
+<li><p>What percentage of women are taller than 69.6 inches?</p></li>
+<li><p>A woman is 57.6 inches tall. Is her height unusual?</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
@@ -1083,11 +1075,13 @@ Figure&nbsp;6.5: The Empirical Rule: For any normal distribution, approximately 
 </div>
 <div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<p>a. By the Empirical Rule, 68% of data points fall within 1 standard deviation: <span class="math display">\[
+<p>a. By the Empirical Rule, 68% of data points fall within 1 standard deviation:</p>
+<p><span class="math display">\[
 64 \pm 2.8 = (64 -2 .8, 64 + 2.8) = (61.2, 66.8) \text{ inches}
 \]</span></p>
 <p>About 68% of women are between 61.2 and 66.8 inches tall.</p>
-<p>b. We want to find how many standard deviations 69.6 is away from the mean height of 64 inches. <span class="math display">\[
+<p>b. We want to find how many standard deviations 69.6 is away from the mean height of 64 inches.</p>
+<p><span class="math display">\[
 \sigma = \dfrac{69.6-64}{2.8} = 2
 \]</span></p>
 <p>This means 69.6 is 2 standard deviations above the mean. From the Empirical Rule, about 95% of women are between <span class="math inline">\(69.6 + 2(2.8) = 58.4\)</span> and 69.6 inches. Because the curve is symmetric, the remaining 5% is split equally between the two tails, so about <span class="math inline">\(\dfrac{5}{2}=2.5\%\)</span> of women are taller than 69.6 inches.</p>
@@ -1164,11 +1158,13 @@ z = \frac{28 - 20.8}{5.8} = \frac{7.2}{5.8} \approx 1.24
 </div>
 <div id="exm-calculating-normal-probs" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6.6 (Length of Human Pregnancy)</strong></span> The length of a human pregnancy is approximately normally distributed with a mean of 272 days and a standard deviation of 9 days.</p>
-<p>a. State the random variable.</p>
-<p>b. Find the probability that a pregnancy lasts more than 280 days.</p>
-<p>c. Find the probability that a pregnancy lasts less than 250 days.</p>
-<p>d. Find the probability that a pregnancy lasts between 265 and 280 days.</p>
-<p>e. Find the length that only 10% of pregnancies are shorter than.</p>
+<ol type="a">
+<li><p>State the random variable.</p></li>
+<li><p>Find the probability that a pregnancy lasts more than 280 days.</p></li>
+<li><p>Find the probability that a pregnancy lasts less than 250 days.</p></li>
+<li><p>Find the probability that a pregnancy lasts between 265 and 280 days.</p></li>
+<li><p>Find the length that only 10% of pregnancies are shorter than.</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
@@ -1348,10 +1344,12 @@ x = 272 + (-1.28)(9) = 272 - 11.52 = 260.48
 </ol>
 <div id="exm-SAT-scores" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6.7 (Mathematics SAT Scores)</strong></span> The mean mathematics SAT score is 514 with a standard deviation of 117. Assume the mathematics SAT score is approximately normally distributed.</p>
-<p>a. State the random variable and its distribution.</p>
-<p>b. Find the probability that a randomly selected person has a score above 700.</p>
-<p>c. Find the probability that a person has a score below 400.</p>
-<p>d. Find the score that represents the top 1% of all scores.</p>
+<ol type="a">
+<li><p>State the random variable and its distribution.</p></li>
+<li><p>Find the probability that a randomly selected person has a score above 700.</p></li>
+<li><p>Find the probability that a person has a score below 400.</p></li>
+<li><p>Find the score that represents the top 1% of all scores.</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
@@ -1365,10 +1363,8 @@ x = 272 + (-1.28)(9) = 272 - 11.52 = 260.48
 </div>
 <div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<ol type="a">
-<li><p>Let <span class="math inline">\(X\)</span> = SAT mathematics score, then <span class="math inline">\(X \sim N(514, 117)\)</span></p></li>
-<li><p>We want to find <span class="math inline">\(P(X &gt; 700)\)</span>. Using Rguroo’s continuous probability calculator with Normal Distribution, enter <span class="typein">514</span> for the mean (<span class="math inline">\(\mu\)</span>) and <span class="typein">117</span> for the standard deviation (<span class="math inline">\(\sigma\)</span>). Since we want the probability above 700, select <span class="dpd">Above</span> in the dropdown menu. Then enter <span class="typein">700</span> in the next box.</p></li>
-</ol>
+<p>a. Let <span class="math inline">\(X\)</span> = SAT mathematics score, then <span class="math inline">\(X \sim N(514, 117)\)</span></p>
+<p>b. We want to find <span class="math inline">\(P(X &gt; 700)\)</span>. Using Rguroo’s continuous probability calculator with Normal Distribution, enter <span class="typein">514</span> for the mean (<span class="math inline">\(\mu\)</span>) and <span class="typein">117</span> for the standard deviation (<span class="math inline">\(\sigma\)</span>). Since we want the probability above 700, select <span class="dpd">Above</span> in the dropdown menu. Then enter <span class="typein">700</span> in the next box.</p>
 <div class="cell">
 <div id="fig-SAT-scores-graph" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1405,9 +1401,7 @@ Figure&nbsp;6.11: Dialog and graph of the normal distribution showing the area t
 </div>
 </div>
 <p><span class="math inline">\(P(X &gt; 700) \approx 0.0559\)</span>. About 5.6% of test-takers score above 700.</p>
-<ol start="3" type="a">
-<li>We want to find <span class="math inline">\(P(X &lt; 400)\)</span>. Using Rguroo’s continuous probability calculator with Normal Distribution, enter <span class="typein">514</span> for the mean (<span class="math inline">\(\mu\)</span>) and <span class="typein">117</span> for the standard deviation (<span class="math inline">\(\sigma\)</span>). Since we want the probability below 400, select <span class="dpd">Below</span> in the dropdown menu. Then enter <span class="typein">400</span> in the next box.</li>
-</ol>
+<p>c. We want to find <span class="math inline">\(P(X &lt; 400)\)</span>. Using Rguroo’s continuous probability calculator with Normal Distribution, enter <span class="typein">514</span> for the mean (<span class="math inline">\(\mu\)</span>) and <span class="typein">117</span> for the standard deviation (<span class="math inline">\(\sigma\)</span>). Since we want the probability below 400, select <span class="dpd">Below</span> in the dropdown menu. Then enter <span class="typein">400</span> in the next box.</p>
 <div class="cell">
 <div id="fig-SAT-scores-graph-b" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1444,9 +1438,7 @@ Figure&nbsp;6.12: Dialog and graph of the normal distribution showing the area t
 </div>
 </div>
 <p><span class="math inline">\(P(X &lt; 400) \approx 0.1649\)</span>. About 16.5% of test-takers score below 400.</p>
-<ol start="4" type="a">
-<li>We want to find the score <span class="math inline">\(x\)</span> such that <span class="math inline">\(P(X &gt; x) = 0.01\)</span>. Since 1-0.01 = 0.99, this means we are looking for the 99th percentile of the distribution. Using Rguroo’s continuous probability calculator with Normal Distribution, select Probability <span class="math inline">\(\Rightarrow\)</span> Values, since we will be inputting probability and we want the value. Enter <span class="typein">514</span> for the mean (<span class="math inline">\(\mu\)</span>) and <span class="typein">117</span> for the standard deviation (<span class="math inline">\(\sigma\)</span>). We want the value such that the area above some value <span class="math inline">\(x\)</span> is 0.01, select <span class="dpd">Upper Tail</span> in the dropdown menu. Then enter <span class="typein">0.01</span> in the next box.</li>
-</ol>
+<p>d. We want to find the score <span class="math inline">\(x\)</span> such that <span class="math inline">\(P(X &gt; x) = 0.01\)</span>. Since 1-0.01 = 0.99, this means we are looking for the 99th percentile of the distribution. Using Rguroo’s continuous probability calculator with Normal Distribution, select Probability <span class="math inline">\(\Rightarrow\)</span> Values, since we will be inputting probability and we want the value. Enter <span class="typein">514</span> for the mean (<span class="math inline">\(\mu\)</span>) and <span class="typein">117</span> for the standard deviation (<span class="math inline">\(\sigma\)</span>). We want the value such that the area above some value <span class="math inline">\(x\)</span> is 0.01, select <span class="dpd">Upper Tail</span> in the dropdown menu. Then enter <span class="typein">0.01</span> in the next box.</p>
 <div class="cell">
 <div id="fig-SAT-scores-graph-c" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1679,10 +1671,10 @@ Figure&nbsp;6.15: Normal probability plots with 95% confidence bounds for random
 <div id="exm-eruption-times" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6.8 (Kiama Blowhole Eruption Times)</strong></span> The dataset <span class="data">Blowhole_eruptions</span> contains times (in seconds) between eruptions of a blowhole on the coast of Australia. The data in <a href="#tbl-Eruption" class="quarto-xref">Table&nbsp;<span>6.1</span></a> are times in seconds between eruptions (“Kiama blowhole eruptions,” 2013). A complete description of the variables is provided in the <a href="#code-book-class">dataset code book</a> that follows.</p>
 <ol type="a">
-<li>State the random variable</li>
-<li>Draw a density plot overlay of a histogram of the data.</li>
-<li>Draw the normal quantile plot.</li>
-<li>Do the data come from a population that is normally distributed?</li>
+<li><p>State the random variable</p></li>
+<li><p>Draw a density plot overlay of a histogram of the data.</p></li>
+<li><p>Draw the normal quantile plot.</p></li>
+<li><p>Do the data come from a population that is normally distributed?</p></li>
 </ol>
 </div>
 <p><img src="Rguroo_Icons/Rguroo_repo_logo.png" class="img-fluid" alt="Rguroo dataset logo"> The dataset for this example is available in the Rguroo dataset repository <span class="repo">stats with rguroo</span>, with the dataset name <span class="data">Blowhole_eruptions</span>.</p>
@@ -1759,10 +1751,8 @@ Code book for Class Blowhole_eruptions Dataset
 </div>
 <div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<ol type="a">
-<li>Let <span class="math inline">\(X =\)</span> time (in seconds) between eruptions of the Kiama blowhole.</li>
-<li>It was shown in <a href="Graphical_Description_of_Data.html#exm-drawing-a-histogram-density-plot" class="quarto-xref">Example&nbsp;<span>2.9</span></a> (Chapter 2) how to create a density plot overlay of a histogram in Rguroo. The histogram of eruption times and dialog box are shown in <a href="#fig-eruption-histogram" class="quarto-xref">Figure&nbsp;<span>6.16</span></a>.</li>
-</ol>
+<p>a. Let <span class="math inline">\(X =\)</span> time (in seconds) between eruptions of the Kiama blowhole.</p>
+<p>b. It was shown in <a href="Graphical_Description_of_Data.html#exm-drawing-a-histogram-density-plot" class="quarto-xref">Example&nbsp;<span>2.9</span></a> (Chapter 2) how to create a density plot overlay of a histogram in Rguroo. The histogram of eruption times and dialog box are shown in <a href="#fig-eruption-histogram" class="quarto-xref">Figure&nbsp;<span>6.16</span></a>.</p>
 <div class="cell">
 <div id="fig-eruption-histogram" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1799,9 +1789,7 @@ Figure&nbsp;6.16: Histogram and density plot for Kiama Blowhole eruption times.
 </div>
 </div>
 <p>The shape of the histogram is right-skewed, so the data are not consistent with a normal distribution.</p>
-<ol start="3" type="a">
-<li>Click to expand the box below to review how to create a normal probability plot in Rguroo.</li>
-</ol>
+<p>c. Click to expand the box below to review how to create a normal probability plot in Rguroo.</p>
 <div id="mean-inference-qqplot" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating a Normal Probability Plot in Rguroo">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
@@ -1868,18 +1856,16 @@ Figure&nbsp;6.18: Normal probability plot of Kiama Blowhole eruption times.
 </div>
 </div>
 <p><a href="#fig-qqplot-erup" class="quarto-xref">Figure&nbsp;<span>6.18</span></a> shows the normal probability plot of the eruption times. The points deviate from the straight reference line, indicating that the data are not normally distributed.</p>
-<ol start="4" type="a">
-<li>The histogram and normal probability plot show that the eruption times are not consistent with a normal distribution. The data are right-skewed, so a normal model is not appropriate for this dataset.</li>
-</ol>
+<p>d. The histogram and normal probability plot show that the eruption times are not consistent with a normal distribution. The data are right-skewed, so a normal model is not appropriate for this dataset.</p>
 </div>
 </div>
 </div>
 <div id="exm-cholesterol-data" class="theorem example">
 <p><span class="theorem-title"><strong>Example 6.9 (Cholesterol Data)</strong></span> The dataset <span class="data">cholesterol</span> was collected on patients four days after having a heart attack. The data is in <a href="mean inference.html#tbl-Cholesterol" class="quarto-xref">Table&nbsp;<span>10.9</span></a>.</p>
 <ol type="a">
-<li>Create a density plot overlay of the histogram of the day 4 cholesterol values and describe the shape.</li>
-<li>Create a normal probability plot. Do the points fall close to a line?</li>
-<li>Based on the two plots, does it appear that day 4 cholesterol levels are approximately normally distributed? Explain your reasoning.</li>
+<li><p>Create a density plot overlay of the histogram of the day 4 cholesterol values and describe the shape.</p></li>
+<li><p>Create a normal probability plot. Do the points fall close to a line?</p></li>
+<li><p>Based on the two plots, does it appear that day 4 cholesterol levels are approximately normally distributed? Explain your reasoning.</p></li>
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
@@ -1894,10 +1880,8 @@ Figure&nbsp;6.18: Normal probability plot of Kiama Blowhole eruption times.
 </div>
 <div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<ol type="a">
-<li><p>Let <span class="math inline">\(X =\)</span> day 4 cholesterol levels measured in mg/dL</p></li>
-<li><p>The histogram of day 4 cholesterol levels with the density overlay is shown in <a href="#fig-cholesterol-hist" class="quarto-xref">Figure&nbsp;<span>6.19</span></a>.</p></li>
-</ol>
+<p>a. Let <span class="math inline">\(X =\)</span> day 4 cholesterol levels measured in mg/dL</p>
+<p>b. The histogram of day 4 cholesterol levels with the density overlay is shown in <a href="#fig-cholesterol-hist" class="quarto-xref">Figure&nbsp;<span>6.19</span></a>.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-cholesterol-hist" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Rguroo output for creating a histogram and density plot of Day 4 Cholesterol levels. The output graph displays a histogram of the cholesterol levels with a density curve overlaid.">
@@ -1913,9 +1897,7 @@ Figure&nbsp;6.19: Histogram of day 4 cholesterol levels
 </div>
 </div>
 <p>The density plot of day 4 cholesterol levels looks roughly bell-shaped and symmetric.</p>
-<ol start="3" type="a">
-<li>The normal probability plot of day 4 cholesterol levels is shown in <a href="#fig-cholesterol-qqplot" class="quarto-xref">Figure&nbsp;<span>6.20</span></a>.</li>
-</ol>
+<p>c. The normal probability plot of day 4 cholesterol levels is shown in <a href="#fig-cholesterol-qqplot" class="quarto-xref">Figure&nbsp;<span>6.20</span></a>.</p>
 <div class="cell">
 <div class="cell-output-display">
 <div id="fig-cholesterol-qqplot" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Rguroo output for creating a normal probability of Day 4 Cholesterol levels. The output graph displays qq plot of cholesterol where the points look fairly linear.">
@@ -1931,9 +1913,7 @@ Figure&nbsp;6.20: QQ plot of day 4 cholesterol levels
 </div>
 </div>
 <p>The points follow along the straight reference line, indicating that the data may be normally distributed.</p>
-<ol start="4" type="a">
-<li>Considering the density plot is bell shaped and the normal probability plot looks linear. The conclusion is that this sample is from a population that is normally distributed.</li>
-</ol>
+<p>d. Considering the density plot is bell shaped and the normal probability plot looks linear. The conclusion is that this sample is from a population that is normally distributed.</p>
 </div>
 </div>
 </div>

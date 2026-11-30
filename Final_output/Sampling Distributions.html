@@ -946,9 +946,11 @@ Figure&nbsp;7.4: Sampling distributions of the sample mean instate tuition for s
 <p>With the shape, center, and spread of the sampling distribution pinned down, a natural next step is to ask how likely a particular sample mean is to occur. A hospital administrator might want to know how often a sample mean length of stay would exceed six hours; a clinic might want to know how often a sample mean blood pressure would fall in a safe range. Questions like these, phrased in terms of “greater than,” “less than,” or “between,” can be answered directly using the normal model for <span class="math inline">\(\bar{x}\)</span> developed in this section. The same reasoning carries forward into the rest of this chapter. It also becomes the basis for inference about population mean in later chapters.</p>
 <div id="exm-probability-mean-normal" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7.5 (Calculating Probabilities: A Normal Population)</strong></span> Recall the systolic blood pressure <a href="#exm-describe-sampling-distribution-mean-normal">example</a>: blood pressure for adult patients at a clinic is approximately normally distributed with <span class="math inline">\(\mu = 120\)</span> mmHg and <span class="math inline">\(\sigma = 15\)</span> mmHg, and a nurse records the blood pressure of a random sample of <span class="math inline">\(n = 9\)</span> patients each morning.</p>
-<p>a. What is the probability that a given morning’s sample mean blood pressure is between 115 and 125 mmHg?</p>
-<p>b. What is the probability that a given morning’s sample mean blood pressure is at least 130 mmHg?</p>
-<p>c. Only the highest 5% of sample mean blood pressures on record are flagged for follow-up. What sample mean blood pressure marks the cutoff for this top 5%?</p>
+<ol type="a">
+<li><p>What is the probability that a given morning’s sample mean blood pressure is between 115 and 125 mmHg?</p></li>
+<li><p>What is the probability that a given morning’s sample mean blood pressure is at least 130 mmHg?</p></li>
+<li><p>Only the highest 5% of sample mean blood pressures on record are flagged for follow-up. What sample mean blood pressure marks the cutoff for this top 5%?</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
@@ -1049,9 +1051,11 @@ Figure&nbsp;7.6: Continuous Distributions Probability Calculator in Rguroo, show
 </div>
 <div id="exm-probability-mean-nonnormal" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7.6 (Calculating Probabilities: A Non-Normal Population)</strong></span> Reaction times, in milliseconds, for a population of adults on a simple visual task are known to be right skewed rather than normal. This population has a mean of <span class="math inline">\(\mu = 250\)</span> ms and a standard deviation of <span class="math inline">\(\sigma = 40\)</span> ms. A researcher plans to test a random sample of <span class="math inline">\(n = 64\)</span> participants.</p>
-<p>a. Describe the sampling distribution of the sample mean reaction time.</p>
-<p>b. What is the probability that the sample mean reaction time is greater than 260 ms?</p>
-<p>c. Researchers want to invite back participants for further testing that have the fastest 10% of sample mean reaction times. What sample mean reaction time marks this cutoff?</p>
+<ol type="a">
+<li><p>Describe the sampling distribution of the sample mean reaction time.</p></li>
+<li><p>What is the probability that the sample mean reaction time is greater than 260 ms?</p></li>
+<li><p>Researchers want to invite back participants for further testing that have the fastest 10% of sample mean reaction times. What sample mean reaction time marks this cutoff?</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
@@ -1193,8 +1197,10 @@ Figure&nbsp;7.8: Continuous Distributions Probability Calculator in Rguroo, show
 <p>The sampling distribution of the sample proportion allows us to answer these types of questions. Thus, the sampling distribution of the sample proportion not only describes the behavior of sample proportions across repeated samples, but also allows us to quantify the likelihood of observing particular sample results. This forms the basis for confidence intervals, hypothesis testing, and many other statistical inference procedures in later chapters.</p>
 <div id="exm-probability-proportion1" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7.8 (Calculating Probabilities)</strong></span> Consider a university where 45% of all students participate in at least one extracurricular club. Suppose the university randomly selects samples of 150 students and records the proportion of students in each sample who participate in a club.</p>
-<p>a. Describe the sampling distribution of <span class="math inline">\(\hat{p}\)</span>.</p>
-<p>b. What is the probability that at least 52 students participate in extracurricular clubs?</p>
+<ol type="a">
+<li><p>Describe the sampling distribution of <span class="math inline">\(\hat{p}\)</span>.</p></li>
+<li><p>What is the probability that at least 52 students participate in extracurricular clubs?</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
@@ -1273,10 +1279,12 @@ Rguroo dialog: probability the sample proportion is at least 52/150
 <div id="exm-probability-proportion2" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7.9 (Calculating Probabilities)</strong></span> Suppose a school district is proposing a bond measure that would raise property taxes to fund the construction of two new elementary schools and renovate aging classrooms. Before the election, a polling organization conducts research and finds that approximately 52% of registered voters support the measure.</p>
 <p>To gauge public opinion leading up to the election, the polling organization repeatedly selects random samples of 200 registered voters and records the proportion in each sample who say they support the bond measure.</p>
-<p>a. Describe the sampling distribution of <span class="math inline">\(\hat{p}\)</span>.</p>
-<p>b. What is the probability that less than 125 registered voters support the measure?</p>
-<p>c. What is the probability that between 92 and 135 registered voters support the measure?</p>
-<p>d. The bond measure needs at least 55% of registered voters to support the measure to pass. What is the probability that the bond measure will pass?</p>
+<ol type="a">
+<li><p>Describe the sampling distribution of <span class="math inline">\(\hat{p}\)</span>.</p></li>
+<li><p>What is the probability that less than 125 registered voters support the measure?</p></li>
+<li><p>What is the probability that between 92 and 135 registered voters support the measure?</p></li>
+<li><p>The bond measure needs at least 55% of registered voters to support the measure to pass. What is the probability that the bond measure will pass?</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
@@ -1428,9 +1436,11 @@ Summary of Sampling Distributions
 </div>
 <div id="exm-probability-mixed1" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7.10 (Calculating Probabilities)</strong></span> A bottling company fills soda bottles with a mean volume of 20 ounces and a population standard deviation of 1.2 ounces.</p>
-<p>a. Suppose the bottling company knows their bottles have volumes that are approximately normally distributed. If one bottle is selected, what is the probability that the volume is less than 19.5 ounces? Interpret the result.</p>
-<p>b. Now suppose the bottling company does not know if their bottle volumes follow a normal distribution. If 36 bottles are selected, what is the probability that the mean volume is less than 19.5 ounces? Interpret the result.</p>
-<p>c. Because there can be penalties for underfilling bottles and profit loss from overfilling bottles, the bottling machine is shut down for recalibration if the volume is less than 19.5 ounces or more than 20.5 ounces. Suppose the bottling company randomly selects 40 bottles. What is the probability that the machine will be shut down for recalibraition?</p>
+<ol type="a">
+<li><p>Suppose the bottling company knows their bottles have volumes that are approximately normally distributed. If one bottle is selected, what is the probability that the volume is less than 19.5 ounces? Interpret the result.</p></li>
+<li><p>Now suppose the bottling company does not know if their bottle volumes follow a normal distribution. If 36 bottles are selected, what is the probability that the mean volume is less than 19.5 ounces? Interpret the result.</p></li>
+<li><p>Because there can be penalties for underfilling bottles and profit loss from overfilling bottles, the bottling machine is shut down for recalibration if the volume is less than 19.5 ounces or more than 20.5 ounces. Suppose the bottling company randomly selects 40 bottles. What is the probability that the machine will be shut down for recalibraition?</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
@@ -1523,9 +1533,11 @@ Rguroo dialog: probability the mean of 40 bottles is outside 19.5 to 20.5 ounces
 </div>
 <div id="exm-probability-mixed2" class="theorem example">
 <p><span class="theorem-title"><strong>Example 7.11 (Calculating Probabilities)</strong></span> A streaming service reports that 72% of its subscribers watch at least one original series each month. A random sample of 150 subscribers is selected.</p>
-<p>a. Find the probability no more than 68% of the subscribers watch at least one original series each month. Interpret the results.</p>
-<p>b. Find the probability that between 50% and 75% of the subscribers watch at least one original series each month. Interpret the results.</p>
-<p>c. Find the probability that at least 100 subscribers watch at least one original series each month. Interpret the results.</p>
+<ol type="a">
+<li><p>Find the probability no more than 68% of the subscribers watch at least one original series each month. Interpret the results.</p></li>
+<li><p>Find the probability that between 50% and 75% of the subscribers watch at least one original series each month. Interpret the results.</p></li>
+<li><p>Find the probability that at least 100 subscribers watch at least one original series each month. Interpret the results.</p></li>
+</ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">

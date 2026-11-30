@@ -252,11 +252,11 @@ With the shape, center, and spread of the sampling distribution pinned down, a n
 
 Recall the systolic blood pressure [example](#exm-describe-sampling-distribution-mean-normal): blood pressure for adult patients at a clinic is approximately normally distributed with $\mu = 120$ mmHg and $\sigma = 15$ mmHg, and a nurse records the blood pressure of a random sample of $n = 9$ patients each morning.
 
-a\. What is the probability that a given morning's sample mean blood pressure is between 115 and 125 mmHg?
+a. What is the probability that a given morning's sample mean blood pressure is between 115 and 125 mmHg?
 
-b\. What is the probability that a given morning's sample mean blood pressure is at least 130 mmHg?
+b. What is the probability that a given morning's sample mean blood pressure is at least 130 mmHg?
 
-c\. Only the highest 5% of sample mean blood pressures on record are flagged for follow-up. What sample mean blood pressure marks the cutoff for this top 5%?
+c. Only the highest 5% of sample mean blood pressures on record are flagged for follow-up. What sample mean blood pressure marks the cutoff for this top 5%?
 :::
 
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -318,11 +318,11 @@ So $\bar{x} = 128.22$ mmHg. A sample mean blood pressure of 128.22 mmHg or highe
 
 Reaction times, in milliseconds, for a population of adults on a simple visual task are known to be right skewed rather than normal. This population has a mean of $\mu = 250$ ms and a standard deviation of $\sigma = 40$ ms. A researcher plans to test a random sample of $n = 64$ participants.
 
-a\. Describe the sampling distribution of the sample mean reaction time.
+a. Describe the sampling distribution of the sample mean reaction time.
 
-b\. What is the probability that the sample mean reaction time is greater than 260 ms?
+b. What is the probability that the sample mean reaction time is greater than 260 ms?
 
-c\. Researchers want to invite back participants for further testing that have the fastest 10% of sample mean reaction times. What sample mean reaction time marks this cutoff?
+c. Researchers want to invite back participants for further testing that have the fastest 10% of sample mean reaction times. What sample mean reaction time marks this cutoff?
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -490,9 +490,9 @@ The sampling distribution of the sample proportion allows us to answer these typ
 
 Consider a university where 45% of all students participate in at least one extracurricular club. Suppose the university randomly selects samples of 150 students and records the proportion of students in each sample who participate in a club.
 
-a\. Describe the sampling distribution of $\hat{p}$.
+a. Describe the sampling distribution of $\hat{p}$.
 
-b\. What is the probability that at least 52 students participate in extracurricular clubs?
+b. What is the probability that at least 52 students participate in extracurricular clubs?
 :::
 
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -544,13 +544,13 @@ Suppose a school district is proposing a bond measure that would raise property 
 
 To gauge public opinion leading up to the election, the polling organization repeatedly selects random samples of 200 registered voters and records the proportion in each sample who say they support the bond measure.
 
-a\. Describe the sampling distribution of $\hat{p}$.
+a. Describe the sampling distribution of $\hat{p}$.
 
-b\. What is the probability that less than 125 registered voters support the measure?
+b. What is the probability that less than 125 registered voters support the measure?
 
-c\. What is the probability that between 92 and 135 registered voters support the measure?
+c. What is the probability that between 92 and 135 registered voters support the measure?
 
-d\. The bond measure needs at least 55% of registered voters to support the measure to pass. What is the probability that the bond measure will pass?
+d. The bond measure needs at least 55% of registered voters to support the measure to pass. What is the probability that the bond measure will pass?
 :::
 
 :::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -672,11 +672,11 @@ In the previous sections, we used sampling distributions to describe how sample 
 
 A bottling company fills soda bottles with a mean volume of 20 ounces and a population standard deviation of 1.2 ounces.
 
-a\. Suppose the bottling company knows their bottles have volumes that are approximately normally distributed. If one bottle is selected, what is the probability that the volume is less than 19.5 ounces? Interpret the result.
+a. Suppose the bottling company knows their bottles have volumes that are approximately normally distributed. If one bottle is selected, what is the probability that the volume is less than 19.5 ounces? Interpret the result.
 
-b\. Now suppose the bottling company does not know if their bottle volumes follow a normal distribution. If 36 bottles are selected, what is the probability that the mean volume is less than 19.5 ounces? Interpret the result.
+b. Now suppose the bottling company does not know if their bottle volumes follow a normal distribution. If 36 bottles are selected, what is the probability that the mean volume is less than 19.5 ounces? Interpret the result.
 
-c\. Because there can be penalties for underfilling bottles and profit loss from overfilling bottles, the bottling machine is shut down for recalibration if the volume is less than 19.5 ounces or more than 20.5 ounces. Suppose the bottling company randomly selects 40 bottles. What is the probability that the machine will be shut down for recalibraition?
+c. Because there can be penalties for underfilling bottles and profit loss from overfilling bottles, the bottling machine is shut down for recalibration if the volume is less than 19.5 ounces or more than 20.5 ounces. Suppose the bottling company randomly selects 40 bottles. What is the probability that the machine will be shut down for recalibraition?
 :::
 
 :::::: {.callout-tip .solution-callout collapse="true" icon="false"}
@@ -722,11 +722,11 @@ From Rguroo, we get $P(\bar{x} < 19.5)$ or $P(\bar{x} > 20.5) = 0.0084.$ There i
 
 A streaming service reports that 72% of its subscribers watch at least one original series each month. A random sample of 150 subscribers is selected.
 
-a\. Find the probability no more than 68% of the subscribers watch at least one original series each month. Interpret the results.
+a. Find the probability no more than 68% of the subscribers watch at least one original series each month. Interpret the results.
 
-b\. Find the probability that between 50% and 75% of the subscribers watch at least one original series each month. Interpret the results.
+b. Find the probability that between 50% and 75% of the subscribers watch at least one original series each month. Interpret the results.
 
-c\. Find the probability that at least 100 subscribers watch at least one original series each month. Interpret the results.
+c. Find the probability that at least 100 subscribers watch at least one original series each month. Interpret the results.
 :::
 
 :::::: {.callout-tip .solution-callout collapse="true" icon="false"}

@@ -356,7 +356,7 @@ e. Based on the p-value, state your conclusion in the context of the problem.
 
 Before you begin, import the [palmerpenguins_Adelie]{.data} dataset from the [Intro to Stats with Rguroo]{.repo} repository.
 
-a\. In the Rguroo [Numerical Summary]{.fun} function, select [body_mass_g]{.var} as the numerical variable and [island]{.var} from the [Factor]{.dpd} dropdown. Then click the [Univariate]{.tab} button and select [Mean]{.des} and [Sample Std. Dev.]{.des} to obtain summaries separately for each value of [island]{.var}. 
+a\. In the Rguroo [Numerical Summary]{.fun} function, select [body_mass_g]{.var} as the numerical variable and [island]{.var} from the [Factor]{.dpd} dropdown. Then click the [Univariate]{.tab} button and select [Mean]{.des} and [Sample Std. Dev.]{.des} to obtain summaries separately for each value of [island]{.var}.
 
 @tbl-adelie-summary shows the resulting summaries.
 

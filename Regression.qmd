@@ -62,7 +62,7 @@ The dataset [beer_data]{.data} contains information on 227 different 12-ounce be
 
 a. Using the data in [beer_data]{.data}, construct a scatterplot with alcohol content as the predictor variable and number of calories as the response variable.
 
-b.  Based on your plot, describe the relationship between alcohol content and calories. Do the points appear to follow a linear pattern? Explain.
+b. Based on your plot, describe the relationship between alcohol content and calories. Do the points appear to follow a linear pattern? Explain.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [beer_data]{.data}.
 Table @tbl-Beer displays the first six rows of the dataset. A complete description of the variables is provided in the  [dataset code book](#code-book-beer) that follows.
@@ -203,8 +203,11 @@ In this section, we learn how to find the equation of the regression line and us
 Is there a relationship between the alcohol content and the number of calories in 12-ounce beer? To determine if there is one, we examine the sample of beer's alcohol content and calories, a portion of which is shown in @tbl-Beer.
 
 a. Find the regression equation between alcohol content and calories.
+
 b. Interpret the slope and the y-intercept in the context of the problem.
+
 c. Use the regression equation to find the number of calories when the alcohol content is 7%. This is the predicted value or the fitted value at $x=7$.
+
 d. Use the regression equation to find the number of calories when the alcohol content is 14%.This is the predicted value or the fitted value at $x=14$.
 :::
 

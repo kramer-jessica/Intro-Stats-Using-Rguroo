@@ -103,7 +103,9 @@ According to the [College Board](https://reports.collegeboard.org/media/pdf/2025
 We wish to investigate whether the mean math SAT score among incoming freshmen in fall 2025 at California State University, Fullerton (CSUF) is *higher* than the national mean. Since CSUF does not require the SAT for admission, the exact population mean for the CSUF students is not available, so we take a random sample of $n = 40$ incoming CSUF freshmen and record their SAT math scores. The sample mean of these SAT scores is $\bar{x}_{\text{obs}} = 542$ points. Using this information, answer the following questions:
 
 a. What is the population of interest?
+
 b. Describe the parameter $\mu$ in words.
+
 c. Write the null and alternative hypotheses.
 :::
 
@@ -132,7 +134,9 @@ The [National Sleep Foundation](https://www.thensf.org/how-many-hours-of-sleep-d
 We wish to investigate whether the mean nightly sleep among students at our university is *less than* 7 hours. We take a random sample of $n = 15$ students and ask each student how many hours they slept the previous night. The resulting sample has a mean of $\bar{x}_{\text{obs}} = 6.4$ hours and a standard deviation of $s=1.2$ hours. Using this information, answer the following questions:
 
 a. What is the population of interest?
+
 b. Describe the parameter $\mu$ in words.
+
 c. Write the null and alternative hypotheses.
 :::
 
@@ -163,7 +167,9 @@ According to the [U.S. Census Bureau's American Community Survey](https://www.ce
 We wish to investigate whether the mean one-way commute time among workers in our metropolitan area *differs* from the national mean. We take a random sample of $n = 15$ commuters from the area and record each person's one-way commute time. The sample has a mean of $\bar{x}_{\text{obs}} = 24.8$ minutes and a standard deviation of $s = 9.6$ minutes. Using this information, answer the following questions:
 
 a. What is the population of interest?
+
 b. Describe the parameter $\mu$ in words.
+
 c. Write the null and alternative hypotheses.
 :::
 
@@ -195,7 +201,9 @@ The [Palmer Penguins](https://allisonhorst.github.io/palmerpenguins/) dataset co
 We wish to investigate whether the mean flipper length among Adélie penguins in the Palmer Archipelago *differs* from this reference value. Rather than working from summary statistics, in this example we use the raw flipper length measurements of $n = 151$ Adélie penguins with recorded flipper lengths in the [palmerpenguins_Adelie]{.data} dataset available in this textbook repository. Using this information, answer the following questions:
 
 a. What is the population of interest?
+
 b. Describe the parameter $\mu$ in words.
+
 c. Write the null and alternative hypotheses.
 
 <div tabindex="0" style="width:85%; margin:auto;">
@@ -1255,20 +1263,23 @@ $$
 where $\mu$ denotes the mean math SAT score among incoming CSUF freshmen in fall 2025. Assume that the population of math SAT scores is normally distributed, and treat the population standard deviation as known with $\sigma = 113$ points. Perform a test of hypothesis at the $\alpha = 0.05$ significance level by answering the following questions:
 
 a. What is the null distribution of $\bar{X}$?
+
 b. State a probability statement that defines the p-value for this test, and describe it in words.
+
 c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at $\alpha = 0.05$ significance level.
+
 d. Give your decision.
 :::
 
 :::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a\. The null distribution is 
+a\. The null distribution is
 
 $$\bar{X}\sim N\left(508, \frac{113}{\sqrt{40}}\right)\approx N\left(508,17.867 \right)
 $$
 
-b\. The p-value is the probability of observing a sample mean greater than or equal to our observed value of $\bar{x}_{\text{obs}} = 542$ given that the true value of the population mean is $\mu = 508.$ This can be written mathematically as 
+b\. The p-value is the probability of observing a sample mean greater than or equal to our observed value of $\bar{x}_{\text{obs}} = 542$ given that the true value of the population mean is $\mu = 508.$ This can be written mathematically as
 
 $$\text{p-value} = P(\bar{X} \geq 542).$$
 
@@ -1322,6 +1333,7 @@ knitr::include_graphics("Rguroo_dialogs/Mean Inference/CSUFSAT.png")
 Both the **_Test of Hypothesis_** table and the  **_P-value Graph_** in the Rguroo output show the p-value is $0.028523\approx 2.9\%.$ This means that if in fact the true population mean is 508, the probability of having observed a sample mean of 542 or larger is approximately 2.9\%. Because this probability is small, and more specifically is less than 5\%, there is sufficient evidence to reject $H_0.$
 
 d\. The decision is that based on the observed sample mean of 542, there is sufficient evidence at 5\% significance level that the mean SAT math scores of CSUF students is more than the national average.
+
 ::::
 
 ### Worked Examples: $\sigma$ Unknown {#sec-worked-examples-pvalue-unknown-sigma}
@@ -1343,8 +1355,11 @@ $$
 where $\mu$ denotes the mean nightly sleep, in hours, among students at our university. Assume that the population of nightly sleep hours is normally distributed. Because the population standard deviation $\sigma$ is unknown, we estimate it from the sample by $s = 1.2$ hours and use the Student $t$ distribution. Perform a test of hypothesis at the $\alpha = 0.01$ significance level by answering the following questions:
 
 a. What is the null distribution of $\bar{X}$?
+
 b. State a probability statement that defines the p-value for this test, and describe it in words.
+
 c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at $\alpha = 0.01$ level.
+
 d. Give your decision.
 :::
 
@@ -1425,8 +1440,11 @@ $$
 where $\mu$ denotes the mean one-way commute time, in minutes, among workers in our metropolitan area. Assume that the population of commute times is normally distributed. Perform a test of hypothesis at the $\alpha = 0.10$ significance level by answering the following questions:
 
 a. What is the null distribution of $\bar{X}$?
+
 b. State a probability statement that defines the $p$-value for this test, and describe it in words.
+
 c. Use Rguroo to obtain the $p$-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at $\alpha = 0.10$ significance level.
+
 d. Give your decision.
 :::
 
@@ -1512,8 +1530,11 @@ $$
 where $\mu$ denotes the mean flipper length, in millimeters, of Adélie penguins in the Palmer Archipelago. Assume that the population of Adélie flipper lengths is normally distributed. Perform a test of hypothesis at the $\alpha = 0.05$ significance level by answering the following questions:
 
 a. What is the null distribution of $\bar{X}$?
+
 b. State a probability statement that defines the p-value for this test, and describe it in words.
+
 c. Use Rguroo to obtain the p-value, interpret it in the context of the problem, and state whether you reject or fail to reject $H_0$ at $\alpha = 0.05$ significane level.
+
 d. Give your decision.
 
 <div tabindex="0" style="width:85%; margin:auto;">
@@ -1811,14 +1832,16 @@ $$
 where $\mu$ denotes the mean math SAT score among incoming CSUF freshmen in fall 2025. Assume that the population of math SAT scores is normally distributed, and treat the population standard deviation as known with $\sigma = 113$ points. Perform a test of hypothesis at the $\alpha = 0.05$ significance level by answering the following questions:
 
 a. What is the null distribution of $\bar{X}$?
+
 b. Using a significance level of $\alpha = 0.05,$ use Rguroo's [Mean Inference]{.fun} function to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
+
 c. Give your overall conclusion.
 :::
 
 :::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a\. The null distribution is 
+a\. The null distribution is
 
 $$\bar{X}\sim N\left(508, \frac{113}{\sqrt{40}}\right)\approx N\left(508,17.867 \right)
 $$
@@ -1877,6 +1900,7 @@ The right-hand side plot of the **_Critical Region Graph_** in the Rguroo output
 Our observed sample mean is $\bar{x}_{\text{obs}} = 542$ (shown by the green triangle) falls in the rejection region since it is greater than 537.39. Therefore we reject $H_0$ at 5\% level of significance.
 
 c\. The final decision is that based on the observed sample mean of 542, there is sufficient evidence at 5\% significance level that the mean SAT math scores of CSUF students is more than the national average.
+
 ::::
 
 ### Worked Examples: $\sigma$ Unknown {#sec-worked-examples-cr-unknown-sigma}
@@ -1898,7 +1922,9 @@ $$
 where $\mu$ denotes the mean nightly sleep, in hours, among students at our university. Assume that the population of nightly sleep hours is normally distributed. Because the population standard deviation $\sigma$ is unknown, we estimate it from the sample by $s = 1.2$ hours and use the Student $t$ distribution. Perform a test of hypothesis at the $\alpha = 0.01$ significance level by answering the following questions:
 
 a. What is the null distribution of $\bar{X}$?
+
 b. Using a significance level of $\alpha = 0.01,$ use Rguroo's [Mean Inference]{.fun} function to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
+
 c. Give your overall conclusion.
 :::
 
@@ -1974,7 +2000,9 @@ $$
 where $\mu$ denotes the mean one-way commute time, in minutes, among workers in our metropolitan area. Assume that the population of commute times is normally distributed. Perform a test of hypothesis at the $\alpha = 0.10$ significance level by answering the following questions:
 
 a. What is the null distribution of $\bar{X}$?
+
 b. Using a significance level of $\alpha = 0.10,$ use Rguroo's [Mean Inference]{.fun} function to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
+
 c. Give your overall conclusion.
 :::
 
@@ -2049,7 +2077,9 @@ $$
 where $\mu$ denotes the mean flipper length, in millimeters, of Adélie penguins in the Palmer Archipelago. Assume that the population of Adélie flipper lengths is normally distributed. Perform a test of hypothesis at the $\alpha = 0.05$ significance level by answering the following questions:
 
 a. What is the null distribution of $\bar{X}$?
+
 b. Using a significance level of $\alpha = 0.05,$ use Rguroo's [Mean Inference]{.fun} function to obtain the critical region. Interpret the critical region in the context of the problem, and using the observed value, state whether you reject or fail to reject $H_0.$
+
 c. Give your overall conclusion.
 
 <div tabindex="0" style="width:85%; margin:auto;">
@@ -2362,7 +2392,9 @@ We return to the SAT setting introduced in @exm-sat-csuf-mean. Note that the hyp
 The national mean math SAT score for the high school graduating class of 2025 was 508 points, with a standard deviation of $\sigma = 113$ points. A random sample of $n = 40$ incoming CSUF freshmen in fall 2025 yielded a sample mean of $\bar{x}_{\text{obs}} = 542$ points. Assume that the population of math SAT scores is normally distributed and that $\sigma = 113$ is known.
 
 a. What is the sampling distribution of $\bar{X}$?
+
 b. Use Rguroo to construct a 95% confidence interval for the mean math SAT score $\mu$ among incoming CSUF freshmen in fall 2025. Report the margin of error and the interval.
+
 c. Interpret the interval in the context of the problem.
 :::
 
@@ -2446,7 +2478,7 @@ $$
 (506.98,\ 577.02) \text{ points}.
 $$
 
-c\. **Interpretation:** We are 95% confident that the true mean math SAT score among incoming CSUF freshmen in fall 2025 is between 506.98 and 577.02 points. 
+c\. **Interpretation:** We are 95% confident that the true mean math SAT score among incoming CSUF freshmen in fall 2025 is between 506.98 and 577.02 points.
 
 ::::
 
@@ -2506,7 +2538,9 @@ The sleep example is commented out because the underlying hypothesis test (@exm-
 We return to the sleep setting introduced in @exm-sleep-university-mean. A random sample of $n = 15$ students yielded a sample mean of $\bar{x}_{\text{obs}} = 6.4$ hours and a sample standard deviation of $s = 1.2$ hours. Assume that the population of nightly sleep hours is normally distributed.
 
 a. What is the sampling distribution of $\bar{X}$?
+
 b. Use Rguroo to construct a 95% confidence interval for the mean nightly sleep $\mu$ among students at our university. Report the margin of error and the interval.
+
 c. Interpret the interval in the context of the problem.
 :::
 
@@ -2521,9 +2555,9 @@ $$
 
 b\. The Rguroo steps follow those in @exm-sat-csuf-mean-ci-known. The differences in the [One Population Mean Inference]{.dialog} dialog are these:
 
-   - [Sample Mean]{.des}: [6.4]{.typein}, [Sample S.d.]{.des}: [1.2]{.typein} (leave [Pop S.d.]{.des} empty since $\sigma$ is unknown), [Sample Size]{.des}: [15]{.typein}.
-   - In the text box [$\mu$ = Mean of]{.des} enter the label [Nightly Sleep]{.typein}.
-   - In the **Methods** section of the [Confidence Interval]{.tab} tab, select the [t-statistic]{.des} checkbox.
+- [Sample Mean]{.des}: [6.4]{.typein}, [Sample S.d.]{.des}: [1.2]{.typein} (leave [Pop S.d.]{.des} empty since $\sigma$ is unknown), [Sample Size]{.des}: [15]{.typein}.
+- In the text box [$\mu$ = Mean of]{.des} enter the label [Nightly Sleep]{.typein}.
+- In the **Methods** section of the [Confidence Interval]{.tab} tab, select the [t-statistic]{.des} checkbox.
 
 ::: {.callout-tip .inner-callout collapse="true" title="Rguroo dialog for the Sleep confidence interval"}
 
@@ -2558,7 +2592,7 @@ $$
 (5.735,\ 7.065) \text{ hours}.
 $$
 
-c\. **Interpretation:** We are 95% confident that the true mean nightly sleep among students at our university is between 5.74 and 7.07 hours. 
+c\. **Interpretation:** We are 95% confident that the true mean nightly sleep among students at our university is between 5.74 and 7.07 hours.
 
 ::::
 
@@ -2573,7 +2607,9 @@ You may notice that this two-sided test reaches a different conclusion from the 
 We return to the commute setting introduced in @exm-commute-metro-mean. A random sample of $n = 15$ commuters yielded a sample mean of $\bar{x}_{\text{obs}} = 24.8$ minutes and a sample standard deviation of $s = 9.6$ minutes. Assume that the population of commute times is normally distributed.
 
 a. What is the sampling distribution of $\bar{X}$?
+
 b. Use Rguroo to construct a 95% confidence interval for the mean one-way commute time $\mu$ among workers in our metropolitan area. Report the margin of error and the interval.
+
 c. Interpret the interval in the context of the problem.
 :::
 
@@ -2588,9 +2624,9 @@ $$
 
 b\. The Rguroo steps follow those in @exm-sat-csuf-mean-ci-known. The differences in the [One Population Mean Inference]{.dialog} dialog are these:
 
-   - [Sample Mean]{.des}: [24.8]{.typein}, [Sample S.d.]{.des}: [9.6]{.typein} (leave [Pop S.d.]{.des} empty since $\sigma$ is unknown), [Sample Size]{.des}: [15]{.typein}.
-   - In the text box [$\mu$ = Mean of]{.des} enter the label [Commute Times]{.typein}.
-   - In the **Methods** section of the [Confidence Interval]{.tab} tab, select the [t-statistic]{.des} checkbox.
+- [Sample Mean]{.des}: [24.8]{.typein}, [Sample S.d.]{.des}: [9.6]{.typein} (leave [Pop S.d.]{.des} empty since $\sigma$ is unknown), [Sample Size]{.des}: [15]{.typein}.
+- In the text box [$\mu$ = Mean of]{.des} enter the label [Commute Times]{.typein}.
+- In the **Methods** section of the [Confidence Interval]{.tab} tab, select the [t-statistic]{.des} checkbox.
 
 ::: {.callout-tip .inner-callout collapse="true" title="Rguroo dialog for the Commute confidence interval"}
 
@@ -2623,7 +2659,7 @@ $$
 (19.48,\ 30.12) \text{ minutes}.
 $$
 
-c\. **Interpretation:** We are 95% confident that the true mean one-way commute time among workers in our metropolitan area is between 19.48 and 30.12 minutes. 
+c\. **Interpretation:** We are 95% confident that the true mean one-way commute time among workers in our metropolitan area is between 19.48 and 30.12 minutes.
 
 **Note.** The value 26.8 (the national mean) lies inside the 95% confidence interval $(19.48,\ 30.12).$ This is consistent with the failure to reject $H_0: \mu = 26.8$ in the two-sided hypothesis test of @exm-commute-metro-mean-unknown.
 
@@ -2636,7 +2672,9 @@ c\. **Interpretation:** We are 95% confident that the true mean one-way commute 
 We return to the penguin setting introduced in @exm-penguin-flipper-mean. The Palmer Penguins dataset contains flipper length measurements for $n = 151$ Adélie penguins, with sample mean $\bar{x}_{\text{obs}} = 189.95$ mm and sample standard deviation $s = 6.539$ mm. Assume that the population of Adélie flipper lengths is normally distributed.
 
 a. What is the sampling distribution of $\bar{X}$?
+
 b. Use Rguroo with the [palmerpenguins_Adelie]{.data} dataset to construct a 95% confidence interval for the mean flipper length $\mu$ of Adélie penguins in the Palmer Archipelago. Report the margin of error and the interval.
+
 c. Interpret the interval in the context of the problem.
 :::
 
@@ -3162,9 +3200,13 @@ $$
 Use Rguroo to conduct a paired $t$-test to determine whether the exercise program lowers mean systolic blood pressure.
 
 a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
+
 b. Obtain the observed mean difference $\bar d_{\text{obs}}$ and the standard error of the mean difference from the Rguroo output.
+
 c. State the sampling distribution of the test statistic under the null hypothesis.
+
 d. Report the p-value from the Rguroo output and state whether you would reject $H_0$ at the $\alpha=0.05$ significance level.
+
 e. Interpret the results in the context of the exercise program and blood pressure.
 
 <div tabindex="0" style="width:85%; margin:auto;">
@@ -3257,6 +3299,7 @@ Rguroo setup for a paired-samples t test comparing blood pressure before and aft
 From the Rguroo output, the observed mean of the paired differences is $\bar{d}_{\text{obs}} = -1$ mmHg, and the standard error of the mean difference is 0.596 mmHg.
 
 c\. Under the null hypothesis, the sampling distribution of the test statistic $\bar{D}$ is approximately a Student $t$ distribution with $n - 1 = 9$ degrees of freedom, centered at 0, with standard error $s_D/\sqrt{n}\approx 0.596.$ That is,
+
 $$
 \bar{D} \sim t_9\!\left(0,\ 0.596\right).
 $$ 
@@ -3265,6 +3308,7 @@ Recall from @sec-mean-inference-unknown-sigma that when the population standard 
 d\. The **_P-value Graph: Paired t-Test_** in the Rguroo output shows that the p-value for the test is 0.0639, which is greater than the significance level of 0.05. Therefore, we do not reject the null hypothesis.
 
 e\. Since the p-value of 0.0639 is greater than the significance level of 0.05, we do not have sufficient evidence to conclude that the exercise program lowers mean systolic blood pressure.
+
 ::::
 
 :::{#exm-blood-pressure-paired-critical}
@@ -3280,8 +3324,11 @@ $$
 Use Rguroo to conduct a paired $t$-test to determine whether the exercise program lowers mean systolic blood pressure, using the critical-region approach.
 
 a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
+
 b. State the sampling distribution of the test statistic under the null hypothesis.
+
 c. Use Rguroo to obtain the rejection region at the $\alpha=0.05$ significance level, and determine whether the observed mean difference $\bar d_{\text{obs}} = -1$ falls in the rejection region.
+
 d. State your decision about $H_0,$ and interpret the result in the context of the exercise program and blood pressure.
 
 :::
@@ -3292,6 +3339,7 @@ d. State your decision about $H_0,$ and interpret the result in the context of t
 To answer this question, import the [BP_Paired_wide]{.data} dataset into Rguroo from the book's Rguroo dataset repository.
 
 a\. The parameter of interest is the population mean difference $\mu_D$ between the paired measurements, where $D$ is defined as After − Before. The null and alternative hypotheses are:
+
 $$
 \begin{cases} H_0: \mu_D \geq 0 \\ H_a: \mu_D < 0. \end{cases}
 $$
@@ -3355,6 +3403,7 @@ $$
 c\. The **_Critical Region Graph: Paired t-Test_** in the Rguroo output shows that the critical value on the data scale, at the $\alpha=0.05$ significance level, is $-1.0931.$ This means the rejection region for the test is $\bar{D} < -1.0931.$ The observed mean difference $\bar{d}_{\text{obs}} = -1$ mmHg does not fall in the rejection region (it is greater than $-1.0931$).
 
 d\. Since the observed mean difference does not fall in the rejection region, we do not reject $H_0: \mu_D \geq 0.$ There is not sufficient evidence to conclude that the exercise program lowers mean systolic blood pressure.
+
 ::::
 We can also use Rguroo to construct confidence intervals for the mean of paired differences, using the [Confidence Interval]{.tab} sub-tab instead of the [Test of Hypothesis]{.tab} sub-tab.
 
@@ -3364,7 +3413,9 @@ We can also use Rguroo to construct confidence intervals for the mean of paired 
 Using the [BP_Paired_wide]{.data} dataset, described in @exm-blood-pressure-paired-pvalue, 
 
 a. Obtain a 95% confidence interval for the mean difference in systolic blood pressure before and after the exercise using Rguroo's [Mean Inference]{.fun} function.
+
 b. Interpret the confidence interval in the context of the exercise program and blood pressure.
+
 c. Use the confidence interval to determine whether the exercise program significantly changes the mean systolic blood pressure.
 :::
 
@@ -3389,7 +3440,7 @@ The **_t-Based Confidence Interval_** table in the Rguroo output gives the 95% c
 
 b\. We are 95% confident that the true mean difference in systolic blood pressure (After − Before) in the population of participants lies between $-2.348$ mmHg and $0.349$ mmHg. Based on this sample, the exercise program may lower mean systolic blood pressure by as much as 2.348 mmHg, or may increase it by as much as 0.349 mmHg.
 
-c\. Since the interval $(-2.348,\ 0.349)$ includes 0, we do not have sufficient evidence to conclude that the exercise program significantly changes mean systolic blood pressure. 
+c\. Since the interval $(-2.348,\ 0.349)$ includes 0, we do not have sufficient evidence to conclude that the exercise program significantly changes mean systolic blood pressure.
 
 Note that a confidence interval is used to test **two-sided** hypothesis tests $H_0: \mu_D = 0$ versus $H_a: \mu_D \neq 0$, whereas @exm-blood-pressure-paired-pvalue and @exm-blood-pressure-paired-critical tested the **one-sided** hypothesis $H_0: \mu_D \geq 0$ versus $H_a: \mu_D < 0$ (whether the program *lowers* blood pressure). What the interval tells us is that, at the 95% confidence level, a true decrease of more than 2.348 mmHg or a true increase of more than 0.349 mmHg are not plausible values for $\mu_D.$
 ::::
@@ -3403,7 +3454,9 @@ A tutoring company offers a 4-week SAT prep course. To evaluate its effectivenes
 Use Rguroo, entering the summary statistics directly, to determine whether the prep course increases mean SAT scores.
 
 a. State the null and alternative hypotheses in terms of the population mean difference $\mu_D.$
+
 b. State the sampling distribution of the test statistic under the null hypothesis.
+
 c. Use Rguroo to obtain the p-value and state your conclusion at the $\alpha=0.05$ significance level.
 :::
 
@@ -3463,6 +3516,7 @@ $$
 $$
 
 c\. From the Rguroo output the p-value is approximately 0.010. Since this is less than the significance level of 0.05, we reject $H_0.$ There is sufficient evidence that the prep course increases mean SAT scores.
+
 ::::
 
 
@@ -4043,17 +4097,17 @@ Although the dataset includes many variables, we focus on two variables:
 
 Our goal is to investigate whether respondents who support legalizing marijuana tend to be younger, on average, than respondents who do not support legalization.
 
-a\. Let $\mu_1$ denote the mean age of respondents who do not support legalizing marijuana (No), and let $\mu_2$ denote the mean age of respondents who support legalizing marijuana (Yes). State the null and alternative hypotheses for testing whether the mean age of respondents who support legalization is less than the mean age of respondents who do not support legalization.
+a. Let $\mu_1$ denote the mean age of respondents who do not support legalizing marijuana (No), and let $\mu_2$ denote the mean age of respondents who support legalizing marijuana (Yes). State the null and alternative hypotheses for testing whether the mean age of respondents who support legalization is less than the mean age of respondents who do not support legalization.
 
-b\. Set up the problem in Rguroo's [Mean Inference]{.fun} function to perform a hypothesis test comparing the mean ages of the two independent groups using the GSS2024 dataset. From the output, obtain the mean age for each group and the observed difference between the sample means.
+b. Set up the problem in Rguroo's [Mean Inference]{.fun} function to perform a hypothesis test comparing the mean ages of the two independent groups using the GSS2024 dataset. From the output, obtain the mean age for each group and the observed difference between the sample means.
 
-c\. From the output, obtain the standard error and degrees of freedom used in the test. Then state the sampling distribution of the test statistic under the null hypothesis.
+c. From the output, obtain the standard error and degrees of freedom used in the test. Then state the sampling distribution of the test statistic under the null hypothesis.
 
-d\. Determine the critical value for the test in the scale of the data at the $\alpha=0.05$ significance level. Does the observed difference between the sample means fall in the rejection region?
+d. Determine the critical value for the test in the scale of the data at the $\alpha=0.05$ significance level. Does the observed difference between the sample means fall in the rejection region?
 
-e\. State the p-value and determine whether you should reject or fail to reject the null hypothesis.
+e. State the p-value and determine whether you should reject or fail to reject the null hypothesis.
 
-f\. Interpret the results in the context of the relationship between age and support for legalizing marijuana.
+f. Interpret the results in the context of the relationship between age and support for legalizing marijuana.
 
 <div tabindex="0" style="width:85%; margin:auto;">
 
@@ -4122,6 +4176,7 @@ Rguroo setup for a hypothesis test comparing the mean ages of respondents who su
 Referring to the Rguroo output **_Data Summary_** table, the mean age for respondents who do not support legalizing marijuana (No) is approximately 56.642 years, and the mean age for respondents who support legalizing marijuana (Yes) is approximately 51.394 years. Therefore, the observed difference between the sample means is approximately $56.642 - 51.394 = 5.248$ years.
 
 c\. From the Rguroo output **_Test of Hypothesis - t-Test_** table, the standard error of the difference in sample means is approximately 2.076 years, and the degrees of freedom used in the test is approximately 191.1. The sampling distribution of the test statistic under the null hypothesis is approximately t-distributed with  center at 0, standard error 2.076 and 191.1 degrees of freedom:
+
 $$
 \bar{X}_1 - \bar{X}_2 \sim t_{191.1}\!\left(0,\ 2.076\right).
 $$
@@ -4150,26 +4205,33 @@ The summary statistics for the two groups are:
 As before, let $\mu_1$ denote the mean age of respondents who do not support legalizing marijuana and $\mu_2$ the mean age of those who do.
 
 a. Use Rguroo, entering the summary statistics above, to construct a 95% confidence interval for the difference in mean ages $\mu_1 - \mu_2.$ Use the unequal-variance method.
+
 b. Report the observed difference in sample means, the margin of error, and the confidence interval from the Rguroo output.
+
 c. Interpret the confidence interval in the context of the problem.
+
 d. Use the confidence interval to determine whether the mean ages of the two groups differ. Is your conclusion consistent with the hypothesis test of @exm-two-mean-unknown-sigma?
 :::
 
 :::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. Click to expand the box below to see how to enter the summary statistics and construct the confidence interval in Rguroo's [Mean Inference]{.fun} function.
+a\. Click to expand the box below to see how to enter the summary statistics and construct the confidence interval in Rguroo's [Mean Inference]{.fun} function.
 
 ::: {#two-mean-gss-ci .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Rguroo: Confidence Interval from Summary Statistics — Marijuana Legalization and Age"}
 
 1. Open the **Analytics** toolbox in Rguroo.
 2. From the [Analysis]{.dpd} dropdown, select [Mean Inference]{.fun} --> [One \& Two Population]{.fun}. This opens the [One & Two Population Mean Inference]{.dialog} dialog.
 3. In the [Summary]{.tab} tab, enter the summary statistics for each group:
- a. Under the **Population 1** section, enter [Sample Mean]{.des}: [56.6415]{.typein}, [Sample S.d.]{.des}: [18.1592]{.typein}, and [Sample Size]{.des}: [106]{.typein}.
- b. Under the **Population 2** section, enter [Sample Mean]{.des}: [51.3936]{.typein}, [Sample S.d.]{.des}: [18.4021]{.typein}, and [Sample Size]{.des}: [282]{.typein}.
+
+a\. Under the **Population 1** section, enter [Sample Mean]{.des}: [56.6415]{.typein}, [Sample S.d.]{.des}: [18.1592]{.typein}, and [Sample Size]{.des}: [106]{.typein}.
+
+b\. Under the **Population 2** section, enter [Sample Mean]{.des}: [51.3936]{.typein}, [Sample S.d.]{.des}: [18.4021]{.typein}, and [Sample Size]{.des}: [282]{.typein}.
 5. Select the [Population 1-2]{.tab} tab, and select the [Confidence Interval]{.tab} sub-tab to specify the confidence interval settings.
- a. In the [Confidence Level]{.des} field, enter [0.95]{.typein}.
- b. Select the [t-statistic]{.des} checkbox to specify that the interval should be based on the Student $t$ distribution.
+
+a\. In the [Confidence Level]{.des} field, enter [0.95]{.typein}.
+
+b\. Select the [t-statistic]{.des} checkbox to specify that the interval should be based on the Student $t$ distribution.
 6. Under the **Assumptions** section, select [Unequal Variances]{.des} to indicate that the variances of the two populations are not assumed to be equal.
 7. Click the preview icon ![preview icon](Rguroo_Icons/preview_inline.png) to view the output.
 8. Click the ![Save as](Rguroo_Icons/save_as.png) button and save the result as [GSS2024_Grass_Age_CI]{.typein}.
@@ -4195,15 +4257,15 @@ Rguroo setup for a confidence interval for the difference in mean ages, entered 
 
 :::
 
-b. From the Rguroo output, the observed difference in sample means is $\bar{x}_1 - \bar{x}_2 = 56.642 - 51.394 = 5.248$ years. The margin of error is approximately 4.096 years, and the 95% confidence interval for $\mu_1 - \mu_2$ is approximately
+b\. From the Rguroo output, the observed difference in sample means is $\bar{x}_1 - \bar{x}_2 = 56.642 - 51.394 = 5.248$ years. The margin of error is approximately 4.096 years, and the 95% confidence interval for $\mu_1 - \mu_2$ is approximately
 
 $$
 (1.154,\ 9.343) \text{ years}.
 $$
 
-c. We are 95% confident that the true difference in mean age between respondents who do not support legalizing marijuana and those who do is between approximately 1.15 and 9.34 years. Because the entire interval is positive, the respondents who do not support legalization are, on average, older than those who support it, by somewhere between about 1 and 9 years. 
+c\. We are 95% confident that the true difference in mean age between respondents who do not support legalizing marijuana and those who do is between approximately 1.15 and 9.34 years. Because the entire interval is positive, the respondents who do not support legalization are, on average, older than those who support it, by somewhere between about 1 and 9 years.
 
-d. The value 0 lies outside the 95% confidence interval $(1.153,\ 9.343).$ A two-sided test of $H_0: \mu_1 - \mu_2 = 0$ versus $H_a: \mu_1 - \mu_2 \neq 0$ at $\alpha = 0.05$ would therefore reject $H_0,$ indicating that the mean ages of the two groups differ. 
+d\. The value 0 lies outside the 95% confidence interval $(1.153,\ 9.343).$ A two-sided test of $H_0: \mu_1 - \mu_2 = 0$ versus $H_a: \mu_1 - \mu_2 \neq 0$ at $\alpha = 0.05$ would therefore reject $H_0,$ indicating that the mean ages of the two groups differ.
 
 ::::
 
@@ -4532,8 +4594,11 @@ The [nhanes]{.data} dataset contains household income information for a sample o
 Import [nhanes]{.data} dataset from the book's Rguroo dataset repository. Use [hhincomemid]{.var} as the numerical variable and [gender]{.var} as the BY factor, with [male]{.typein} as Population 1 and [female]{.typein} as Population 2. The first rows are shown in @tbl-nhanes, and the [codebook is here](#code-book-nhanes).
 
 a. State the null and alternative hypotheses in terms of $\mu_1-\mu_2$.
+
 b. Use Rguroo to obtain the sample size and mean income for each group. Check that both sample sizes are large enough for the large-sample method.
+
 c. State the approximate sampling distribution of $\bar{X}_1-\bar{X}_2$ under $H_0$.
+
 d. Report the p-value and interpret the result in context.
 
 :::
@@ -4592,6 +4657,7 @@ $$
 $$
 
 d\. The two-sided p-value is approximately $0.129$. Since $0.129>0.01$, we fail to reject $H_0$. These data do not provide sufficient evidence at the $\alpha=0.01$ significance level that mean household income differs between males and females.
+
 ::::
 
 ### Homework for @sec-two-mean-large-sample

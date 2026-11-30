@@ -2370,15 +2370,15 @@ Throughout this chapter, we have examined three different chi-square tests: the 
 
 For each scenario below, determine whether a chi-square goodness-of-fit test, test of independence, or test of homogeneity should be used. Explain your choice.
 
-a\. A researcher wants to know whether blood types in a city follow the nationally reported distribution.
+a. A researcher wants to know whether blood types in a city follow the nationally reported distribution.
 
-b\. A survey records both a person's employment status and education level to determine whether the variables are related.
+b. A survey records both a person's employment status and education level to determine whether the variables are related.
 
-c\. A political scientist compares the distribution of party affiliation among voters from three different states.
+c. A political scientist compares the distribution of party affiliation among voters from three different states.
 
-d\. A restaurant owner compares the observed counts of menu items sold to expected percentages based on historical sales.
+d. A restaurant owner compares the observed counts of menu items sold to expected percentages based on historical sales.
 
-e\. A health researcher records smoking status and exercise habits for a random sample of adults and wants to determine whether the variables are associated.
+e. A health researcher records smoking status and exercise habits for a random sample of adults and wants to determine whether the variables are associated.
 
 :::
 
@@ -2402,13 +2402,13 @@ e\. Chi-Square Test of Independence; Two categorical variables (smoking status a
 
 Researchers randomly select patients from three different hospitals. Each patient rates their overall satisfaction with their care as dissatisfied, neutral, or satisfied. The researchers conduct a hypothesis test to determine if the distribution of patient satisfaction is the same across the three hospitals at the $\alpha=0.05$ level of significance.
 
-a\. Identify the appropriate chi-square test.
+a. Identify the appropriate chi-square test.
 
-b\. State the null and alternative hypotheses.
+b. State the null and alternative hypotheses.
 
-c\. If the p-value is found to be $0.12$, state the decision.
+c. If the p-value is found to be $0.12$, state the decision.
 
-d\. Write the conclusion of the test.
+d. Write the conclusion of the test.
 
 :::
 
@@ -2446,13 +2446,13 @@ A movie theater manager believes that customers prefer popcorn sizes in the foll
  
 A random sample of customers is observed, and the size purchased by each customer is recorded. The movie theater manager conducts a hypothesis test to determine if the observed customer preferences match the claimed distribution of drink sizes at the $\alpha=0.01$ level of significance.
 
-a\. Identify the appropriate chi-square test.
+a. Identify the appropriate chi-square test.
 
-b\. State the null and alternative hypotheses.
+b. State the null and alternative hypotheses.
 
-c\. If the critical value is $9.210$ and the test statistic is $\chi^2=11.961$, state the decision.
+c. If the critical value is $9.210$ and the test statistic is $\chi^2=11.961$, state the decision.
 
-d\. Write the conclusion of the test.
+d. Write the conclusion of the test.
 
 :::
 
@@ -2470,6 +2470,7 @@ $H_a:$ The population does not follow the stated distribution
 c\. Decision: Since the $\chi^2$ test statistic (11.961) does fall in the rejection region (above the critical value $\chi^2=9.210$), we reject the null hypothesis.
 
 d\. Conclusion: There is sufficient evidence to support the claim that popcorn sizes do not follow the stated distribution of 25% small, 40% medium, and 35% large.
+
 :::
 
 :::{#exm-chi-square-summary3}
@@ -2477,13 +2478,13 @@ d\. Conclusion: There is sufficient evidence to support the claim that popcorn s
 
 A university surveys a random sample of students and records each student's class standing (freshman, sophomore, junior, or senior) and preferred course delivery method (in-person, hybrid, or online). The university research team conducts a hypothesis test to determine if course delivery preference is associated with class standing at the $\alpha=0.1$ level of significance.
 
-a\. Identify the appropriate chi-square test.
+a. Identify the appropriate chi-square test.
 
-b\. State the null and alternative hypotheses.
+b. State the null and alternative hypotheses.
 
-c\. If the p-value is found ot be $0.0375$, state the decision.
+c. If the p-value is found ot be $0.0375$, state the decision.
 
-d\. Write the conclusion of the test.
+d. Write the conclusion of the test.
 
 :::
 

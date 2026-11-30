@@ -102,11 +102,17 @@ Suppose a school district claims that more than 70% of students in its district 
 Describe or compute the following related to the claim:
 
 a. The response variable and its possible categories
+
 b. The success category of the response variable
-c. The population of interest  
-d. The parameter of interest $p$ 
-e. The sample 
+
+c. The population of interest
+
+d. The parameter of interest $p$
+
+e. The sample
+
 f. The statistic $X$ and its observed value $x_{\text{obs}}$
+
 g. The observed sample proportion $\hat{p}_{\text{obs}}$ that is an estimate of $p$
 
 :::
@@ -114,19 +120,19 @@ g. The observed sample proportion $\hat{p}_{\text{obs}}$ that is an estimate of 
 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
-a. The response variable is _Daily Use of YouTube_ with two possible response categories "Yes" and "No".
+a\. The response variable is _Daily Use of YouTube_ with two possible response categories "Yes" and "No".
 
-b. The success category is "Yes", that is if the student uses YouTube daily.
+b\. The success category is "Yes", that is if the student uses YouTube daily.
 
-a. The population of interest is all students in the district.
+a\. The population of interest is all students in the district.
 
-b. The parameter of interest $p$ is the proportion of students in the district who use YouTube daily.
+b\. The parameter of interest $p$ is the proportion of students in the district who use YouTube daily.
 
-c. The sample is the 20 students who were randomly selected and questioned about their YouTube use.
+c\. The sample is the 20 students who were randomly selected and questioned about their YouTube use.
 
-d. The statistic $X$ is the number of students in a sample of size $n = 20$ who use YouTube daily. From our sample, the observed value is $x_{\text{obs}} = 17.$
+d\. The statistic $X$ is the number of students in a sample of size $n = 20$ who use YouTube daily. From our sample, the observed value is $x_{\text{obs}} = 17.$
 
-e. The observed sample proportion (an estimate of $p$) is 
+e\. The observed sample proportion (an estimate of $p$) is
 
 $$\hat{p}_{\text{obs}} = \frac{x_{\text{obs}}}{n}=\frac{17}{20} = 0.85.$$
 
@@ -142,11 +148,17 @@ Suppose a national health agency hopes that fewer than 35% of adults in its coun
 Describe, and when relevant compute, the following related to the claim:
 
 a. The response variable and its possible categories
+
 b. The success category of the response variable
-a. The population of interest  
-b. The parameter of interest $p$ 
-c. The sample 
+
+a. The population of interest
+
+b. The parameter of interest $p$
+
+c. The sample
+
 d. The statistic $X$ and its observed value $x_{\text{obs}}$
+
 e. The observed sample proportion $\hat{p}_{\text{obs}}$ that is an estimate of $p$
 
 :::
@@ -154,19 +166,19 @@ e. The observed sample proportion $\hat{p}_{\text{obs}}$ that is an estimate of 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. The variable of interest is _Physical Activity_, with possible categories of "Inactive" and "Active".
+a\. The variable of interest is _Physical Activity_, with possible categories of "Inactive" and "Active".
 
-b. The success category is "Inactive", since we want to make inference about those who are physically inactive. 
+b\. The success category is "Inactive", since we want to make inference about those who are physically inactive.
 
-a. The population of interest is all adults in the country.
+a\. The population of interest is all adults in the country.
 
-b. The parameter of interest $p$ is the proportion of adults in the country who are physically inactive.
+b\. The parameter of interest $p$ is the proportion of adults in the country who are physically inactive.
 
-c. The sample is the 50 adults who were randomly selected and their physical activity levels were recorded.
+c\. The sample is the 50 adults who were randomly selected and their physical activity levels were recorded.
 
-d. The statistic $X$ is the number of individuals in a sample of size $n=50$ who are inactive, and its observed value is $x_{\text{obs}} = 10.$
+d\. The statistic $X$ is the number of individuals in a sample of size $n=50$ who are inactive, and its observed value is $x_{\text{obs}} = 10.$
 
-e. The observed sample proportion (an estimate of $p$) is 
+e\. The observed sample proportion (an estimate of $p$) is
 
 $$\hat{p}_{\text{obs}} = \frac{x_{\text{obs}}}{n}=\frac{10}{50} = 0.20.$$
 
@@ -184,11 +196,17 @@ To investigate this question, a random sample of $n=15$ students is selected, an
 Describe, and when relevant compute, the following related to the claim:
 
 a. The response variable and its possible categories
+
 b. The success category of the response variable
-a. The population of interest  
-b. The parameter of interest $p$ 
-c. The sample 
+
+a. The population of interest
+
+b. The parameter of interest $p$
+
+c. The sample
+
 d. The statistic $X$ and its observed value $x_{\text{obs}}$
+
 e. The observed sample proportion $\hat{p}_{\text{obs}}$ that is an estimate of $p$
 
 :::
@@ -196,19 +214,19 @@ e. The observed sample proportion $\hat{p}_{\text{obs}}$ that is an estimate of 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. The response variable is regarding how students get their news, We call the variable  "_Use Social Media_", and the possible categories are "Yes", and "No".
+a\. The response variable is regarding how students get their news, We call the variable  "_Use Social Media_", and the possible categories are "Yes", and "No".
 
-b. The success category is "Yes".
+b\. The success category is "Yes".
 
-a. The population of interest is all students at the university.
+a\. The population of interest is all students at the university.
 
-b. The parameter of interest $p$ is the proportion of students at the university who get most of their news from social media.
+b\. The parameter of interest $p$ is the proportion of students at the university who get most of their news from social media.
 
-c. The sample is the 15 students who were randomly selected and surveyed about their primary news source.
+c\. The sample is the 15 students who were randomly selected and surveyed about their primary news source.
 
-d. The statistic $X$ is the number of students in a sample of size $n=15$ who get most of their news from social media, and its observed value is $x_{\text{obs}} = 9.$
+d\. The statistic $X$ is the number of students in a sample of size $n=15$ who get most of their news from social media, and its observed value is $x_{\text{obs}} = 9.$
 
-e. The observed sample proportion (an estimate of $p$) is  
+e\. The observed sample proportion (an estimate of $p$) is
 
 $$\hat{p}_{\text{obs}} = \frac{x_{\text{obs}}}{n}=\frac{9}{15} = 0.60.$$
 
@@ -244,17 +262,21 @@ Recall too the two ways a test can be wrong: a **Type I error** rejects $H_0$ wh
 Recall @exm-youtube-ppss where a school district was interested to test the claim that more than 70% of students in its district use YouTube daily. 
 
 a. State the null and alternative hypotheses in words.
+
 b. Write the null and alternative hypotheses using mathematical notation.
+
 c. Describe what happens if a Type I error occurs in the context of the problem.
+
 d. Describe what happens if a Type II error occurs in the context of the problem.
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. The null hypothesis states that 70% or fewer students in the district use YouTube daily. The alternative hypothesis states that more than 70% of students in the district use YouTube daily.
+a\. The null hypothesis states that 70% or fewer students in the district use YouTube daily. The alternative hypothesis states that more than 70% of students in the district use YouTube daily.
 
-b.
+b\.
+
 $$
 \begin{cases}
 H_0: p \leq 0.70 \\
@@ -262,9 +284,10 @@ H_a: p > 0.70
 \end{cases}
 $$
 
-c. A Type I error occurs if we reject $H_0$ and conclude that more than 70% of students in the district use YouTube daily when, in fact, the true proportion is 70% or less ($H_0$ is true).
+c\. A Type I error occurs if we reject $H_0$ and conclude that more than 70% of students in the district use YouTube daily when, in fact, the true proportion is 70% or less ($H_0$ is true).
 
-d. A Type II error occurs if we fail to reject $H_0$ and therefore do not conclude that more than 70% of students in the district use YouTube daily when, in fact, the true proportion is greater than 70% ($H_a$ is true).
+d\. A Type II error occurs if we fail to reject $H_0$ and therefore do not conclude that more than 70% of students in the district use YouTube daily when, in fact, the true proportion is greater than 70% ($H_a$ is true).
+
 :::
 
 :::{#exm-physical-inactivity-error} 
@@ -273,17 +296,21 @@ d. A Type II error occurs if we fail to reject $H_0$ and therefore do not conclu
 Recall @exm-physical-inactivity-ppss where a national health agency wanted to examine the claim that fewer than 35% of adults in its country are physically inactive.  
 
 a. State the null and alternative hypotheses in words.
+
 b. Write the null and alternative hypotheses using mathematical notation.
+
 c. Describe what happens if a Type I error occurs in the context of the problem.
+
 d. Describe what happens if a Type II error occurs in the context of the problem.
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. The null hypothesis states that 35% or more adults in the country are physically inactive. The alternative hypothesis states that fewer than 35% of adults in the country are physically inactive.
+a\. The null hypothesis states that 35% or more adults in the country are physically inactive. The alternative hypothesis states that fewer than 35% of adults in the country are physically inactive.
 
-b.
+b\.
+
 $$
 \begin{cases}
 H_0: p \geq 0.35 \\
@@ -291,9 +318,10 @@ H_a: p < 0.35
 \end{cases}
 $$
 
-c. A Type I error occurs if we reject $H_0$ and conclude that fewer than 35% of adults in the country are physically inactive when, in fact, the true proportion is 35% or greater ($H_0$ is true).
+c\. A Type I error occurs if we reject $H_0$ and conclude that fewer than 35% of adults in the country are physically inactive when, in fact, the true proportion is 35% or greater ($H_0$ is true).
 
-d. A Type II error occurs if we fail to reject $H_0$ and therefore do not conclude that fewer than 35% of adults in the country are physically inactive when, in fact, the true proportion is less than 35% ($H_a$ is true).
+d\. A Type II error occurs if we fail to reject $H_0$ and therefore do not conclude that fewer than 35% of adults in the country are physically inactive when, in fact, the true proportion is less than 35% ($H_a$ is true).
+
 :::
 
 :::{#exm-social-media-news-error} 
@@ -302,17 +330,21 @@ d. A Type II error occurs if we fail to reject $H_0$ and therefore do not conclu
 Recall @exm-social-media-news-ppss where a university administration wanted to determine whether the true proportion of students who get most of their news from social media differs from 36% at their university.
 
 a. State the null and alternative hypotheses in words.
+
 b. Write the null and alternative hypotheses using mathematical notation.
+
 c. Describe what happens if a Type I error occurs in the context of the problem.
+
 d. Describe what happens if a Type II error occurs in the context of the problem.
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. The null hypothesis states that 36% of students at the university get most of their news from social media. The alternative hypothesis states that the proportion of students at the university who get most of their news from social media is different from 36%.
+a\. The null hypothesis states that 36% of students at the university get most of their news from social media. The alternative hypothesis states that the proportion of students at the university who get most of their news from social media is different from 36%.
 
-b.
+b\.
+
 $$
 \begin{cases}
 H_0: p = 0.36 \\
@@ -320,9 +352,10 @@ H_a: p \ne 0.36
 \end{cases}
 $$
 
-c. A Type I error occurs if we reject $H_0$ and conclude that the proportion of students at the university who get most of their news from social media is different from 36% when, in fact, the true proportion is 36% ($H_0$ is true).
+c\. A Type I error occurs if we reject $H_0$ and conclude that the proportion of students at the university who get most of their news from social media is different from 36% when, in fact, the true proportion is 36% ($H_0$ is true).
 
-d. A Type II error occurs if we fail to reject $H_0$ and therefore do not conclude that the proportion of students at the university who get most of their news from social media is different from 36% when, in fact, the true proportion is not 36% ($H_a$ is true).
+d\. A Type II error occurs if we fail to reject $H_0$ and therefore do not conclude that the proportion of students at the university who get most of their news from social media is different from 36% when, in fact, the true proportion is not 36% ($H_a$ is true).
+
 ::: 
 
 ### Homework for @sec-concept-setup {#sec-stage-hw}
@@ -621,8 +654,11 @@ H_a: p < 0.35
 $$
 
 a. Check the 10-10 rule to see whether the conditions for the normal approximation hold.
+
 b. Determine the $H_a$ support.
+
 c. Write a probability statement that describes the p-value.
+
 d. Use Rguroo's [Proportion Inference]{.fun} function to obtain the p-value, and state your conclusion in the context of the problem using significance level of $\alpha=0.05.$
 
 :::
@@ -642,6 +678,7 @@ Both conditions are satisfied, so the large sample normal approximation is appro
 for this example.
 
 b\. We have $x_{\text{obs}}=10$ and $n=50,$ which gives
+
 $$
 \hat{p}_{\text{obs}}=\frac{10}{50}=0.20.
 $$
@@ -662,6 +699,7 @@ knitr::include_graphics(
 ```
 
 c\. The p-value is computed as
+
 $$
 \text{p-value} = P\left(\hat{p} \le 0.2),\; \text{ assuming }  p=0.35\right.
 $$
@@ -743,8 +781,11 @@ $$
 To investigate this claim, the university initially took a sample of $n=15$ students. However, they realized that this sample was too small to apply the large-sample test. So, they increased their sample to  $n=35$ students. In their sample of $n=35$ students, they found that 21 students stated that they regularly get news from social media. 
 
 a. Check the 10-10 rule to determine whether the conditions for the normal approximation hold.
+
 b. Determine the $H_a$ support.
+
 c. Write a probability statement that describes the p-value.
+
 d. Use Rguroo's [Proportion Inference]{.fun} function to obtain the p-value, and state your conclusion in the context of the problem using significance level of $\alpha=0.01.$
 
 :::
@@ -764,6 +805,7 @@ Both conditions are satisfied, so the large sample normal approximation is appro
 for this example.
 
 b\. We have $x_{\text{obs}}=21$ and $n=35,$ which gives
+
 $$
 \hat{p}_{\text{obs}}=\frac{21}{35}=0.60.
 $$
@@ -782,6 +824,7 @@ knitr::include_graphics(
 ```
 
 c\. The p-value is computed as
+
 $$
 \begin{aligned}
 \text{p-value}
@@ -870,9 +913,12 @@ We illustrate this using data from the General Social Survey (GSS), one of the l
 The [GSS2024]{.data} dataset contains responses from $n = 388$ adults in the United States. The variable [Grass]{.var} records whether each respondent supports the legalization of marijuana, with possible responses of *Yes* (supports legalization) or *No* (does not support legalization). A researcher claims that more than 70% of American adults support the legalization of marijuana.
 
 a. Write the null and alternative hypotheses.
+
 b. Check the 10-10 rule to determine whether the conditions for the normal approximation hold.
 b. Determine the $H_a$ support.
+
 c. Write a probability statement that describes the p-value.
+
 d. Use Rguroo's [Proportion Inference]{.fun} function to obtain the p-value, and state your conclusion in the context of the problem using significance level of $\alpha=0.05.$
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [GSS2024]{.data}. @tbl-GSS2024 displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-gss2024) that follows.
@@ -962,6 +1008,7 @@ $$n(1 - p_0) = 388 \times 0.30 = 116.4 \geq 10.$$
 Both conditions are satisfied, so the normal approximation is appropriate for this example.
 
 c\. From the Rguroo output, we have $x_{\text{obs}}=282$ and $n=388,$ which gives
+
 $$
 \hat{p}_{\text{obs}}=\frac{282}{388}\approx 0.727.
 $$
@@ -970,7 +1017,8 @@ $$
 \textbf{H}_a\ \textbf{Support:}\;\; \hat{p} \ge 0.727.
 $$
 
-d\. The p-value is computed as 
+d\. The p-value is computed as
+
 $$
 \text{p-value} = P\left(\hat{p} \ge 0.727\right), \text{assuming } p=0.70.
 $$
@@ -2486,7 +2534,9 @@ Consider the critical region: Reject $H_0$ if $X \geq 17.$
 For this critical region, compute $P(\text{Type I error})$ when 
 
 a. $p = 0.60$
+
 b. $p = 0.65$
+
 c. $p = 0.70.$
 
 In each case, interpret the probability in the context of the problem.
@@ -2494,7 +2544,7 @@ In each case, interpret the probability in the context of the problem.
 
 :::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
-a\. Since the sample size is $n = 20$ and $p = 0.60,$ we have 
+a\. Since the sample size is $n = 20$ and $p = 0.60,$ we have
 $X \sim \text{Binomial}(20, 0.60).$ Using Rguroo's probability calculator, 
 we compute
 $$P(\text{Type I error}) = P(\text{Reject } H_0 \mid H_0 \text{ is true})$$
@@ -2602,8 +2652,10 @@ Consider the critical region: Reject $H_0$ if $X \leq 13.$
 
 For this critical region, compute $P(\text{Type I error})$ when 
 
-a. $p = 0.35$ 
+a. $p = 0.35$
+
 b. $p = 0.40$
+
 c. $p = 0.50.$
 
 In each case, interpret the probability in the context of the problem.
@@ -2612,7 +2664,7 @@ In each case, interpret the probability in the context of the problem.
 :::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a\. Since the sample size is $n = 50$ and $p = 0.35,$ we have 
+a\. Since the sample size is $n = 50$ and $p = 0.35,$ we have
 $X \sim \text{Binomial}(50, 0.35).$ Using Rguroo's probability calculator, 
 we compute
 $$P(\text{Type I error}) = P(\text{Reject } H_0 \mid H_0 \text{ is true})$$
@@ -2919,8 +2971,10 @@ $H_0: p \leq 0.70$ versus $H_a: p > 0.70,$ where $p$ is the true
 proportion of students in the district who use YouTube daily. A random sample of $n = 20$ students is selected and $x_{\text{obs}} = 17$ report daily YouTube use.
 
 a. Obtain the $H_a$ support.
+
 b. Compute the p-value.
-c. At significance level $\alpha = 0.05,$ make a decision and state your 
+
+c. At significance level $\alpha = 0.05,$ make a decision and state your
 conclusion in the context of the problem.
 :::
 
@@ -2982,8 +3036,10 @@ true proportion of adults in the population who are physically inactive. A
 random sample of $n = 50$ adults is selected and $x_{\text{obs}} = 10$ are found to be physically inactive.
 
 a. Obtain the $H_a$ support.
+
 b. Compute the p-value.
-c. At significance level $\alpha = 0.05,$ make a decision and state your 
+
+c. At significance level $\alpha = 0.05,$ make a decision and state your
 conclusion in the context of the problem.
 :::
 
@@ -3040,8 +3096,10 @@ The two-sided case requires a bit more care. Since $H_a: p \neq p_0$ does not sp
 In the Social Media as a Primary News Source example (@exm-social-media-news-ppss), we are testing $H_0: p = 0.36$ versus $H_a: p \neq 0.36,$ where $p$ is the true proportion of students who use social media as their primary news source. A random sample of $n = 15$ students is selected and $x_{\text{obs}} = 9$ report using social media as their primary news source.
 
 a. Obtain the $H_a$ support.
+
 b. Compute the p-value.
-c. At significance level $\alpha = 0.05,$ make a decision and state your 
+
+c. At significance level $\alpha = 0.05,$ make a decision and state your
 conclusion in the context of the problem.
 :::
 
@@ -3525,7 +3583,7 @@ $p$ is $(0.4377, 0.7623).$ We are 95% confident that
 the true proportion of students at the university who get most of
 their news from social media is between 0.438 (43.8%) and 0.762 (76.2%).
 
-c\. From the Rguroo output, the standard error is $0.0828079.$ For a 95% confidence level, $z^*= 1.96.$ Using these two values, 
+c\. From the Rguroo output, the standard error is $0.0828079.$ For a 95% confidence level, $z^*= 1.96.$ Using these two values,
 
 $$\text{Margin of Error} = 0.0828079\times 1.96 \approx 0.1623$$
 The Rguroo output also reports the width of the interval as $0.324601.$ Using this value, you can also obtain the margin of error as
@@ -3534,6 +3592,7 @@ $$\text{Margin of Error}=\frac{\text{width of the interval}}{2} = \frac{0.324601
 Note that the confidence interval is symmetric around the observed sample proportion $\hat{p}_{\text{obs}} = 0.60,$ and it extends below and above $\hat{p}_{\text{obs}}$ by the margin of error $0.1623.$ Therefore the width of the interval is $2 \times 0.1623 \approx 0.3246.$ In general, for confidence intervals that use the large sample normal approximation, the width of the interval is always twice the margin of error.
 
 d\. The interval $(0.4377, 0.7623)$ does not contain the null value of 0.36, so 0.36 is not a plausible value for $p.$ This is consistent with the result of the hypothesis test in @exm-social-media-pvalue-large-sample, where we rejected the null hypothesis $H_0:p=0.36.$
+
 ::::
 
 As we saw in @exm-social-ci-large-sample, the 95% confidence interval did not contain the null value $p_0=0.36,$ and the corresponding two-sided hypothesis test at $\alpha=0.05$ rejected $H_0:p=0.36.$ This is not a coincidence. Recall from @sec-foundations-confidence-intervals that a confidence interval can be constructed by inverting a two-sided hypothesis test.
@@ -3598,7 +3657,7 @@ n(1-\hat{p}_{\text{obs}})
 $$
 Both values satisfy the 10-10 rule. Therefore, the large sample normal approximation is appropriate.
 
-b\.  Click to see Rguroo instructions for obtaining a confidence interval:
+b\. Click to see Rguroo instructions for obtaining a confidence interval:
 
 ::: {#prop-inference-gss2024-CI-ls .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Large Sample Normal Confidence Interval — Marijuana Legalization Example"}
 
@@ -3648,6 +3707,7 @@ Click to expand the box below to see the Rguroo output.
 From the Rguroo output, the 95% large sample confidence interval for $p$ is $(0.682, 0.771).$ We are 95% confident that the true proportion of American adults who support the legalization of marijuana is between 0.682 (68.2%) and 0.771 (77.1%).
 
 c\. The Rguroo output shows that the width of the interval is 0.0886764. Therefore, the margin of error is half the interval width:
+
 $$\text{Margin of Error}
 =
 \frac{0.0886764}{2}
@@ -3693,6 +3753,7 @@ context of the problem.
 ## 🔎 Solution
 
 a\. To check whether the large sample normal approximation is appropriate, we apply the 10-10 rule:
+
 $$
 \begin{aligned}
 n\hat{p}_{\text{obs}}
@@ -3810,6 +3871,7 @@ of adults in the country who are physically inactive is between 0.106 (10.6%)
 and 0.338 (33.8%).
 
 b\. The large sample normal approximation 95% confidence interval for this example was computed to be $(0.0891,0.3109).$  The two intervals are fairly close, although the exact binomial interval is slightly shifted to the right and is somewhat wider. As noted in @exm-inactivity-ci-large-sample, the 10-10 rule is satisfied for this example, so the large sample normal approximation is appropriate. Therefore, we expect the two methods to give similar, but not identical, intervals.
+
 :::
 -->
 
@@ -4510,8 +4572,11 @@ The following example works through all of these computations for one of our fou
 In the schema-based instruction study, $n_1=50$ students were assigned to the new approach and $n_2=50$ to traditional instruction. After the intervention, 34 students in the new approach group achieved mastery, while 24 students in the traditional instruction group achieved mastery.
 
 a. Compute the sample proportions $\hat{p}_1$ and $\hat{p}_2$ and their difference.
+
 b. Verify the large sample conditions.
+
 c. Compute the pooled sample proportion $\hat{p}.$
+
 d. Compute the estimated standard error of $\hat{p}_1 - \hat{p}_2.$
 :::
 
@@ -4904,6 +4969,7 @@ knitr::include_graphics("Rguroo_outputs/Proportion_Inference/G_crTestSchema.png"
 ```
 
 b\. Since the observed difference $\hat{p}_1 - \hat{p}_2 = 0.20 > 0.16237,$ the observed difference falls in the critical region (shown by the green triangle in the red critical region). Therefore, we reject $H_0$ at the significance level $\alpha=0.05$  and conclude that there is sufficient evidence in favor of $H_a: p_1 - p_2 > 0.$ Thus, the data provide sufficient evidence that the mastery rate is higher for the new instructional approach than for the traditional approach.
+
 ::::
 
 
@@ -4958,6 +5024,7 @@ H_a: p_1 - p_2 < 0.
 $$
 
 a. Give a probability statement that describes the p-value.
+
 b. Use Rguroo to obtain the p-value for the test and state your conclusion based on the significance level $\alpha = 0.10.$
 :::
 
@@ -5029,7 +5096,8 @@ H_a: p_1 - p_2 < 0.
 $$
 
 a. Using Rguroo, obtain the critical region for a test at significance level $\alpha =0.10.$
-b. Based on the observed difference and the critical region in part (a), state the conclusion of the hypothesis test. 
+
+b. Based on the observed difference and the critical region in part (a), state the conclusion of the hypothesis test.
 :::
 
 :::: {.callout-tip .solution-callout collapse="true" icon=false}
@@ -5147,6 +5215,7 @@ b. Use Rguroo to obtain the p-value for the test and state your conclusion based
 ## 🔎 Solution
 
 a\. The $p$-value is the probability of observing an absolute difference at least as large as the observed difference of $0.24,$ assuming $p_1 = p_2$:
+
 $$
 \text{p-value} = P(|\hat{p}_1 - \hat{p}_2| \geq 0.24), \;\text{assuming}\;  p_1 = p_2.
 $$
@@ -5210,7 +5279,7 @@ $$
 
 a. Using Rguroo, obtain the critical region for a test at significance level $\alpha =0.05.$
 
-b. Based on the observed difference and the critical region in part (a), state the conclusion of the hypothesis test. 
+b. Based on the observed difference and the critical region in part (a), state the conclusion of the hypothesis test.
 :::
 
 :::: {.callout-tip .solution-callout collapse="true" icon=false}
@@ -5277,7 +5346,9 @@ Consider the GSS marijuana legalization study. Use the [GSS2024]{.data} to test 
 Use significance level $\alpha=0.05.$
 
 a. Write the null and alternative hypotheses.
+
 b. Test using the p-value approach.
+
 c. Test using the critical region approach.
 
 :::
@@ -5525,6 +5596,7 @@ This direct relationship applies only to two-sided hypothesis tests. For a one-s
 Recall @exm-schema-test-pvalue. In the schema-based instruction study, $n_1=50$ students were assigned to the new approach and $n_2=50$ to traditional instruction. After the intervention, 34 students in the new approach group achieved mastery ($\hat{p}_1 = 0.68$), while 24 students in the traditional instruction group achieved mastery ($\hat{p}_2 = 0.48$).
 
 a. Check whether the large sample conditions are satisfied for constructing a confidence interval.
+
 b. Use Rguroo's [Two-Population Proportion]{.fun} inference function to construct a 95% confidence interval for the true difference in mastery rates between the two approaches, and interpret the interval in the context of the problem.
 :::
 
@@ -5533,8 +5605,8 @@ b. Use Rguroo's [Two-Population Proportion]{.fun} inference function to construc
 
 a\. We check the large sample conditions using the individual sample proportions:
 
-   - Group 1 (new approach): $n_1\hat{p}_1 = 50 \times 0.68 = 34 \geq 10$ and $n_1(1-\hat{p}_1) = 50 \times 0.32 = 16 \geq 10$
-   - Group 2 (traditional): $n_2\hat{p}_2 = 50 \times 0.48 = 24 \geq 10$ and $n_2(1-\hat{p}_2) = 50 \times 0.52 = 26 \geq 10$
+- Group 1 (new approach): $n_1\hat{p}_1 = 50 \times 0.68 = 34 \geq 10$ and $n_1(1-\hat{p}_1) = 50 \times 0.32 = 16 \geq 10$
+- Group 2 (traditional): $n_2\hat{p}_2 = 50 \times 0.48 = 24 \geq 10$ and $n_2(1-\hat{p}_2) = 50 \times 0.52 = 26 \geq 10$
 
 All four conditions are satisfied, so the large-sample normal approximation is appropriate for constructing the confidence interval.
 
@@ -5603,7 +5675,9 @@ From the Rguroo output, the 95% confidence interval for $p_1 - p_2$ is approxima
 Recall @exm-text-test-pvalue. In the text message reminder study, $n_1=40$ patients received text reminders and $n_2=50$ received standard care. After three months, 32 patients in the text reminder group had good adherence ($\hat{p}_1 = 0.80$), while 28 patients in the standard care group had good adherence ($\hat{p}_2 = 0.56$).
 
 a. Check whether the large sample conditions are satisfied for constructing a confidence interval.
+
 b. Use Rguroo's [Two-Population Proportion]{.fun} inference function to construct a 95% confidence interval for the true difference in adherence rates between the two approaches, and interpret the interval in the context of the problem.
+
 c. Compare this confidence interval to the hypothesis test result in @exm-text-test-pvalue. Are they consistent?
 :::
 
@@ -5612,10 +5686,10 @@ c. Compare this confidence interval to the hypothesis test result in @exm-text-t
 
 a\. We check the large sample conditions using the individual sample proportions:
 
-   - Group 1 (text reminders): $n_1\hat{p}_1 = 40 \times 0.80 = 32 \geq 10$ and $n_1(1-\hat{p}_1) = 40 \times 0.20 = 8 < 10$
-   - Group 2 (standard care): $n_2\hat{p}_2 = 50 \times 0.56 = 28 \geq 10$ and $n_2(1-\hat{p}_2) = 50 \times 0.44 = 22 \geq 10$
+- Group 1 (text reminders): $n_1\hat{p}_1 = 40 \times 0.80 = 32 \geq 10$ and $n_1(1-\hat{p}_1) = 40 \times 0.20 = 8 < 10$
+- Group 2 (standard care): $n_2\hat{p}_2 = 50 \times 0.56 = 28 \geq 10$ and $n_2(1-\hat{p}_2) = 50 \times 0.44 = 22 \geq 10$
 
-   The condition $n_1(1-\hat{p}_1) \geq 10$ is not satisfied. We have only 8 observed failures in the text reminder group. Therefore, the 10-10 rule is not fully satisfied, and we should use caution when applying the large-sample normal approximation. We will proceed with the large-sample method here so that we can examine the resulting interval.
+The condition $n_1(1-\hat{p}_1) \geq 10$ is not satisfied. We have only 8 observed failures in the text reminder group. Therefore, the 10-10 rule is not fully satisfied, and we should use caution when applying the large-sample normal approximation. We will proceed with the large-sample method here so that we can examine the resulting interval.
 
 b\. Follow the same Rguroo instructions as shown in @exm-schema-ci. The following is a screenshot of the [Two Population Proportion Inference]{.dialog} dialog for obtaining the large sample confidence interval for this example.
 
@@ -5655,6 +5729,7 @@ As expected, the two-sided test at $\alpha=0.05$ and the corresponding 95% confi
 Recall @exm-smoking-test-pvalue. In the smoking cessation study, $n_1=60$ employees received nicotine patches and $n_2=60$ participated in the self-guided program. After six months, 24 employees in the nicotine patch group had quit smoking ($\hat{p}_1 = 0.40$), while 30 in the self-guided group had quit ($\hat{p}_2 = 0.50$).
 
 a. Check whether the large sample conditions are satisfied for constructing a confidence interval.
+
 b. Use Rguroo's [Two-Population Proportion]{.fun} inference function to construct a 95% confidence interval for the true difference in quit rates between the two approaches, and interpret the interval in the context of the problem.
 :::
 
@@ -5663,10 +5738,10 @@ b. Use Rguroo's [Two-Population Proportion]{.fun} inference function to construc
 
 a\. We check the large sample conditions using the individual sample proportions:
 
-   - Group 1 (nicotine patches): $n_1\hat{p}_1 = 60 \times 0.40 = 24 \geq 10$ and $n_1(1-\hat{p}_1) = 60 \times 0.60 = 36 \geq 10$
-   - Group 2 (self-guided): $n_2\hat{p}_2 = 60 \times 0.50 = 30 \geq 10$ and $n_2(1-\hat{p}_2) = 60 \times 0.50 = 30 \geq 10$
+- Group 1 (nicotine patches): $n_1\hat{p}_1 = 60 \times 0.40 = 24 \geq 10$ and $n_1(1-\hat{p}_1) = 60 \times 0.60 = 36 \geq 10$
+- Group 2 (self-guided): $n_2\hat{p}_2 = 60 \times 0.50 = 30 \geq 10$ and $n_2(1-\hat{p}_2) = 60 \times 0.50 = 30 \geq 10$
 
-   All conditions are satisfied, so tthe large-sample normal approximation is appropriate for constructing the confidence interval.
+All conditions are satisfied, so the large-sample normal approximation is appropriate for constructing the confidence interval.
 
 b\. The following is a screenshot of the [Two Population Proportion Inference]{.dialog} dialog for obtaining the large sample confidence interval for this example.
 
@@ -5703,7 +5778,9 @@ From the Rguroo output, the 95% confidence interval for $p_1 - p_2$ is $(-0.2771
 Recall @exm-gss-test. The GSS 2024 sample included $n_1=204$ females, of whom 142 support marijuana legalization ($\hat{p}_1 \approx 0.696$), and $n_2=184$ males, of whom 140 support legalization ($\hat{p}_2 \approx 0.761$).
 
 a. Check whether the large sample conditions are satisfied for constructing a confidence interval.
+
 b. Use Rguroo's [Two-Population Proportion]{.fun} inference function with the [GSS2024]{.data} dataset to construct a 95% confidence interval for the true difference in support for marijuana legalization between females and males, and interpret the interval in the context of the problem.
+
 c. Compare this confidence interval to the hypothesis test result in @exm-gss-test. Are they consistent?
 
 <div tabindex="0" style="width:85%; margin:auto;">
@@ -5721,10 +5798,10 @@ c. Compare this confidence interval to the hypothesis test result in @exm-gss-te
 
 a\. We check the large sample conditions using the individual sample proportions:
 
-   - Group 1 (females): $n_1\hat{p}_1 = 204 \times 0.696 \approx 142 \geq 10$ and $n_1(1-\hat{p}_1) = 204 \times 0.304 \approx 62 \geq 10$
-   - Group 2 (males): $n_2\hat{p}_2 = 184 \times 0.761 \approx 140 \geq 10$ and $n_2(1-\hat{p}_2) = 184 \times 0.239 \approx 44 \geq 10$
+- Group 1 (females): $n_1\hat{p}_1 = 204 \times 0.696 \approx 142 \geq 10$ and $n_1(1-\hat{p}_1) = 204 \times 0.304 \approx 62 \geq 10$
+- Group 2 (males): $n_2\hat{p}_2 = 184 \times 0.761 \approx 140 \geq 10$ and $n_2(1-\hat{p}_2) = 184 \times 0.239 \approx 44 \geq 10$
 
-   All conditions are comfortably satisfied, the large-sample normal approximation is appropriate for constructing the confidence interval.
+All conditions are comfortably satisfied, the large-sample normal approximation is appropriate for constructing the confidence interval.
 
 b\. Click to expand the box below to see how to use the [Proportion Inference]{.fun} function in Rguroo to obtain a confidence interval from raw data.
 

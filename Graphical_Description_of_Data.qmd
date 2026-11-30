@@ -298,11 +298,11 @@ A stacked barplot is often better than a side-by-side frequency barplot when com
 
 Use the [class_survey1]{.data} dataset to
 
-(a) create a frequency barplot of [winter]{.var} type by [gender]{.var}.
+a. create a frequency barplot of [winter]{.var} type by [gender]{.var}.
 
-(b) create a stacked relative frequency barplot of [winter]{.var} type by [gender]{.var}.
+b. create a stacked relative frequency barplot of [winter]{.var} type by [gender]{.var}.
 
-(c) compare and contrast the two barplots.
+c. compare and contrast the two barplots.
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [Intro to Stats with Rguroo]{.repo}, with the dataset name [class_survey1]{.data}. A complete description of the variables is provided in the [dataset code book](#code-book-class).
 :::
@@ -310,7 +310,7 @@ Use the [class_survey1]{.data} dataset to
 ::::: {.callout-tip .solution-callout collapse="true" icon="false"}
 ## 🔎 Solution
 
-(a) To create a barplot of [winter]{.var} by [gender]{.var}, follow the [directions for creating a barplot](#exm-drawing-a-bar-chart-by-gender). In the barplot dialog box, select the [winter]{.var} variable from the [Factor 1]{.dpd} dropdown and the [gender]{.var} variable from the [Factor 2]{.dpd} dropdown. Click below to see the Rguroo dialog. The Rguroo barplot output follows.
+a\. To create a barplot of [winter]{.var} by [gender]{.var}, follow the [directions for creating a barplot](#exm-drawing-a-bar-chart-by-gender). In the barplot dialog box, select the [winter]{.var} variable from the [Factor 1]{.dpd} dropdown and the [gender]{.var} variable from the [Factor 2]{.dpd} dropdown. Click below to see the Rguroo dialog. The Rguroo barplot output follows.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: side-by-side barplot of winter opinion by gender"}
 ![Barplot dialog showing settings for frequency barplot of winter by gender.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_winter_gender_freq.png){width="500px" fig-alt="Rguroo Barplot dialog with the class_survey1 dataset, Factor 1 winter and Factor 2 gender, Side by side and Counts selected (highlighted), title 'Barplot of Opinion About Winter', x-axis 'Gender', and y-axis 'Number of Students'."}
@@ -326,7 +326,7 @@ knitr::include_graphics(
 )
 ```
 
-(b) To make it a stacked relative frequency barplot, click the "stacked" and "proportion" options. Click below to see the Rguroo dialog. The Rguroo barplot output follows.
+b\. To make it a stacked relative frequency barplot, click the "stacked" and "proportion" options. Click below to see the Rguroo dialog. The Rguroo barplot output follows.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: stacked relative frequency barplot of winter opinion by gender"}
 ![Barplot dialog showing settings for a stacked relative frequency barplot.](Rguroo_dialogs/Graphical_Description_of_Data/dialog_winter_gender_freq_stacked.png){width="500px" fig-alt="Rguroo Barplot dialog with the class_survey1 dataset, Factor 1 winter and Factor 2 gender, Stacked and Proportions selected (highlighted), title 'Barplot of Opinion About Winter', x-axis 'Gender', and y-axis 'Proportion of Students'."}
@@ -342,11 +342,11 @@ knitr::include_graphics(
 )
 ```
 
-(c) The two barplots display the same data about opinions on winter by gender, but they communicate the information in very different ways. The side-by-side frequency barplot shows the raw number of students for each opinion category, which can make certain responses appear more important simply because their bars are taller. For example, the “liked it” category for females and the “loved it” category for males stand out due to their higher counts, but it is harder to compare overall patterns within each gender because the bars are separated and not connected to a total.
+c\. The two barplots display the same data about opinions on winter by gender, but they communicate the information in very different ways. The side-by-side frequency barplot shows the raw number of students for each opinion category, which can make certain responses appear more important simply because their bars are taller. For example, the “liked it” category for females and the “loved it” category for males stand out due to their higher counts, but it is harder to compare overall patterns within each gender because the bars are separated and not connected to a total.
 
-    In contrast, the stacked barplot combines all responses for each gender into a single bar and displays them as proportions of each gender. This makes it much easier to see how each gender’s opinions are distributed. For instance, it becomes clear that a larger proportion of males selected “loved it,” while females have a more balanced spread across categories, especially with a higher proportion selecting “liked it.”
+In contrast, the stacked barplot combines all responses for each gender into a single bar and displays them as proportions of each gender. This makes it much easier to see how each gender’s opinions are distributed. For instance, it becomes clear that a larger proportion of males selected “loved it,” while females have a more balanced spread across categories, especially with a higher proportion selecting “liked it.”
 
-    Looking specifically at the female “liked it” category and the male “loved it” category, they appear to be about the same height (both around 6 students) in the frequency barplot. This can give the impression that these two responses are equally important or equally common across the two groups. While both categories had similar counts, the male “loved it” portion takes up a noticeably larger share of the male bar than the female “liked it” portion does of the female bar in the stacked barplot. This shows that “loved it” makes up a larger proportion of male responses than “liked it” does for females. The stacked barplot, therefore, provides a more accurate representation because it highlights how significant each category is within its group, rather than just comparing raw numbers across groups.
+Looking specifically at the female “liked it” category and the male “loved it” category, they appear to be about the same height (both around 6 students) in the frequency barplot. This can give the impression that these two responses are equally important or equally common across the two groups. While both categories had similar counts, the male “loved it” portion takes up a noticeably larger share of the male bar than the female “liked it” portion does of the female bar in the stacked barplot. This shows that “loved it” makes up a larger proportion of male responses than “liked it” does for females. The stacked barplot, therefore, provides a more accurate representation because it highlights how significant each category is within its group, rather than just comparing raw numbers across groups.
 :::::
 
 Another type of graph that is also useful for categorical data is a pie chart. A pie chart is a circular graph where each slice represents a percentage of the whole, proportional to the numerical value it represents. Pie charts allow for easy visualization of how each part contributes to the whole.

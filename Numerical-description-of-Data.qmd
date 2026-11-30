@@ -337,15 +337,17 @@ Your weighted mean in the biology class is 83.4%. Using the traditional grading 
 
 The faculty evaluation process at John Jingle University rates a faculty member on the following activities: teaching, publishing, committee service, community service, and submitting paperwork in a timely manner. The process involves reviewing student evaluations, peer evaluations, and supervisor evaluation for each teacher and awarding him/her a score on a scale from 1 to 10 (with 10 being the best). The weights for each activity are 20 for teaching, 18 for publishing, 6 for committee service, 4 for community service, and 2 for paperwork.
 
-a)  One faculty member had the following ratings: 8 for teaching, 9 for publishing, 2 for committee work, 1 for community service, and 8 for paperwork. Compute the weighted average of the evaluation.
-b)  Another faculty member had ratings of 6 for teaching, 8 for publishing, 9 for committee work, 10 for community service, and 10 for paperwork. Compute the weighted average of the evaluation.
-c)  Which faculty member had the higher average evaluation?
+a. One faculty member had the following ratings: 8 for teaching, 9 for publishing, 2 for committee work, 1 for community service, and 8 for paperwork. Compute the weighted average of the evaluation.
+
+b. Another faculty member had ratings of 6 for teaching, 8 for publishing, 9 for committee work, 10 for community service, and 10 for paperwork. Compute the weighted average of the evaluation.
+
+c. Which faculty member had the higher average evaluation?
 :::
 
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a)  Variable: $x$ = rating, $w$ = weight
+a\. Variable: $x$ = rating, $w$ = weight
 
 To find the weighted average using Rguroo, start by creating a new dataset as described in [Creating a New Dataset](#Creating-new-dataset). The new dataset, including weights and scores for each faculty, is shown in the figure @fig-dataset-ratings below.
 
@@ -375,7 +377,7 @@ knitr::include_graphics(c("Rguroo_dialogs/Numerical_description/ex_4_1_8_a_dialo
 
 The weighted average is 7.08.
 
-b)  The weighted mean can be calculated in the same fashion as part (a). In the [Basic Summary Statistics]{.dialog} dialog box select the [faculty_ratings]{.data} from the [dataset]{.dpd} dropdown, select [faculty_b]{.var} in the [Numerical]{.dpd} dropdown, and select [weight]{.var} in the [frequency]{.dpd} dropdown as shown in figure @fig-faculty_b-weighted_mean.
+b\. The weighted mean can be calculated in the same fashion as part (a). In the [Basic Summary Statistics]{.dialog} dialog box select the [faculty_ratings]{.data} from the [dataset]{.dpd} dropdown, select [faculty_b]{.var} in the [Numerical]{.dpd} dropdown, and select [weight]{.var} in the [frequency]{.dpd} dropdown as shown in figure @fig-faculty_b-weighted_mean.
 
 ```{r,echo=FALSE}
 #| fig-alt: "basic summary statistics dialog box and weighted mean output faculty_b"
@@ -392,9 +394,9 @@ knitr::include_graphics(c("Rguroo_dialogs/Numerical_description/ex_4_1_8_b_dialo
 
 The weighted average for this employee is 7.56.
 
-c)  Which faculty member had the higher average evaluation?
+c\. Which faculty member had the higher average evaluation?
 
-    The second faculty member has a higher average evaluation.
+The second faculty member has a higher average evaluation.
 ::::
 
 ### Homework for Measures of Center Section
@@ -827,8 +829,9 @@ While this sample-based $z$-score provides a good approximation, keep in mind th
 
 Using the tornado dataset from the previous [example](#exm-empirical-rule), where the mean number of annual tornadoes in Oklahoma is 56 and the standard deviation is 27.6, determine whether each of the following values is unusual by calculating its $z$-score.
 
-a.  In 1974, there were 45 tornadoes in Oklahoma. Is this value unusual? Why or why not?
-b.  In 1999, there were 145 tornadoes in the Oklahoma. Is this value unusual? Why or why not?
+a. In 1974, there were 45 tornadoes in Oklahoma. Is this value unusual? Why or why not?
+
+b. In 1999, there were 145 tornadoes in the Oklahoma. Is this value unusual? Why or why not?
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [Tornado_OK]{.data}. @tbl-Tornado displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-tornado) that follows.
 :::
@@ -836,13 +839,13 @@ b.  In 1999, there were 145 tornadoes in the Oklahoma. Is this value unusual? Wh
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a.  Variable: $x$ = number of tornadoes in Oklahoma
+a\. Variable: $x$ = number of tornadoes in Oklahoma
 
 To answer this question, first find how many standard deviations 45 is from the mean. From the previous [example](#exm-empirical-rule), we know $\bar{x}=56$ and $s=27.6$. For $x=45$, $z=\frac{45-56}{27.6}=-0.399$
 
 Since this value is between -2 and 2, then it is not unusual to have 45 tornadoes in a year in Oklahoma. The $z$ value is negative, so that means that 45 is less than the mean number of tornadoes.
 
-b.  Variable: $x$ = number of tornadoes in Oklahoma
+b\. Variable: $x$ = number of tornadoes in Oklahoma
 
 For this question the $x = 145$, $z=\frac{145-56}{27.6}=3.22$
 
@@ -897,9 +900,11 @@ The next example shows how comparing $z$-scores can lead to a different conclusi
 
 In the [example](#exm-standard-deviation) on calculating the standard deviation, you used Rguroo to find the mean and standard deviation of cat body weights separated by sex (@fig-spread-sex). The heaviest female cat in the dataset weighs 3.0 kg. Consider a male cat that weighs 3.5 kg.
 
-a.  Which cat weighs more?
-b.  Which cat is heavier relative to other cats of the same sex?
-c.  Is either cat's weight unusual for its sex?
+a. Which cat weighs more?
+
+b. Which cat is heavier relative to other cats of the same sex?
+
+c. Is either cat's weight unusual for its sex?
 
 ![Rguroo dataset logo](Rguroo_Icons/Rguroo_repo_logo.png) The dataset for this example is available in the Rguroo dataset repository [stats with rguroo]{.repo}, with the dataset name [cats]{.data}. @tbl-Cats displays the first six rows of the dataset. A complete description of the variables is provided in the [dataset code book](#code-book-cats).
 :::
@@ -913,17 +918,17 @@ Variable: $x_2$ = body weight of a male cat (kg)
 
 From the Rguroo output in @fig-spread-sex, female cats have a mean weight of $\bar{x}=2.36$ kg with a standard deviation of $s=0.27$ kg, and male cats have a mean weight of $\bar{x}=2.9$ kg with a standard deviation of $s=0.47$ kg.
 
-a.  The male cat weighs more, since 3.5 kg is greater than 3.0 kg.
+a\. The male cat weighs more, since 3.5 kg is greater than 3.0 kg.
 
-b.  Find the $z$-score for each cat using the mean and standard deviation of its own sex.
+b\. Find the $z$-score for each cat using the mean and standard deviation of its own sex.
 
-    Female cat: $z=\frac{3.0-2.36}{0.27}=\frac{0.64}{0.27}\approx 2.37$
+Female cat: $z=\frac{3.0-2.36}{0.27}=\frac{0.64}{0.27}\approx 2.37$
 
-    Male cat: $z=\frac{3.5-2.9}{0.47}=\frac{0.6}{0.47}\approx 1.28$
+Male cat: $z=\frac{3.5-2.9}{0.47}=\frac{0.6}{0.47}\approx 1.28$
 
-    The female cat's weight is 2.37 standard deviations above the mean for female cats, while the male cat's weight is only 1.28 standard deviations above the mean for male cats. Even though the male cat weighs more, the female cat is heavier relative to other cats of her sex.
+The female cat's weight is 2.37 standard deviations above the mean for female cats, while the male cat's weight is only 1.28 standard deviations above the mean for male cats. Even though the male cat weighs more, the female cat is heavier relative to other cats of her sex.
 
-c.  The female cat's $z$-score of 2.37 is greater than 2, so her weight is unusual for a female cat. The male cat's $z$-score of 1.28 is between $-2$ and 2, so his weight is common for a male cat.
+c\. The female cat's $z$-score of 2.37 is greater than 2, so her weight is unusual for a female cat. The male cat's $z$-score of 1.28 is between $-2$ and 2, so his weight is common for a male cat.
 
 This example shows why $z$-scores are useful. Comparing the raw weights suggests the male cat stands out more, but comparing the $z$-scores shows that the female cat is the one who is unusually heavy for her group.
 ::::
@@ -1413,16 +1418,19 @@ knitr::kable(head(Nerve))
 
 Using the [nerve]{.data} dataset:
 
-a.  Create a density plot of the [time]{.var} variable. Describe the shape of the distribution.
-b.  Find the mean, median, standard deviation, and five-number summary.
-c.  Based on the shape of the distribution, which measure of center is more appropriate — the mean or the median? Explain your reasoning.
-d.  Create a boxplot of the [time]{.var} variable. Are there any outliers? How does the boxplot support your answer to part (c)?
+a. Create a density plot of the [time]{.var} variable. Describe the shape of the distribution.
+
+b. Find the mean, median, standard deviation, and five-number summary.
+
+c. Based on the shape of the distribution, which measure of center is more appropriate — the mean or the median? Explain your reasoning.
+
+d. Create a boxplot of the [time]{.var} variable. Are there any outliers? How does the boxplot support your answer to part (c)?
 :::
 
 ::::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-**Part (a):** First, create a density plot to visualize the distribution.
+a\. First, create a density plot to visualize the distribution.
 
 Click to expand the box below to see instructions to create a density plot of the [nerve]{.data} dataset in Rguroo.
 
@@ -1449,7 +1457,7 @@ Click to expand the box below to see instructions to create a density plot of th
 
 The distribution is skewed right. Most of the times between successive nerve pulses are around 5 to 10 (in 1/50 seconds), but there are some values as high as 60.
 
-**Part (b):** Using the summary statistics from Rguroo (@fig-Pulse-summary):
+b\. Using the summary statistics from Rguroo (@fig-Pulse-summary):
 
 ```{r, echo = FALSE }
 #| fig-alt: "Five-Number Summary with Mean and Standard Deviation of Nerve Pulses"
@@ -1462,9 +1470,9 @@ knitr::include_graphics("Rguroo_outputs/Numerical_Description/nerve_summary_outp
 
 The mean is 11 (1/50 seconds), the median is 7.5 (1/50 seconds), and the standard deviation is 10.5 (1/50 seconds). The five-number summary is: minimum = 0.5, Q1 = 3.5, median = 7.5, Q3 = 15, and maximum = 69 (1/50 seconds).
 
-**Part (c):** Because the distribution is skewed right, the median (7.5) is a more appropriate measure of center than the mean (11). The mean is pulled to the right by the long tail of high values, making it larger than the median. Since the median is resistant to extreme values, it better represents the typical time between nerve pulses.
+c\. Because the distribution is skewed right, the median (7.5) is a more appropriate measure of center than the mean (11). The mean is pulled to the right by the long tail of high values, making it larger than the median. Since the median is resistant to extreme values, it better represents the typical time between nerve pulses.
 
-**Part (d):** Create a boxplot using the [boxplot instructions](#Creating-a-boxplot-in-Rguroo).
+d\. Create a boxplot using the [boxplot instructions](#Creating-a-boxplot-in-Rguroo).
 
 ```{r, echo = FALSE }
 #| fig-alt: "Boxplot of Nerve Pulses"

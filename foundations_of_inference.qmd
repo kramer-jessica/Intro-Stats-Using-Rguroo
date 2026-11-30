@@ -357,14 +357,17 @@ In the examples that follow, the first three concern a population proportion $p$
 For each scenario, identify the boundary value and write the null and alternative hypotheses for the population proportion $p$.
 
 a. A school district claims that **more than 70%** of its students use YouTube daily.
+
 b. A health agency hopes that **fewer than 35%** of adults in its country are physically inactive.
+
 c. A university administration wants to know whether the proportion of students who get most of their news from social media **differs from 36%**.
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. The phrase "more than" gives a one-sided alternative in the upper direction, with boundary value $p_0 = 0.70$:
+a\. The phrase "more than" gives a one-sided alternative in the upper direction, with boundary value $p_0 = 0.70$:
+
 $$
 \begin{cases}
 H_0: p \leq 0.70 \\
@@ -372,7 +375,8 @@ H_a: p > 0.70
 \end{cases}
 $$
 
-b. The phrase "fewer than" gives a one-sided alternative in the lower direction, with boundary value $p_0 = 0.35$:
+b\. The phrase "fewer than" gives a one-sided alternative in the lower direction, with boundary value $p_0 = 0.35$:
+
 $$
 \begin{cases}
 H_0: p \geq 0.35 \\
@@ -380,7 +384,8 @@ H_a: p < 0.35
 \end{cases}
 $$
 
-c. The phrase "differs from" gives a two-sided alternative, with boundary value $p_0 = 0.36$:
+c\. The phrase "differs from" gives a two-sided alternative, with boundary value $p_0 = 0.36$:
+
 $$
 \begin{cases}
 H_0: p = 0.36 \\
@@ -395,14 +400,17 @@ $$
 For each scenario, identify the boundary value and write the null and alternative hypotheses for the population mean $\mu$.
 
 a. We wish to investigate whether the mean math SAT score of incoming freshmen at a university is **higher than** the national mean of 508 points.
+
 b. We wish to investigate whether the mean nightly sleep among students at a university is **less than** 7 hours.
+
 c. We wish to investigate whether the mean one-way commute time among workers in a metropolitan area **differs from** the national mean of 26.8 minutes.
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. The phrase "higher than" gives a one-sided alternative in the upper direction, with boundary value $\mu_0 = 508$:
+a\. The phrase "higher than" gives a one-sided alternative in the upper direction, with boundary value $\mu_0 = 508$:
+
 $$
 \begin{cases}
 H_0: \mu \leq 508 \\
@@ -410,7 +418,8 @@ H_a: \mu > 508
 \end{cases}
 $$
 
-b. The phrase "less than" gives a one-sided alternative in the lower direction, with boundary value $\mu_0 = 7$:
+b\. The phrase "less than" gives a one-sided alternative in the lower direction, with boundary value $\mu_0 = 7$:
+
 $$
 \begin{cases}
 H_0: \mu \geq 7 \\
@@ -418,7 +427,8 @@ H_a: \mu < 7
 \end{cases}
 $$
 
-c. The phrase "differs from" gives a two-sided alternative, with boundary value $\mu_0 = 26.8$:
+c\. The phrase "differs from" gives a two-sided alternative, with boundary value $\mu_0 = 26.8$:
+
 $$
 \begin{cases}
 H_0: \mu = 26.8 \\

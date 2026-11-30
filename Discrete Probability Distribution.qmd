@@ -38,17 +38,18 @@ Recall that numerical variables fall into two categories: discrete and continuou
 
 Classify the numerical variable as discrete or continuous.
 
-a.  The height of a tree measured in inches.
+a. The height of a tree measured in inches.
 
-b.  The number of A's you receive on your college transcript.
+b. The number of A's you receive on your college transcript.
 
 :::
 
 ::: {.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
-a.  The heigt of a tree in inches is continuous since it is something you measure and can take on fractional values.
+a\. The heigt of a tree in inches is continuous since it is something you measure and can take on fractional values.
 
-b.  The number of A's you receive on your college transcript is discrete since it is something you count.
+b\. The number of A's you receive on your college transcript is discrete since it is something you count.
+
 :::
 
 ## Basics of Probability Distributions {#sec-basics-probability-dist}
@@ -95,7 +96,7 @@ As with probabilities, probability distributions have to follow the rules of pro
 
 Determine if the following distributions are discrete probability distributions.  If it is not a discrete probability distribution, state why.
 
-a. Suppose a traffic study records the number of accidents that happen at a busy intersection in one week. Let 
+a. Suppose a traffic study records the number of accidents that happen at a busy intersection in one week. Let
 $X$ = number of accidents per week. The probabilities are shown in the table below.
 
 <div style="width: 50%; margin: auto;">
@@ -136,17 +137,17 @@ b. Suppose a researcher records the number of texts people receive. Let $X$ = nu
 
 To determine if each is a discrete probability disribution, we must verify the two rules of probability.
 
-a. Verify Rule 1: Each probability is between 0 and 1. 
+a\. Verify Rule 1: Each probability is between 0 and 1.
 
-   Verify Rule 2: $0.30 + 0.40 + 0.10 + 0.20 = 1.00$
+Verify Rule 2: $0.30 + 0.40 + 0.10 + 0.20 = 1.00$
 
-   Both rules are satisfied, so this is a valid discrete probability distribution.
+Both rules are satisfied, so this is a valid discrete probability distribution.
 
-b. Verify Rule 1: Each probability is between 0 and 1. 
+b\. Verify Rule 1: Each probability is between 0 and 1.
 
-   Verify Rule 2: $0.10 + 0.15 + 0.25 + 0.33 + 0.12 + 0.10 = 1.05$
+Verify Rule 2: $0.10 + 0.15 + 0.25 + 0.33 + 0.12 + 0.10 = 1.05$
 
-   The probabilities do not add up to exactly $1$, so this is not a valid discrete probability distribution.
+The probabilities do not add up to exactly $1$, so this is not a valid discrete probability distribution.
 
 :::
 
@@ -176,11 +177,11 @@ c. What is the probability that a randomly selected household has at least 4 peo
 :::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a.  We want to find the probability of exactly 2 people in the household. We can denote that with $P(2)$. To find this, we can use the table and find the probability that corresponds to $x = 2$.  So, $P(2) = 0.336$.
+a\. We want to find the probability of exactly 2 people in the household. We can denote that with $P(2)$. To find this, we can use the table and find the probability that corresponds to $x = 2$.  So, $P(2) = 0.336$.
 
-b. "At most 3" people means 3 or less (including 3), so we would need to find $P(x\le 3)$, meaning $P(x) = 1$ or $P(x) = 2$ or $P(x) = 3$.  Remember that "or" means add in probability. So, to find $P(x \le 3)$, we add up the probabilities from $x=1$ to $x=3$.  So, $P(x \le 3) = 0.267 + 0.336 + 0.158  = 0.761$.
+b\. "At most 3" people means 3 or less (including 3), so we would need to find $P(x\le 3)$, meaning $P(x) = 1$ or $P(x) = 2$ or $P(x) = 3$.  Remember that "or" means add in probability. So, to find $P(x \le 3)$, we add up the probabilities from $x=1$ to $x=3$.  So, $P(x \le 3) = 0.267 + 0.336 + 0.158  = 0.761$.
 
-c.  "At least 4" people means 4 people or more.  Similarly to part (b) we need to add.  In this case, we would calculate $P(x \ge 4) = P(4) + P(5) + P(6) + P(7) = 0.137 + 0.063 + 0.024 + 0.015 = 0.239$
+c\. "At least 4" people means 4 people or more.  Similarly to part (b) we need to add.  In this case, we would calculate $P(x \ge 4) = P(4) + P(5) + P(6) + P(7) = 0.137 + 0.063 + 0.024 + 0.015 = 0.239$
 
 :::
 
@@ -513,23 +514,23 @@ Household<- read.csv( "FJK_datasets/table_5_1_1.csv")
 knitr::kable(Household)
 ```
 
-a. At most two people means either having one or two people in the household.  This can also be written as $P(x\le 2)$. Remember from Chapter 4 that "or" means add, so we get 
+a\. At most two people means either having one or two people in the household.  This can also be written as $P(x\le 2)$. Remember from Chapter 4 that "or" means add, so we get
 
-   $P(x\le 2) = P(1) + P(2) = 0.267 + 0.336 = 0.603$.  
+$P(x\le 2) = P(1) + P(2) = 0.267 + 0.336 = 0.603$.  
 
-   Since this probability is not less than 0.05, it is not unusual to have at most 2 people in a household.
+Since this probability is not less than 0.05, it is not unusual to have at most 2 people in a household.
 
-b. Between 3 and 5 people means either 3 or 4 or 5 people.  Just as before, we can add all the probabilities together. 
+b\. Between 3 and 5 people means either 3 or 4 or 5 people.  Just as before, we can add all the probabilities together.
 
-   $P(3\le x \le 5)= P(3) + P(4) + P(5) = 0.158 + 0.137 + 0.063 = 0.358$.  
+$P(3\le x \le 5)= P(3) + P(4) + P(5) = 0.158 + 0.137 + 0.063 = 0.358$.  
 
-   Again, because this probability is not less than 0.05, it is not ususaul to have between 3 and 5 people in a household.
+Again, because this probability is not less than 0.05, it is not ususaul to have between 3 and 5 people in a household.
 
-c. For 7 or more people in a household, remember that the row with 7 is really 7 or more people.  For this we take the value given in the table, 
+c\. For 7 or more people in a household, remember that the row with 7 is really 7 or more people.  For this we take the value given in the table,
 
-   $P(x\ge 7) = 0.015$.  
+$P(x\ge 7) = 0.015$.  
 
-   This probability is less than 0.05, so it is unusual to have 7 or more people in a household.
+This probability is less than 0.05, so it is unusual to have 7 or more people in a household.
 
 :::
 
@@ -633,47 +634,47 @@ In each case we will define $X$ as the number of successes in $n$ trials. We nee
 
 *Property 4: Probability of success is the same for each trial.*
 
-a. Let $X$ = the number of people (out of 200) who think gas prices are too high.
+a\. Let $X$ = the number of people (out of 200) who think gas prices are too high.
 
-   Property 1: Since we survey 200 people, $n=200$ is fixed.
+Property 1: Since we survey 200 people, $n=200$ is fixed.
 
-   Property 2: One person's answer does not affect the next person's answer, so the trials are independent.
+Property 2: One person's answer does not affect the next person's answer, so the trials are independent.
 
-   Property 3: The person can answer yes or no, so there are two disjoint outcomes.
+Property 3: The person can answer yes or no, so there are two disjoint outcomes.
 
-   Property 4: The probability that a person says "yes" is 50% and is the same for each trial.
+Property 4: The probability that a person says "yes" is 50% and is the same for each trial.
 
-   Since all four properties are met, this is a binomial experiment.  
+Since all four properties are met, this is a binomial experiment.  
 
-b. Let $X$ = the face value obtained on a single roll of the die.
+b\. Let $X$ = the face value obtained on a single roll of the die.
 
-   Property 1: Since we roll the die 8 times, $n=8$ is fixed.
+Property 1: Since we roll the die 8 times, $n=8$ is fixed.
 
-   Property 2: Rolling a die does not affect the next roll, so the trials are independent.
+Property 2: Rolling a die does not affect the next roll, so the trials are independent.
 
-   Property 3: Since you record the face value of the die, there are 6 outcomes (1, 2, 3, 4, 5, 6). 
+Property 3: Since you record the face value of the die, there are 6 outcomes (1, 2, 3, 4, 5, 6). 
 
-   Since there are 6 outcomes, this is not a binomial experiment and we do not need to continue verifying the properties.
+Since there are 6 outcomes, this is not a binomial experiment and we do not need to continue verifying the properties.
 
-c. Let $X$ = the number of Aces obtained in the 5 cards selected.
+c\. Let $X$ = the number of Aces obtained in the 5 cards selected.
 
-   Property 1: Since we select 5 cards, $n=5$ is fixed.
+Property 1: Since we select 5 cards, $n=5$ is fixed.
 
-   Property 2: Since you draw the cards without replacement, the first draw is out of 52 cards, the next draw is out of 51 card, and so on. So the trials are not independent.
+Property 2: Since you draw the cards without replacement, the first draw is out of 52 cards, the next draw is out of 51 card, and so on. So the trials are not independent.
 
-   Since the trials are not independent, this is not a binomial experiment and we do not need to continue verifying properties. 
+Since the trials are not independent, this is not a binomial experiment and we do not need to continue verifying properties. 
 
-d. Let $X$ = the number of green marbles obtained in the 3 selections.
+d\. Let $X$ = the number of green marbles obtained in the 3 selections.
 
-   Property 1: Since we draw 3 marbles, $n=3$ is fixed.
+Property 1: Since we draw 3 marbles, $n=3$ is fixed.
 
-   Property 2: Since we draw *with replacement*, we will be always drawing out of the original bag of marbles. So, the trials are independent.
+Property 2: Since we draw *with replacement*, we will be always drawing out of the original bag of marbles. So, the trials are independent.
 
-   Property 3: When we draw a marble, we record if it is green or not green, so there are two disjoint outcomes.
+Property 3: When we draw a marble, we record if it is green or not green, so there are two disjoint outcomes.
 
-   Property 4: Again, since we draw with replacement, the probability of drawing a green is the same for all trials. 
+Property 4: Again, since we draw with replacement, the probability of drawing a green is the same for all trials. 
 
-   Since all four properties are met, this is a binomial experiment.  
+Since all four properties are met, this is a binomial experiment.  
 
 :::
 
@@ -699,9 +700,13 @@ When solving problems, make sure you define your random variable and state what 
 When looking at a person's eye color, it turns out that 1% of people in the world have green eyes ("What percentage of," 2013). Consider a group of 20 people. Use the formula to find the probabilities.
 
 a. Verify that this is a binomial experiment.
+
 b. State the random variable, the number of trials, and the probability of success.
+
 c. Find the probability that none of the 20 people have green eyes.
+
 d. Find the probability that exactly 9 of the people have green eyes.
+
 e. Find the probability that at most 1 person has green eyes.
 
 :::
@@ -709,56 +714,56 @@ e. Find the probability that at most 1 person has green eyes.
 :::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. To verify that this is a binomial distribution, we need to check all four properties.
+a\. To verify that this is a binomial distribution, we need to check all four properties.
 
-   Property 1: There are a fixed number of trials since we have 20 people total.
+Property 1: There are a fixed number of trials since we have 20 people total.
 
-   Property 2: Since the eye color of one person does not affect the eye color of another person, the trials are independent.
+Property 2: Since the eye color of one person does not affect the eye color of another person, the trials are independent.
 
-   Property 3: Since we are recording if the eye color is green or not green, there are two disjoint outcomes.
+Property 3: Since we are recording if the eye color is green or not green, there are two disjoint outcomes.
 
-   Property 4: The probability of a person having green eyes is 0.01 and that probability is the same for each person in this experiment.
+Property 4: The probability of a person having green eyes is 0.01 and that probability is the same for each person in this experiment.
 
 
-b. Since we wish to measure the number of people with green eyes, we have the following 
+b\. Since we wish to measure the number of people with green eyes, we have the following
 
-   $x$ = number of people with green eyes
+$x$ = number of people with green eyes
 
-   $n = 20$
+$n = 20$
 
-   $p = 0.01$
+$p = 0.01$
 
-c. If none of the 20 people have green eyes, $r=0$.  Plugging into the formula, we get 
+c\. If none of the 20 people have green eyes, $r=0$.  Plugging into the formula, we get
 
-   $P(X=0)=_{20}C_0\cdot (0.01)^0 \cdot (1-0.01)^{20-0}$
+$P(X=0)=_{20}C_0\cdot (0.01)^0 \cdot (1-0.01)^{20-0}$
 
-   $= _{20}C_0\cdot (0.01)^0 \cdot (0.99)^{20}$ 
+$= _{20}C_0\cdot (0.01)^0 \cdot (0.99)^{20}$ 
 
-   $= (1)(1)(0.8179) = 0.8179$
+$= (1)(1)(0.8179) = 0.8179$
 
-d. For exactly 9 people to have green eyes, we use the same technique, only $r=9$
+d\. For exactly 9 people to have green eyes, we use the same technique, only $r=9$
 
-   $P(X=9)=_{20}C_9\cdot (0.01)^9 \cdot (1-0.01)^{20-9}$
+$P(X=9)=_{20}C_9\cdot (0.01)^9 \cdot (1-0.01)^{20-9}$
 
-   $= _{20}C_9\cdot (0.01)^9 \cdot (0.99)^{11}$ 
+$= _{20}C_9\cdot (0.01)^9 \cdot (0.99)^{11}$ 
 
-   $= 1.5 \cdot 10^{-13}$
+$= 1.5 \cdot 10^{-13}$
 
-   $1.5 \cdot 10^{-13}$ is scientific notation, where if we converted this to a standard number, we would need to move the decimal place left 13 places.  This means the probability of 9 people out of 20 having green eyes is extremly small, almost 0. Finding 9 people out of 20 that have green eyes would be considered unusual.
+$1.5 \cdot 10^{-13}$ is scientific notation, where if we converted this to a standard number, we would need to move the decimal place left 13 places.  This means the probability of 9 people out of 20 having green eyes is extremly small, almost 0. Finding 9 people out of 20 that have green eyes would be considered unusual.
 
-e. If we want the probability of at most 1 person, then $r$ could be 0 or 1 people having green eyes.  Just as we did before, we will find the probabilities and add them together.
+e\. If we want the probability of at most 1 person, then $r$ could be 0 or 1 people having green eyes.  Just as we did before, we will find the probabilities and add them together.
 
-   $P(x\le 1) = P(X=0) + P(X=1)$
+$P(x\le 1) = P(X=0) + P(X=1)$
 
-   This means we will need to use the formula twice and add the values together.  Luckily, we already found $P(X=0) = 0.8179$ in part b. So we will focus on finding $P(X=1)$
+This means we will need to use the formula twice and add the values together.  Luckily, we already found $P(X=0) = 0.8179$ in part b. So we will focus on finding $P(X=1)$
 
-   $P(X=1)=_{20}C_1\cdot (0.01)^1 \cdot (1-0.01)^{20-1}$
+$P(X=1)=_{20}C_1\cdot (0.01)^1 \cdot (1-0.01)^{20-1}$
 
-   $= _{20}C_1\cdot (0.01)^1 \cdot (0.99)^{19}$ 
+$= _{20}C_1\cdot (0.01)^1 \cdot (0.99)^{19}$ 
 
-   $= 0.1652$
+$= 0.1652$
 
-   So $P(x\le 1) = P(X=0) + P(X=1) = 0.8179 + 0.1652 = 0.9831$
+So $P(x\le 1) = P(X=0) + P(X=1) = 0.8179 + 0.1652 = 0.9831$
 
 :::
 
@@ -770,11 +775,17 @@ Notice that the formula for binomial probabilities only calculates *exact* proba
 According to the Center for Disease Control (CDC), about 1 in 88 children in the U.S. have been diagnosed with autism ("CDC-data and statistics," 2013). Suppose you consider a group of 10 children. Use Rguroo to find the probabilities.
 
 a. Verify that this is a binomial experiment.
-b. State the random variable, the number of trials, and the probability of success. 
+
+b. State the random variable, the number of trials, and the probability of success.
+
 c. Find the probability that none have autism.
+
 d. Find the probability that at least five have autism.
+
 e. Find the probability that at most two have autism.
+
 f. Find the probability that between 1 and 4, inclusive of 1 but not 4, have autism.
+
 g. Suppose six children out of ten have autism. Is this unusual? What does that tell you?
 
 :::
@@ -782,25 +793,25 @@ g. Suppose six children out of ten have autism. Is this unusual? What does that 
 :::{.callout-tip .solution-callout collapse="true" icon=false}
 ## 🔎 Solution
 
-a. We again need to verify all four properties.
+a\. We again need to verify all four properties.
 
-   Property 1: There are 10 children, and each child is a trial, so there are a fixed number of trials. 
+Property 1: There are 10 children, and each child is a trial, so there are a fixed number of trials. 
 
-   Property 2: Whether a child has autism does not affect the chance that the next child has autism. Thus the trials are independent.
+Property 2: Whether a child has autism does not affect the chance that the next child has autism. Thus the trials are independent.
 
-   Property 3: Either a child has autism or they do not have autism, so there are two disjoint outcomes. 
+Property 3: Either a child has autism or they do not have autism, so there are two disjoint outcomes. 
 
-   Property 4: The probability of a child having autism is $\frac{1}{88}$. This is the same for every trial since each child has the same chance of having autism.
+Property 4: The probability of a child having autism is $\frac{1}{88}$. This is the same for every trial since each child has the same chance of having autism.
 
-b. Since we wish to measure whether the child has autism, we have the following 
+b\. Since we wish to measure whether the child has autism, we have the following
 
-   $x$ = number of children with autism
+$x$ = number of children with autism
 
-   $n = 10$
+$n = 10$
 
-   $p = \frac{1}{88}$
+$p = \frac{1}{88}$
 
-c.  To find the probability that none have autism, $r=0$ and we find $P(X=0)$
+c\. To find the probability that none have autism, $r=0$ and we find $P(X=0)$
 
 Click to expand the box below to see how to calculate binomial probabilities.
 
@@ -825,7 +836,7 @@ Click to expand the box below to see how to calculate binomial probabilities.
 
 Rguroo gives $P(X=0)=0.892$
 
-d.  At least 5 have autism would be finding $P(X\ge 5)$.  Follow the same steps as in part (c), but adjust for the values and inequality sign.  In this case, we would select [Above]{.dpd} in the dropdown since we want greater than.  Notice also that a little check box appears. When the box is checked, it means to include the value. Since we want greater than *or equal to* keep the box checked.
+d\. At least 5 have autism would be finding $P(X\ge 5)$.  Follow the same steps as in part (c), but adjust for the values and inequality sign.  In this case, we would select [Above]{.dpd} in the dropdown since we want greater than.  Notice also that a little check box appears. When the box is checked, it means to include the value. Since we want greater than *or equal to* keep the box checked.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: binomial probability P(X ≥ 5)"}
 
@@ -837,7 +848,7 @@ Rguroo gives $P(X\ge 5) = 4.5534 e-08$
 
 This is scientific notation, and if we were to write in standard form we would move the decimal left 8 places. Taht means that the probability is very small.
 
-e.  At most two have autism would be finding $P(\le2)$. We will use Rguroo again. In this case, we would select [Below]{.dpd} and keep the little box checked.
+e\. At most two have autism would be finding $P(\le2)$. We will use Rguroo again. In this case, we would select [Below]{.dpd} and keep the little box checked.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: binomial probability P(X ≤ 2)"}
 
@@ -847,7 +858,7 @@ e.  At most two have autism would be finding $P(\le2)$. We will use Rguroo again
 
 Rguroo gives $P(X\le2) = 0.99983$
 
-f. Between 1 and 4, inclusive of 1 but not 4, have autism would be finding $P(1\le X<4)$
+f\. Between 1 and 4, inclusive of 1 but not 4, have autism would be finding $P(1\le X<4)$
 
 In the Rguroo probability calculator, select [Between]{.dpd}. Notice that two boxes appear with two little boxes next to them.  We will enter [1]{.typein} in the Lower tail box and [4]{.typein} in the Upper tail box.  Since we want to inlcude 1, we leave the little check box next to 1.  Since we do not want to include 4, we uncheck the little box next to 4.
 
@@ -859,7 +870,7 @@ In the Rguroo probability calculator, select [Between]{.dpd}. Notice that two bo
 
 Rguroo gives $P(1\le X<4) = 0.10799$
 
-g.  To find if 6 out of 10 children having autism is unusual, we need to find the probability of $P(X=6)$.
+g\. To find if 6 out of 10 children having autism is unusual, we need to find the probability of $P(X=6)$.
 
 ::: {.callout-tip .inner-callout appearance="simple" collapse="true" icon="none" title="Rguroo dialog: binomial probability P(X = 6)"}
 
@@ -900,11 +911,11 @@ b. Interpret both values in the context of this scenario.
 
 Note: You should always verify that the experiment is a binomial experiment (satisfies the four properties) *before* using the binomial distribution formulas for the mean and standard deviation. This experiment is a binomial experiment, with $n = 20$ and $p = 0.95$.
 
-a. The mean is $\mu = np = (20)(0.95) = 19$
+a\. The mean is $\mu = np = (20)(0.95) = 19$
 
-   The standard deviation is $\sigma = \sqrt{np(1-p)} = \sqrt{(20)(0.95)(1-0.95)} = \sqrt{(20)(0.95)(0.05)} = 0.975$
+The standard deviation is $\sigma = \sqrt{np(1-p)} = \sqrt{(20)(0.95)(1-0.95)} = \sqrt{(20)(0.95)(0.05)} = 0.975$
 
-b.  A mean of 19 means that, on average, we expect about 19 out of 20 patients to have an effective response to the vaccine. The standard deviation of about 0.98 indicates that the number of successful outcomes typically varies by about 1 patient from the mean.
+b\. A mean of 19 means that, on average, we expect about 19 out of 20 patients to have an effective response to the vaccine. The standard deviation of about 0.98 indicates that the number of successful outcomes typically varies by about 1 patient from the mean.
 
 :::
 
@@ -928,7 +939,7 @@ b. What is the expected value of X? Interpret the results.
 
 Note: You should always verify that the experiment is a binomial experiment (satisfies the four properties) *before* using the binomial distribution formulas for the mean and standard deviation. This experiment is a binomial experiment.
 
-a. To construct a binomial distribution, we need to create a table that lists all the possible values of the random variable $X$ along with their probabilities.  Since we are sampling 3 batteries, $n = 3$, and the number of defective batteries could be $x=0, 1, 2, 3$ in that sample. We also know that $p=0.01$. Now we need to find the probability of each outcome.
+a\. To construct a binomial distribution, we need to create a table that lists all the possible values of the random variable $X$ along with their probabilities.  Since we are sampling 3 batteries, $n = 3$, and the number of defective batteries could be $x=0, 1, 2, 3$ in that sample. We also know that $p=0.01$. Now we need to find the probability of each outcome.
 
 For $P(X=0)$, we will use Rguroo to find the exact probability as we did in [Example 5.11](#exm-calculating-binomial2), with No. of Trials being [3]{.typein}, Prob. of Success being [0.01]{.typein}, using [Equal]{.dpd} and [0]{.typein}. Then, we will repeat the process for all the values of $x$. To easily repeat the process in Rguroo, simply change the value next to the [Equal]{.dpd} and click on the preview button.
 
@@ -947,11 +958,11 @@ Organizing this into a table, we get
 
 </div>
 
-b. Since this is a binomial experiment, we can use the formula to find the expected value.
+b\. Since this is a binomial experiment, we can use the formula to find the expected value.
 
-   The expected value is $\mu = np = (3)(0.01) = 0.03$
+The expected value is $\mu = np = (3)(0.01) = 0.03$
 
-   This means that on average, we expect about 0.03 defective batteries in a sample of 3 batteries. So, in most samples of 3, we would expect no defective batteries.
+This means that on average, we expect about 0.03 defective batteries in a sample of 3 batteries. So, in most samples of 3, we would expect no defective batteries.
 
 :::
 
