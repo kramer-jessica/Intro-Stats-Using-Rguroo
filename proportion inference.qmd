@@ -5,6 +5,20 @@ number-sections: true
 number-offset: 12
 ---
 
+::: {.callout-note}
+## Chapter 9 Objectives
+
+By the end of Chapter 9, you should be able to:
+
+- State the null and alternative hypotheses about a population proportion in context, distinguish among the population proportion $p$, hypothesized proportion $p_0$, and sample proportion $\hat{p}$, and describe the Type I and Type II errors for the problem.
+- Check the large-sample (10-10) condition under the null hypothesis and use the normal approximation to carry out a hypothesis test for a population proportion using both the p-value and critical region approaches.
+- Carry out an exact binomial hypothesis test for a population proportion using both the p-value and critical region approaches, and explain why the actual significance level can be smaller than $\alpha$ because of the discrete nature of the binomial distribution.
+- Use Rguroo with either summary counts or raw data to obtain p-values, critical regions, and confidence intervals for a population proportion, and interpret the results in context.
+- Construct and interpret confidence intervals for a population proportion using both the large-sample normal approximation and exact binomial methods, explain how the confidence level affects interval width, and use confidence intervals to make decisions about corresponding two-sided hypothesis tests.
+- State hypotheses comparing two population proportions and carry out a large-sample hypothesis test for $p_1-p_2$ using the pooled sample proportion under the null hypothesis of equal population proportions.
+- Construct and interpret a large-sample confidence interval for the difference between two population proportions, $p_1-p_2$, and explain its relationship to the corresponding two-sided hypothesis test.
+:::
+
 **Before you begin, click to expand the box below to review the process for importing a dataset.**
 
 ::: {#Importing-GSS2024-to-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}  Importing Data to Rguroo"} 

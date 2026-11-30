@@ -538,6 +538,28 @@ document.addEventListener("DOMContentLoaded", function () {
 </header>
 
 
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter 8 Objectives
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>By the end of Chapter 8, you should be able to:</p>
+<ul>
+<li>Distinguish between a population parameter and a sample statistic, use the standard notation for each, and explain how sampling variability affects conclusions about population parameters.</li>
+<li>Explain the reasoning behind a hypothesis test, including why a result that is consistent with a claim does not necessarily provide strong evidence in support of it.</li>
+<li>Identify whether a research question concerns a population mean or a population proportion, and write the null and alternative hypotheses in the appropriate right-tailed, left-tailed, or two-sided form.</li>
+<li>Describe Type I and Type II errors in the context of a problem, explain the trade-off between them, and interpret the significance level as the probability of a Type I error.</li>
+<li>Make and interpret a decision in a hypothesis test using both the p-value approach and the critical region approach, and explain why the two approaches lead to the same decision when the same significance level is used.</li>
+<li>Explain why failing to reject the null hypothesis does not mean that the null hypothesis is true.</li>
+<li>Interpret confidence intervals and confidence levels, and explain the relationship between a confidence interval and the corresponding two-sided hypothesis test.</li>
+</ul>
+</div>
+</div>
 <p>In the previous chapters we learned how probability distributions describe the variability of random outcomes. We are now ready to put those ideas to work for <strong>statistical inference</strong>, where we use information from a sample to draw conclusions about a population.</p>
 <p>This chapter develops the core <em>ideas</em> of inference. The focus is on understanding the main ideas and reasoning behind inference. We will introduce the vocabulary and the reasoning that all inference methods share — research questions, null and alternative hypotheses, the two kinds of mistakes we can make, the two equivalent ways of reaching a conclusion, and the idea of a confidence interval — without performing any computations. The calculations, along with the distributions and software needed to carry them out, are introduced in the chapters that follow: one for inference about a population proportion and one for inference about a population mean.</p>
 <p>We draw our examples from both of those settings. A central message of this chapter is that the logic of inference does not depend on <em>which</em> parameter we happen to be studying. Whether the question concerns a proportion <span class="math inline">\(p\)</span> (the fraction of a population with some characteristic), a mean <span class="math inline">\(\mu\)</span> (the average value of some measurement), or other parameters, the framework is the same. By seeing the same ideas play out in two different settings, you will come to recognize the parts of inference that do not change, so that when the computational details arrive in later chapters, they fit into a framework you already understand.</p>
@@ -683,7 +705,7 @@ Consistent With a Claim Is Not the Same as Strong Evidence
 <p>Identify the population parameter and write the null and alternative hypotheses.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -692,7 +714,7 @@ Consistent With a Claim Is Not the Same as Strong Evidence
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The population parameter is</p>
 <p><span class="math inline">\(p=\)</span> the proportion of all students at the university who use YouTube every day.</p>
@@ -713,7 +735,7 @@ H_a &amp;: p &gt; 0.70
 <p>Identify the population parameter and write the null and alternative hypotheses.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -722,7 +744,7 @@ H_a &amp;: p &gt; 0.70
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The population parameter is</p>
 <p><span class="math inline">\(p=\)</span> the proportion of all adults in the community who are physically inactive.</p>
@@ -743,7 +765,7 @@ H_a &amp;: p &lt; 0.35
 <p>Identify the population parameter and write the null and alternative hypotheses.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -752,7 +774,7 @@ H_a &amp;: p &lt; 0.35
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The population parameter is</p>
 <p><span class="math inline">\(p=\)</span> the proportion of all adults in the state who obtain most of their news from social media.</p>
@@ -773,7 +795,7 @@ H_a &amp;: p \ne 0.36
 <p>Identify the population parameter and write the null and alternative hypotheses.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -782,7 +804,7 @@ H_a &amp;: p \ne 0.36
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The population parameter is</p>
 <p><span class="math inline">\(\mu=\)</span> the mean Math SAT score of all students at the high school.</p>
@@ -803,7 +825,7 @@ H_a &amp;: \mu &gt; 508
 <p>Identify the population parameter and write the null and alternative hypotheses.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -812,7 +834,7 @@ H_a &amp;: \mu &gt; 508
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The population parameter is</p>
 <p><span class="math inline">\(\mu=\)</span> the mean number of hours of sleep per night for all adults in the city.</p>
@@ -833,7 +855,7 @@ H_a &amp;: \mu &lt; 7
 <p>Identify the population parameter and write the null and alternative hypotheses.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -842,7 +864,7 @@ H_a &amp;: \mu &lt; 7
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The population parameter is</p>
 <p><span class="math inline">\(\mu=\)</span> the mean one-way commute time for all workers in the city.</p>
@@ -918,7 +940,7 @@ Quick Check: Mean or Proportion?
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -927,7 +949,7 @@ Quick Check: Mean or Proportion?
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
 <li><p>The phrase “more than” gives a one-sided alternative in the upper direction, with boundary value <span class="math inline">\(p_0 = 0.70\)</span>: <span class="math display">\[
@@ -961,7 +983,7 @@ H_a: p \neq 0.36
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -970,7 +992,7 @@ H_a: p \neq 0.36
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
 <li><p>The phrase “higher than” gives a one-sided alternative in the upper direction, with boundary value <span class="math inline">\(\mu_0 = 508\)</span>: <span class="math display">\[
@@ -1070,7 +1092,7 @@ H_a: p &gt; 0.70
 \]</span> Describe what a Type I error and a Type II error would mean in this context.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1079,7 +1101,7 @@ H_a: p &gt; 0.70
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>A <strong>Type I error</strong> occurs if we reject <span class="math inline">\(H_0\)</span> and conclude that more than 70% of students use YouTube daily, when in fact the true proportion is 70% or less (<span class="math inline">\(H_0\)</span> is true). We would be claiming a higher usage rate than really exists.</p>
 <p>A <strong>Type II error</strong> occurs if we fail to reject <span class="math inline">\(H_0\)</span> and therefore do not conclude that more than 70% use YouTube daily, when in fact the true proportion does exceed 70% (<span class="math inline">\(H_a\)</span> is true). We would be missing a real difference.</p>
@@ -1095,7 +1117,7 @@ H_a: \mu &gt; 508
 \]</span> Describe what a Type I error and a Type II error would mean in this context.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1104,7 +1126,7 @@ H_a: \mu &gt; 508
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>A <strong>Type I error</strong> occurs if we reject <span class="math inline">\(H_0\)</span> and conclude that the mean SAT score exceeds 508, when in fact the true mean is 508 or less (<span class="math inline">\(H_0\)</span> is true). We would be claiming the freshmen score higher than they really do.</p>
 <p>A <strong>Type II error</strong> occurs if we fail to reject <span class="math inline">\(H_0\)</span> and therefore do not conclude that the mean exceeds 508, when in fact the true mean is greater than 508 (<span class="math inline">\(H_a\)</span> is true). We would be missing a genuine difference.</p>
@@ -1292,25 +1314,6 @@ Figure&nbsp;8.8: The p-value decision rule.
 <p><span class="theorem-title"><strong>Example 8.11 (Reading a p-Value: YouTube Use (Proportion))</strong></span> For the YouTube test with <span class="math inline">\(H_0: p \leq 0.70\)</span> versus <span class="math inline">\(H_a: p &gt; 0.70\)</span>, suppose the analysis returns a p-value of <span class="math inline">\(0.107\)</span>. Using <span class="math inline">\(\alpha = 0.05\)</span>, state the decision and interpret it.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
-<div class="callout-icon-container">
-<i class="callout-icon no-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-🔎 Solution
-</div>
-<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
-</div>
-<div id="callout-20" class="callout-20-contents callout-collapse collapse">
-<div class="callout-body-container callout-body">
-<p>The p-value of <span class="math inline">\(0.107\)</span> means that <em>if the true proportion were exactly 0.70</em>, there would be about an 10.7% chance of observing a sample result at least as supportive of <span class="math inline">\(H_a\)</span> as the one we obtained. Because <span class="math inline">\(0.107 &gt; 0.05\)</span>, we <strong>fail to reject <span class="math inline">\(H_0\)</span></strong>. The observed result is not unusual enough under <span class="math inline">\(H_0\)</span> to provide strong evidence that more than 70% of students use YouTube daily.</p>
-</div>
-</div>
-</div>
-<div id="exm-foundations-pvalue-mean" class="theorem example">
-<p><span class="theorem-title"><strong>Example 8.12 (Reading a p-Value: SAT Scores (Mean))</strong></span> For the SAT test with <span class="math inline">\(H_0: \mu \leq 508\)</span> versus <span class="math inline">\(H_a: \mu &gt; 508\)</span>, suppose the analysis returns a p-value of <span class="math inline">\(0.029\)</span>. Using <span class="math inline">\(\alpha = 0.05\)</span>, state the decision and interpret it.</p>
-</div>
-<div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
@@ -1321,6 +1324,25 @@ Figure&nbsp;8.8: The p-value decision rule.
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
 <div id="callout-21" class="callout-21-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The p-value of <span class="math inline">\(0.107\)</span> means that <em>if the true proportion were exactly 0.70</em>, there would be about an 10.7% chance of observing a sample result at least as supportive of <span class="math inline">\(H_a\)</span> as the one we obtained. Because <span class="math inline">\(0.107 &gt; 0.05\)</span>, we <strong>fail to reject <span class="math inline">\(H_0\)</span></strong>. The observed result is not unusual enough under <span class="math inline">\(H_0\)</span> to provide strong evidence that more than 70% of students use YouTube daily.</p>
+</div>
+</div>
+</div>
+<div id="exm-foundations-pvalue-mean" class="theorem example">
+<p><span class="theorem-title"><strong>Example 8.12 (Reading a p-Value: SAT Scores (Mean))</strong></span> For the SAT test with <span class="math inline">\(H_0: \mu \leq 508\)</span> versus <span class="math inline">\(H_a: \mu &gt; 508\)</span>, suppose the analysis returns a p-value of <span class="math inline">\(0.029\)</span>. Using <span class="math inline">\(\alpha = 0.05\)</span>, state the decision and interpret it.</p>
+</div>
+<div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+🔎 Solution
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The p-value of <span class="math inline">\(0.029\)</span> means that <em>if the true mean were exactly 508</em>, there would be about a 3% chance of observing a sample mean at least as large as the one we obtained. Because <span class="math inline">\(0.029 \leq 0.05\)</span>, we <strong>reject <span class="math inline">\(H_0\)</span></strong> in favor of <span class="math inline">\(H_a: \mu &gt; 508\)</span>. A sample mean this high would be unusual if the true mean were only 508, providing evidence that the mean SAT score of incoming freshmen exceeds the national figure.</p>
 </div>
@@ -1403,7 +1425,7 @@ Decision Rule Using the Critical Region
 <p><span class="theorem-title"><strong>Example 8.13 (Using the Critical Region: YouTube Use (Proportion))</strong></span> For the YouTube test with <span class="math inline">\(H_0: p \leq 0.70\)</span> versus <span class="math inline">\(H_a: p &gt; 0.70\)</span>, suppose that for a sample of <span class="math inline">\(n = 20\)</span> students and <span class="math inline">\(\alpha = 0.05\)</span> the critical region is found to be <span class="math inline">\(X \geq 18\)</span>, where <span class="math inline">\(X\)</span> is the count of daily users. The observed count is <span class="math inline">\(x_{\text{obs}} = 17\)</span>. State the decision.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1412,7 +1434,7 @@ Decision Rule Using the Critical Region
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-24" class="callout-24-contents callout-collapse collapse">
+<div id="callout-25" class="callout-25-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The critical region is <span class="math inline">\(X \geq 18\)</span>. The observed count <span class="math inline">\(x_{\text{obs}} = 17\)</span> does not reach <span class="math inline">\(18\)</span>, so it falls <em>outside</em> the critical region. We therefore <strong>fail to reject <span class="math inline">\(H_0\)</span></strong>: the data do not provide strong enough evidence that more than 70% of students use YouTube daily.</p>
 <div class="cell">
@@ -1432,7 +1454,7 @@ Decision Rule Using the Critical Region
 <p><span class="theorem-title"><strong>Example 8.14 (Using the Critical Region: SAT Scores (Mean))</strong></span> For the SAT test with <span class="math inline">\(H_0: \mu \leq 508\)</span> versus <span class="math inline">\(H_a: \mu &gt; 508\)</span>, suppose that for <span class="math inline">\(\alpha = 0.05\)</span> the critical region is found to be <span class="math inline">\(\bar{X} \geq 535\)</span>. The observed sample mean is <span class="math inline">\(\bar{x}_{\text{obs}} = 542\)</span>. State the decision.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1441,7 +1463,7 @@ Decision Rule Using the Critical Region
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-25" class="callout-25-contents callout-collapse collapse">
+<div id="callout-26" class="callout-26-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The critical region is <span class="math inline">\(\bar{X} \geq 535\)</span>. The observed mean <span class="math inline">\(\bar{x}_{\text{obs}} = 542\)</span> exceeds <span class="math inline">\(535\)</span>, so it falls <em>inside</em> the critical region. We therefore <strong>reject <span class="math inline">\(H_0\)</span></strong> in favor of <span class="math inline">\(H_a: \mu &gt; 508\)</span>: the data provide evidence that the mean SAT score of incoming freshmen exceeds the national figure.</p>
 <div class="cell">

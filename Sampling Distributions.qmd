@@ -4,6 +4,19 @@ format: html
 editor: visual
 ---
 
+::: {.callout-note}
+## Chapter 7 Objectives
+
+By the end of Chapter 7, you should be able to:
+
+- Explain what a sampling distribution is and why a statistic, such as the sample mean or sample proportion, varies from sample to sample.
+- Explain the Law of Large Numbers and why larger samples tend to give more reliable estimates of a population mean.
+- Describe the sampling distribution of the sample mean, including its mean, standard error, and shape, for samples from normal and non-normal populations. Use the Central Limit Theorem to explain when the sampling distribution is approximately normal and how sample size affects its standard error and shape.
+- Use simulations in Rguroo to explore the sampling distribution of the sample mean and illustrate the Central Limit Theorem.
+- Describe the sampling distribution of the sample proportion, including its mean, standard error, and shape, and check the conditions $np \ge 10$ and $n(1-p) \ge 10$ for approximate normality.
+- Calculate and interpret probabilities involving a sample mean or a sample proportion using the normal distribution and Rguroo.
+:::
+
 ## Sampling Distribution of the Mean
 
 Earlier chapters treated a sample as a single snapshot of a population, one sample mean calculated once and reported. But if a different random sample were drawn from the same population, a different sample mean would very likely result. This raises an important question: how much does the sample mean vary from sample to sample, and what pattern does that variation follow? Answering this question is the foundation for nearly every method of statistical inference used in the remainder of this course.

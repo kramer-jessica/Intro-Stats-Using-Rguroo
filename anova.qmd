@@ -5,6 +5,19 @@ number-sections: true
 number-offset: 11
 ---
 
+::: {.callout-note}
+## Chapter 13 Objectives
+
+By the end of Chapter 13, you should be able to:
+
+- Recognize when one-way ANOVA is appropriate, state the null and alternative hypotheses for comparing the means of three or more populations, and explain why performing multiple pairwise tests without adjustment increases the chance of at least one Type I error.
+- Use side-by-side boxplots and group summary statistics to explore differences among group means and assess variability within groups.
+- Distinguish between variation between groups and variation within groups, and explain how the $F$-statistic compares them.
+- Carry out a one-way ANOVA test using Rguroo, and interpret the ANOVA table, $F$-statistic, and p-value in context.
+- Use Tukey's Honestly Significant Difference (HSD) method following a significant ANOVA test to identify which population means differ, and interpret the resulting confidence intervals while controlling the family-wise error rate.
+- Assess the independence, normality, and equal-variance assumptions of one-way ANOVA, and recognize when alternative methods, such as Welch's ANOVA for unequal variances or the Kruskal–Wallis test for non-normal data, may be appropriate.
+:::
+
 **Before you begin, click to expand the box below to review the process for importing a dataset.**
 
 ::: {#Importing-GSS2024-to-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}  Importing Data to Rguroo"} 

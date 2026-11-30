@@ -541,9 +541,31 @@ document.addEventListener("DOMContentLoaded", function () {
 </header>
 
 
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter 11 Objectives
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>By the end of Chapter 11, you should be able to:</p>
+<ul>
+<li>Use a scatterplot to explore the relationship between a predictor variable and a response variable, and describe its form, direction, and strength.</li>
+<li>Find and interpret the slope and intercept of the least-squares regression line using Rguroo, and use the line to make predictions while recognizing the risks of extrapolation.</li>
+<li>Compute and interpret predicted values and residuals, and use a residual plot to assess the appropriateness of a linear model, including checking for patterns and nonconstant variability.</li>
+<li>Compare the relationship between two variables across groups by fitting separate regression lines and interpreting differences in their slopes and intercepts.</li>
+<li>Calculate and interpret the correlation coefficient <span class="math inline">\(r\)</span> and the coefficient of determination <span class="math inline">\(R^2\)</span>, and explain why correlation does not imply causation, including the role of confounding variables.</li>
+<li>Construct and interpret a prediction interval for an individual response.</li>
+<li>Carry out a hypothesis test for the existence of a linear relationship between two variables by testing the population regression slope, and assess the independence, constant variance, and normality assumptions required for inference.</li>
+</ul>
+</div>
+</div>
 <p><strong>Before you begin, click to expand the box below to review the process for importing a dataset.</strong></p>
 <div id="Importing-GSS2024-to-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}  Importing Data to Rguroo">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -552,7 +574,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Data</strong> toolbox in Rguroo.</li>
@@ -674,7 +696,7 @@ Table&nbsp;11.1: Alcohol and Calorie Content in Beer
 </div>
 </div>
 <div id="code-book-beer" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -683,7 +705,7 @@ Code book for Dataset Beer
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong> This dataset contains a collection of popular beers from large breweries. For each beer, the data include the number of calories, grams of carbohydrates, and alcohol content for a 12-ounce serving. The collection includes both domestic and imported beers. For imported beers, the nutritional information has been standardized to a 12-ounce serving, even though many imported beers are typically sold in pint-sized containers.</p>
 <p>This dataset contains the following variables (columns):</p>
@@ -699,7 +721,7 @@ Code book for Dataset Beer
 </div>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -708,11 +730,11 @@ Code book for Dataset Beer
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. To aid in figuring out if there is a relationship between the alcohol content and the number of calories, we draw a scatterplot of the data. First, it is helpful to clearly state the variables. Following the convention of algebra, we represent the predictor variable as <span class="math inline">\(x\)</span> and the response variable as <span class="math inline">\(y\)</span>. In this example, <span class="math inline">\(x\)</span> = percent alcohol content in the beer; <span class="var">alcohol</span>, and <span class="math inline">\(y\)</span> = number of calories in 12 ounce beer; <span class="var">calories</span></p>
 <div id="Creating-scatterplot-of-Calories-vs-Alcohol-Content-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating scatterplot of Calories vs. Alcohol Content">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -721,7 +743,7 @@ Code book for Dataset Beer
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">beer_data</span> dataset into your Rguroo account, as shown in <a href="#Importing-GSS2024-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
@@ -748,7 +770,7 @@ Code book for Dataset Beer
 <li>In the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> textbox, enter the name <span class="typein">AlcoholCalorieScatter</span> for the scatterplot. Click the button to save the scatterplot to your Rguroo account.</li>
 </ol>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: scatterplot of calories versus alcohol content">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -757,7 +779,7 @@ Rguroo dialog: scatterplot of calories versus alcohol content
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -847,7 +869,7 @@ Figure&nbsp;11.3: Rguroo Dialog Showing How to Add a Regression Line
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -856,13 +878,13 @@ Figure&nbsp;11.3: Rguroo Dialog Showing How to Add a Regression Line
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><em>a. Finding the regression equation</em></p>
 <p>To find the regression equation between alcohol content and calories we first determine our <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> variables. As in <a href="#exm-determine-relationship" class="quarto-xref">Example&nbsp;<span>11.1</span></a>, <span class="math inline">\(x\)</span> is the alcohol content and <span class="math inline">\(y\)</span> is the number of calories in a 12-ounce beer.</p>
 <p>Click to expand the box below to see how to obtain the regression equation.</p>
 <div id="Finding-the-Regression-Equation-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Regression Equation for the Beer Data">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -871,7 +893,7 @@ Figure&nbsp;11.3: Rguroo Dialog Showing How to Add a Regression Line
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">beer_data</span> dataset into your Rguroo account, as shown in <a href="#Importing-GSS2024-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
@@ -889,7 +911,7 @@ Figure&nbsp;11.3: Rguroo Dialog Showing How to Add a Regression Line
 <li>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button to save the regression results as <span class="typein">AlcoholCalorieRegress</span>.</li>
 </ol>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: regression of calories on alcohol content">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -898,7 +920,7 @@ Rguroo dialog: regression of calories on alcohol content
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -910,7 +932,7 @@ Rguroo dialog: regression of calories on alcohol content
 </div>
 </div>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Linear Regression for Beer Data">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -919,7 +941,7 @@ Rguroo output: Linear Regression for Beer Data
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/RegressionHtmlOtput/AlcoholCalorieRegress_docx/AlcoholCalorieRegress.html" class="rg-iframe" title="Rguroo output: Linear Regression for Beer Data"> </iframe></p>
@@ -1109,7 +1131,7 @@ Figure&nbsp;11.7: Residuals versus Fitted Values Plot for Beer Data
 <p>As an example, in the beer dataset, we might wonder whether the relationship between calories and alcohol content differs for imported and domestic beers. The <span class="var">location</span> variable has two values, <em>imported</em> and <em>domestic</em>, indicating whether each beer is imported or domestic. This variable is a <strong>covariate</strong>, a third variable that may affect calorie content or the relationship between calories and alcohol content. A covariate that is categorical is referred to as a factor. You can create a scatterplot that displays the data separately for each category of this factor.</p>
 <p>Click to expand the box below to see how to create a scatterplot of calories vs.&nbsp;alcohol content separated by the factor <span class="var">location</span>.</p>
 <div id="Creating-scatterplot-of-Calories-vs-Alcohol-location" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Creating scatterplot of Calories vs. Alcohol Content by Location">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1118,7 +1140,7 @@ Figure&nbsp;11.7: Residuals versus Fitted Values Plot for Beer Data
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">beer_data</span> dataset into your Rguroo account, as shown in <a href="#Importing-GSS2024-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
@@ -1147,7 +1169,7 @@ Figure&nbsp;11.7: Residuals versus Fitted Values Plot for Beer Data
 <li>In the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> textbox, enter the name <span class="typein">AlcoholCalorieLocationScatter</span> for the scatterplot. Click the button to save the scatterplot to your Rguroo account.</li>
 </ol>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: scatterplot of calories versus alcohol content by location">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1156,7 +1178,7 @@ Rguroo dialog: scatterplot of calories versus alcohol content by location
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1350,7 +1372,7 @@ Table&nbsp;11.5: Heights and Weights of Baseball Players
 </div>
 </div>
 <div id="code-book-baseball" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1359,7 +1381,7 @@ Code book for Dataset Baseball
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong></p>
 <p>The heights and weights of MLB players.</p>
@@ -1447,7 +1469,7 @@ Table&nbsp;11.6: Body Weights and Brain Weights of Species
 </div>
 </div>
 <div id="code-book-body" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1456,7 +1478,7 @@ Code book for Dataset Body
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong></p>
 <p>The body weight, brain weight, and brain/body proportion of different species of animals.</p>
@@ -1541,7 +1563,7 @@ Table&nbsp;11.7: Hotdog Dataset
 </div>
 </div>
 <div id="code-book-hotdogs" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1550,7 +1572,7 @@ Code book for Dataset hotdogs
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong></p>
 <p>This dataset contains nutritional information for a sample of commercially available hot dogs. The data include calorie counts and sodium content for each hot dog, along with a categorical classification of the hot dog type. The dataset is commonly used to illustrate comparisons of quantitative variables across groups.</p>
@@ -1645,7 +1667,7 @@ Table&nbsp;11.8: Percent of Labor in Agriculture and Per Capita Income for Europ
 </div>
 </div>
 <div id="code-book-agriculture" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1654,7 +1676,7 @@ Code book for Dataset Agriculture
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong></p>
 <p>The per capita income and percent in different industries in European countries</p>
@@ -1758,7 +1780,7 @@ Table&nbsp;11.9: Number of Cigarettes and Number of Bladder Cancer Deaths
 </div>
 </div>
 <div id="code-book-cancer" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1767,7 +1789,7 @@ Code book for Dataset Cancer
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong> This Dataset contains the number of cigarette sales (per Capita), number of cancer Deaths (per 100 Thousand) from bladder, lung, kidney, and leukemia.</p>
 <p>This Dataset contains the following columns:</p>
@@ -1873,7 +1895,7 @@ Table&nbsp;11.10: Weights and Mileages of Cars
 </div>
 </div>
 <div id="code-book-cars" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1882,7 +1904,7 @@ Code book for Dataset Cars
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong></p>
 <p>Variation in gasoline mileage among makes and models of automobiles is influenced substantially by the weight and horsepower of the vehicles. When miles per gallon and horsepower are transformed to logarithms, the linearity of the regression is improved. A negative second order term is required to fit the logarithmic mileage to weight relation. If the logged variables are standardized, the coefficients of the first order terms indicate the standard units change in log mileage per one standard unit change in the predictor variable at the (logarithmic) mean. This change is constant in the case of mileage to horsepower, but not for mileage to weight. The coefficient of the second order weight term indicates the change in standardized slope associated with a one standard deviation increase in the logarithm of weight.</p>
@@ -1934,7 +1956,7 @@ Figure&nbsp;11.10: Scatterplots illustrating different directions and strengths 
 <p><span class="theorem-title"><strong>Example 11.3 (Calculating the Linear Correlation Coefficient, <span class="math inline">\(r\)</span>)</strong></span> How strong is the linear relationship between alcohol content and the number of calories in a 12-ounce beer? To answer this question, use Rguroo and the <span class="data">beer</span> dataset to calculate the correlation coefficient between alcohol content and calories. The first six rows of this dataset are shown in <a href="#tbl-Beer" class="quarto-xref">Table&nbsp;<span>11.1</span></a>. Interpret the value of <span class="math inline">\(r\)</span> in context.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1943,7 +1965,7 @@ Figure&nbsp;11.10: Scatterplots illustrating different directions and strengths 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>You can obtain the correlation coefficient, <span class="math inline">\(r\)</span>, in Rguroo from the output of the <span class="fun">Linear Regression</span> function. To find this value for the beer example, follow the <a href="#Finding-the-Regression-Equation-in-Rguroo">steps for creating a linear regression model</a>.</p>
 <p>For these data, the correlation coefficient between alcohol content and calories is 0.9036. This value appears in the <strong>Data and Model Summary</strong> table of Rguroo’s regression output in the row labeled <span class="des">Pearson Correlation (r)</span>; see <a href="#tbl-Beer-lm-model" class="quarto-xref">Table&nbsp;<span>11.2</span></a>. Since <span class="math inline">\(r = 0.9036\)</span> is close to 1, it indicates a strong positive linear relationship between alcohol content and calories. Because <span class="math inline">\(r\)</span> is positive, the direction of the relationship is positive: as alcohol content increases, the number of calories tends to increase.</p>
@@ -1976,7 +1998,7 @@ R^2 =
 <p><span class="theorem-title"><strong>Example 11.4 (Calculating the Coefficient of Determination, <span class="math inline">\(R^2\)</span>)</strong></span> How well does the alcohol content of a beer explain the variability in the number of calories in a 12-ounce beer? To answer this question, use the sample of beer’s alcohol content and calories in the <span class="data">beer</span> dataset. The first six rows of this dataset is shown in <a href="#tbl-Beer" class="quarto-xref">Table&nbsp;<span>11.1</span></a>.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1985,7 +2007,7 @@ R^2 =
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>You can obtain the coefficient of determination, <span class="math inline">\(R^2\)</span>, in Rguroo from the output of the <span class="fun">Linear Regression</span> function. To find the coefficient of determination for the beer example, follow the <a href="#Finding-the-Regression-Equation-in-Rguroo">steps for creating a linear regression model</a>.</p>
 <p>For these data, the coefficient of determination between alcohol content and calories is 0.8164. This value appears in the <strong>Data and Model Summary</strong> table of Rguroo’s regression output in the row labeled <span class="des">Coefficient of Determination (R-squared)</span>; see <a href="#tbl-Beer-lm-model" class="quarto-xref">Table&nbsp;<span>11.2</span></a>. Here, <span class="math inline">\(R^2 = 0.8164\)</span>, meaning that 81.64% of the variability in calories is explained by alcohol content, while 18.36% is not explained by the model.</p>
@@ -2176,7 +2198,7 @@ Data show a strong correlation between the number of firefighters at a fire and 
 <p>Is there a linear relationship between alcohol content and the number of calories in a 12-ounce beer? Using this dataset, find a 95% prediction interval for the number of calories when the alcohol content is 7%, and interpret the interval in context.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2185,7 +2207,7 @@ Data show a strong correlation between the number of firefighters at a fire and 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>To obtain the prediction interval for the beer example, follow the <a href="#Finding-the-Regression-Equation-in-Rguroo">steps for creating a linear regression model</a>. Additionally, in the <span class="fun">Linear Regression</span> dialog box, enter the value of alcohol content 7 in the textbox labeled <span class="des">Predict at new x value(s)</span>. Then open the tab labeled <span class="button">Prediction Interval</span> and select the checkboxes labeled <span class="des">Prediction Interval</span> inside the tab. Additionally, in the <strong>Methods</strong> section select <span class="des">Theory Based</span>; These steps are shown in <a href="#fig-AlcoholCalorieRegress_pred_interval" class="quarto-xref">Figure&nbsp;<span>11.11</span></a>.</p>
 <div class="cell">
@@ -2250,7 +2272,7 @@ H_a &amp;: \text{the slope is not } 0
 <p>Is there a linear relationship between alcohol content and the number of calories in a 12-ounce beer? Using this dataset, test at the 5% significance level whether a correlation exists.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2259,7 +2281,7 @@ H_a &amp;: \text{the slope is not } 0
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-21" class="callout-21-contents callout-collapse collapse">
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The variables that we are considering are <span class="math inline">\(x\)</span> = alcohol content in the beer and <span class="math inline">\(y\)</span> = calories in 12-ounce beer, and the null and alternative hypotheses are</p>
 <p><span class="math display">\[

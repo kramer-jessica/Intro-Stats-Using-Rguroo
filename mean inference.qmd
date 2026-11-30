@@ -5,6 +5,20 @@ number-sections: true
 number-offset: 11
 ---
 
+::: {.callout-note}
+## Chapter 10 Objectives
+
+By the end of Chapter 10, you should be able to:
+
+- State the null and alternative hypotheses about a population mean in context, and describe the sampling distribution of the sample mean under the null hypothesis when the population standard deviation $\sigma$ is known and when it is unknown.
+- Explain how the Student $t$ distribution differs from the standard normal distribution and how its shape depends on the degrees of freedom.
+- Carry out a hypothesis test for a population mean using both the p-value and critical region approaches when $\sigma$ is known or unknown. Use Rguroo with either summary statistics or raw data, and interpret the results in context.
+- Construct and interpret a confidence interval for a population mean when $\sigma$ is known and when it is unknown, and explain its relationship to the corresponding two-sided hypothesis test.
+- Assess the normality assumption using a normal probability (Q-Q) plot and the Shapiro–Wilk test, and explain how sample size and the Central Limit Theorem affect the validity of inference about a population mean when the population is not normal.
+- Distinguish between paired and independent samples, and carry out a hypothesis test and construct a confidence interval for the population mean of the paired differences, $\mu_D$.
+- Carry out a hypothesis test and construct a confidence interval for the difference between two population means, $\mu_1 - \mu_2$, from independent samples, selecting among the unequal-variances, equal-variances (pooled), and large-sample methods based on the assumptions and sample sizes.
+:::
+
 **Before you begin, click to expand the box below to review the process for importing a dataset.**
 
 ::: {#Importing-GSS2024-to-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}  Importing Data to Rguroo"} 

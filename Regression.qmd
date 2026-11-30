@@ -15,6 +15,20 @@ Fert_prenatal<- read.csv( "FJK_datasets/fertility_prenatal.csv")
 Hotdog<-read.csv( "FJK_datasets/hotdog_beef_poultry.csv") 
 ```
 
+::: {.callout-note}
+## Chapter 11 Objectives
+
+By the end of Chapter 11, you should be able to:
+
+- Use a scatterplot to explore the relationship between a predictor variable and a response variable, and describe its form, direction, and strength.
+- Find and interpret the slope and intercept of the least-squares regression line using Rguroo, and use the line to make predictions while recognizing the risks of extrapolation.
+- Compute and interpret predicted values and residuals, and use a residual plot to assess the appropriateness of a linear model, including checking for patterns and nonconstant variability.
+- Compare the relationship between two variables across groups by fitting separate regression lines and interpreting differences in their slopes and intercepts.
+- Calculate and interpret the correlation coefficient $r$ and the coefficient of determination $R^2$, and explain why correlation does not imply causation, including the role of confounding variables.
+- Construct and interpret a prediction interval for an individual response.
+- Carry out a hypothesis test for the existence of a linear relationship between two variables by testing the population regression slope, and assess the independence, constant variance, and normality assumptions required for inference.
+:::
+
 **Before you begin, click to expand the box below to review the process for importing a dataset.**
 
 ::: {#Importing-GSS2024-to-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}  Importing Data to Rguroo"} 

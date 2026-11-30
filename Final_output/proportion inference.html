@@ -564,9 +564,31 @@ document.addEventListener("DOMContentLoaded", function () {
 </header>
 
 
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter 9 Objectives
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>By the end of Chapter 9, you should be able to:</p>
+<ul>
+<li>State the null and alternative hypotheses about a population proportion in context, distinguish among the population proportion <span class="math inline">\(p\)</span>, hypothesized proportion <span class="math inline">\(p_0\)</span>, and sample proportion <span class="math inline">\(\hat{p}\)</span>, and describe the Type I and Type II errors for the problem.</li>
+<li>Check the large-sample (10-10) condition under the null hypothesis and use the normal approximation to carry out a hypothesis test for a population proportion using both the p-value and critical region approaches.</li>
+<li>Carry out an exact binomial hypothesis test for a population proportion using both the p-value and critical region approaches, and explain why the actual significance level can be smaller than <span class="math inline">\(\alpha\)</span> because of the discrete nature of the binomial distribution.</li>
+<li>Use Rguroo with either summary counts or raw data to obtain p-values, critical regions, and confidence intervals for a population proportion, and interpret the results in context.</li>
+<li>Construct and interpret confidence intervals for a population proportion using both the large-sample normal approximation and exact binomial methods, explain how the confidence level affects interval width, and use confidence intervals to make decisions about corresponding two-sided hypothesis tests.</li>
+<li>State hypotheses comparing two population proportions and carry out a large-sample hypothesis test for <span class="math inline">\(p_1-p_2\)</span> using the pooled sample proportion under the null hypothesis of equal population proportions.</li>
+<li>Construct and interpret a large-sample confidence interval for the difference between two population proportions, <span class="math inline">\(p_1-p_2\)</span>, and explain its relationship to the corresponding two-sided hypothesis test.</li>
+</ul>
+</div>
+</div>
 <p><strong>Before you begin, click to expand the box below to review the process for importing a dataset.</strong></p>
 <div id="Importing-GSS2024-to-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'}  Importing Data to Rguroo">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -575,7 +597,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Data</strong> toolbox in Rguroo.</li>
@@ -700,7 +722,7 @@ Notation Summary
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -709,7 +731,7 @@ Notation Summary
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
 <li><p>The response variable is <em>Daily Use of YouTube</em> with two possible response categories “Yes” and “No”.</p></li>
@@ -740,7 +762,7 @@ Notation Summary
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -749,7 +771,7 @@ Notation Summary
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
 <li><p>The variable of interest is <em>Physical Activity</em>, with possible categories of “Inactive” and “Active”.</p></li>
@@ -781,7 +803,7 @@ Notation Summary
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -790,7 +812,7 @@ Notation Summary
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
 <li><p>The response variable is regarding how students get their news, We call the variable “<em>Use Social Media</em>”, and the possible categories are “Yes”, and “No”.</p></li>
@@ -834,7 +856,7 @@ Notation Summary
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -843,7 +865,7 @@ Notation Summary
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
 <li><p>The null hypothesis states that 70% or fewer students in the district use YouTube daily. The alternative hypothesis states that more than 70% of students in the district use YouTube daily.</p></li>
@@ -869,7 +891,7 @@ H_a: p &gt; 0.70
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -878,7 +900,7 @@ H_a: p &gt; 0.70
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
 <li><p>The null hypothesis states that 35% or more adults in the country are physically inactive. The alternative hypothesis states that fewer than 35% of adults in the country are physically inactive.</p></li>
@@ -904,7 +926,7 @@ H_a: p &lt; 0.35
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -913,7 +935,7 @@ H_a: p &lt; 0.35
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="a">
 <li><p>The null hypothesis states that 36% of students at the university get most of their news from social media. The alternative hypothesis states that the proportion of students at the university who get most of their news from social media is different from 36%.</p></li>
@@ -1164,7 +1186,7 @@ H_a: p &lt; 0.35
 </ol>
 </div>
 <div id="inactivity-large-sample-steps" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1173,7 +1195,7 @@ H_a: p &lt; 0.35
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. To check the large sample condition, we compute the expected number of successes and failures under <span class="math inline">\(H_0.\)</span> Using the boundary value <span class="math inline">\(p_0 = 0.35\)</span>:</p>
 <p><span class="math display">\[np_0 = 50 \times 0.35 = 17.5 \geq 10\]</span></p>
@@ -1204,7 +1226,7 @@ Figure&nbsp;9.3: One-sided <span class="math inline">\(H_a\)</span> support for 
 \]</span></p>
 <p>d. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function to obtain the p-value.</p>
 <div id="prop-inference-inactivity-steps" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} One-Population proportion hypothesis test - Physical Inactivity example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1213,7 +1235,7 @@ Figure&nbsp;9.3: One-sided <span class="math inline">\(H_a\)</span> support for 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li><p>Open the <strong>Analytics</strong> toolbox in Rguroo.</p></li>
@@ -1236,7 +1258,7 @@ Figure&nbsp;9.3: One-sided <span class="math inline">\(H_a\)</span> support for 
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">PhysicalProp</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo One-Population Proportion dialogs">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1245,7 +1267,7 @@ Rguroo One-Population Proportion dialogs
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="fig-inactivity-rguroo" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1273,7 +1295,7 @@ Figure&nbsp;9.4: Rguroo One-Population Proportion dialog for the Physical Inacti
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference - Physical Inactivity">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1282,7 +1304,7 @@ Rguroo output: One-Population Proportion Inference - Physical Inactivity
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/Physical_inactivity_ztest_docx/Physical_inactivity.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - Physical Inactivity Example"> </iframe></p>
@@ -1323,7 +1345,7 @@ H_a: p \neq 0.36.
 </ol>
 </div>
 <div id="social-media-large-sample-steps" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1332,7 +1354,7 @@ H_a: p \neq 0.36.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. To check the large sample condition, we compute the expected number of successes and expected number of failures under <span class="math inline">\(H_0.\)</span> Using the boundary value <span class="math inline">\(p_0 = 0.36\)</span>:</p>
 <p><span class="math display">\[np_0 = 35 \times 0.36 = 12.6 \geq 10\]</span></p>
@@ -1365,7 +1387,7 @@ Figure&nbsp;9.6: Two-sided <span class="math inline">\(H_a\)</span> support for 
 \end{aligned}\]</span> The last equalty holds, since the normal distribution is symmetric about <span class="math inline">\(p_0=0.36,\)</span></p>
 <p>d. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function to obtain the p-value.</p>
 <div id="prop-inference-social-media-pvalue-ls" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} One-Population proportion hypothesis test - Social Media News Source example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1374,7 +1396,7 @@ Figure&nbsp;9.6: Two-sided <span class="math inline">\(H_a\)</span> support for 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li><p>Open the <strong>Analytics</strong> toolbox in Rguroo.</p></li>
@@ -1397,7 +1419,7 @@ Figure&nbsp;9.6: Two-sided <span class="math inline">\(H_a\)</span> support for 
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">SocialMediaNews</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo One-Population Proportion dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1406,7 +1428,7 @@ Rguroo One-Population Proportion dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="fig-inactivity-rguroo" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
@@ -1434,7 +1456,7 @@ Figure&nbsp;9.7: Rguroo One-Population Proportion dialog for the Social Media Ne
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference - Social Media News">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1443,7 +1465,7 @@ Rguroo output: One-Population Proportion Inference - Social Media News
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/prop-inference-social-media-ztest/SocialMediaNews.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - Social Media News Example"> </iframe></p>
@@ -1591,7 +1613,7 @@ Table&nbsp;9.1: A subset of the 2024 General Social Survey (GSS) data
 </div>
 </div>
 <div id="code-book-gss2024" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1600,7 +1622,7 @@ Code book for Dataset GSS2024
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Dataset Name: <span class="data">GSS2024</span></p>
 <p>This dataset is a subset of the 2024 General Social Survey (GSS) data, obtained from NORC at the University of Chicago. After removing observations with missing values, the dataset contains <span class="math inline">\(n = 388\)</span> individuals.</p>
@@ -1663,7 +1685,7 @@ Code book for Dataset GSS2024
 </div>
 </div>
 <div id="prop-inference-gss2024-pvalue-solution" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1672,7 +1694,7 @@ Code book for Dataset GSS2024
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-24" class="callout-24-contents callout-collapse collapse">
+<div id="callout-25" class="callout-25-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. The null and alternative hypotheses are <span class="math inline">\(H_0: p \leq 0.70.\)</span> and <span class="math inline">\(H_a: p &gt; 0.70.\)</span></p>
 <p>b. To check the large sample condition, we compute the expected number of successes and expected number of failures under <span class="math inline">\(H_0.\)</span> Using the boundary value <span class="math inline">\(p_0 = 0.70\)</span>:</p>
@@ -1703,7 +1725,7 @@ Figure&nbsp;9.9: One-sided <span class="math inline">\(H_a\)</span> support for 
 </div>
 <p>e. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function to obtain the p-value.</p>
 <div id="prop-inference-gss2024-pvalue-ls" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} One-Population proportion hypothesis test - Marijuana Legalization example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1712,7 +1734,7 @@ Figure&nbsp;9.9: One-sided <span class="math inline">\(H_a\)</span> support for 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-22" class="callout-22-contents callout-collapse collapse">
+<div id="callout-23" class="callout-23-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Before following the instructions below, make sure to import the GSS2024 dataset from the books dataset repository.</p>
 <ol type="1">
@@ -1734,7 +1756,7 @@ Figure&nbsp;9.9: One-sided <span class="math inline">\(H_a\)</span> support for 
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">GSS2024Pvalue</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo One-Population Proportion dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1743,14 +1765,14 @@ Rguroo One-Population Proportion dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-21" class="callout-21-contents callout-collapse collapse">
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="fig-GSS2024-rguroo" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-GSS2024-rguroo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-GSS2024_prop_normal_dialog" class="quarto-float quarto-figure quarto-figure-center anchored" width="85%" alt="Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative.">
+<div id="fig-GSS2024_prop_normal_dialog" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative." width="85%">
 <figure class="quarto-float quarto-subfloat-fig figure">
 <div aria-describedby="fig-GSS2024_prop_normal_dialog-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="Rguroo_dialogs/Proportion_inference/GSS2024_prop_normal_dialog.png" id="fig-GSS2024_prop_normal_dialog" class="img-fluid figure-img" style="width:85.0%" data-ref-parent="fig-GSS2024-rguroo" alt="Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative.">
@@ -1776,7 +1798,7 @@ Figure&nbsp;9.10: Rguroo One-Population Proportion dialog for the Marijuana Lega
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference - Marijuana Legalization">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1785,7 +1807,7 @@ Rguroo output: One-Population Proportion Inference - Marijuana Legalization
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-23" class="callout-23-contents callout-collapse collapse">
+<div id="callout-24" class="callout-24-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/GSS2024PropNormal_docx/GSS2024PropNormal.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - Marijuana Legalization Example"> </iframe></p>
@@ -1898,7 +1920,7 @@ H_a: p &lt; 0.35
 <p>Use Rguroo’s <span class="fun">Proportion Inference</span> function to obtain the critical region, and state your conclusion in the context of the problem.</p>
 </div>
 <div id="inactivity-large-sample-steps-cr" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1907,7 +1929,7 @@ H_a: p &lt; 0.35
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-28" class="callout-28-contents callout-collapse collapse">
+<div id="callout-29" class="callout-29-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>As we have seen than the 10-10 rule is satisfied for this example, since <span class="math inline">\(np_0 = 50 \times 0.35 = 17.5 &gt; 10\)</span> and <span class="math inline">\(n(1 - p_0) = 50 \times 0.65 = 32.5 &gt; 10.\)</span></p>
 <p>To obtain critical regions in Rguroo, we use the same Rguroo steps as shown in the <a href="#inactivity-large-sample-steps">solution</a> of <a href="#exm-inactivity-large-sample" class="quarto-xref">Example&nbsp;<span>9.7</span></a> with the following additional steps, before you click on the preview icon <img src="Rguroo_Icons/preview_inline.png" class="img-fluid" alt="preview icon">:</p>
@@ -1944,7 +1966,7 @@ Figure&nbsp;9.13: Rguroo Advanced Features dialog with Critical Region Graph sel
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference - Physical Inactivity">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1953,7 +1975,7 @@ Rguroo output: One-Population Proportion Inference - Physical Inactivity
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-27" class="callout-27-contents callout-collapse collapse">
+<div id="callout-28" class="callout-28-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/Physical_inactivity_ztest_cr_docx/Physical_inactivity_ztest_cr.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - Physical Inactivity Example"> </iframe></p>
@@ -1987,7 +2009,7 @@ Figure&nbsp;9.14: Left-tailed critical regions for a large-sample proportion tes
 <p>State the null and alternative hypotheses and use Rguroo’s <span class="fun">Proportion Inference</span> function to obtain the critical region. Finally, state your conclusion in the context of the problem using significance level <span class="math inline">\(\alpha = 0.05.\)</span></p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-31-contents" aria-controls="callout-31" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-32-contents" aria-controls="callout-32" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1996,7 +2018,7 @@ Figure&nbsp;9.14: Left-tailed critical regions for a large-sample proportion tes
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-31" class="callout-31-contents callout-collapse collapse">
+<div id="callout-32" class="callout-32-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The hypotheses are: <span class="math display">\[
 \begin{cases}
@@ -2039,7 +2061,7 @@ Figure&nbsp;9.15: Rguroo Advanced Features dialog with Critical Region Graph sel
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference - Marijuana Legalization ">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-31-contents" aria-controls="callout-31" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2048,7 +2070,7 @@ Rguroo output: One-Population Proportion Inference - Marijuana Legalization
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-30" class="callout-30-contents callout-collapse collapse">
+<div id="callout-31" class="callout-31-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/GSS2024_ztest_cr_docx/GSS2024_ztest_cr.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - Marijuana Legalization Example"> </iframe></p>
@@ -2239,7 +2261,7 @@ H_a: p &gt; 0.70
 <p>Use Rguroo’s One-Population Proportion inference function to obtain the p-value, and use it to make a decision at significance level <span class="math inline">\(\alpha = 0.05.\)</span></p>
 </div>
 <div id="solution-pvalue-youtube-binomial" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-39-contents" aria-controls="callout-39" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-40-contents" aria-controls="callout-40" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2248,12 +2270,12 @@ H_a: p &gt; 0.70
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-39" class="callout-39-contents callout-collapse collapse">
+<div id="callout-40" class="callout-40-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Our sample of <span class="math inline">\(n = 20\)</span> students yielded <span class="math inline">\(x_{\text{obs}} = 17\)</span> daily users, giving <span class="math inline">\(\hat{p}_{\text{obs}} = 17/20 = 0.85.\)</span> We use Rguroo to compute the p-value and decide whether this result is statistically significant.</p>
 <p>Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo.</p>
 <div id="prop-inference-youtube" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} One-Population proportion hypothesis test — YouTube example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-38-contents" aria-controls="callout-38" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2262,7 +2284,7 @@ H_a: p &gt; 0.70
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-37" class="callout-37-contents callout-collapse collapse">
+<div id="callout-38" class="callout-38-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li><p>Open the <strong>Analytics</strong> toolbox in Rguroo.</p></li>
@@ -2285,7 +2307,7 @@ H_a: p &gt; 0.70
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">YoutubeProp</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo One-Population Proportion dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-36-contents" aria-controls="callout-36" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2294,7 +2316,7 @@ Rguroo One-Population Proportion dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-36" class="callout-36-contents callout-collapse collapse">
+<div id="callout-37" class="callout-37-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -2318,7 +2340,7 @@ Figure&nbsp;9.18: Rguroo One-Population Proportion dialog for the YouTube exampl
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference — YouTube">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-38-contents" aria-controls="callout-38" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-39-contents" aria-controls="callout-39" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2327,7 +2349,7 @@ Rguroo output: One-Population Proportion Inference — YouTube
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-38" class="callout-38-contents callout-collapse collapse">
+<div id="callout-39" class="callout-39-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/YoutubeProp_docx/YoutubeProp.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - YouTube Example"> </iframe></p>
@@ -2416,7 +2438,7 @@ Click to expand the box below to see the Rguroo output.
 <p>A researcher wants to test whether a particular participant performs worse than random guessing, a phenomenon some parapsychology researchers have called “psi-missing” and attributed to an unconscious avoidance of the correct answer. The participant completes <span class="math inline">\(n = 20\)</span> trials, and <span class="math inline">\(x_{\text{obs}} = 1\)</span> of the guesses is correct. Test, at the <span class="math inline">\(\alpha = 0.05\)</span> level, whether these results provide evidence that the participant’s true probability of a correct guess is below <span class="math inline">\(0.20\)</span>.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-41-contents" aria-controls="callout-41" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-42-contents" aria-controls="callout-42" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2425,7 +2447,7 @@ Click to expand the box below to see the Rguroo output.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-41" class="callout-41-contents callout-collapse collapse">
+<div id="callout-42" class="callout-42-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The null and alternative hypotheses are <span class="math display">\[
 H_0: p \ge 0.20 \quad \text{vs.} \quad H_a: p &lt; 0.20.
@@ -2455,7 +2477,7 @@ Figure&nbsp;9.20: Rguroo dialog for the one-proportion exact binomial test, ente
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference — ESP Test">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-40-contents" aria-controls="callout-40" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-41-contents" aria-controls="callout-41" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2464,7 +2486,7 @@ Rguroo output: One-Population Proportion Inference — ESP Test
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-40" class="callout-40-contents callout-collapse collapse">
+<div id="callout-41" class="callout-41-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/ESP_test_docx/ESP_test.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - ESP Test Example"> </iframe></p>
@@ -2501,7 +2523,7 @@ H_a: p \neq 0.36
 <p>Use Rguroo’s One-Population Proportion inference function to obtain the p-value, and use it to make a decision at significance level <span class="math inline">\(\alpha = 0.10.\)</span></p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-43-contents" aria-controls="callout-43" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-44-contents" aria-controls="callout-44" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2510,7 +2532,7 @@ H_a: p \neq 0.36
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-43" class="callout-43-contents callout-collapse collapse">
+<div id="callout-44" class="callout-44-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>We use the same instructions as in the <a href="#solution-pvalue-youtube-binomial">solution</a> of <a href="#prop-inference-youtube">the YouTube example</a> to open the <span class="dialog">One Population Proportion Inference</span>. <a href="#fig-social-test" class="quarto-xref">Figure&nbsp;<span>9.22</span></a> shows the completed Rguroo dialog for this example. We input the <span class="des">Factor</span> label as <span class="typein">Use Social Media</span>, the <span class="des">Success</span> label as <span class="typein">Yes</span> (a student who uses social media as their primary news source), and the <span class="des">Failure</span> label as <span class="typein">No</span>. We enter a sample size of <span class="typein">15</span> and number of successes of <span class="typein">9</span>. In the <strong>Test of Hypothesis</strong> section, we select <span class="typein">!=</span> (not equal to) from the <span class="dpd">Alternative Hyp. p</span> dropdown and enter <span class="typein">0.36</span>. We select the <span class="des">Binomial</span> checkbox and leave the <span class="des">Significance Level</span> at the default value of <span class="typein">0.05</span>.</p>
 <div class="cell">
@@ -2529,7 +2551,7 @@ Figure&nbsp;9.22: Rguroo One Population Proportion Inference dialog for performi
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference — Social Media">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-42-contents" aria-controls="callout-42" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-43-contents" aria-controls="callout-43" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2538,7 +2560,7 @@ Rguroo output: One-Population Proportion Inference — Social Media
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-42" class="callout-42-contents callout-collapse collapse">
+<div id="callout-43" class="callout-43-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/social_media_docx/social_media.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - Social Media Example"> </iframe></p>
@@ -2666,7 +2688,7 @@ H_a: p &gt; 0.10
 <p>The dataset for this example is available in the Rguroo dataset repository <span class="repo">Intro to Stats with Rguroo</span>, with the dataset name <span class="data">palmer_penguins_Chinstrap</span>. Table <a href="#tbl-PalmerPenguinsChinstrap" class="quarto-xref">Table&nbsp;<span>9.2</span></a> displays the first six rows of the dataset. A complete description of the variables is provided in the <a href="#code-book-palmer-penguins-chinstrap">dataset code book</a> that follows.</p>
 </div>
 <div id="code-book-palmer-penguins-chinstrap" class="codebook callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-44-contents" aria-controls="callout-44" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-45-contents" aria-controls="callout-45" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2675,7 +2697,7 @@ Code book for Dataset Palmer Penguins: Chinstrap
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-44" class="callout-44-contents callout-collapse collapse">
+<div id="callout-45" class="callout-45-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Description</strong> A subset of the Palmer Penguins dataset containing 34 Chinstrap penguins. The dataset includes measurements of bill length, bill depth, flipper length, and body mass, as well as a variable indicating whether a penguin is classified as heavy.</p>
 <p><span class="var">species</span>: Penguin species. All penguins in this dataset are Chinstrap penguins.</p>
@@ -2781,7 +2803,7 @@ Table&nbsp;9.2: Body Mass and Heavy Classification for Chinstrap Penguins
 </div>
 </div>
 <div id="penguins-heavy-pvalue-solution" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-48-contents" aria-controls="callout-48" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-49-contents" aria-controls="callout-49" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2790,11 +2812,11 @@ Table&nbsp;9.2: Body Mass and Heavy Classification for Chinstrap Penguins
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-48" class="callout-48-contents callout-collapse collapse">
+<div id="callout-49" class="callout-49-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo for raw data.</p>
 <div id="prop-inference-penguins-heavy" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} One-Population proportion hypothesis test — Heavy Chinstrap Penguins Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-46-contents" aria-controls="callout-46" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-47-contents" aria-controls="callout-47" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2803,7 +2825,7 @@ Table&nbsp;9.2: Body Mass and Heavy Classification for Chinstrap Penguins
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-46" class="callout-46-contents callout-collapse collapse">
+<div id="callout-47" class="callout-47-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">palmer_penguins_Chinstrap</span> dataset into your Rguroo account.</p>
 <ol type="1">
@@ -2824,7 +2846,7 @@ Table&nbsp;9.2: Body Mass and Heavy Classification for Chinstrap Penguins
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">PenguinsHeavyProp</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo One-Population Proportion dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-45-contents" aria-controls="callout-45" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-46-contents" aria-controls="callout-46" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2833,7 +2855,7 @@ Rguroo One-Population Proportion dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-45" class="callout-45-contents callout-collapse collapse">
+<div id="callout-46" class="callout-46-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -2857,7 +2879,7 @@ Figure&nbsp;9.24: Rguroo One-Population Proportion dialog for the Heavy Chinstra
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference — Heavy Chinstrap Penguins Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-47-contents" aria-controls="callout-47" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-48-contents" aria-controls="callout-48" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -2866,7 +2888,7 @@ Rguroo output: One-Population Proportion Inference — Heavy Chinstrap Penguins 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-47" class="callout-47-contents callout-collapse collapse">
+<div id="callout-48" class="callout-48-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/PenguinsHeavyProp_docx/PenguinsHeavyProp.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - Heavy Chinstrap Penguins Example"> </iframe></p>
@@ -2941,7 +2963,7 @@ H_a: p &gt; 0.70
 <p>Use Rguroo’s One-Population Proportion inference function to obtain the critical region, and use it to make a decision at significance level <span class="math inline">\(\alpha = 0.05.\)</span></p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-51-contents" aria-controls="callout-51" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-52-contents" aria-controls="callout-52" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -2950,7 +2972,7 @@ H_a: p &gt; 0.70
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-51" class="callout-51-contents callout-collapse collapse">
+<div id="callout-52" class="callout-52-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>We use the same instructions as in the <a href="#solution-pvalue-youtube-binomial">solution</a> of <a href="#prop-inference-youtube">the YouTube example</a> to open the <span class="dialog">One Population Proportion Inference</span>.</p>
 <p>In the <strong>Data</strong> section, the <span class="des">Factor Label</span> is <span class="typein">Daily YouTube Use</span>, <span class="des">Success Label</span> is <span class="typein">Yes</span>, <span class="des">Failure Label</span> is <span class="typein">No</span>, <span class="des">Sample Size</span> is <span class="typein">20</span>, and <span class="des"># of Successes</span> is <span class="typein">17</span>. In the <strong>Test of Hypothesis</strong> section, the <span class="dpd">Alternative Hyp. p</span> dropdown is set to <span class="typein">&gt;</span> with value <span class="typein">0.7</span>, the <span class="des">Binomial</span> method is selected, and the <span class="des">Significance Level</span> is left at <span class="typein">0.05</span>.</p>
@@ -2991,7 +3013,7 @@ Figure&nbsp;9.27: Rguroo Advanced Features dialog with Critical Region Graph sel
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference — YouTube (Critical Region)">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-50-contents" aria-controls="callout-50" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-51-contents" aria-controls="callout-51" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3000,7 +3022,7 @@ Rguroo output: One-Population Proportion Inference — YouTube (Critical Region)
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-50" class="callout-50-contents callout-collapse collapse">
+<div id="callout-51" class="callout-51-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/YoutubePropCR_docx/YoutubePropCR.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - YouTube Example (Critical Region)"> </iframe></p>
@@ -3118,7 +3140,7 @@ H_a: p &lt; 0.20
 <p>Use Rguroo’s One-Population Proportion inference function to obtain the critical region, and use it to make a decision at significance level <span class="math inline">\(\alpha = 0.05.\)</span></p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-53-contents" aria-controls="callout-53" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-54-contents" aria-controls="callout-54" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3127,7 +3149,7 @@ H_a: p &lt; 0.20
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-53" class="callout-53-contents callout-collapse collapse">
+<div id="callout-54" class="callout-54-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>We use the same instructions as in the <a href="#solution-pvalue-youtube-binomial">solution</a> of <a href="#prop-inference-youtube">the YouTube example</a> to open the <span class="dialog">One Population Proportion Inference</span>.</p>
 <p>The filled-out dialog is shown in <a href="#fig-esp-test-cr" class="quarto-xref">Figure&nbsp;<span>9.29</span></a>. We input</p>
@@ -3174,7 +3196,7 @@ Figure&nbsp;9.30: Rguroo Advanced Features dialog with Critical Region Graph sel
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference — ESP Card-Guessing (Critical Region)">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-52-contents" aria-controls="callout-52" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-53-contents" aria-controls="callout-53" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3183,7 +3205,7 @@ Rguroo output: One-Population Proportion Inference — ESP Card-Guessing (Critic
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-52" class="callout-52-contents callout-collapse collapse">
+<div id="callout-53" class="callout-53-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/ESP_CardGuessingCR_docx/ESP_CardGuessingCR.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - ESP Card-Guessing Example (Critical Region)"> </iframe></p>
@@ -3220,7 +3242,7 @@ H_a: p \neq 0.36
 <p>Use Rguroo’s One-Population Proportion inference function to obtain the critical region, and use it to make a decision at significance level <span class="math inline">\(\alpha = 0.05.\)</span></p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-55-contents" aria-controls="callout-55" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-56-contents" aria-controls="callout-56" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3229,7 +3251,7 @@ H_a: p \neq 0.36
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-55" class="callout-55-contents callout-collapse collapse">
+<div id="callout-56" class="callout-56-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>We use the same instructions as in the <a href="#solution-pvalue-youtube-binomial">solution</a> of <a href="#prop-inference-youtube">the YouTube example</a> to open the <span class="dialog">One Population Proportion Inference</span>.</p>
 <p>The filled-out dialog is shown in <a href="#fig-social-test-cr" class="quarto-xref">Figure&nbsp;<span>9.32</span></a>. We input</p>
@@ -3278,7 +3300,7 @@ Figure&nbsp;9.33: Rguroo Advanced Features dialog with Critical Region Graph sel
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference — Social Media (Critical Region)">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-54-contents" aria-controls="callout-54" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-55-contents" aria-controls="callout-55" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3287,7 +3309,7 @@ Rguroo output: One-Population Proportion Inference — Social Media (Critical Re
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-54" class="callout-54-contents callout-collapse collapse">
+<div id="callout-55" class="callout-55-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/social_mediaCR_docx/social_mediaCR.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - Social Media Example (Critical Region)"> </iframe></p>
@@ -3391,7 +3413,7 @@ Since $x_{\text{obs}} = 282$ does not fall in the rejection region, we fail to r
 <p><span class="theorem-title"><strong>Example 9.19 (Heavy Chinstrap Penguins: - Exact Binomial (Critical Region))</strong></span> Using the <span class="data">palmer_penguins_Chinstrap</span> dataset (see <a href="#exm-penguins-heavy-pvalue-binomial" class="quarto-xref">Example&nbsp;<span>9.15</span></a> for the full setup and the code book), test whether more than 10% of Chinstrap penguins are heavy (<span class="math inline">\(H_a: p &gt; 0.10\)</span>), using the <strong>critical region approach</strong> at significance level <span class="math inline">\(\alpha = 0.05.\)</span></p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-57-contents" aria-controls="callout-57" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-58-contents" aria-controls="callout-58" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3400,7 +3422,7 @@ Since $x_{\text{obs}} = 282$ does not fall in the rejection region, we fail to r
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-57" class="callout-57-contents callout-collapse collapse">
+<div id="callout-58" class="callout-58-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>We use the same instructions as in the <a href="#penguins-heavy-pvalue-solution">solution</a> of <a href="#exm-penguins-heavy-pvalue-binomial" class="quarto-xref">Example&nbsp;<span>9.15</span></a> to open the <span class="dialog">One Population Proportion Inference</span> dialog:</p>
 <ul>
@@ -3452,7 +3474,7 @@ Figure&nbsp;9.36: Rguroo Advanced Features dialog with Critical Region Graph sel
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference — Heavy Chinstrap Penguins (Critical Region)">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-56-contents" aria-controls="callout-56" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-57-contents" aria-controls="callout-57" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3461,7 +3483,7 @@ Rguroo output: One-Population Proportion Inference — Heavy Chinstrap Penguins 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-56" class="callout-56-contents callout-collapse collapse">
+<div id="callout-57" class="callout-57-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/PenguinsHeavyPropCR_docx/PenguinsHeavyPropCR.html" class="rg-iframe" title="Rguroo output: One Population Proportion Hypothesis Test - Heavy Chinstrap Penguins (Critical Region)"> </iframe></p>
@@ -3570,7 +3592,7 @@ H_a: p &gt; 0.70
 <p>In each case, interpret the probability in the context of the problem.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-61-contents" aria-controls="callout-61" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-62-contents" aria-controls="callout-62" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3579,12 +3601,12 @@ H_a: p &gt; 0.70
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-61" class="callout-61-contents callout-collapse collapse">
+<div id="callout-62" class="callout-62-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. Since the sample size is <span class="math inline">\(n = 20\)</span> and <span class="math inline">\(p = 0.60,\)</span> we have <span class="math inline">\(X \sim \text{Binomial}(20, 0.60).\)</span> Using Rguroo’s probability calculator, we compute <span class="math display">\[P(\text{Type I error}) = P(\text{Reject } H_0 \mid H_0 \text{ is true})\]</span> <span class="math display">\[= P(X \geq 17 \mid p = 0.60).\]</span></p>
 <p>Click to expand the box below to see how to calculate the probability of Type I error.</p>
 <div id="calculating-typeI-error" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px  style='vertical-align:middle;'} Calculating Type I Error Probability">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-60-contents" aria-controls="callout-60" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-61-contents" aria-controls="callout-61" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3593,7 +3615,7 @@ H_a: p &gt; 0.70
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-60" class="callout-60-contents callout-collapse collapse">
+<div id="callout-61" class="callout-61-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Probability-Simulation</strong> toolbox in Rguroo.<br>
@@ -3610,7 +3632,7 @@ H_a: p &gt; 0.70
 <li>(Optional) In the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> textbox, enter the name <span class="typein">TypeI_Error</span> to save this calculation to your Rguroo account.</li>
 </ol>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: Type I error probability for the YouTube test">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-59-contents" aria-controls="callout-59" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-60-contents" aria-controls="callout-60" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3619,7 +3641,7 @@ Rguroo dialog: Type I error probability for the YouTube test
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-59" class="callout-59-contents callout-collapse collapse">
+<div id="callout-60" class="callout-60-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -3703,7 +3725,7 @@ H_a: p &lt; 0.35
 <p>In each case, interpret the probability in the context of the problem.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-63-contents" aria-controls="callout-63" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-64-contents" aria-controls="callout-64" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3712,12 +3734,12 @@ H_a: p &lt; 0.35
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-63" class="callout-63-contents callout-collapse collapse">
+<div id="callout-64" class="callout-64-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. Since the sample size is <span class="math inline">\(n = 50\)</span> and <span class="math inline">\(p = 0.35,\)</span> we have <span class="math inline">\(X \sim \text{Binomial}(50, 0.35).\)</span> Using Rguroo’s probability calculator, we compute <span class="math display">\[P(\text{Type I error}) = P(\text{Reject } H_0 \mid H_0 \text{ is true})\]</span> <span class="math display">\[= P(X \leq 13 \mid p = 0.35).\]</span></p>
 <p>Use the same Rguroo Probability Calculator steps as in the <a href="#calculating-typeI-error">YouTube example</a>, with <span class="des">No.&nbsp;of Trials</span> = 50, <span class="des">Prob. of Success</span> = 0.35, and the direction set to <span class="dpd">Below</span> with value 13:</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: Type I error probability for the physical inactivity test">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-62-contents" aria-controls="callout-62" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-63-contents" aria-controls="callout-63" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3726,7 +3748,7 @@ Rguroo dialog: Type I error probability for the physical inactivity test
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-62" class="callout-62-contents callout-collapse collapse">
+<div id="callout-63" class="callout-63-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -3842,7 +3864,7 @@ Key Result: Maximum Type I Error Occurs at the Boundary Value
 <p><span class="theorem-title"><strong>Example 9.22 (YouTube Use: Finding the Critical Region)</strong></span> In the YouTube Use example (<a href="#exm-youtube-ppss" class="quarto-xref">Example&nbsp;<span>9.1</span></a>), we are testing <span class="math inline">\(H_0: p \leq 0.70\)</span> versus <span class="math inline">\(H_a: p &gt; 0.70,\)</span> where <span class="math inline">\(p\)</span> is the true proportion of students in the district who use YouTube daily. Using a sample of <span class="math inline">\(n = 20\)</span> students and a significance level of <span class="math inline">\(\alpha = 0.05,\)</span> find the critical region for this test.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-67-contents" aria-controls="callout-67" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-68-contents" aria-controls="callout-68" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3851,12 +3873,12 @@ Key Result: Maximum Type I Error Occurs at the Boundary Value
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-67" class="callout-67-contents callout-collapse collapse">
+<div id="callout-68" class="callout-68-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Since the alternative hypothesis is <span class="math inline">\(H_a: p &gt; 0.70,\)</span> large values of <span class="math inline">\(X\)</span> provide evidence in favor of <span class="math inline">\(H_a.\)</span> Therefore, we need a critical region in the upper tail of the binomial distribution. We use Rguroo’s <span class="fun">Probability Calculator</span> and the significance level <span class="math inline">\(\alpha\)</span> to find the boundary value of <span class="math inline">\(X\)</span> that defines this region.</p>
 <p>Click to expand the box below to see how to use the <span class="fun">Probability Calulator</span> function in Rguroo.</p>
 <div id="probability-youtube" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Critical Region Using Calculator — YouTube example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-66-contents" aria-controls="callout-66" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-67-contents" aria-controls="callout-67" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3865,7 +3887,7 @@ Key Result: Maximum Type I Error Occurs at the Boundary Value
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-66" class="callout-66-contents callout-collapse collapse">
+<div id="callout-67" class="callout-67-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li><p>Open the <strong>Probability-Simulation</strong> toolbox</p></li>
@@ -3876,7 +3898,7 @@ Key Result: Maximum Type I Error Occurs at the Boundary Value
 <li><p>Select the checkbox <span class="des">Graph</span> to see a detailed output.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo Discrete Probability Calculator  dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-65-contents" aria-controls="callout-65" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-66-contents" aria-controls="callout-66" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -3885,7 +3907,7 @@ Rguroo Discrete Probability Calculator dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-65" class="callout-65-contents callout-collapse collapse">
+<div id="callout-66" class="callout-66-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -3937,7 +3959,7 @@ X \geq 18.
 <p><span class="theorem-title"><strong>Example 9.23 (Physical Inactivity: Finding the Critical Region)</strong></span> In the Physical Inactivity example (<a href="#exm-physical-inactivity-error" class="quarto-xref">Example&nbsp;<span>9.5</span></a>), we are testing <span class="math inline">\(H_0: p \geq 0.35\)</span> versus <span class="math inline">\(H_a: p &lt; 0.35,\)</span> where <span class="math inline">\(p\)</span> is the true proportion of adults in the population who are physically inactive. Using a sample of <span class="math inline">\(n = 50\)</span> adults and a significance level of <span class="math inline">\(\alpha = 0.05,\)</span> find the critical region for this test.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-68-contents" aria-controls="callout-68" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-69-contents" aria-controls="callout-69" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -3946,7 +3968,7 @@ X \geq 18.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-68" class="callout-68-contents callout-collapse collapse">
+<div id="callout-69" class="callout-69-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Since the alternative hypothesis is <span class="math inline">\(H_a: p &lt; 0.35,\)</span> small values of <span class="math inline">\(X\)</span> provide evidence in favor of <span class="math inline">\(H_a.\)</span> Therefore, we are looking for a critical region in the lower tail of the binomial distribution. We use Rguroo’s Discrete Distributions Probability Calculator with the settings shown in <a href="#fig-inactivity-rejection-dialog" class="quarto-xref">Figure&nbsp;<span>9.43</span></a>:</p>
 <ul>
@@ -3993,7 +4015,7 @@ Figure&nbsp;9.44: Rguroo Probability Calculator Output for the Physical Inactivi
 <p><span class="theorem-title"><strong>Example 9.24 (Social Media as a Primary News Source: Finding the Critical Region)</strong></span> In the Social Media as a Primary News Source example (<a href="#exm-social-media-news-error" class="quarto-xref">Example&nbsp;<span>9.6</span></a>), we are testing <span class="math inline">\(H_0: p = 0.36\)</span> versus <span class="math inline">\(H_a: p \neq 0.36,\)</span> where <span class="math inline">\(p\)</span> is the true proportion of students who use social media as their primary news source. Using a sample of <span class="math inline">\(n = 15\)</span> students and a significance level of <span class="math inline">\(\alpha = 0.05,\)</span> find the critical region for this test.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-69-contents" aria-controls="callout-69" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-70-contents" aria-controls="callout-70" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -4002,7 +4024,7 @@ Figure&nbsp;9.44: Rguroo Probability Calculator Output for the Physical Inactivi
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-69" class="callout-69-contents callout-collapse collapse">
+<div id="callout-70" class="callout-70-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Since the alternative hypothesis is <span class="math inline">\(H_a: p \neq 0.36,\)</span> both unusually small and unusually large values of <span class="math inline">\(X\)</span> provide evidence in favor of <span class="math inline">\(H_a.\)</span> Therefore, we are looking for a two-sided critical region. For a two-sided test at significance level <span class="math inline">\(\alpha = 0.05,\)</span> we split the significance level equally between the two tails, allocating <span class="math inline">\(0.025\)</span> to each tail so that the total Type I error probability is <span class="math inline">\(0.05.\)</span></p>
 <p>We use Rguroo’s Discrete Distributions Probability Calculator with the settings shown in <a href="#fig-social-rejection-dialog" class="quarto-xref">Figure&nbsp;<span>9.45</span></a>:</p>
@@ -4058,7 +4080,7 @@ Therefore, the critical region at significance level $\alpha = 0.05$ is \]</span
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-70-contents" aria-controls="callout-70" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-71-contents" aria-controls="callout-71" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -4067,7 +4089,7 @@ Therefore, the critical region at significance level $\alpha = 0.05$ is \]</span
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-70" class="callout-70-contents callout-collapse collapse">
+<div id="callout-71" class="callout-71-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. <strong>Obtain the <span class="math inline">\(H_a\)</span> support.</strong></p>
 <p>Since <span class="math inline">\(H_a: p &gt; 0.70,\)</span> values of <span class="math inline">\(X\)</span> that are at least as supportive of <span class="math inline">\(H_a\)</span> as <span class="math inline">\(x_{\text{obs}} = 17\)</span> are values greater than or equal to 17. Therefore the <span class="math inline">\(H_a\)</span> support is <span class="math inline">\(\{17, 18, 19, 20\}.\)</span></p>
@@ -4130,7 +4152,7 @@ Figure&nbsp;9.47: Rguroo setup (left) and p-value output (right) for the YouTube
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-71-contents" aria-controls="callout-71" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-72-contents" aria-controls="callout-72" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -4139,7 +4161,7 @@ Figure&nbsp;9.47: Rguroo setup (left) and p-value output (right) for the YouTube
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-71" class="callout-71-contents callout-collapse collapse">
+<div id="callout-72" class="callout-72-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. <strong>Obtain the <span class="math inline">\(H_a\)</span> support.</strong></p>
 <p>Since <span class="math inline">\(H_a: p &lt; 0.35,\)</span> values of <span class="math inline">\(X\)</span> that are at least as supportive of <span class="math inline">\(H_a\)</span> as <span class="math inline">\(x_{\text{obs}} = 10\)</span> are values less than or equal to 10. Therefore the <span class="math inline">\(H_a\)</span> support is <span class="math inline">\(\{0, 1, \ldots, 10\}.\)</span></p>
@@ -4202,7 +4224,7 @@ Figure&nbsp;9.48: Rguroo setup (left) and p-value output (right) for the Physica
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-72-contents" aria-controls="callout-72" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-73-contents" aria-controls="callout-73" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -4211,7 +4233,7 @@ Figure&nbsp;9.48: Rguroo setup (left) and p-value output (right) for the Physica
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-72" class="callout-72-contents callout-collapse collapse">
+<div id="callout-73" class="callout-73-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. <strong>Obtain the <span class="math inline">\(H_a\)</span> support.</strong></p>
 <p>Since <span class="math inline">\(H_a: p \neq 0.36,\)</span> values of <span class="math inline">\(X\)</span> that are at least as supportive of <span class="math inline">\(H_a\)</span> as the observed value <span class="math inline">\(x_{\text{obs}} = 9\)</span> are those that are at least as unlikely as <span class="math inline">\(x_{\text{obs}} = 9\)</span> under <span class="math inline">\(H_0.\)</span> That is, the <span class="math inline">\(H_a\)</span> support consists of <span class="math inline">\(x_{\text{obs}} = 9\)</span> and all values <span class="math inline">\(x\)</span> for which <span class="math display">\[
@@ -4383,7 +4405,7 @@ H_0:p=p_0
 </div>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-75-contents" aria-controls="callout-75" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-76-contents" aria-controls="callout-76" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -4392,7 +4414,7 @@ H_0:p=p_0
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-75" class="callout-75-contents callout-collapse collapse">
+<div id="callout-76" class="callout-76-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>For each candidate value of <span class="math inline">\(p_0\)</span> in the grid, we compute the two-sided p-value using the binomial distribution <span class="math inline">\(X \sim \text{Binomial}(20, p_0).\)</span> The p-value is the probability of observing values of <span class="math inline">\(X\)</span> that are at least as supportive of <span class="math inline">\(H_a\)</span> as the observed value <span class="math inline">\(x_{\text{obs}}=17,\)</span> assuming <span class="math inline">\(H_0\)</span> is true. We then compare each p-value to <span class="math inline">\(\alpha = 0.05\)</span> to decide whether to reject or fail to reject <span class="math inline">\(H_0.\)</span></p>
 <table class="caption-top table">
@@ -4556,7 +4578,7 @@ Large Sample Confidence Interval for a Population Proportion
 </ol>
 </div>
 <div id="solution-inactivity-ci-large-sample" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-81-contents" aria-controls="callout-81" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-82-contents" aria-controls="callout-82" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -4565,11 +4587,11 @@ Large Sample Confidence Interval for a Population Proportion
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-81" class="callout-81-contents callout-collapse collapse">
+<div id="callout-82" class="callout-82-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo to obtain a large sample normal confidence interval for this problem.</p>
 <div id="prop-ci-normal-youtube" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Large Sample Normal Confidence Interval - Physical Inactivity example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-79-contents" aria-controls="callout-79" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-80-contents" aria-controls="callout-80" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4578,7 +4600,7 @@ Large Sample Confidence Interval for a Population Proportion
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-79" class="callout-79-contents callout-collapse collapse">
+<div id="callout-80" class="callout-80-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li><p>Open the <strong>Analytics</strong> toolbox in Rguroo.</p></li>
@@ -4600,7 +4622,7 @@ Large Sample Confidence Interval for a Population Proportion
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">YoutubenormalCi</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo One-Population Proportion dialogs">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-78-contents" aria-controls="callout-78" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-79-contents" aria-controls="callout-79" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4609,7 +4631,7 @@ Rguroo One-Population Proportion dialogs
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-78" class="callout-78-contents callout-collapse collapse">
+<div id="callout-79" class="callout-79-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -4629,7 +4651,7 @@ Rguroo One-Population Proportion dialogs
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference Output - Physical Activity">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-80-contents" aria-controls="callout-80" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-81-contents" aria-controls="callout-81" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4638,7 +4660,7 @@ Rguroo output: One-Population Proportion Inference Output - Physical Activity
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-80" class="callout-80-contents callout-collapse collapse">
+<div id="callout-81" class="callout-81-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/Physical_activity_ci_normal_docx/Physical_activity_ci_normal.html" class="rg-iframe" title="Rguroo output: One Population Proportion Large Sample Normal CI - Physical Activity Example"> </iframe></p>
@@ -4683,7 +4705,7 @@ H_a: p \neq 0.36.
 <p>Based on the confidence interval that you obtained in part (b), is <span class="math inline">\(p=0.36\)</span> a plausible value for the true proportion of students at the university who get most of their news from social media? How does your conclusion here compare to the conclusion from the hypothesis test in <a href="#exm-social-media-pvalue-large-sample" class="quarto-xref">Example&nbsp;<span>9.8</span></a>?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-84-contents" aria-controls="callout-84" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-85-contents" aria-controls="callout-85" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -4692,7 +4714,7 @@ H_a: p \neq 0.36.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-84" class="callout-84-contents callout-collapse collapse">
+<div id="callout-85" class="callout-85-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. <span class="math display">\[n\hat{p}_{\text{obs}} = 35 \times 0.6 = 21 \geq 10, \;
 \text{and} \,
@@ -4711,7 +4733,7 @@ n(1-\hat{p}_{\text{obs}}) = 35 \times 0.4 = 14 \geq 10.\]</span></p>
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference Output - Social Media">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-83-contents" aria-controls="callout-83" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-84-contents" aria-controls="callout-84" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4720,7 +4742,7 @@ Rguroo output: One-Population Proportion Inference Output - Social Media
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-83" class="callout-83-contents callout-collapse collapse">
+<div id="callout-84" class="callout-84-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/socialNormalCI_docx/1_Population_Prop_3.html" class="rg-iframe" title="Rguroo output: One Population Proportion Large Sample Normal CI - Social Media Example"> </iframe></p>
@@ -4768,7 +4790,7 @@ H_a:p\neq p_0,
 </div>
 </div>
 <div id="solution-gss-ci-large-sample" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-89-contents" aria-controls="callout-89" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-90-contents" aria-controls="callout-90" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -4777,7 +4799,7 @@ H_a:p\neq p_0,
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-89" class="callout-89-contents callout-collapse collapse">
+<div id="callout-90" class="callout-90-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. Checking the 10-10 rule:</p>
 <p><span class="math display">\[
@@ -4790,7 +4812,7 @@ n(1-\hat{p}_{\text{obs}})
 \]</span> Both values satisfy the 10-10 rule. Therefore, the large sample normal approximation is appropriate.</p>
 <p>b. Click to see Rguroo instructions for obtaining a confidence interval:</p>
 <div id="prop-inference-gss2024-CI-ls" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Large Sample Normal Confidence Interval — Marijuana Legalization Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-87-contents" aria-controls="callout-87" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-88-contents" aria-controls="callout-88" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4799,7 +4821,7 @@ n(1-\hat{p}_{\text{obs}})
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-87" class="callout-87-contents callout-collapse collapse">
+<div id="callout-88" class="callout-88-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">GSS2024</span> dataset into your Rguroo account, as shown in <a href="#Importing-GSS2024-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
@@ -4819,7 +4841,7 @@ n(1-\hat{p}_{\text{obs}})
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">GSS2024PropCI</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo One-Population Proportion dialog">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-86-contents" aria-controls="callout-86" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-87-contents" aria-controls="callout-87" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4828,7 +4850,7 @@ Rguroo One-Population Proportion dialog
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-86" class="callout-86-contents callout-collapse collapse">
+<div id="callout-87" class="callout-87-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The following is a screenshot of the <span class="dialog">One Population Proportion Inference</span> dialog for obtaining the large sample normal confidence interval for this example.</p>
 <div class="cell">
@@ -4849,7 +4871,7 @@ Rguroo One-Population Proportion dialog
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference Output - Marijuana Legalization">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-88-contents" aria-controls="callout-88" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-89-contents" aria-controls="callout-89" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4858,7 +4880,7 @@ Rguroo output: One-Population Proportion Inference Output - Marijuana Legalizati
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-88" class="callout-88-contents callout-collapse collapse">
+<div id="callout-89" class="callout-89-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/GSS2024NormalCI_docx/GSS2024NormalCI.html" class="rg-iframe" title="Rguroo output: One Population Proportion Large Sample Normal CI - Marijuana Legalization Example"> </iframe></p>
@@ -4887,7 +4909,7 @@ Rguroo output: One-Population Proportion Inference Output - Marijuana Legalizati
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-93-contents" aria-controls="callout-93" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-94-contents" aria-controls="callout-94" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -4896,7 +4918,7 @@ Rguroo output: One-Population Proportion Inference Output - Marijuana Legalizati
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-93" class="callout-93-contents callout-collapse collapse">
+<div id="callout-94" class="callout-94-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. To check whether the large sample normal approximation is appropriate, we apply the 10-10 rule: <span class="math display">\[
 \begin{aligned}
@@ -4908,7 +4930,7 @@ n(1-\hat{p}_{\text{obs}})
 \]</span> The second condition is not satisfied because there are only 3 observed failures. Therefore, the large sample normal approximation is not appropriate for this example.</p>
 <p>b. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo to obtain an exact binomial confidence interval for this problem.</p>
 <div id="prop-ci-binomial-youtube" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Exact binomial confidence interval - YouTube example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-91-contents" aria-controls="callout-91" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-92-contents" aria-controls="callout-92" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4917,7 +4939,7 @@ n(1-\hat{p}_{\text{obs}})
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-91" class="callout-91-contents callout-collapse collapse">
+<div id="callout-92" class="callout-92-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li><p>Open the <strong>Analytics</strong> toolbox in Rguroo.</p></li>
@@ -4939,7 +4961,7 @@ n(1-\hat{p}_{\text{obs}})
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">YoutubeBinomCi</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo One-Population Proportion dialogs">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-90-contents" aria-controls="callout-90" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-91-contents" aria-controls="callout-91" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4948,7 +4970,7 @@ Rguroo One-Population Proportion dialogs
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-90" class="callout-90-contents callout-collapse collapse">
+<div id="callout-91" class="callout-91-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -4968,7 +4990,7 @@ Rguroo One-Population Proportion dialogs
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference Output - YouTube">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-92-contents" aria-controls="callout-92" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-93-contents" aria-controls="callout-93" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -4977,7 +4999,7 @@ Rguroo output: One-Population Proportion Inference Output - YouTube
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-92" class="callout-92-contents callout-collapse collapse">
+<div id="callout-93" class="callout-93-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/YoutubeBinomCi_docx/YoutubeBinomCi.html" class="rg-iframe" title="Rguroo output: One Population Proportion Exact Binomial CI - Youtube Example"> </iframe></p>
@@ -5051,7 +5073,7 @@ b\. The large sample normal approximation 95% confidence interval for this examp
 <p><span class="theorem-title"><strong>Example 9.33 (Social Media as a Primary News Source: Exact Binomial Confidence Interval)</strong></span> Recall <a href="#exm-social-media-news-ppss" class="quarto-xref">Example&nbsp;<span>9.3</span></a>. A sample of <span class="math inline">\(n = 15\)</span> students produced <span class="math inline">\(x_{\text{obs}} = 9\)</span> who reported using social media as their primary news source, giving a sample proportion of <span class="math inline">\(\hat{p}_{\text{obs}} = 9/15 = 0.60.\)</span> Use Rguroo’s <span class="fun">One-Population Proportion</span> inference function to construct a 95% exact binomial confidence interval for the true proportion of students at the university who get most of their news from social media, and interpret the interval in the context of the problem.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-95-contents" aria-controls="callout-95" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-96-contents" aria-controls="callout-96" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -5060,7 +5082,7 @@ b\. The large sample normal approximation 95% confidence interval for this examp
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-95" class="callout-95-contents callout-collapse collapse">
+<div id="callout-96" class="callout-96-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The following is a screenshot of the <span class="dialog">One Population Proportion Inference</span> for obtaining the exact binomial confidence interval for this example.</p>
 <div class="cell">
@@ -5075,7 +5097,7 @@ b\. The large sample normal approximation 95% confidence interval for this examp
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference Output - Social Media">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-94-contents" aria-controls="callout-94" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-95-contents" aria-controls="callout-95" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -5084,7 +5106,7 @@ Rguroo output: One-Population Proportion Inference Output - Social Media
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-94" class="callout-94-contents callout-collapse collapse">
+<div id="callout-95" class="callout-95-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/socialBinomCI_docx/socialBinomCI.html" class="rg-iframe" title="Rguroo output: One Population Proportion Large Sample Normal CI - Social Media Example"> </iframe></p>
@@ -5167,7 +5189,7 @@ marijuana is between 0.679 (67.9%) and 0.769 (76.9%).
 </div>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-97-contents" aria-controls="callout-97" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-98-contents" aria-controls="callout-98" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -5176,7 +5198,7 @@ marijuana is between 0.679 (67.9%) and 0.769 (76.9%).
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-97" class="callout-97-contents callout-collapse collapse">
+<div id="callout-98" class="callout-98-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Follow the same steps as in the <a href="#solution-gss-ci-large-sample">solution</a> of <a href="#exm-gss-ci-large-sample" class="quarto-xref">Example&nbsp;<span>9.31</span></a> to open the <span class="dialog">One Population Proportion Inference</span> dialog and select the <span class="data">palmer_penguins_Chinstrap</span> dataset. Then select</p>
 <ul>
@@ -5197,7 +5219,7 @@ marijuana is between 0.679 (67.9%) and 0.769 (76.9%).
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: One-Population Proportion Inference Output - Heavy Chinstrap Penguins">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-96-contents" aria-controls="callout-96" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-97-contents" aria-controls="callout-97" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -5206,7 +5228,7 @@ Rguroo output: One-Population Proportion Inference Output - Heavy Chinstrap Peng
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-96" class="callout-96-contents callout-collapse collapse">
+<div id="callout-97" class="callout-97-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/PenguinsHeavyPropCI_docx/PenguinsHeavyPropCI.html" class="rg-iframe" title="Rguroo output: One Population Proportion Exact Binomial CI - Heavy Chinstrap Penguins Example"> </iframe></p>
@@ -5446,7 +5468,7 @@ H_a: p_1 - p_2 \neq 0
 <p><span class="theorem-title"><strong>Example 9.35 (Schema-Based Instruction: Stating Hypotheses)</strong></span> Researchers want to know whether a new schema-based instructional approach improves seventh-grade students’ mastery of proportional reasoning compared to traditional instruction. They randomly assign <span class="math inline">\(n_1=50\)</span> students to the new approach and <span class="math inline">\(n_2=50\)</span> students to traditional instruction. Let <span class="math inline">\(p_1\)</span> represent the proportion of all students who would achieve mastery under the new approach, and <span class="math inline">\(p_2\)</span> represent the proportion who would achieve mastery under traditional instruction. State the appropriate null and alternative hypotheses to address the research question.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-98-contents" aria-controls="callout-98" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-99-contents" aria-controls="callout-99" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -5455,7 +5477,7 @@ H_a: p_1 - p_2 \neq 0
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-98" class="callout-98-contents callout-collapse collapse">
+<div id="callout-99" class="callout-99-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Since the researchers want to know whether the new approach <em>improves</em> mastery (that is, whether <span class="math inline">\(p_1 &gt; p_2\)</span>), this is a Case 1 situation. The hypotheses are:</p>
 <p><span class="math display">\[
@@ -5472,7 +5494,7 @@ H_a: p_1 &gt; p_2 \quad \text{or equivalently} \quad H_a: p_1 - p_2 &gt; 0
 <p><span class="theorem-title"><strong>Example 9.36 (Text Message Reminders: Stating Hypotheses)</strong></span> Researchers are piloting a text message reminder system for diabetes patients. They want to know whether daily text reminders improve medication adherence compared to standard care, but they’re also open to the possibility that the reminders might perform worse (perhaps by being annoying or overwhelming). They randomly assign <span class="math inline">\(n_1=40\)</span> patients to receive text reminders and <span class="math inline">\(n_2=50\)</span> patients to receive standard care. Let <span class="math inline">\(p_1\)</span> represent the proportion of all patients who would have good adherence with text reminders, and <span class="math inline">\(p_2\)</span> represent the proportion who would have good adherence with standard care. State the appropriate null and alternative hypotheses.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-99-contents" aria-controls="callout-99" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-100-contents" aria-controls="callout-100" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -5481,7 +5503,7 @@ H_a: p_1 &gt; p_2 \quad \text{or equivalently} \quad H_a: p_1 - p_2 &gt; 0
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-99" class="callout-99-contents callout-collapse collapse">
+<div id="callout-100" class="callout-100-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Since the researchers have no strong directional prediction and want to detect a difference in either direction, this is a Case 3 situation. The hypotheses are:</p>
 <p><span class="math display">\[
@@ -5498,7 +5520,7 @@ H_a: p_1 \neq p_2 \quad \text{or equivalently} \quad H_a: p_1 - p_2 \neq 0
 <p><span class="theorem-title"><strong>Example 9.37 (Smoking Cessation: Stating Hypotheses)</strong></span> A workplace wellness program is comparing two approaches to smoking cessation. Employees are randomly assigned to either receive free nicotine patches (60 employees - Group 1) or participate in a self-guided quitting program (60 employees - Group 2). However, the researchers believe that the self-guided approach might actually be more effective because it emphasizes personal commitment and doesn’t rely on external aids. Let <span class="math inline">\(p_1\)</span> represent the proportion of all employees who would quit smoking with nicotine patches, and <span class="math inline">\(p_2\)</span> represent the proportion who would quit with the self-guided approach. State the appropriate null and alternative hypotheses to test whether the self-guided approach is more effective.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-100-contents" aria-controls="callout-100" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-101-contents" aria-controls="callout-101" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -5507,7 +5529,7 @@ H_a: p_1 \neq p_2 \quad \text{or equivalently} \quad H_a: p_1 - p_2 \neq 0
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-100" class="callout-100-contents callout-collapse collapse">
+<div id="callout-101" class="callout-101-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Since the researchers want to test whether the self-guided approach is <em>more effective</em> than nicotine patches (that is, whether <span class="math inline">\(p_2 &gt; p_1,\)</span> or equivalently <span class="math inline">\(p_1 &lt; p_2\)</span>), this is a Case 2 situation. The hypotheses are:</p>
 <p><span class="math display">\[
@@ -5524,7 +5546,7 @@ H_a: p_1 &lt; p_2 \quad \text{or equivalently} \quad H_a: p_1 - p_2 &lt; 0
 <p><span class="theorem-title"><strong>Example 9.38 (GSS 2024: Gender and Marijuana Legalization)</strong></span> The General Social Survey (GSS) is a long-running national survey that monitors societal change and studies the growing complexity of American society. In a representative sample from the GSS 2024 data, there are <span class="math inline">\(n_1=204\)</span> females and <span class="math inline">\(n_2=184\)</span> males who were asked whether they support the legalization of marijuana. Of the 204 females, 142 said they support legalization. Of the 184 males, 140 said they support legalization. Researchers want to know whether this sample provides evidence that the proportion of females who support legalization differs from the proportion of males who support legalization. Let <span class="math inline">\(p_1\)</span> represent the proportion of females in the population who support legalization, and <span class="math inline">\(p_2\)</span> represent the proportion of males who support legalization. State the appropriate null and alternative hypotheses.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-101-contents" aria-controls="callout-101" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-102-contents" aria-controls="callout-102" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -5533,7 +5555,7 @@ H_a: p_1 &lt; p_2 \quad \text{or equivalently} \quad H_a: p_1 - p_2 &lt; 0
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-101" class="callout-101-contents callout-collapse collapse">
+<div id="callout-102" class="callout-102-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Since the researchers want to know whether the proportions <em>differ</em> (in either direction) without specifying which gender should have higher support, this is a Case 3 situation. The hypotheses are:</p>
 <p><span class="math display">\[
@@ -5593,7 +5615,7 @@ H_a: p_1 \neq p_2 \quad \text{or equivalently} \quad H_a: p_1 - p_2 \neq 0
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-102-contents" aria-controls="callout-102" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-103-contents" aria-controls="callout-103" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -5602,7 +5624,7 @@ H_a: p_1 \neq p_2 \quad \text{or equivalently} \quad H_a: p_1 - p_2 \neq 0
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-102" class="callout-102-contents callout-collapse collapse">
+<div id="callout-103" class="callout-103-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. <strong>Sample proportions.</strong></p>
 <p><span class="math display">\[\hat{p}_1 = \frac{34}{50} = 0.68, \qquad \hat{p}_2 = \frac{24}{50} = 0.48, \qquad \hat{p}_1 - \hat{p}_2 = 0.20.\]</span></p>
@@ -5858,7 +5880,7 @@ H_a: p_1 - p_2 &gt; 0.
 </ol>
 </div>
 <div id="schema-test-pvalue" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-108-contents" aria-controls="callout-108" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-109-contents" aria-controls="callout-109" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -5867,7 +5889,7 @@ H_a: p_1 - p_2 &gt; 0.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-108" class="callout-108-contents callout-collapse collapse">
+<div id="callout-109" class="callout-109-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. As discussed in <a href="#sec-data-stat-dist" class="quarto-xref"><span>Section 9.7.2</span></a>, assuming <span class="math inline">\(p_1 = p_2,\)</span> the statistic <span class="math inline">\(\hat{p}_1 - \hat{p}_2\)</span> is approximately normally distributed with mean 0 and standard error 0.0987. The standard error is reported in the Rguroo output. Since <span class="math inline">\(H_a:p_1-p_2&gt;0,\)</span> differences that are at least as large as the observed difference of <span class="math inline">\(0.20\)</span> provide at least as much support for <span class="math inline">\(H_a.\)</span> Therefore, the p-value is the probability of observing a difference of <span class="math inline">\(0.20\)</span> or greater,</p>
 <p><span class="math display">\[
@@ -5875,7 +5897,7 @@ H_a: p_1 - p_2 &gt; 0.
 \]</span> See <a href="#fig-pvalue-schema" class="quarto-xref">Figure&nbsp;<span>9.52</span></a>.</p>
 <p>b. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo to answer this question.</p>
 <div id="prop-inference-Schema" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-Population Proportion Hypothesis Test: Schema-Based Instruction Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-106-contents" aria-controls="callout-106" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-107-contents" aria-controls="callout-107" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -5884,7 +5906,7 @@ H_a: p_1 - p_2 &gt; 0.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-106" class="callout-106-contents callout-collapse collapse">
+<div id="callout-107" class="callout-107-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li><p>Open the <strong>Analytics</strong> toolbox in Rguroo.</p></li>
@@ -5924,7 +5946,7 @@ H_a: p_1 - p_2 &gt; 0.
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">SchemaProp2</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo Two-Population Proportion dialogs for the Schema-Based Instruction example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-105-contents" aria-controls="callout-105" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-106-contents" aria-controls="callout-106" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -5933,7 +5955,7 @@ Rguroo Two-Population Proportion dialogs for the Schema-Based Instruction exampl
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-105" class="callout-105-contents callout-collapse collapse">
+<div id="callout-106" class="callout-106-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -5953,7 +5975,7 @@ Rguroo Two-Population Proportion dialogs for the Schema-Based Instruction exampl
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Inference - Schema-Based Instruction">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-107-contents" aria-controls="callout-107" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-108-contents" aria-controls="callout-108" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -5962,7 +5984,7 @@ Rguroo output: Two-Population Proportion Inference - Schema-Based Instruction
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-107" class="callout-107-contents callout-collapse collapse">
+<div id="callout-108" class="callout-108-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/SchemaProp2pvalue_docx/SchemaProp2pvalue.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion Hypothesis test - Schema-Based Instruction Example"> </iframe></p>
@@ -6009,7 +6031,7 @@ H_a: p_1 - p_2 &gt; 0.
 </ol>
 </div>
 <div id="sol_schema-test-cr" class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-112-contents" aria-controls="callout-112" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-113-contents" aria-controls="callout-113" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -6018,11 +6040,11 @@ H_a: p_1 - p_2 &gt; 0.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-112" class="callout-112-contents callout-collapse collapse">
+<div id="callout-113" class="callout-113-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo to answer this question.</p>
 <div id="prop-inference-Schema" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-Population Proportion Hypothesis Test: Schema-Based Instruction Example (Critical region Approach)">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-110-contents" aria-controls="callout-110" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-111-contents" aria-controls="callout-111" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6031,7 +6053,7 @@ H_a: p_1 - p_2 &gt; 0.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-110" class="callout-110-contents callout-collapse collapse">
+<div id="callout-111" class="callout-111-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li><p>Open the <strong>Analytics</strong> toolbox in Rguroo.</p></li>
@@ -6076,7 +6098,7 @@ H_a: p_1 - p_2 &gt; 0.
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">SchemaProp2cr</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo Two-Population Proportion dialogs for the Schema-Based Instruction example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-109-contents" aria-controls="callout-109" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-110-contents" aria-controls="callout-110" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6085,7 +6107,7 @@ Rguroo Two-Population Proportion dialogs for the Schema-Based Instruction exampl
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-109" class="callout-109-contents callout-collapse collapse">
+<div id="callout-110" class="callout-110-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -6105,7 +6127,7 @@ Rguroo Two-Population Proportion dialogs for the Schema-Based Instruction exampl
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Inference - Schema-Based Instruction">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-111-contents" aria-controls="callout-111" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-112-contents" aria-controls="callout-112" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6114,7 +6136,7 @@ Rguroo output: Two-Population Proportion Inference - Schema-Based Instruction
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-111" class="callout-111-contents callout-collapse collapse">
+<div id="callout-112" class="callout-112-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/SchemaProp2_docx/SchemaProp2pvalue.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion Hypothesis test - Schema-Based Instruction Example"> </iframe></p>
@@ -6199,7 +6221,7 @@ H_a: p_1 - p_2 &lt; 0.
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-114-contents" aria-controls="callout-114" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-115-contents" aria-controls="callout-115" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -6208,7 +6230,7 @@ H_a: p_1 - p_2 &lt; 0.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-114" class="callout-114-contents callout-collapse collapse">
+<div id="callout-115" class="callout-115-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. As discussed in <a href="#sec-data-stat-dist" class="quarto-xref"><span>Section 9.7.2</span></a>, assuming <span class="math inline">\(p_1 = p_2,\)</span> the statistic <span class="math inline">\(\hat{p}_1 - \hat{p}_2\)</span> is approximately normally distributed with mean 0 and standard error 0.09083. Note that this standard error is reported in the Rguroo output.</p>
 <p>The <span class="math inline">\(p\)</span>-value is the probability of observing a difference at least as small as the observed difference of <span class="math inline">\(-0.10,\)</span> assuming <span class="math inline">\(p_1 = p_2\)</span>: <span class="math display">\[
@@ -6231,7 +6253,7 @@ Figure&nbsp;9.55: Rguroo input setup comparing quit-smoking success rates for ni
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Inference - Smoking Cessation Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-113-contents" aria-controls="callout-113" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-114-contents" aria-controls="callout-114" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6240,7 +6262,7 @@ Rguroo output: Two-Population Proportion Inference - Smoking Cessation Example
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-113" class="callout-113-contents callout-collapse collapse">
+<div id="callout-114" class="callout-114-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/smoking_prop2_pvalue_docx/smoking_prop2_pvalue.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion Hypothesis Test - Smoking Cessation Example"> </iframe></p>
@@ -6287,7 +6309,7 @@ H_a: p_1 - p_2 &lt; 0.
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-116-contents" aria-controls="callout-116" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-117-contents" aria-controls="callout-117" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -6296,7 +6318,7 @@ H_a: p_1 - p_2 &lt; 0.
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-116" class="callout-116-contents callout-collapse collapse">
+<div id="callout-117" class="callout-117-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. To perform this hypothesis test in Rguroo, follow the same steps given in the <a href="#exm-schema-test-cr">solution</a> of <a href="#exm-schema-test-cr" class="quarto-xref">Example&nbsp;<span>9.41</span></a>. One difference is that in the <span class="tab">Test of Hypothesis</span> tab, for <span class="des">Alternative Hypothesis p1 − p2</span>, you should select the <span class="typein">&lt;</span> (less than) option because this is a left-tailed test, and set the <span class="des">Significance Level</span> to <span class="typein">0.10</span>. In addition, the values in the Basics dialog of <span class="dialog">Two Population Proportion Inference</span> and in the <span class="tab">Data Summary</span> tab should match those shown in <a href="#fig-smoking-inputs1" class="quarto-xref">Figure&nbsp;<span>9.57</span></a>.</p>
 <div class="cell">
@@ -6315,7 +6337,7 @@ Figure&nbsp;9.57: Rguroo input setup comparing quit-smoking success rates for ni
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Inference - Smoking Cessation Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-115-contents" aria-controls="callout-115" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-116-contents" aria-controls="callout-116" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6324,7 +6346,7 @@ Rguroo output: Two-Population Proportion Inference - Smoking Cessation Example
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-115" class="callout-115-contents callout-collapse collapse">
+<div id="callout-116" class="callout-116-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/smoking_prop2_cr_docx/smoking_prop2_cr.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion Hypothesis Test - Smoking Cessation Example"> </iframe></p>
@@ -6419,7 +6441,7 @@ H_a: p_1 - p_2 \neq 0
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-118-contents" aria-controls="callout-118" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-119-contents" aria-controls="callout-119" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -6428,7 +6450,7 @@ H_a: p_1 - p_2 \neq 0
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-118" class="callout-118-contents callout-collapse collapse">
+<div id="callout-119" class="callout-119-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. The <span class="math inline">\(p\)</span>-value is the probability of observing an absolute difference at least as large as the observed difference of <span class="math inline">\(0.24,\)</span> assuming <span class="math inline">\(p_1 = p_2\)</span>: <span class="math display">\[
 \text{p-value} = P(|\hat{p}_1 - \hat{p}_2| \geq 0.24), \;\text{assuming}\;  p_1 = p_2.
@@ -6450,7 +6472,7 @@ Figure&nbsp;9.60: Rguroo input setup comparing success rates for text reminders 
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Inference - Text Message Reminder Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-117-contents" aria-controls="callout-117" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-118-contents" aria-controls="callout-118" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6459,7 +6481,7 @@ Rguroo output: Two-Population Proportion Inference - Text Message Reminder Examp
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-117" class="callout-117-contents callout-collapse collapse">
+<div id="callout-118" class="callout-118-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/text_prop2_pvalue_docx/text_prop2_pvalue.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion Hypothesis Test- Text Message Example"> </iframe></p>
@@ -6506,7 +6528,7 @@ H_a: p_1 - p_2 \neq 0
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-120-contents" aria-controls="callout-120" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-121-contents" aria-controls="callout-121" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -6515,7 +6537,7 @@ H_a: p_1 - p_2 \neq 0
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-120" class="callout-120-contents callout-collapse collapse">
+<div id="callout-121" class="callout-121-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. To perform this hypothesis test in Rguroo, follow the same steps given in the solution of <a href="#exm-schema-test-cr" class="quarto-xref">Example&nbsp;<span>9.41</span></a>. One difference is that in the <span class="tab">Test of Hypothesis</span> tab, for <span class="des">Alternative Hypothesis p1 − p2</span>, you should select the <span class="typein">!=</span> (not equal to) option because this is a two-tailed test, and set the <span class="des">Significance Level</span> to 0.05. In addition, the values in the Basics dialog of <span class="dialog">Two Population Proportion Inference</span> and in the <span class="tab">Data Summary</span> tab should match those shown in <a href="#fig-text-test-pvalue2" class="quarto-xref">Figure&nbsp;<span>9.62</span></a>.</p>
 <div class="cell">
@@ -6534,7 +6556,7 @@ Figure&nbsp;9.62: Rguroo input setup comparing success rates for text reminders 
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Inference - Text Message Reminder Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-119-contents" aria-controls="callout-119" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-120-contents" aria-controls="callout-120" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6543,7 +6565,7 @@ Rguroo output: Two-Population Proportion Inference - Text Message Reminder Examp
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-119" class="callout-119-contents callout-collapse collapse">
+<div id="callout-120" class="callout-120-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/text_prop2_cr_docx/text_prop2_cr.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion Hypothesis Test- Text Message Example"> </iframe></p>
@@ -6589,7 +6611,7 @@ Figure&nbsp;9.63: Critical region for the text messaging example with <span clas
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-124-contents" aria-controls="callout-124" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-125-contents" aria-controls="callout-125" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -6598,7 +6620,7 @@ Figure&nbsp;9.63: Critical region for the text messaging example with <span clas
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-124" class="callout-124-contents callout-collapse collapse">
+<div id="callout-125" class="callout-125-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. The null and alternative hypotheses are:</p>
 <p><span class="math display">\[
@@ -6609,7 +6631,7 @@ H_a: p_1 - p_2 \neq 0,
 \]</span></p>
 <p>Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo to answer this question.</p>
 <div id="prop2-inference-gss2024" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-Population proportion hypothesis test - Marijuana Legalization Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-122-contents" aria-controls="callout-122" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-123-contents" aria-controls="callout-123" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6618,7 +6640,7 @@ H_a: p_1 - p_2 \neq 0,
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-122" class="callout-122-contents callout-collapse collapse">
+<div id="callout-123" class="callout-123-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">GSS2024</span> dataset into your Rguroo account, as shown in <a href="#Importing-GSS2024-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
@@ -6646,7 +6668,7 @@ H_a: p_1 - p_2 \neq 0,
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">GSS2024Prop2</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo Two-Population Proportion Inference and Advanced Features dialogs for the Marijuana Legalization example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-121-contents" aria-controls="callout-121" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-122-contents" aria-controls="callout-122" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6655,7 +6677,7 @@ Rguroo Two-Population Proportion Inference and Advanced Features dialogs for the
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-121" class="callout-121-contents callout-collapse collapse">
+<div id="callout-122" class="callout-122-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -6675,7 +6697,7 @@ Rguroo Two-Population Proportion Inference and Advanced Features dialogs for the
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Inference - Marijuana Legalization Example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-123-contents" aria-controls="callout-123" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-124-contents" aria-controls="callout-124" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6684,7 +6706,7 @@ Rguroo output: Two-Population Proportion Inference - Marijuana Legalization Exam
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-123" class="callout-123-contents callout-collapse collapse">
+<div id="callout-124" class="callout-124-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/GSS2024Prop2_docx/GSS2024Prop2.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion Hypothesis Test - Marijuana Example"> </iframe></p>
@@ -6864,7 +6886,7 @@ Large Sample Confidence Interval for <span class="math inline">\(p_1 - p_2\)</sp
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-130-contents" aria-controls="callout-130" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-131-contents" aria-controls="callout-131" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -6873,7 +6895,7 @@ Large Sample Confidence Interval for <span class="math inline">\(p_1 - p_2\)</sp
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-130" class="callout-130-contents callout-collapse collapse">
+<div id="callout-131" class="callout-131-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. We check the large sample conditions using the individual sample proportions:</p>
 <ul>
@@ -6883,7 +6905,7 @@ Large Sample Confidence Interval for <span class="math inline">\(p_1 - p_2\)</sp
 <p>All four conditions are satisfied, so the large-sample normal approximation is appropriate for constructing the confidence interval.</p>
 <p>b. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo to obtain a large sample confidence interval for this problem.</p>
 <div id="prop-ci-two-prop-schema" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-population large sample confidence interval - Schema example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-128-contents" aria-controls="callout-128" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-129-contents" aria-controls="callout-129" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6892,7 +6914,7 @@ Large Sample Confidence Interval for <span class="math inline">\(p_1 - p_2\)</sp
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-128" class="callout-128-contents callout-collapse collapse">
+<div id="callout-129" class="callout-129-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li><p>Open the <strong>Analytics</strong> toolbox in Rguroo.</p></li>
@@ -6918,7 +6940,7 @@ Large Sample Confidence Interval for <span class="math inline">\(p_1 - p_2\)</sp
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">SchemaCI</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo Two-Population Proportion dialog for Schema-Based Instruction confidence interval">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-127-contents" aria-controls="callout-127" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-128-contents" aria-controls="callout-128" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6927,7 +6949,7 @@ Rguroo Two-Population Proportion dialog for Schema-Based Instruction confidence 
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-127" class="callout-127-contents callout-collapse collapse">
+<div id="callout-128" class="callout-128-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -6947,7 +6969,7 @@ Rguroo Two-Population Proportion dialog for Schema-Based Instruction confidence 
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Confidence Interval - Schema-Based Instruction">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-129-contents" aria-controls="callout-129" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-130-contents" aria-controls="callout-130" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -6956,7 +6978,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Schema-Based Inst
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-129" class="callout-129-contents callout-collapse collapse">
+<div id="callout-130" class="callout-130-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/SchemaCI_docx/SchemaCI.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion CI - Schema Example"> </iframe></p>
@@ -6978,7 +7000,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Schema-Based Inst
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-132-contents" aria-controls="callout-132" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-133-contents" aria-controls="callout-133" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -6987,7 +7009,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Schema-Based Inst
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-132" class="callout-132-contents callout-collapse collapse">
+<div id="callout-133" class="callout-133-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. We check the large sample conditions using the individual sample proportions:</p>
 <ul>
@@ -7008,7 +7030,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Schema-Based Inst
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Confidence Interval - Text Message Reminders">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-131-contents" aria-controls="callout-131" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-132-contents" aria-controls="callout-132" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -7017,7 +7039,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Text Message Remi
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-131" class="callout-131-contents callout-collapse collapse">
+<div id="callout-132" class="callout-132-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/TextCI_docx/TextCI.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion CI - Text Message Example"> </iframe></p>
@@ -7040,7 +7062,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Text Message Remi
 </ol>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-134-contents" aria-controls="callout-134" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-135-contents" aria-controls="callout-135" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -7049,7 +7071,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Text Message Remi
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-134" class="callout-134-contents callout-collapse collapse">
+<div id="callout-135" class="callout-135-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. We check the large sample conditions using the individual sample proportions:</p>
 <ul>
@@ -7070,7 +7092,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Text Message Remi
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Confidence Interval - Smoking Cessation">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-133-contents" aria-controls="callout-133" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-134-contents" aria-controls="callout-134" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -7079,7 +7101,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Smoking Cessation
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-133" class="callout-133-contents callout-collapse collapse">
+<div id="callout-134" class="callout-134-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/SmokingCI_docx/SmokingCI.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion CI - Smoking Cessation Example"> </iframe></p>
@@ -7105,7 +7127,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Smoking Cessation
 </div>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-138-contents" aria-controls="callout-138" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-139-contents" aria-controls="callout-139" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -7114,7 +7136,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Smoking Cessation
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-138" class="callout-138-contents callout-collapse collapse">
+<div id="callout-139" class="callout-139-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. We check the large sample conditions using the individual sample proportions:</p>
 <ul>
@@ -7124,7 +7146,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Smoking Cessation
 <p>All conditions are comfortably satisfied, the large-sample normal approximation is appropriate for constructing the confidence interval.</p>
 <p>b. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo to obtain a confidence interval from raw data.</p>
 <div id="prop-ci-two-prop-gss" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-population confidence interval using raw data - GSS example">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-136-contents" aria-controls="callout-136" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-137-contents" aria-controls="callout-137" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -7133,7 +7155,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Smoking Cessation
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-136" class="callout-136-contents callout-collapse collapse">
+<div id="callout-137" class="callout-137-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p><strong>Before you begin:</strong> Make sure you have already imported the <span class="data">GSS2024</span> dataset into your Rguroo account, as shown in <a href="#Importing-GSS2024-to-Rguroo">Importing Data to Rguroo</a>.</p>
 <ol type="1">
@@ -7158,7 +7180,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - Smoking Cessation
 <li><p>Click the <img src="Rguroo_Icons/save_as.png" class="img-fluid" alt="Save as"> button and save the result as <span class="typein">GSS2024CI</span>.</p></li>
 </ol>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo Two-Population Proportion dialog for GSS2024 confidence interval">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-135-contents" aria-controls="callout-135" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-136-contents" aria-controls="callout-136" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -7167,7 +7189,7 @@ Rguroo Two-Population Proportion dialog for GSS2024 confidence interval
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-135" class="callout-135-contents callout-collapse collapse">
+<div id="callout-136" class="callout-136-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="cell">
 <div class="cell-output-display">
@@ -7187,7 +7209,7 @@ Rguroo Two-Population Proportion dialog for GSS2024 confidence interval
 </div>
 <p>Click to expand the box below to see the Rguroo output.</p>
 <div class="inner-callout callout callout-style-default callout-tip callout-titled" title="Rguroo output: Two-Population Proportion Confidence Interval - GSS 2024 Marijuana Legalization">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-137-contents" aria-controls="callout-137" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-138-contents" aria-controls="callout-138" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -7196,7 +7218,7 @@ Rguroo output: Two-Population Proportion Confidence Interval - GSS 2024 Marijuan
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-137" class="callout-137-contents callout-collapse collapse">
+<div id="callout-138" class="callout-138-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="rg-iframe-wrapper" tabindex="0">
 <p><iframe src="Rguroo_html_output/Proportion Inference/GSS2024CI_docx/GSS2024CI.html" class="rg-iframe" title="Rguroo output: Two-Population Proportion CI - GSS 2024 Example"> </iframe></p>

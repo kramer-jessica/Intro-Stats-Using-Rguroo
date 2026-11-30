@@ -5,6 +5,20 @@ number-sections: true
 number-offset: 11
 ---
 
+::: {.callout-note}
+## Chapter 8 Objectives
+
+By the end of Chapter 8, you should be able to:
+
+- Distinguish between a population parameter and a sample statistic, use the standard notation for each, and explain how sampling variability affects conclusions about population parameters.
+- Explain the reasoning behind a hypothesis test, including why a result that is consistent with a claim does not necessarily provide strong evidence in support of it.
+- Identify whether a research question concerns a population mean or a population proportion, and write the null and alternative hypotheses in the appropriate right-tailed, left-tailed, or two-sided form.
+- Describe Type I and Type II errors in the context of a problem, explain the trade-off between them, and interpret the significance level as the probability of a Type I error.
+- Make and interpret a decision in a hypothesis test using both the p-value approach and the critical region approach, and explain why the two approaches lead to the same decision when the same significance level is used.
+- Explain why failing to reject the null hypothesis does not mean that the null hypothesis is true.
+- Interpret confidence intervals and confidence levels, and explain the relationship between a confidence interval and the corresponding two-sided hypothesis test.
+:::
+
 In the previous chapters we learned how probability distributions describe the variability of random outcomes. We are now ready to put those ideas to work for **statistical inference**, where we use information from a sample to draw conclusions about a population.
 
 This chapter develops the core *ideas* of inference. The focus is on understanding the main ideas and reasoning behind inference. We will introduce the vocabulary and the reasoning that all inference methods share — research questions, null and alternative hypotheses, the two kinds of mistakes we can make, the two equivalent ways of reaching a conclusion, and the idea of a confidence interval — without performing any computations. The calculations, along with the distributions and software needed to carry them out, are introduced in the chapters that follow: one for inference about a population proportion and one for inference about a population mean.

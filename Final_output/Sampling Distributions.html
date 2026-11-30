@@ -532,6 +532,27 @@ document.addEventListener("DOMContentLoaded", function () {
 </header>
 
 
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter 7 Objectives
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>By the end of Chapter 7, you should be able to:</p>
+<ul>
+<li>Explain what a sampling distribution is and why a statistic, such as the sample mean or sample proportion, varies from sample to sample.</li>
+<li>Explain the Law of Large Numbers and why larger samples tend to give more reliable estimates of a population mean.</li>
+<li>Describe the sampling distribution of the sample mean, including its mean, standard error, and shape, for samples from normal and non-normal populations. Use the Central Limit Theorem to explain when the sampling distribution is approximately normal and how sample size affects its standard error and shape.</li>
+<li>Use simulations in Rguroo to explore the sampling distribution of the sample mean and illustrate the Central Limit Theorem.</li>
+<li>Describe the sampling distribution of the sample proportion, including its mean, standard error, and shape, and check the conditions <span class="math inline">\(np \ge 10\)</span> and <span class="math inline">\(n(1-p) \ge 10\)</span> for approximate normality.</li>
+<li>Calculate and interpret probabilities involving a sample mean or a sample proportion using the normal distribution and Rguroo.</li>
+</ul>
+</div>
+</div>
 <section id="sampling-distribution-of-the-mean" class="level2" data-number="7.1">
 <h2 data-number="7.1" class="anchored" data-anchor-id="sampling-distribution-of-the-mean"><span class="header-section-number">7.1</span> Sampling Distribution of the Mean</h2>
 <p>Earlier chapters treated a sample as a single snapshot of a population, one sample mean calculated once and reported. But if a different random sample were drawn from the same population, a different sample mean would very likely result. This raises an important question: how much does the sample mean vary from sample to sample, and what pattern does that variation follow? Answering this question is the foundation for nearly every method of statistical inference used in the remainder of this course.</p>
@@ -593,7 +614,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <p><span class="theorem-title"><strong>Example 7.1 (Describe the Sampling Distribution: A Non-Normal Population)</strong></span> A beverage company’s records show that the fill weights of bottles at one plant have a mean of <span class="math inline">\(\mu = 500\)</span> mL and a standard deviation of <span class="math inline">\(\sigma = 4\)</span> mL, but the distribution of fill weights is right skewed rather than normal. Suppose a quality control inspector randomly selects samples of <span class="math inline">\(n = 40\)</span> bottles. Describe the sampling distribution of the sample mean fill weight.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -602,7 +623,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Let <span class="math inline">\(\bar{x} =\)</span> the sample mean fill weight of a random sample of 40 bottles.</p>
 <p>Because the population of fill weights is not normally distributed, we need to check that the sample size is large enough for the Central Limit Theorem to apply.</p>
@@ -620,7 +641,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <p><span class="theorem-title"><strong>Example 7.2 (Describe the Sampling Distribution: A Normal Population)</strong></span> Systolic blood pressure for adult patients at a clinic is approximately normally distributed with a mean of <span class="math inline">\(\mu = 120\)</span> mmHg and a standard deviation of <span class="math inline">\(\sigma = 15\)</span> mmHg. Each morning, a nurse records the blood pressure of a random sample of <span class="math inline">\(n = 9\)</span> patients. Describe the sampling distribution of the sample mean blood pressure.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -629,7 +650,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Let <span class="math inline">\(\bar{x} =\)</span> sample mean blood pressure of 9 randomly selected patients.</p>
 <p>Because the population of systolic blood pressure values is already normally distributed, the sampling distribution of <span class="math inline">\(\bar{x}\)</span> is normal, even though <span class="math inline">\(n = 9\)</span> is small. No check of <span class="math inline">\(n \ge 30\)</span> is needed in this case.</p>
@@ -645,7 +666,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <p><span class="theorem-title"><strong>Example 7.3 (Simulating the Sampling Distribution of the Mean from a Normal Population)</strong></span> Suppose a population of adult resting heart rates, in beats per minute, is approximately normally distributed with <span class="math inline">\(\mu = 70\)</span> and <span class="math inline">\(\sigma = 10\)</span>. Use Rguroo to simulate the sampling distribution of the sample mean heart rate for samples of size <span class="math inline">\(n = 5\)</span>, <span class="math inline">\(n = 30,\)</span> and <span class="math inline">\(n = 100,\)</span> and observe what happens to the shape and spread of the sampling distribution.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -654,10 +675,10 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Rguroo Steps: Simulating Sampling Distribution of the Mean from a Normal Population">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -666,7 +687,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <span class="dialog">Probability-Simulation</span> toolbox on the left-hand side of the Rguroo window.</li>
@@ -681,7 +702,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <li>For each saved dataset, open the <span class="dialog">Plots for Numerical Data</span> toolbox and create a <span class="fun">Histogram</span> to display the shape of the sampling distribution of the sample mean.</li>
 </ol>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: simulating sample means from a normal population">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -690,7 +711,7 @@ Rguroo dialog: simulating sample means from a normal population
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -760,7 +781,7 @@ Figure&nbsp;7.1: Sampling distributions of the sample mean heart rate for sample
 <p>Because this is real, finite data rather than a theoretical distribution, we treat the full <span class="data">Tuition_4_Year</span> dataset as the population and repeatedly draw random samples directly from it, rather than generating data from a fitted distribution. Use Rguroo to simulate the sampling distribution of the sample mean in-state tuition for samples of size <span class="math inline">\(n = 5\)</span>, <span class="math inline">\(n = 30,\)</span> and <span class="math inline">\(n = 100,\)</span> and observe how the Central Limit Theorem applies.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -769,7 +790,7 @@ Figure&nbsp;7.1: Sampling distributions of the sample mean heart rate for sample
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>First, let’s start by looking at the histogram of the dataset to confirm it is skewed.</p>
 <div class="cell">
@@ -788,7 +809,7 @@ Figure&nbsp;7.2: Population distribution of in-state tuition (INSTATE_TUITION) a
 </div>
 <p>As expected, the histogram confirms that the population is right skewed, with a long tail extending to $60,000. It is also bimodal, with peaks near $5,000–$10,000 and $30,000–$35,000, likely reflecting the mix of public and private institutions. Because this population is far from normal, it makes a good test case for the Central Limit Theorem.</p>
 <div class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Rguroo Steps: Simulating from a Skewed Population">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -797,7 +818,7 @@ Figure&nbsp;7.2: Population distribution of in-state tuition (INSTATE_TUITION) a
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <span class="dialog">Probability-Simulation</span> toolbox on the left-hand side of the Rguroo window.</li>
@@ -814,7 +835,7 @@ Figure&nbsp;7.2: Population distribution of in-state tuition (INSTATE_TUITION) a
 <li>For each saved dataset, open the <span class="dialog">Plots for Numerical Data</span> toolbox and create a <span class="fun">Histogram</span> of <span class="fun">sample_mean</span> to display the shape of the sampling distribution of the sample mean.</li>
 </ol>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialogs: simulating sample means of in-state tuition">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -823,7 +844,7 @@ Rguroo dialogs: simulating sample means of in-state tuition
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="fig-random-selection-mean" class="quarto-layout-panel">
 <figure class="quarto-float quarto-float-fig figure">
@@ -930,7 +951,7 @@ Figure&nbsp;7.4: Sampling distributions of the sample mean instate tuition for s
 <p>c. Only the highest 5% of sample mean blood pressures on record are flagged for follow-up. What sample mean blood pressure marks the cutoff for this top 5%?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -939,14 +960,14 @@ Figure&nbsp;7.4: Sampling distributions of the sample mean instate tuition for s
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Recall from <a href="#exm-describe-sampling-distribution-mean-normal" class="quarto-xref">Example&nbsp;<span>7.2</span></a> that because the population is already normal, no minimum sample size is required, and</p>
 <p><span class="math display">\[\text{Mean:} \quad \mu_{\bar{x}} = 120 \text{ mmHg} \qquad \text{Standard Error:} \quad \sigma_{\bar{x}} = \dfrac{15}{\sqrt{9}} = 5 \text{ mmHg}\]</span></p>
 <p>That is, <span class="math inline">\(\bar{x} \sim N(120,5)\)</span>.</p>
 <p>a. We want to find <span class="math inline">\(P(115 &lt; \bar{x} &lt; 125)\)</span>. Click to expand the box below to see how to calculate the probability.</p>
 <div class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding Probabilities in Rguroo">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -955,7 +976,7 @@ Figure&nbsp;7.4: Sampling distributions of the sample mean instate tuition for s
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Probability-Simulation</strong> toolbox in Rguroo.</li>
@@ -967,7 +988,7 @@ Figure&nbsp;7.4: Sampling distributions of the sample mean instate tuition for s
 <li>Click the preview icon <img src="Rguroo_Icons/preview_inline.png" class="img-fluid" alt="preview icon"> to see a preview of the barplot.</li>
 </ol>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the sample mean is between 115 and 125">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -976,7 +997,7 @@ Rguroo dialog: probability the sample mean is between 115 and 125
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1033,7 +1054,7 @@ Figure&nbsp;7.6: Continuous Distributions Probability Calculator in Rguroo, show
 <p>c. Researchers want to invite back participants for further testing that have the fastest 10% of sample mean reaction times. What sample mean reaction time marks this cutoff?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1042,7 +1063,7 @@ Figure&nbsp;7.6: Continuous Distributions Probability Calculator in Rguroo, show
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. The population of reaction times is right skewed, so we check whether the sample size is large enough for the Central Limit Theorem to apply.</p>
 <p><span class="math inline">\(\text{Check Condition:} \quad n \ge 30\)</span></p>
@@ -1136,7 +1157,7 @@ Figure&nbsp;7.8: Continuous Distributions Probability Calculator in Rguroo, show
 <p><span class="theorem-title"><strong>Example 7.7 (Desribe the Sampling Distribution)</strong></span> A large online retailer wants to estimate the proportion of customers who are satisfied with their shopping experience. Company records show that approximately 70% of all customers are satisfied. Instead of surveying every customer, the retailer randomly selects 100 customers and records whether each customer is satisfied or not. Describe the sampling distribution of the sample proportion.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1145,7 +1166,7 @@ Figure&nbsp;7.8: Continuous Distributions Probability Calculator in Rguroo, show
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>To describe the sampling distribution of <span class="math inline">\(\hat{p}\)</span>, we need to check that the two conditions are met and then find the mean and standard deviation.</p>
 <p>Since the company records show that 70% of <strong>all</strong> customers are satisfied, we know <span class="math inline">\(p=0.70\)</span>. In addition, since the company randomly selects 100 cutomers, we know <span class="math inline">\(n=100\)</span>.</p>
@@ -1176,7 +1197,7 @@ Figure&nbsp;7.8: Continuous Distributions Probability Calculator in Rguroo, show
 <p>b. What is the probability that at least 52 students participate in extracurricular clubs?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1185,7 +1206,7 @@ Figure&nbsp;7.8: Continuous Distributions Probability Calculator in Rguroo, show
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. As in the previous example, to describe the sampling distribution of <span class="math inline">\(\hat{p}\)</span>, we need to check that the two conditions are met and then find the mean and standard deviation. In this case, <span class="math inline">\(p=0.44\)</span> and <span class="math inline">\(n=150\)</span>.</p>
 <p><span class="math inline">\(\text{Check Conditions:} \quad np \ge 10 \quad \text{and} \quad n(1-p) \ge 10\)</span></p>
@@ -1199,7 +1220,7 @@ Figure&nbsp;7.8: Continuous Distributions Probability Calculator in Rguroo, show
 <p>Since the question states <em>at least</em> 52, we will be finidng <span class="math inline">\(P(x \ge 52)=P(\hat{p} \ge 0.35)\)</span>. To find the probability, we will use Rguroo.</p>
 <p>Click to expand the box below see how to calculate the probability.</p>
 <div id="Finding-Probabilities-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding Probabilities in Rguroo">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1208,7 +1229,7 @@ Figure&nbsp;7.8: Continuous Distributions Probability Calculator in Rguroo, show
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ol type="1">
 <li>Open the <strong>Probability-Simulation</strong> toolbox in Rguroo.<br>
@@ -1222,7 +1243,7 @@ Figure&nbsp;7.8: Continuous Distributions Probability Calculator in Rguroo, show
 <li>Click the preview icon <img src="Rguroo_Icons/preview_inline.png" class="img-fluid" alt="preview icon"> to see a preview of the barplot.</li>
 </ol>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the sample proportion is at least 52/150">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1231,7 +1252,7 @@ Rguroo dialog: probability the sample proportion is at least 52/150
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1258,7 +1279,7 @@ Rguroo dialog: probability the sample proportion is at least 52/150
 <p>d. The bond measure needs at least 55% of registered voters to support the measure to pass. What is the probability that the bond measure will pass?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1267,7 +1288,7 @@ Rguroo dialog: probability the sample proportion is at least 52/150
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. Again, we need to check that the two conditions are met and then find the mean and standard deviation. In this case, <span class="math inline">\(p=0.52\)</span> and <span class="math inline">\(n=200\)</span>.</p>
 <p><span class="math inline">\(\text{Check Conditions:} \quad np \ge 10 \quad \text{and} \quad n(1-p) \ge 10\)</span></p>
@@ -1279,7 +1300,7 @@ Rguroo dialog: probability the sample proportion is at least 52/150
 <p>b. We need to find <span class="math inline">\(P(x &lt; 125) = P(\hat{p} &lt; \frac{125}{200}) = P(\hat{p} &lt; 0.625).\)</span> We use Rguroo as in the last example to find the probability.</p>
 <p>In this case we enter the mean, <span class="typein">0.52</span>, and standard deviation, <span class="typein">0.0353</span>. Next, select <span class="dpd">Below</span> in the dropdown menu since it is less than and enter <span class="math inline">\(\hat{p}\)</span>, <span class="typein">125/200</span> in the box. Click the preview icon to see the probability</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the sample proportion is below 125/200">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1288,7 +1309,7 @@ Rguroo dialog: probability the sample proportion is below 125/200
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1303,7 +1324,7 @@ Rguroo dialog: probability the sample proportion is below 125/200
 <p>c. To find the probability that between 92 and 135 registered voters support the measure, we calculate <span class="math inline">\(P(92 &lt; x&lt;135)=P(\frac{92}{200} &lt; \hat{p} &lt; \frac{135}{200}) = P(0.46 &lt; \hat{p} &lt; 0.675).\)</span> Notice that we need two sample proportions since it is between two values.</p>
 <p>In Rguroo, the mean and standard deviation has not changed from part (b), so we need to select <span class="dpd">Between</span> and then enter the two values <span class="typein">92/200</span> and <span class="typein">135/200</span>. Click the preview button to see the probability.</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the sample proportion is between 92/200 and 135/200">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1312,7 +1333,7 @@ Rguroo dialog: probability the sample proportion is between 92/200 and 135/200
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1327,7 +1348,7 @@ Rguroo dialog: probability the sample proportion is between 92/200 and 135/200
 <p>d. If we want to find the probability that the bond measure will pass and we need <span class="math inline">\(\hat{p}\)</span> to be at least 55%, we will find <span class="math inline">\(P(\hat{p} \ge 0.55)\)</span>. Notice that we did not have to calculate <span class="math inline">\(\hat{p}\)</span> since we were given the percentage versus the number of people, <span class="math inline">\(x\)</span>, who support the bond measure.</p>
 <p>The mean and standard deviation did not change, so we select <span class="dpd">Above</span> and enter the value <span class="typein">0.55</span>.</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the sample proportion is at least 0.55">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1336,7 +1357,7 @@ Rguroo dialog: probability the sample proportion is at least 0.55
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1412,7 +1433,7 @@ Summary of Sampling Distributions
 <p>c. Because there can be penalties for underfilling bottles and profit loss from overfilling bottles, the bottling machine is shut down for recalibration if the volume is less than 19.5 ounces or more than 20.5 ounces. Suppose the bottling company randomly selects 40 bottles. What is the probability that the machine will be shut down for recalibraition?</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1421,12 +1442,12 @@ Summary of Sampling Distributions
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-25" class="callout-25-contents callout-collapse collapse">
+<div id="callout-26" class="callout-26-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Before we begin to find the probabilities, we need to identify if this is a <em>mean</em> or a <em>proportion</em>. To do this, w look at the wording and what we are recording. In this scenario, the company is recording the mean volume (in ounces) in each bottle. Not only does the scenario use the specific wording of <em>mean volume</em>, but the data the company is recording is a measurement, not a proportion.</p>
 <p>a. We need to calculate <span class="math inline">\(P(x &lt; 19.5).\)</span> Since we are selecting <em>one</em> bottle we are not finding a sample mean. The company states that the bottle volumes are normally distributed, so we use <span class="math inline">\(\mu=20\)</span> and <span class="math inline">\(\sigma=1.2.\)</span> To find the probability, use the Continuous Probability Calculator in Rguroo. Review <a href="#Finding-Probabilities-in-Rguroo">how to find probabilities in Rguroo</a>.</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability one bottle has less than 19.5 ounces">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1435,7 +1456,7 @@ Rguroo dialog: probability one bottle has less than 19.5 ounces
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-22" class="callout-22-contents callout-collapse collapse">
+<div id="callout-23" class="callout-23-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1451,7 +1472,7 @@ Rguroo dialog: probability one bottle has less than 19.5 ounces
 <p>For means, we check <span class="math inline">\(n \ge 30\)</span>. Since <span class="math inline">\(n=36\)</span>, <span class="math inline">\(36 \ge 30\)</span>, so the distribution is approximately normal.</p>
 <p>Now we find <span class="math inline">\(P(\bar{x} &lt; 19.5)\)</span> using <span class="math inline">\(\mu=20\)</span> and <span class="math inline">\(\sigma=\frac{1.2}{\sqrt36}=0.2.\)</span></p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the mean of 36 bottles is below 19.5 ounces">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1460,7 +1481,7 @@ Rguroo dialog: probability the mean of 36 bottles is below 19.5 ounces
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-23" class="callout-23-contents callout-collapse collapse">
+<div id="callout-24" class="callout-24-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1476,7 +1497,7 @@ Rguroo dialog: probability the mean of 36 bottles is below 19.5 ounces
 <p><span class="math inline">\(40 \ge 30\)</span> so this distribution is approximately normal. Using <span class="math inline">\(n=40\)</span>, we have <span class="math inline">\(\mu=20\)</span> and <span class="math inline">\(\sigma=\frac{1.2}{\sqrt40}=0.1897.\)</span></p>
 <p>Since the company does not want to incur a penalty or lose profit, we need to find <span class="math inline">\(P(\bar{x} &lt; 19.5)\)</span> or <span class="math inline">\(P(\bar{x} &gt; 20.5)\)</span> Recall that or means addition, so we could find each probability and add them. However, we can select <span class="dpd">Outside</span> in Rguroo and it will find both and add it for us.</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the mean of 40 bottles is outside 19.5 to 20.5 ounces">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1485,7 +1506,7 @@ Rguroo dialog: probability the mean of 40 bottles is outside 19.5 to 20.5 ounces
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-24" class="callout-24-contents callout-collapse collapse">
+<div id="callout-25" class="callout-25-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1507,7 +1528,7 @@ Rguroo dialog: probability the mean of 40 bottles is outside 19.5 to 20.5 ounces
 <p>c. Find the probability that at least 100 subscribers watch at least one original series each month. Interpret the results.</p>
 </div>
 <div class="solution-callout callout callout-style-default callout-tip no-icon callout-titled">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
@@ -1516,7 +1537,7 @@ Rguroo dialog: probability the mean of 40 bottles is outside 19.5 to 20.5 ounces
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-29" class="callout-29-contents callout-collapse collapse">
+<div id="callout-30" class="callout-30-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>Before we begin to find the probabilities, we need to identify if this is a <em>mean</em> or a <em>proportion</em>. To do this, w look at the wording and what we are recording. This scenario is a proportion since we are recording (yes or no) if a selected subscriber watches at least one original series each month, which is not a numerical measurement. This defines success as, <span class="math inline">\(x=\)</span> number of subscribers that watches at least one original series each month.</p>
 <p>Looking at parts (a) - (c), we use the same sample size, <span class="math inline">\(n\)</span>, for each part. Thus, we can define</p>
@@ -1524,7 +1545,7 @@ Rguroo dialog: probability the mean of 40 bottles is outside 19.5 to 20.5 ounces
 <p>Review <a href="#Finding-Probabilities-in-Rguroo">how to find probabilities in Rguroo</a>.</p>
 <p>a. The wording of <em>no more than 68%</em> means we need to find <span class="math inline">\(P(\hat{p} \le  0.68)\)</span>.</p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the sample proportion is below 0.68">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1533,7 +1554,7 @@ Rguroo dialog: probability the sample proportion is below 0.68
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-26" class="callout-26-contents callout-collapse collapse">
+<div id="callout-27" class="callout-27-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1547,7 +1568,7 @@ Rguroo dialog: probability the sample proportion is below 0.68
 <p>So, <span class="math inline">\(P(\hat{p} \le  0.68)= 0.1379\)</span> This means, out of 150 subscribers, there is a 13.79% chance that no more than 68% watch at least one original series each month.</p>
 <p>b. Here, we want to find <em>between</em>, so we find <span class="math inline">\(P(0.50 &lt; \hat{p} &lt; 0.75)\)</span></p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the sample proportion is between 0.50 and 0.75">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1556,7 +1577,7 @@ Rguroo dialog: probability the sample proportion is between 0.50 and 0.75
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-27" class="callout-27-contents callout-collapse collapse">
+<div id="callout-28" class="callout-28-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1570,7 +1591,7 @@ Rguroo dialog: probability the sample proportion is between 0.50 and 0.75
 <p>So <span class="math inline">\(P(0.50 &lt; \hat{p} &lt; 0.75) = 0.7932.\)</span> This means, out of 150 subscribers, there is a 79.32% chance that between 50% and 75% watch at least one original series each month.</p>
 <p>c. In this last part, we want to find <em>at least 100</em>. Notice that this time we are given <span class="math inline">\(n\)</span> not <span class="math inline">\(\hat{p}\)</span> so we find <span class="math inline">\(P(x \ge 100) = P(\hat{p} \ge \frac{100}{150}) = P(\hat{p} \ge 0.67).\)</span></p>
 <div class="inner-callout callout callout-style-simple callout-tip callout-titled" title="Rguroo dialog: probability the sample proportion is at least 100/150">
-<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1579,7 +1600,7 @@ Rguroo dialog: probability the sample proportion is at least 100/150
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-28" class="callout-28-contents callout-collapse collapse">
+<div id="callout-29" class="callout-29-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
