@@ -335,14 +335,14 @@ The probability of picking the right number in the right order is \$\frac{1}{100
 
 $1-\frac{1}{1000}=\frac{999}{1000}$.
 
-This can be best orgainized in a table.
+This can be best organized in a table.
 
 | outcome | amount | probability |
 |---------|--------|-------------|
 | win     | 499    | 0.001       |
 | lose    | -1     | 0.999       |
 
-: Probability distribution for winning lottery {#tbl-texts tbl-alt="Table showing toe outcomes, win or lose. Value of winning is 499, with a probability of 0.001 and value of losing is -1, with a probability of 0.999."}
+: Probability distribution for winning lottery {#tbl-lottery tbl-alt="Table showing two outcomes, win or lose. Value of winning is 499, with a probability of 0.001 and value of losing is -1, with a probability of 0.999."}
 
 We can create this table in Rguroo so we can find the expected value.  
 
@@ -411,7 +411,7 @@ Suppose an auto insurance company collects data on the number of accidents per y
 | 3    | 0.07   |
 | 4    | 0.03   |
 
-: Distribution for number of accidents per year for males {#tbl-texts tbl-alt="Table showing values of the random variable as 0, 1, 2, 3, and 4. The probabilities in the second column are 0.50, 0.25, 0.15, 0.07, and 0.03"}
+: Distribution for number of accidents per year for males {#tbl-accidents-males tbl-alt="Table showing values of the random variable as 0, 1, 2, 3, and 4. The probabilities in the second column are 0.50, 0.25, 0.15, 0.07, and 0.03"}
 
 </div>
  
@@ -426,7 +426,7 @@ Suppose an auto insurance company collects data on the number of accidents per y
 | 3    | 0.05   |
 | 4    | 0.03   |
 
-: Distribution for number of accidents per year for females {#tbl-texts tbl-alt="Table showing values of the random variable as 0, 1, 2, 3, and 4. The probabilities in the second column are 0.60, 0.22, 0.10, 0.05, and 0.03"}
+: Distribution for number of accidents per year for females {#tbl-accidents-females tbl-alt="Table showing values of the random variable as 0, 1, 2, 3, and 4. The probabilities in the second column are 0.60, 0.22, 0.10, 0.05, and 0.03"}
 
 </div>
 
@@ -965,7 +965,7 @@ Organizing this into a table, we get
 | 2    | 0.0003    |
 | 3    | 0.000001  |
 
-: Binomial distribution for number of defective batteries in a sample of 3 {#tbl-texts tbl-alt="Table showing values of the random variable as 0, 1, 2, and 3. The binomial probabilities in the second column are 0.60, 0.22, 0.10, 0.05, and 0.03"}
+: Binomial distribution for number of defective batteries in a sample of 3 {#tbl-batteries tbl-alt="Table showing values of the random variable as 0, 1, 2, and 3. The binomial probabilities in the second column are 0.9703, 0.0294, 0.0003, and 0.000001"}
 
 </div>
 

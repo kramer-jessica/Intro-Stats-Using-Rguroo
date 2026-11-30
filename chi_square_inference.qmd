@@ -452,7 +452,7 @@ To conduct a hypothesis using the p-value approach, we will use Rguroo to find t
 
 Click to expand the box below see how to find the test statistic and p-value for a GOF Test using raw data.
 
-:::: {#GOF-P-Value_Approach-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo Using Raw Data"}
+:::: {#GOF-P-Value_Approach-Raw-Data-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo Using Raw Data"}
 
 
 1.  Open the **Analytics** toolbox in Rguroo.\
@@ -553,7 +553,7 @@ To test the hypothesis using the p-value approach, we will use Rguroo to find th
 
 Click to expand the box below see how to find the test statistic and p-value for a GOF Test.
 
-:::: {#GOF-P-Value_Approach-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo"}
+:::: {#GOF-P-Value_Approach-Payment-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo"}
 
 
 1.  Open the **Analytics** toolbox in Rguroo.\
@@ -1107,7 +1107,7 @@ knitr::include_graphics(
 
 Click to expand the box below see how to find the test statistic and p-value for a GOF Test.
 
-:::: {#GOF-P-Value_Approach-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo"}
+:::: {#Independence-P-Value_Approach-in-Rguroo .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for a Test of Independence in Rguroo"}
 
 
 1.  Open the **Analytics** toolbox in Rguroo.\

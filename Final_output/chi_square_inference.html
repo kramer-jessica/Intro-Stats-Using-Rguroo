@@ -1103,7 +1103,7 @@ Code book for Dataset Carprefs
 <p><strong>P-value Approach to find test-statistic and p-value</strong></p>
 <p>To conduct a hypothesis using the p-value approach, we will use Rguroo to find the test statistic and p-value. For this example, we could input the categories and observed counts that are shown in the <a href="#tbl-Car_table" class="quarto-xref">Table&nbsp;<span>12.3</span></a>. However, entering these manually is time consuming and this dataset is in Rguroo. We will use the existing dataset and Rguroo will populate the categories for us.</p>
 <p>Click to expand the box below see how to find the test statistic and p-value for a GOF Test using raw data.</p>
-<div id="GOF-P-Value_Approach-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo Using Raw Data">
+<div id="GOF-P-Value_Approach-Raw-Data-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo Using Raw Data">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -1236,7 +1236,7 @@ Figure&nbsp;12.3: Rguroo output for GOF Test for Reason for Choosing Car Example
 <p><strong>P-value Approach to find test-statistic and p-value</strong></p>
 <p>To test the hypothesis using the p-value approach, we will use Rguroo to find the test statistic and p-value.</p>
 <p>Click to expand the box below see how to find the test statistic and p-value for a GOF Test.</p>
-<div id="GOF-P-Value_Approach-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo">
+<div id="GOF-P-Value_Approach-Payment-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -2226,13 +2226,13 @@ Figure&nbsp;12.10: Class year_study location dataset
 </div>
 </div>
 <p>Click to expand the box below see how to find the test statistic and p-value for a GOF Test.</p>
-<div id="GOF-P-Value_Approach-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for GOF Test in Rguroo">
+<div id="Independence-P-Value_Approach-in-Rguroo" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Finding the Test Statistic and P-value for a Test of Independence in Rguroo">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<img src="Rguroo_Icons/R_circle_logo.svg" class="img-fluid" style="vertical-align:middle;" width="22"> Finding the Test Statistic and P-value for GOF Test in Rguroo
+<img src="Rguroo_Icons/R_circle_logo.svg" class="img-fluid" style="vertical-align:middle;" width="22"> Finding the Test Statistic and P-value for a Test of Independence in Rguroo
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
@@ -4772,6 +4772,11 @@ document.addEventListener("DOMContentLoaded", function () {
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+  // Icons in every callout title (collapsible or not) are decorative.
+  document.querySelectorAll(".callout-header img:not([alt]), .callout-title-container img:not([alt])").forEach(function (img) {
+    img.setAttribute("alt", "");
+  });
+
   document.querySelectorAll('.callout-header[data-bs-toggle="collapse"]').forEach(function (header) {
     var titleEl = header.querySelector(".callout-title-container");
     // Callout title, without emoji (screen readers read 🔎 aloud as "magnifying glass").

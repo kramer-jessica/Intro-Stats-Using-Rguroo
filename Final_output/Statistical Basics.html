@@ -2358,6 +2358,11 @@ document.addEventListener("DOMContentLoaded", function () {
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+  // Icons in every callout title (collapsible or not) are decorative.
+  document.querySelectorAll(".callout-header img:not([alt]), .callout-title-container img:not([alt])").forEach(function (img) {
+    img.setAttribute("alt", "");
+  });
+
   document.querySelectorAll('.callout-header[data-bs-toggle="collapse"]').forEach(function (header) {
     var titleEl = header.querySelector(".callout-title-container");
     // Callout title, without emoji (screen readers read 🔎 aloud as "magnifying glass").

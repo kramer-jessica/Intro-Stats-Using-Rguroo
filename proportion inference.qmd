@@ -858,7 +858,7 @@ d\. Click to expand the box below to see how to use the [Proportion Inference]{.
 
 ::: {.callout-tip .inner-callout collapse="true" title="Rguroo One-Population Proportion dialog"}
 
-::: {#fig-inactivity-rguroo fig-cap="Rguroo One-Population Proportion dialog for the Social Media News Example."}
+::: {#fig-social-media-rguroo fig-cap="Rguroo One-Population Proportion dialog for the Social Media News Example."}
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo One-Population Proportion dialog configured for the Social Media News example with sample size n=30, observed count 21, hypothesized proportion 0.36, and two-sided alternative."
 #| out-width: "100%"
@@ -1061,7 +1061,6 @@ Before following the instructions below, make sure to import the GSS2024 dataset
 ::: {#fig-GSS2024-rguroo fig-cap="Rguroo One-Population Proportion dialog for the Marijuana Legalization (GSS2024) Example."}
 ```{r,echo=FALSE}
 #| fig-alt: "Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative."
-#| label: fig-GSS2024_prop_normal_dialog
 #| out-width: "85%"
 knitr::include_graphics("Rguroo_dialogs/Proportion_inference/GSS2024_prop_normal_dialog.png")
 ```
@@ -4828,7 +4827,7 @@ b. Based on the observed difference and the critical region in part (a), state t
 
 a\. Click to expand the box below to see how to use the [Proportion Inference]{.fun}  function in Rguroo to answer this question.
 
-::: {#prop-inference-Schema .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-Population Proportion Hypothesis Test: Schema-Based Instruction Example (Critical region Approach)"}
+::: {#prop-inference-Schema-cr .callout-note appearance="simple" collapse="true" icon="none" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-Population Proportion Hypothesis Test: Schema-Based Instruction Example (Critical region Approach)"}
 
 1. Open the **Analytics** toolbox in Rguroo.  
 

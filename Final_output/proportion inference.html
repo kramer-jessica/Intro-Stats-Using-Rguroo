@@ -1422,9 +1422,9 @@ Rguroo One-Population Proportion dialog
 </div>
 <div id="callout-17" class="callout-17-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
-<div id="fig-inactivity-rguroo" class="quarto-float quarto-figure quarto-figure-center anchored">
+<div id="fig-social-media-rguroo" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-fig figure">
-<div aria-describedby="fig-inactivity-rguroo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div aria-describedby="fig-social-media-rguroo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell">
 <div class="cell-output-display">
 <div>
@@ -1435,7 +1435,7 @@ Rguroo One-Population Proportion dialog
 </div>
 </div>
 </div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-inactivity-rguroo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-social-media-rguroo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;9.7: Rguroo One-Population Proportion dialog for the Social Media News Example.
 </figcaption>
 </figure>
@@ -1766,14 +1766,9 @@ Rguroo One-Population Proportion dialog
 <div aria-describedby="fig-GSS2024-rguroo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <div class="cell">
 <div class="cell-output-display">
-<div id="fig-GSS2024_prop_normal_dialog" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative." width="85%">
-<figure class="quarto-float quarto-subfloat-fig figure">
-<div aria-describedby="fig-GSS2024_prop_normal_dialog-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="Rguroo_dialogs/Proportion_inference/GSS2024_prop_normal_dialog.png" id="fig-GSS2024_prop_normal_dialog" class="img-fluid figure-img" style="width:85.0%" data-ref-parent="fig-GSS2024-rguroo" alt="Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative.">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-subfloat-caption quarto-subfloat-fig" id="fig-GSS2024_prop_normal_dialog-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-(a)
-</figcaption>
+<div>
+<figure class="figure">
+<p><img src="Rguroo_dialogs/Proportion_inference/GSS2024_prop_normal_dialog.png" class="img-fluid figure-img" style="width:85.0%" alt="Rguroo One-Population Proportion dialog configured for the Marijuana Legalization example with sample size n=388, observed count 282, hypothesized proportion 0.70, and right-tailed alternative."></p>
 </figure>
 </div>
 </div>
@@ -5962,7 +5957,7 @@ H_a: p_1 - p_2 &gt; 0.
 <div id="callout-113" class="callout-113-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>a. Click to expand the box below to see how to use the <span class="fun">Proportion Inference</span> function in Rguroo to answer this question.</p>
-<div id="prop-inference-Schema" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-Population Proportion Hypothesis Test: Schema-Based Instruction Example (Critical region Approach)">
+<div id="prop-inference-Schema-cr" class="callout callout-style-simple callout-note callout-titled" title="![](Rguroo_Icons/R_circle_logo.svg){width=22px style='vertical-align:middle;'} Two-Population Proportion Hypothesis Test: Schema-Based Instruction Example (Critical region Approach)">
 <div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-111-contents" aria-controls="callout-111" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
@@ -7259,6 +7254,11 @@ document.addEventListener("DOMContentLoaded", function () {
 </style>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+  // Icons in every callout title (collapsible or not) are decorative.
+  document.querySelectorAll(".callout-header img:not([alt]), .callout-title-container img:not([alt])").forEach(function (img) {
+    img.setAttribute("alt", "");
+  });
+
   document.querySelectorAll('.callout-header[data-bs-toggle="collapse"]').forEach(function (header) {
     var titleEl = header.querySelector(".callout-title-container");
     // Callout title, without emoji (screen readers read 🔎 aloud as "magnifying glass").
