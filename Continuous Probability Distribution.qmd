@@ -7,7 +7,7 @@ editor: visual
 ```{r setup6, include=FALSE}
 library("mosaic") 
 library("NHANES") 
-Cholesterol<-read.csv( "FJK_datasets/cholesterol.csv")
+Cholesterol<-read.csv( "FJK_datasets/Cholesterol.csv")
 ```
 
 ::: {.callout-note}

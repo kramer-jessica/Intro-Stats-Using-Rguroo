@@ -413,7 +413,7 @@ The second faculty member has a higher average evaluation.
 #| tbl-alt: "Table showing first 6 rows of Cholesterol dataset"
 #| label: tbl-Cholesterol
 #| tbl-cap: "Head of Cholesterol Levels of Patients After Heart Attack"
-Cholesterol<-read.csv( "FJK_datasets/cholesterol.csv") 
+Cholesterol<-read.csv( "FJK_datasets/Cholesterol.csv") 
 knitr::kable(head(Cholesterol))
 ```
 
@@ -572,7 +572,7 @@ References Lee, A. (1994). Data analysis: An introduction based on r. Auckland.
 
 **Graph 3.1.2: Skewed or Symmetric Graph**
 
-![Graph 3.1.2](/Rguroo_outputs/Numerical_Description/skewed_right_hist.png){fig-alt="histogram with bars on left tallest and then gradually getting shorter as you go to the right"}
+![Graph 3.1.2](Rguroo_outputs/Numerical_Description/skewed_right_hist.png){fig-alt="histogram with bars on left tallest and then gradually getting shorter as you go to the right"}
 
 6.  **Shape and Center II** Looking at graph 3.1.3, state if the graph is skewed left, skewed right, or symmetric and then state which is larger, the mean or the median?
 

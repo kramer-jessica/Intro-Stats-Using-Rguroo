@@ -742,7 +742,7 @@ References SOCR Data of species body weights and brain weights from UCLA.
 #| tbl-alt: "Head of Body Weights and Brain Weights of Species"
 #| label: tbl-Hotdog
 #| tbl-cap: "Hotdog Dataset"
-Hotdog <- read.csv( "FJk_datasets/hotdog_beef_poultry.csv") 
+Hotdog <- read.csv( "FJK_datasets/hotdog_beef_poultry.csv") 
 knitr::kable(head(Hotdog))
 ```
 

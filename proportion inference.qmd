@@ -1881,7 +1881,7 @@ The dataset for this example is available in the Rguroo dataset repository [Intr
 #| tbl-alt: "First rows of the palmer_penguins_Chinstrap dataset"
 #| label: tbl-PalmerPenguinsChinstrap
 #| tbl-cap: "Body Mass and Heavy Classification for Chinstrap Penguins"
-palmer_penguins_Chinstrap <- read.csv('FJK_datasets/palmer_penguins_chinstrap.csv')
+palmer_penguins_Chinstrap <- read.csv('FJK_datasets/palmer_penguins_Chinstrap.csv')
 knitr::kable(head(palmer_penguins_Chinstrap))
 ```
 

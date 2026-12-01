@@ -3454,7 +3454,7 @@ Rguroo setup for a paired-samples t test comparing blood pressure before and aft
 
 <div tabindex="0" class="rg-iframe-wrapper">
   <iframe
-    src='/Rguroo_html_output/Mean Inference/BP_Paired_wide_cr_docx/BP_Paired_wide_cr.html'
+    src='Rguroo_html_output/Mean Inference/BP_Paired_wide_cr_docx/BP_Paired_wide_cr.html'
     class="rg-iframe"
     title="Rguroo output: Mean Inference - Paired t-test for Blood Pressure Example, Critical Region">
   </iframe>
@@ -3636,7 +3636,7 @@ The variables included in this dataset are described below.
 #| tbl-alt: "First rows of the Cholesterol dataset"
 #| label: tbl-Cholesterol
 #| tbl-cap: "Cholesterol Levels After a Heart Attack"
-Cholesterol <- read.csv('FJK_datasets/cholesterol.csv')
+Cholesterol <- read.csv('FJK_datasets/Cholesterol.csv')
 knitr::kable(head(Cholesterol))
 ```
 
